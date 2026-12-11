@@ -1,7 +1,7 @@
 {
   "category_id": "pronouns_determiners",
   "category_title": "Pronouns & Determiners",
-  "total_entries": 35,
+  "total_entries": 38,
   "entries": [
     {
       "id": "pron-hu",
@@ -10,7 +10,7 @@
       "definitions": [
         {
           "text_en": "he, it",
-          "text_mt": "Għamla mqassra mitkellma ta' 'huwa'; pronom personali tat-tielet persuna singular maskil użat bħala suġġett jew kopula.",
+          "text_mt": "Għamla mqassra mitkellma ta' 'huwa', pronom personali tat-tielet persuna singular maskil użat bħala suġġett jew kopula.",
           "register": {
             "key": "colloquial",
             "en": "Colloquial",
@@ -334,7 +334,7 @@
       "etymology_notes": "Inherited from Arabic masculine demonstrative base ذَا (ḏā). While earlier 20th-century philologists (Aquilina 1973: 16) compared final -n to ancient Semitic forms (Biblical Aramaic dēn, Phoenician zn) to refute Barbera's Sicilian borrowing theory, modern comparative Maltese and Arabic linguistics (Borg, Vanhove) refutes any ancient substrate origin. Instead, final -n is analyzed as an internal dialectal Arabic innovation: the plural nasal from dawn (cp. Maghrebi hadun, hadhūna) spread analogically to the singulars (da > dan, di > din), reinforced by the proximal locative hawn ('here'). The bare stem survives in proclitic da, while the Classical jew MSA compound with deictic hā- (هٰذَا hāḏā) survives in oratorical hedan via Maltese imāla (hā- > he-).",
       "definitions": [
         {
-          "text_en": "this; used as a determiner to identify a specific singular masculine person, object, or entity nearby in space, present in time, or previously mentioned",
+          "text_en": "this, used as a determiner to identify a specific singular masculine person, object, or entity nearby in space, present in time, or previously mentioned",
           "text_mt": "Determinant dimostrattiv maskil użat ma' nom definit biex jindika persuna, oġġett jew entità fil-qrib fl-ispazju, preżenti fil-ħin, jew li għadha kif issemmiet.",
           "register": {
             "key": "standard",
@@ -447,7 +447,7 @@
       "rank": 16,
       "source_frequency_rank": 16,
       "audit_status": "approved",
-      "audit_notes": "Lexicographically reviewed; Oxford-aligned senses and authentic Maltese/English usage examples added. Deduplicated against former #25.",
+      "audit_notes": "Lexicographically reviewed; Oxford-aligned senses and authentic Maltese and English usage examples added. Deduplicated against former #25.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
@@ -525,7 +525,7 @@
       "etymology_notes": "Inherited from Arabic feminine demonstrative base ذِي (ḏī). Modern comparative linguistics refutes an ancient Semitic substrate for final -n, analyzing it as an internal dialectal analogical extension from plural dawn, hadun to singular di > din, reinforced by the locative hawn ('here'). The bare stem survives in proclitic di, while Classical jew MSA feminine هٰذِهِ (hāḏihī), هٰذِي (hāḏī) survives in oratorical hedin via Maltese imāla.",
       "definitions": [
         {
-          "text_en": "this; used as a determiner to identify a specific singular feminine person, object, or entity nearby in space, present in time, or previously mentioned",
+          "text_en": "this, used as a determiner to identify a specific singular feminine person, object, or entity nearby in space, present in time, or previously mentioned",
           "text_mt": "Determinant dimostrattiv femminil użat ma' nom definit biex jindika persuna, oġġett jew entità fil-qrib fl-ispazju, preżenti fil-ħin, jew li għadha kif issemmiet.",
           "register": {
             "key": "standard",
@@ -702,7 +702,7 @@
           "relationship": "Inherited from",
           "language": "Arabic",
           "term": "ذَو jew هَدُون",
-          "definition": "these (Maghrebi Arabic plural hadun / ḏaw + -n)",
+          "definition": "these (Maghrebi Arabic plural hadun or ḏaw plus -n)",
           "pronunciation": "đaw jew hadûn"
         },
         {
@@ -716,7 +716,7 @@
       "etymology_notes": "Inherited from dialectal Maghrebi Arabic plural demonstratives (cp. Tripoli hadun, Morocco hadun, Tunis hadhuna; Aquilina 1973: 16), rooted in Arabic ذَو (ḏaw), هٰذُون (hādūn). Modern linguistic consensus identifies this plural nasal ending (-ūn, -un) as the analogical source that spread to singular dan and din. The bare proclitic survives in daw, while the Classical deictic prefix hā- survives in oratorical hedawn.",
       "definitions": [
         {
-          "text_en": "these; used as a determiner to identify specific plural people, objects, or entities nearby in space, present in time, or previously mentioned",
+          "text_en": "these, used as a determiner to identify specific plural people, objects, or entities nearby in space, present in time, or previously mentioned",
           "text_mt": "Determinant dimostrattiv plural użat ma' nom plural definit biex jindika persuni, oġġetti jew entitajiet fil-qrib fl-ispazju, preżenti fil-ħin, jew li għadhom kif issemmew.",
           "register": {
             "key": "standard",
@@ -827,7 +827,7 @@
       "rank": 166,
       "source_frequency_rank": 166,
       "audit_status": "approved",
-      "audit_notes": "Lexicographically reviewed; Oxford-aligned senses and authentic Maltese/English usage examples added. Companion plural demonstrative to primary lemma 'dan' (source frequency rank #166).",
+      "audit_notes": "Lexicographically reviewed; Oxford-aligned senses and authentic Maltese and English usage examples added. Companion plural demonstrative to primary lemma 'dan' (source frequency rank #166).",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
@@ -905,7 +905,7 @@
       "etymology_notes": "Direct continuation of the bare Arabic masculine demonstrative base ذَا (ḏā), preserving the original pre-analogical stem without suffixed -n or prefix hā- (Aquilina 1973: 16). Used as a proclitic attributive before the definite article or in temporal compounds (daż-żmien, dal-lejl).",
       "definitions": [
         {
-          "text_en": "this; proclitic and shortened attributive form of dan, prefixed or compounded before masculine nouns, adjectives, or the definite article",
+          "text_en": "this, proclitic and shortened attributive form of dan, prefixed or compounded before masculine nouns, adjectives, or the definite article",
           "text_mt": "Għamla mqassra u proklitika tad-determinant dimostrattiv maskil 'dan', użata quddiem l-artiklu jew f'komposti temporali (eż. daż-żmien, dal-lejl, dar-raġel).",
           "register": {
             "key": "standard",
@@ -1003,7 +1003,7 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "approved",
-      "audit_notes": "Proclitic / shortened attributive variant of primary lemma 'dan'.",
+      "audit_notes": "Proclitic, shortened attributive variant of primary lemma 'dan'.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
@@ -1081,7 +1081,7 @@
       "etymology_notes": "Direct continuation of the bare Arabic feminine demonstrative base ذِي (ḏī), preserving the original pre-analogical stem without suffixed -n or prefix hā- (Aquilina 1973: 16). Used as a proclitic attributive before feminine definite nouns (dil-mara, dil-ġimgħa).",
       "definitions": [
         {
-          "text_en": "this; proclitic and shortened attributive form of din, prefixed before feminine definite nouns or adjectives (as in dil-mara, dil-ġimgħa)",
+          "text_en": "this, proclitic and shortened attributive form of din, prefixed before feminine definite nouns or adjectives (as in dil-mara, dil-ġimgħa)",
           "text_mt": "Għamla mqassra u proklitika tad-determinant dimostrattiv femminil 'din', użata quddiem l-artiklu ma' nom femminili (eż. dil-mara, dil-ġimgħa).",
           "register": {
             "key": "standard",
@@ -1179,7 +1179,7 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "approved",
-      "audit_notes": "Proclitic / shortened attributive variant of companion lemma 'din'.",
+      "audit_notes": "Proclitic, shortened attributive variant of companion lemma 'din'.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
@@ -1257,7 +1257,7 @@
       "etymology_notes": "Direct continuation of the bare plural demonstrative base without suffixed -n or prefix hā- (Aquilina 1973: 16). Used as a proclitic attributive before plural nouns (dawl-aħwa, dawl-affarijiet).",
       "definitions": [
         {
-          "text_en": "these; proclitic and shortened attributive form of dawn, prefixed before plural definite nouns and adjectives (as in dawl-aħwa, dawl-affarijiet)",
+          "text_en": "these, proclitic and shortened attributive form of dawn, prefixed before plural definite nouns and adjectives (as in dawl-aħwa, dawl-affarijiet)",
           "text_mt": "Għamla mqassra u proklitika tad-determinant dimostrattiv plural 'dawn', użata quddiem l-artiklu ma' nom plural (eż. dawl-affarijiet, dawl-aħwa).",
           "register": {
             "key": "standard",
@@ -1353,7 +1353,7 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "approved",
-      "audit_notes": "Proclitic / shortened attributive variant of companion lemma 'dawn'.",
+      "audit_notes": "Proclitic, shortened attributive variant of companion lemma 'dawn'.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
@@ -1431,7 +1431,7 @@
       "etymology_notes": "Directly derives from Classical jew MSA هٰذَا (hāḏā), compounding the deictic alerting particle هَا (hā-) + demonstrative base ذَا (ḏā), with analogical -n and regular Maltese imāla (hā- > he-). Aquilina (1973: 16) notes this form survived 'confined to priests' sermons for oratorical effect' because sacred oratory preserved the elevated Classical jew MSA compound with the deictic particle.",
       "definitions": [
         {
-          "text_en": "this; archaic and oratorical variant of dan, confined chiefly to priests' sermons, traditional preaching, and solemn ecclesiastical discourse for rhetorical effect",
+          "text_en": "this, archaic and oratorical variant of dan, confined chiefly to priests' sermons, traditional preaching, and solemn ecclesiastical discourse for rhetorical effect",
           "text_mt": "Varjant oratorju u arkajku ta' 'dan', limitat l-aktar għall-priedki tal-qassisin u diskorsi solenni tal-knisja għal effett retoriku.",
           "register": {
             "key": "archaic",
@@ -1607,7 +1607,7 @@
       "etymology_notes": "Apocopated oratorical variant directly continuing Classical jew MSA هٰذَا (hāḏā) without suffixed -n (hā- + ḏā > he- + da via imāla). Confined to sacred preaching and religious rhetoric for oratorical effect (Aquilina 1973: 16).",
       "definitions": [
         {
-          "text_en": "this; shortened oratorical variant of hedan, confined to religious oratory, liturgical sermons, and pulpit eloquence for rhetorical effect",
+          "text_en": "this, shortened oratorical variant of hedan, confined to religious oratory, liturgical sermons, and pulpit eloquence for rhetorical effect",
           "text_mt": "Għamla mqassra ta' 'hedan', użata fil-priedki tal-qassisin u l-oratorija reliġjuża għal effett retoriku.",
           "register": {
             "key": "archaic",
@@ -1768,7 +1768,7 @@
       "etymology_notes": "Derives from Classical jew MSA feminine demonstrative هٰذِهِ (hāḏihī), هٰذِي (hāḏī) with prefixed deictic particle هَا (hā-) and analogical -n, raised via Maltese imāla (hā- > he-). Confined to priests' sermons and sacred oratory for oratorical effect (Aquilina 1973: 16).",
       "definitions": [
         {
-          "text_en": "this; archaic and oratorical feminine variant of din, confined chiefly to priests' sermons and sacred rhetoric for oratorical effect",
+          "text_en": "this, archaic and oratorical feminine variant of din, confined chiefly to priests' sermons and sacred rhetoric for oratorical effect",
           "text_mt": "Varjant oratorju u arkajku femminil ta' 'din', limitat prinċipalment għall-priedki tal-qassisin u d-diskors reliġjuż għal effett retoriku.",
           "register": {
             "key": "archaic",
@@ -1944,7 +1944,7 @@
       "etymology_notes": "Apocopated feminine variant directly continuing Classical jew MSA هٰذِي (hāḏī) without suffixed -n (hā- + ḏī > he- + di via imāla). Confined to sacred rhetoric and priests' sermons (Aquilina 1973: 16).",
       "definitions": [
         {
-          "text_en": "this; shortened oratorical variant of hedin, confined to priests' sermons and liturgical preaching for rhetorical effect",
+          "text_en": "this, shortened oratorical variant of hedin, confined to priests' sermons and liturgical preaching for rhetorical effect",
           "text_mt": "Għamla mqassra ta' 'hedin', użata fl-oratorija sagra u l-priedki tal-qassisin għal effett retoriku.",
           "register": {
             "key": "archaic",
@@ -2105,7 +2105,7 @@
       "etymology_notes": "Derives from dialectal Arabic plural demonstrative with deictic prefix هَا (hā-), cognate with Maghrebi hadun, hadhuna and Classical jew dialectal hādūn (هٰذُون). Preserved with imāla (hā- > he-) in Maltese pulpit oratory ('confined to priests' sermons for oratorical effect', Aquilina 1973: 16).",
       "definitions": [
         {
-          "text_en": "these; archaic and oratorical plural variant of dawn, confined chiefly to priests' sermons and pulpit eloquence for oratorical effect",
+          "text_en": "these, archaic and oratorical plural variant of dawn, confined chiefly to priests' sermons and pulpit eloquence for oratorical effect",
           "text_mt": "Varjant oratorju u arkajku plural ta' 'dawn', limitat prinċipalment għall-priedki tal-kleru u d-diskors reliġjuż għal effett retoriku.",
           "register": {
             "key": "archaic",
@@ -2279,7 +2279,7 @@
       "etymology_notes": "Apocopated plural variant reflecting the compound of deictic hā- (he-) + plural base daw without suffixed -n. Confined to priests' sermons and liturgical rhetoric for oratorical effect (Aquilina 1973: 16).",
       "definitions": [
         {
-          "text_en": "these; shortened oratorical variant of hedawn, confined to ecclesiastical oratory and priests' sermons for rhetorical effect",
+          "text_en": "these, shortened oratorical variant of hedawn, confined to ecclesiastical oratory and priests' sermons for rhetorical effect",
           "text_mt": "Għamla mqassra ta' 'hedawn', użata fil-priedki reliġjużi għal effett retoriku.",
           "register": {
             "key": "archaic",
@@ -2418,7 +2418,7 @@
         },
         {
           "text_en": "which one, which",
-          "text_mt": "Pronom interrogattiv użat b'mod indipendenti biex jistaqsi liema persuna jew oġġett minn ġabra hu maħsub.",
+          "text_mt": "Pronom interrogattiv użat b’mod indipendenti biex jistaqsi dwar l-identità jew l-għażla ta’ persuna jew oġġett minn ġabra.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -3468,7 +3468,7 @@
       "definitions": [
         {
           "text_en": "any, whichever, whatever",
-          "text_mt": "Determinant indefinit li jindika għażla ħielsa u miftuħa fost persuni jew oġġetti mingħajr ebda restrizzjoni jew preferenza; ikun min ikun jew tkun liema tkun.",
+          "text_mt": "Determinant indefinit li jindika għażla ħielsa u miftuħa fost persuni jew oġġetti mingħajr ebda restrizzjoni jew preferenza, ikun min ikun jew tkun liema tkun.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -3728,7 +3728,7 @@
       "definitions": [
         {
           "text_en": "she, it",
-          "text_mt": "Għamla mqassra mitkellma ta' 'hija'; pronom personali tat-tielet persuna singular femminil użat bħala suġġett jew kopula.",
+          "text_mt": "Għamla mqassra mitkellma ta' 'hija', pronom personali tat-tielet persuna singular femminil użat bħala suġġett jew kopula.",
           "register": {
             "key": "colloquial",
             "en": "Colloquial",
@@ -3894,7 +3894,7 @@
       "definitions": [
         {
           "text_en": "all, whole, entire",
-          "text_mt": "Determinant u kwantifikatur universali li juri t-totalità sħiħa u magħquda ta' grupp, entità jew massa; kollu kemm hu, mingħajr ma jitħalla xejn barra.",
+          "text_mt": "Determinant u kwantifikatur universali li juri t-totalità sħiħa u magħquda ta' grupp, entità jew massa, kollu kemm hu, mingħajr ma jitħalla xejn barra.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -3905,7 +3905,7 @@
         },
         {
           "text_en": "all of them, everyone, everything",
-          "text_mt": "Użat b'mod indipendenti jew pronominali biex jirreferi għall-membri jew l-oġġetti kollha ta' ġabra msemmija qabel.",
+          "text_mt": "Il-forma tintuża b’mod indipendenti biex tkopri kull membru jew oġġett ta’ ġabra msemmija qabel.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -4431,8 +4431,18 @@
         }
       ],
       "related_entries": [
-        "det-xi",
-        "det-ebda"
+        {
+          "target_entry_id": "det-xi",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "det-ebda",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "v-xejjen",
+          "relationship_type": "related"
+        }
       ],
       "alternative_forms": [],
       "phonetics": [
@@ -4489,7 +4499,7 @@
       "rank": 353,
       "source_frequency_rank": 353,
       "audit_status": "approved",
-      "audit_notes": "Refined to Oxford and Miklem standards; multi-sense breakdown, bilingual usage notes, authentic examples, and verified phonetics added.",
+      "audit_notes": "Human reviewer approved the entry and its three senses on 2026-12-08. Wiktionary directly attests the negative pronoun sense, and academic Maltese syntax research supports its adverbial-minimizer use. The courtesy response remains recorded as a formulaic usage in this entry, with ta' xejn treated as the expression. Added the related denominal Form II verb xejjen, supported by Wiktionary and academic sources. Root x-j-n, pattern 1v23, and pronunciation retained.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "sources": [
@@ -4902,7 +4912,7 @@
       "definitions": [
         {
           "text_en": "no, none, not any",
-          "text_mt": "Determinant negattiv użat fi frażijiet negattivi biex jindika l-assenza totali u sħiħa ta' persuna, oġġett, għażla jew kwantità; xejn affattu.",
+          "text_mt": "Determinant negattiv użat fi frażijiet negattivi biex jindika l-assenza totali u sħiħa ta' persuna, oġġett, għażla jew kwantità, xejn affattu.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -5016,7 +5026,7 @@
           "definition": "another, other"
         }
       ],
-      "etymology_notes": "Inherited from Classical Arabic ʾāḵar, with imāla of long ā to ie (/ɪː/) and regular velar fricative reflex ḵ > ħ (/ħ/).",
+      "etymology_notes": "Inherited from Classical Arabic ʾāḵar, with imāla of long ā to ie, pronounced IPA ɪː, and regular velar fricative reflex ḵ > ħ, pronounced IPA ħ.",
       "definitions": [
         {
           "text_en": "another, other, additional",
@@ -5433,6 +5443,192 @@
       ],
       "audit_status": "approved",
       "audit_notes": "Authored second-person plural pronoun to complete the pronominal paradigm."
+    },
+    {
+      "id": "v-xejjen",
+      "headword": "xejjen",
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": "x-j-n",
+      "stem": null,
+      "cv_pattern": "1v22v3",
+      "morph_pattern": "C1vC2C2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary, “xejjen” (Form II; imperfect jxejjen; verbal noun tixjin; past participle mxejjen); VerbMT, X-root index (lists xejjen); Christopher Lucas, “Contact and the expression of negation,” in Arabic and Contact-Induced Change (2020), p. 660 (xejjen ‘to nullify’); University of Malta, On Maltese Syntax, Journal of Maltese Studies 30 (2023), p. 170 (xejjen ‘to nullify, make nothing’).",
+      "source_title": "Wiktionary: xejjen; VerbMT: X-root index; Lucas, “Contact and the expression of negation”; On Maltese Syntax",
+      "source_year": 2023,
+      "source_page": "https://en.wiktionary.org/wiki/xejjen; https://verb.mt/x; https://refubium.fu-berlin.de/bitstream/handle/fub188/27577/235-3-1828-1-10-20200515.pdf?isAllowed=y&sequence=1#page=668; https://www.um.edu.mt/library/oar/bitstream/123456789/126684/1/On_Maltese_Syntax.pdf#page=182",
+      "source_publisher": "Wiktionary; VerbMT; Freie Universität Berlin; University of Malta",
+      "etymology_chain": [],
+      "etymology_notes": "Denominal Form II verb derived from xejn. The root consonants are x-j-n, and the Form II gemination pattern is 1v22v3.",
+      "definitions": [
+        {
+          "text_en": "to nullify, annihilate, reduce to nothing",
+          "text_mt": "Jannulla l-effett jew il-validità ta’ xi ħaġa, jew jeqridha għal kollox.",
+          "register": "standard",
+          "nuance": "causative, bring to nothing"
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [
+        {
+          "target_entry_id": "pron-xejn",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "vn-tixjin",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "pp-mxejjen",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈʃɛj.jɛn/",
+          "notes": null
+        }
+      ],
+      "verb_morphology": {
+        "form": "II",
+        "class": "strong",
+        "weak_class": null,
+        "transitivity": "transitive",
+        "perfective_3sgm": "xejjen",
+        "imperfective_3sgm": "jxejjen",
+        "verbal_noun": "tixjin",
+        "active_participle": null,
+        "passive_participle": "mxejjen",
+        "vowel_set_perf": "e-e",
+        "vowel_set_impf": "e-e",
+        "vowel_set_impv": "e-e",
+        "imperative_sg": "xejjen",
+        "imperative_pl": "xejnu"
+      },
+      "audit_status": "approved",
+      "audit_notes": "Added as an attested denominal Form II verb derived from xejn. Wiktionary gives the Form II paradigm, imperfect jxejjen, verbal noun tixjin, and past participle mxejjen. VerbMT's X-root index independently lists xejjen. Lucas and the University of Malta syntax study attest the verb and its nullification sense. The wazan is 1v22v3 (C1vC2C2vC3), with root x-j-n. Human reviewer approved the verb and its attested derivatives on 2026-12-08. No frequency rank assigned and no Turso write made.",
+      "theme": "Verbs: Action & Creation",
+      "theme_id": "verbs_action_creation"
+    },
+    {
+      "id": "vn-tixjin",
+      "headword": "tixjin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "x-j-n",
+      "stem": null,
+      "cv_pattern": "ti12i3",
+      "morph_pattern": "tiC1C2iC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary, “xejjen” (lists tixjin as the verbal noun).",
+      "source_title": "Wiktionary: xejjen",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/xejjen",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": "Verbal noun of the Form II verb xejjen, derived from xejn. Pattern ti12i3 records the attested shape; its detailed vowel length is not specified by the source.",
+      "definitions": [
+        {
+          "text_en": "nullification, annihilation",
+          "text_mt": "Tħassir tal-effett jew tal-validità ta’ xi ħaġa, jew qerda sħiħa tagħha.",
+          "register": "standard",
+          "nuance": "verbal noun"
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-xejjen",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈtɪʃ.jɪn/",
+          "notes": "System-generated. Wiktionary lists tixjin as the verbal noun of xejjen and gives IPA only for xejjen (/ˈʃɛj.jɛn/), not for this derivative; its vowel length and syllable breaks therefore remain unconfirmed by a word-specific source."
+        }
+      ],
+      "noun_morphology": {
+        "gender": null,
+        "noun_type": "verbal_noun",
+        "singular_form": "tixjin",
+        "plural_forms": []
+      },
+      "audit_status": "approved",
+      "audit_notes": "Added as the attested verbal noun of xejjen. Wiktionary lists tixjin but provides no plural or explicit grammatical gender, so neither is added. Human reviewer approved this form and its pattern analysis on 2026-12-08. No frequency rank assigned and no Turso write made. Project grammar assignment: masculine because this verbal noun ends in a consonant; Aquilina explicitly includes verbal nouns in the consonant-final masculine class. Aquilina, Teach Yourself Maltese (1965), pp. 52–53. The cited entry lists the form but does not itself mark gender.",
+      "theme": "Verbs: Action & Creation",
+      "theme_id": "verbs_action_creation"
+    },
+    {
+      "id": "pp-mxejjen",
+      "headword": "mxejjen",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "x-j-n",
+      "stem": null,
+      "cv_pattern": "m1v22v3",
+      "morph_pattern": "mC1vC2C2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary, “xejjen” (lists mxejjen as the past participle).",
+      "source_title": "Wiktionary: xejjen",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/xejjen",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": "Past participle of the Form II verb xejjen. The masculine pattern is m1v22v3.",
+      "definitions": [
+        {
+          "text_en": "nullified, annihilated",
+          "text_mt": "Li l-effett jew il-validità tiegħu tħassru, jew li nqered għal kollox.",
+          "register": "standard",
+          "nuance": "passive participle"
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-xejjen",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmʃɛj.jɛn/",
+          "notes": "System-generated. Wiktionary lists mxejjen as the past participle and gives IPA only for xejjen (/ˈʃɛj.jɛn/), not for this derivative; its vowel length and syllable breaks therefore remain unconfirmed by a word-specific source."
+        }
+      ],
+      "participle_morphology": {
+        "type": "passive",
+        "gender": "masculine",
+        "verbal_form": "II",
+        "is_inflectable": 1,
+        "form_masc_pattern": "m1v22v3",
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      },
+      "audit_status": "approved",
+      "audit_notes": "Added as the attested past participle of xejjen, represented as a passive-participle entry. Wiktionary does not supply feminine or plural patterns, so they remain null. Human reviewer approved this form and its pattern analysis on 2026-12-08. No frequency rank assigned and no Turso write made.",
+      "theme": "Verbs: Action & Creation",
+      "theme_id": "verbs_action_creation"
     }
   ]
 }

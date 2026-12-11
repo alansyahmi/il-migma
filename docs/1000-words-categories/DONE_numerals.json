@@ -10,8 +10,8 @@
       "gender": "masculine",
       "root_consonants": "w-ħ-d",
       "stem": null,
-      "cv_pattern": "1â2v3",
-      "morph_pattern": "C1âC2vC3",
+      "cv_pattern": "1ie2e3",
+      "morph_pattern": "C1ieC2eC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -34,8 +34,8 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "one (1); a single unit or individual",
-          "text_mt": "Kwantità li tikkorrispondi ma' unità waħda jew ma' individwu wieħed, 1.",
+          "text_en": "one (1), a single unit or individual",
+          "text_mt": "Kwantità li tirrappreżenta unità unika, 1.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -106,7 +106,8 @@
         ],
         "feminine_form": "waħda",
         "masculine_form": null
-      }
+      },
+      "audit_notes": "Pattern notation now records the vowels in the written form explicitly."
     },
     {
       "id": "num-tnejn",
@@ -140,7 +141,7 @@
       "definitions": [
         {
           "text_en": "two (2)",
-          "text_mt": "Kwantità li tikkorrispondi ma' żewġ unitajiet, 2.",
+          "text_mt": "Kwantità li tiġi wara 1 u qabel 3, 2.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -207,8 +208,8 @@
       "gender": "feminine",
       "root_consonants": "t-l-t",
       "stem": null,
-      "cv_pattern": "12â3a",
-      "morph_pattern": "C1C2âC3a",
+      "cv_pattern": "12ie3a",
+      "morph_pattern": "C1C2ieC3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -232,7 +233,7 @@
       "definitions": [
         {
           "text_en": "three (3)",
-          "text_mt": "Kwantità li tikkorrispondi ma' tliet unitajiet, 3.",
+          "text_mt": "Kwantità li tiġi wara 2 u qabel 4, 3.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -275,7 +276,7 @@
       "numeral_morphology": {
         "numeral_type": "cardinal",
         "form_attributive_short": "tliet",
-        "form_attributive_short_pattern": "CCâC",
+        "form_attributive_short_pattern": "CCieC",
         "form_attributive_long": "tlitt",
         "ordinal_form": "tielet",
         "adverbial_form": "tliet darbiet",
@@ -295,7 +296,8 @@
       "usage_notes": {
         "en": "Grammatically, the cardinal numeral tlieta is feminine in morphological form (bearing the feminine suffix -a), with the short attributive form tliet serving as its masculine counterpart. In syntactic usage and as an abstract counting number, however, it functions as a common-gender word.",
         "mt": "Grammatikalment, in-numru kardinali tlieta huwa ta' forma femminili (bil-morfema femminili -a), filwaqt li l-għamla attributtiva mqassra tliet tiffunzjona bħala l-kontroparti maskili tiegħu. Madankollu, fl-użu sintattiku u bħala numru astratt fl-għadd, jaġixxi bħala kelma ta' ġeneru komuni."
-      }
+      },
+      "audit_notes": "Pattern notation now records the vowels in the written form explicitly. Surface pattern fields now use the written vowel sequence explicitly."
     },
     {
       "id": "num-erbgħa",
@@ -329,7 +331,7 @@
       "definitions": [
         {
           "text_en": "four (4)",
-          "text_mt": "Kwantità li tikkorrispondi ma' erba' unitajiet, 4.",
+          "text_mt": "Kwantità li tiġi wara 3 u qabel 5, 4.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -593,7 +595,7 @@
       "gender": "feminine",
       "root_consonants": "t-m-n",
       "stem": null,
-      "cv_pattern": "12â3ja",
+      "cv_pattern": "12ie3ja",
       "morph_pattern": "C1C2ieC3ja",
       "is_loanword": 0,
       "is_inflectable": 1,
@@ -681,7 +683,8 @@
       "usage_notes": {
         "en": "Grammatically, the cardinal numeral tmienja is feminine in morphological form (bearing the feminine suffix -a), with the short attributive form tmien serving as its masculine counterpart. In syntactic usage and as an abstract counting number, however, it functions as a common-gender word.",
         "mt": "Grammatikalment, in-numru kardinali tmienja huwa ta' forma femminili (bil-morfema femminili -a), filwaqt li l-għamla attributtiva mqassra tmien tiffunzjona bħala l-kontroparti maskili tagħha. Madankollu, fl-użu sintattiku u bħala numru astratt fl-għadd, jaġixxi bħala kelma ta' ġeneru komuni."
-      }
+      },
+      "audit_notes": "Pattern notation now records the vowels in the written form explicitly."
     },
     {
       "id": "num-għoxrin",
@@ -806,7 +809,7 @@
       "definitions": [
         {
           "text_en": "hundred (100)",
-          "text_mt": "Għadd kardinali li jikkorrispondi għal mija (100) quddiem nom.",
+          "text_mt": "Forma numerali attributtiva li tindika kwantità ta’ 100 qabel nom.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -908,7 +911,7 @@
       "definitions": [
         {
           "text_en": "thousand (1,000)",
-          "text_mt": "Għadd li jikkorrispondi għal elf unità, 1,000.",
+          "text_mt": "Għadd ta’ 10 × 100, 1,000.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1188,8 +1191,8 @@
       "gender": "masculine",
       "root_consonants": "t-n-j",
       "stem": null,
-      "cv_pattern": "1â2i",
-      "morph_pattern": "C1âC2i",
+      "cv_pattern": "1ie2i",
+      "morph_pattern": "C1ieC2i",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -1256,7 +1259,7 @@
       "numeral_morphology": {
         "numeral_type": "ordinal",
         "form_attributive_short": "tieni",
-        "form_attributive_short_pattern": "1â2i",
+        "form_attributive_short_pattern": "1ie2i",
         "form_attributive_long": "tieni",
         "ordinal_form": "tieni",
         "adverbial_form": "darbtejn",
@@ -1271,7 +1274,8 @@
         "plural_forms": null,
         "feminine_form": "tienja",
         "masculine_form": "tieni"
-      }
+      },
+      "audit_notes": "Pattern notation now records the vowels in the written form explicitly. Surface pattern fields now use the written vowel sequence explicitly."
     },
     {
       "id": "adj-tielet",
@@ -1280,8 +1284,8 @@
       "gender": "masculine",
       "root_consonants": "t-l-t",
       "stem": null,
-      "cv_pattern": "1â2v3",
-      "morph_pattern": "C1âC2vC3",
+      "cv_pattern": "1ie2e3",
+      "morph_pattern": "C1ieC2eC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -1348,7 +1352,7 @@
       "numeral_morphology": {
         "numeral_type": "ordinal",
         "form_attributive_short": "tielet",
-        "form_attributive_short_pattern": "1â2v3",
+        "form_attributive_short_pattern": "1ie2e3",
         "form_attributive_long": "tielet",
         "ordinal_form": "tielet",
         "adverbial_form": "tliet darbiet",
@@ -1363,7 +1367,8 @@
         "plural_forms": null,
         "feminine_form": "tielta",
         "masculine_form": "tielet"
-      }
+      },
+      "audit_notes": "Pattern notation now records the vowels in the written form explicitly. Surface pattern fields now use the written vowel sequence explicitly."
     },
     {
       "id": "n-nofs",
@@ -1396,7 +1401,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "half; one of two equal parts (½, 0.5, or 50%)",
+          "text_en": "half, one of two equal parts (½, 0.5, or 50%)",
           "text_mt": "Waħda minn żewġ partijiet indaqs li flimkien jagħmlu ħaġa sħiħa.",
           "register": {
             "key": "standard",
@@ -1407,7 +1412,7 @@
           "nuance": "numeral"
         },
         {
-          "text_en": "middle; central point or moment",
+          "text_en": "middle, central point or moment",
           "text_mt": "Il-punt jew il-mument ċentrali ta' medda ta' spazju jew żmien.",
           "register": {
             "key": "standard",
@@ -1415,7 +1420,7 @@
             "mt": "Standard",
             "arabised": "Miqjiesi"
           },
-          "nuance": "spatial/temporal"
+          "nuance": "spatial or temporal"
         }
       ],
       "usage_examples": [
@@ -1450,14 +1455,14 @@
         },
         {
           "form": "nfas",
-          "pattern": "12â3"
+          "pattern": "12a3"
         }
       ],
       "numeral_type": "fractional",
       "rank": 336,
       "source_frequency_rank": 336,
       "audit_status": "audited",
-      "audit_notes": "🔄 *(Duplicate: also at #656)*",
+      "audit_notes": "🔄 *(Duplicate: also at #656)* Plural pattern notation now records the vowels in each written form explicitly. Surface pattern fields now use the written vowel sequence explicitly.",
       "theme": "Numerals & Quantities",
       "theme_id": "numerals",
       "numeral_morphology": {
@@ -1482,7 +1487,7 @@
           },
           {
             "form": "nfas",
-            "pattern": "12â3"
+            "pattern": "12a3"
           }
         ],
         "feminine_form": null,
@@ -1534,8 +1539,8 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "two; attributive form",
-          "text_mt": "Forma attributtiva ta' tnejn li tindika żewġ elementi.",
+          "text_en": "two, attributive form",
+          "text_mt": "Forma numerali attributtiva li takkumpanja nom u tindika kwantità ta’ 2.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1630,7 +1635,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "double; twofold",
+          "text_en": "double, twofold",
           "text_mt": "Ammont darbtejn daqs il-kwantità oriġinali, jew magħmul minn żewġ partijiet indaqs.",
           "register": {
             "key": "standard",
@@ -1719,7 +1724,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "doubled; repeated",
+          "text_en": "doubled, repeated",
           "text_mt": "Ammont jew ħaġa li ġiet irduppjata jew magħmula darbtejn.",
           "register": {
             "key": "standard",
@@ -1816,7 +1821,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "third; one of three equal parts",
+          "text_en": "third, one of three equal parts",
           "text_mt": "Waħda minn tliet partijiet indaqs li flimkien jagħmlu ħaġa sħiħa.",
           "register": {
             "key": "standard",
@@ -1912,7 +1917,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "triple; threefold",
+          "text_en": "triple, threefold",
           "text_mt": "Ammont tliet darbiet daqs il-kwantità oriġinali, jew magħmul minn tliet partijiet.",
           "register": {
             "key": "standard",
@@ -2001,7 +2006,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "tripled; threefold",
+          "text_en": "tripled, threefold",
           "text_mt": "Ammont li ġie mmultiplikat bi tlieta jew magħmul minn tliet partijiet.",
           "register": {
             "key": "standard",
@@ -2190,7 +2195,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "quarter; one of four equal parts",
+          "text_en": "quarter, one of four equal parts",
           "text_mt": "Waħda minn erba' partijiet indaqs li flimkien jagħmlu ħaġa sħiħa.",
           "register": {
             "key": "standard",
@@ -2201,7 +2206,7 @@
           "nuance": "numeral"
         },
         {
-          "text_en": "quarter of an hour; fifteen minutes",
+          "text_en": "quarter of an hour, fifteen minutes",
           "text_mt": "Medda ta' ħmistax-il minuta.",
           "register": {
             "key": "standard",
@@ -2285,7 +2290,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "quarter; one of four equal parts",
+          "text_en": "quarter, one of four equal parts",
           "text_mt": "Waħda minn erba' partijiet indaqs li flimkien jagħmlu ħaġa sħiħa.",
           "register": {
             "key": "standard",
@@ -2397,7 +2402,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "quadruple; fourfold",
+          "text_en": "quadruple, fourfold",
           "text_mt": "Ammont erba' darbiet daqs il-kwantità oriġinali.",
           "register": {
             "key": "standard",
@@ -2488,7 +2493,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "squared, fourfold; multiplied by four or having four equal sides or parts",
+          "text_en": "squared, fourfold, multiplied by four or having four equal sides or parts",
           "text_mt": "Numru multiplikatur li jindika ammont immultiplikat b'erba' jew għamla b'erba' naħat indaqs.",
           "register": {
             "key": "standard",
@@ -2549,8 +2554,8 @@
       "gender": "masculine",
       "root_consonants": "r-b-għ",
       "stem": null,
-      "cv_pattern": "CCâC",
-      "morph_pattern": "C1C2âC3",
+      "cv_pattern": "CCieC",
+      "morph_pattern": "C1C2ieC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -2573,7 +2578,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "four at a time; in groups of four; in fours",
+          "text_en": "four at a time, in groups of four, in fours",
           "text_mt": "Għadd jew tqassim f'gruppi ta' erbgħa kull darba.",
           "register": {
             "key": "standard",
@@ -2618,7 +2623,8 @@
           "ipa": "/(ɪ)rˈbɪːħ/",
           "notes": null
         }
-      ]
+      ],
+      "audit_notes": "Pattern notation now records the vowels in the written form explicitly."
     },
     {
       "id": "num-ħames",
@@ -2670,7 +2676,7 @@
         },
         {
           "text_en": "five (5)",
-          "text_mt": "Kwantità li tikkorrispondi ma' ħames unitajiet, 5.",
+          "text_mt": "Kwantità li tiġi wara 4 u qabel 6, 5.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -2767,7 +2773,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "fifth; one of five equal parts",
+          "text_en": "fifth, one of five equal parts",
           "text_mt": "Waħda minn ħames partijiet indaqs li flimkien jagħmlu ħaġa sħiħa.",
           "register": {
             "key": "standard",
@@ -2861,7 +2867,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "fivefold; quintuple",
+          "text_en": "fivefold, quintuple",
           "text_mt": "Ammont ħames darbiet daqs il-kwantità oriġinali.",
           "register": {
             "key": "standard",
@@ -2959,7 +2965,7 @@
         },
         {
           "text_en": "six (6)",
-          "text_mt": "Kwantità li tikkorrispondi ma' sitt unitajiet, 6.",
+          "text_mt": "Kwantità li tiġi wara 5 u qabel 7, 6.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -3056,7 +3062,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "sixth; one of six equal parts",
+          "text_en": "sixth, one of six equal parts",
           "text_mt": "Waħda minn sitt partijiet indaqs li flimkien jagħmlu ħaġa sħiħa.",
           "register": {
             "key": "standard",
@@ -3150,7 +3156,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "sixfold; sextuple",
+          "text_en": "sixfold, sextuple",
           "text_mt": "Ammont sitt darbiet daqs il-kwantità oriġinali.",
           "register": {
             "key": "standard",
@@ -3230,7 +3236,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "six at a time; in groups of six",
+          "text_en": "six at a time, in groups of six",
           "text_mt": "Għadd jew tqassim fi gruppi ta' sitta kull darba.",
           "register": {
             "key": "standard",
@@ -3280,8 +3286,8 @@
       "gender": "masculine",
       "root_consonants": "t-m-n",
       "stem": null,
-      "cv_pattern": "CCâC",
-      "morph_pattern": "C1C2âC3",
+      "cv_pattern": "CCieC",
+      "morph_pattern": "C1C2ieC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -3323,7 +3329,7 @@
         },
         {
           "text_en": "eight (8)",
-          "text_mt": "Kwantità li tikkorrispondi ma' tmien unitajiet, 8.",
+          "text_mt": "Kwantità li tiġi wara 7 u qabel 9, 8.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -3374,7 +3380,8 @@
           "ipa": "/tmɪːn/",
           "notes": null
         }
-      ]
+      ],
+      "audit_notes": "Pattern notation now records the vowels in the written form explicitly."
     },
     {
       "id": "num-tomon",
@@ -3398,7 +3405,7 @@
       "plural_forms": [
         {
           "form": "tmien",
-          "pattern": "CCâC"
+          "pattern": "CCieC"
         }
       ],
       "etymology_chain": [
@@ -3413,7 +3420,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "eighth; one of eight equal parts",
+          "text_en": "eighth, one of eight equal parts",
           "text_mt": "Waħda minn tmien partijiet indaqs li flimkien jagħmlu ħaġa sħiħa.",
           "register": {
             "key": "standard",
@@ -3446,7 +3453,7 @@
         "plural_forms": [
           {
             "form": "tmien",
-            "pattern": "CCâC"
+            "pattern": "CCieC"
           }
         ],
         "ordinal_form": "tmien",
@@ -3461,7 +3468,8 @@
           "ipa": "/ˈtɔ.mɔn/",
           "notes": null
         }
-      ]
+      ],
+      "audit_notes": "Plural pattern notation now records the vowels in each written form explicitly. Surface pattern fields now use the written vowel sequence explicitly."
     },
     {
       "id": "num-ottav",
@@ -3508,7 +3516,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "eighth; one of eight equal parts",
+          "text_en": "eighth, one of eight equal parts",
           "text_mt": "Waħda minn tmien partijiet indaqs li flimkien jagħmlu ħaġa sħiħa.",
           "register": {
             "key": "standard",
@@ -3603,7 +3611,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "eightfold; octuple",
+          "text_en": "eightfold, octuple",
           "text_mt": "Ammont tmien darbiet daqs il-kwantità oriġinali.",
           "register": {
             "key": "standard",
@@ -3798,7 +3806,7 @@
         },
         {
           "text_en": "seven (7)",
-          "text_mt": "Kwantità li tikkorrispondi ma' seba' unitajiet, 7.",
+          "text_mt": "Kwantità li tiġi wara 6 u qabel 8, 7.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -3871,7 +3879,7 @@
       "source_citation": "Wiktionary: disgħa",
       "source_title": "Wiktionary",
       "source_year": null,
-      "source_page": null,
+      "source_page": "https://en.wiktionary.org/wiki/disg%C4%A7a",
       "source_publisher": "Wiktionary",
       "etymology_chain": [
         {
@@ -3919,9 +3927,10 @@
       "masculine_form": "disa'",
       "plural_forms": [],
       "numeral_type": "cardinal",
-      "rank": 975,
-      "source_frequency_rank": 975,
+      "rank": null,
+      "source_frequency_rank": null,
       "audit_status": "audited",
+      "audit_notes": "The raw rank 975 spelling disa maps to the existing short-form entry num-disa, not to the full cardinal headword disgħa. Wiktionary lists disa' as the short attributive cardinal form of disgħa; the frequency rank is therefore recorded on num-disa, with the source's apostrophe-less spelling preserved in source_form. No rank remains on this full-form entry.",
       "theme": "Numerals & Quantities",
       "theme_id": "numerals",
       "numeral_morphology": {
@@ -3966,7 +3975,7 @@
       "source_citation": "Wiktionary: disa'",
       "source_title": "Wiktionary",
       "source_year": null,
-      "source_page": null,
+      "source_page": "https://en.wiktionary.org/wiki/disa%27",
       "source_publisher": "Wiktionary",
       "feminine_form": "disgħa",
       "plural_forms": [
@@ -3999,7 +4008,7 @@
         },
         {
           "text_en": "nine (9)",
-          "text_mt": "Kwantità li tikkorrispondi ma' disa' unitajiet, 9.",
+          "text_mt": "Kwantità li tiġi wara 8 u qabel 10, 9.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -4033,9 +4042,13 @@
         }
       ],
       "numeral_type": "ordinal",
+      "rank": 975,
+      "source_frequency_rank": 975,
+      "source_form": "disa",
       "theme": "Numerals & Quantities",
       "theme_id": "numerals",
       "audit_status": "audited",
+      "audit_notes": "Raw rank 975 is the source headword disa, classified as a noun in the raw file and glossed “nine.” It maps to this existing numeral entry: Wiktionary identifies standard disa' as the short attributive cardinal form of disgħa, and this entry also records its ordinal use. The source spelling without the Maltese apostrophe is preserved as source_form. Rank 975 applies to the attributive cardinal sense “nine,” while “ninth” remains a separate sense. Source row: 1000 Most Common Maltese Words, rank 975; Wiktionary, “disa'” (https://en.wiktionary.org/wiki/disa%27) and Appendix:Maltese numerals (https://en.wiktionary.org/wiki/Appendix:Maltese_numerals).",
       "numeral_morphology": {
         "numeral_type": "ordinal",
         "ordinal_form": "disa'",
@@ -4195,7 +4208,7 @@
         },
         {
           "text_en": "ten (10)",
-          "text_mt": "Kwantità li tikkorrispondi ma' għaxar unitajiet, 10.",
+          "text_mt": "Kwantità li tiġi wara 9 u qabel 11, 10.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -4291,7 +4304,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "seventh; one of seven equal parts",
+          "text_en": "seventh, one of seven equal parts",
           "text_mt": "Waħda minn seba' partijiet indaqs li flimkien jagħmlu ħaġa sħiħa.",
           "register": {
             "key": "standard",
@@ -4389,7 +4402,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "sevenfold; septuple",
+          "text_en": "sevenfold, septuple",
           "text_mt": "Ammont seba' darbiet daqs il-kwantità oriġinali.",
           "register": {
             "key": "standard",
@@ -4487,7 +4500,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "ninth; one of nine equal parts",
+          "text_en": "ninth, one of nine equal parts",
           "text_mt": "Waħda minn disa' partijiet indaqs li flimkien jagħmlu ħaġa sħiħa.",
           "register": {
             "key": "standard",
@@ -4585,7 +4598,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "ninefold; nonuple",
+          "text_en": "ninefold, nonuple",
           "text_mt": "Ammont disa' darbiet daqs il-kwantità oriġinali.",
           "register": {
             "key": "standard",
@@ -4683,8 +4696,8 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "tenth; one of ten equal parts (tithe)",
-          "text_mt": "Waħda minn għaxar partijiet indaqs li flimkien jagħmlu ħaġa sħiħa; l-għexur.",
+          "text_en": "tenth, one of ten equal parts (tithe)",
+          "text_mt": "Waħda minn għaxar partijiet indaqs li flimkien jagħmlu ħaġa sħiħa, l-għexur.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -4781,7 +4794,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "tenfold; decuple",
+          "text_en": "tenfold, decuple",
           "text_mt": "Ammont għaxar darbiet daqs il-kwantità oriġinali.",
           "register": {
             "key": "standard",
@@ -4841,7 +4854,7 @@
       "gender": "masculine",
       "root_consonants": "t-l-t",
       "stem": null,
-      "cv_pattern": "CCâC",
+      "cv_pattern": "CCieC",
       "morph_pattern": "12ie3",
       "is_loanword": 0,
       "is_inflectable": 0,
@@ -4859,14 +4872,14 @@
           "language": "Arabic",
           "term": "ثَلَاث",
           "pronunciation": "ṫalâṫ",
-          "definition": "three (masculine/construct)"
+          "definition": "three (masculine or construct)"
         }
       ],
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "three; short attributive form used before nouns",
-          "text_mt": "Forma attributtiva qasira ta' tlieta li tintuża direttament qabel nom.",
+          "text_en": "three, short attributive form used before nouns",
+          "text_mt": "Forma numerali li tintuża qabel nom u tindika kwantità ta’ 3.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -4913,7 +4926,7 @@
       "numeral_morphology": {
         "numeral_type": "attributive_short",
         "form_attributive_short": "tliet",
-        "form_attributive_short_pattern": "CCâC",
+        "form_attributive_short_pattern": "CCieC",
         "form_attributive_long": "tlitt",
         "ordinal_form": "tielet",
         "adverbial_form": "tliet darbiet",
@@ -4921,7 +4934,8 @@
         "multiplier_form": "triplu, *tlieti, mtellet",
         "distributive_form": "tlieta tlieta, *tliet",
         "vowel_set_sg": "--ie"
-      }
+      },
+      "audit_notes": "Surface pattern fields now use the written vowel sequence explicitly."
     },
     {
       "id": "num-erba",
@@ -4948,14 +4962,14 @@
           "language": "Arabic",
           "term": "أَرْبَع",
           "pronunciation": "arbagħ",
-          "definition": "four (masculine/construct)"
+          "definition": "four (masculine or construct)"
         }
       ],
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "four; short attributive form used before nouns",
-          "text_mt": "Forma attributtiva qasira ta' erbgħa li tintuża direttament qabel nom.",
+          "text_en": "four, short attributive form used before nouns",
+          "text_mt": "Forma numerali li tintuża qabel nom biex tindika kwantità ta’ 4.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -5120,7 +5134,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "two; long attributive form used before vowel-initial or i-prothetic nouns",
+          "text_en": "two, long attributive form used before vowel-initial or i-prothetic nouns",
           "text_mt": "Forma attributtiva twila ta' tnejn li tintuża qabel nomi li jibdew b'vokali jew i-protetika.",
           "register": {
             "key": "standard",
@@ -5205,7 +5219,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "three; long attributive form used before vowel-initial or i-prothetic nouns",
+          "text_en": "three, long attributive form used before vowel-initial or i-prothetic nouns",
           "text_mt": "Forma attributtiva twila ta' tlieta li tintuża qabel nomi li jibdew b'vokali jew i-protetika.",
           "register": {
             "key": "standard",
@@ -5249,7 +5263,7 @@
       "numeral_morphology": {
         "numeral_type": "attributive_long",
         "form_attributive_short": "tliet",
-        "form_attributive_short_pattern": "CCâC",
+        "form_attributive_short_pattern": "CCieC",
         "form_attributive_long": "tlitt",
         "ordinal_form": "tielet",
         "adverbial_form": "tliet darbiet",
@@ -5257,7 +5271,8 @@
         "multiplier_form": "triplu, *tlieti, mtellet",
         "distributive_form": "tlieta tlieta, *tliet",
         "vowel_set_sg": "i--"
-      }
+      },
+      "audit_notes": "Surface pattern fields now use the written vowel sequence explicitly."
     },
     {
       "id": "num-erbat",
@@ -5290,7 +5305,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "four; long attributive form used before vowel-initial or i-prothetic nouns",
+          "text_en": "four, long attributive form used before vowel-initial or i-prothetic nouns",
           "text_mt": "Forma attributtiva twila ta' erbgħa li tintuża qabel nomi li jibdew b'vokali jew i-protetika.",
           "register": {
             "key": "standard",
@@ -5377,7 +5392,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "five; long attributive form used before vowel-initial or i-prothetic nouns",
+          "text_en": "five, long attributive form used before vowel-initial or i-prothetic nouns",
           "text_mt": "Forma attributtiva twila ta' ħamsa li tintuża qabel nomi li jibdew b'vokali jew i-protetika.",
           "register": {
             "key": "standard",
@@ -5460,7 +5475,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "seven; long attributive form used before vowel-initial or i-prothetic nouns",
+          "text_en": "seven, long attributive form used before vowel-initial or i-prothetic nouns",
           "text_mt": "Forma attributtiva twila ta' sebgħa li tintuża qabel nomi li jibdew b'vokali jew i-protetika.",
           "register": {
             "key": "standard",
@@ -5543,7 +5558,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "eight; long attributive form used before vowel-initial or i-prothetic nouns",
+          "text_en": "eight, long attributive form used before vowel-initial or i-prothetic nouns",
           "text_mt": "Forma attributtiva twila ta' tmienja li tintuża qabel nomi li jibdew b'vokali jew i-protetika.",
           "register": {
             "key": "standard",
@@ -5627,7 +5642,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "nine; long attributive form used before vowel-initial or i-prothetic nouns",
+          "text_en": "nine, long attributive form used before vowel-initial or i-prothetic nouns",
           "text_mt": "Forma attributtiva twila ta' disgħa li tintuża qabel nomi li jibdew b'vokali jew i-protetika.",
           "register": {
             "key": "standard",
@@ -5710,7 +5725,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "ten; long attributive form used before vowel-initial or i-prothetic nouns",
+          "text_en": "ten, long attributive form used before vowel-initial or i-prothetic nouns",
           "text_mt": "Forma attributtiva twila ta' għaxra li tintuża qabel nomi li jibdew b'vokali jew i-protetika.",
           "register": {
             "key": "standard",
@@ -5794,7 +5809,7 @@
       "definitions": [
         {
           "text_en": "hundred (100)",
-          "text_mt": "Għadd li jikkorrispondi għal mitt unità, 100.",
+          "text_mt": "Għadd ta’ 10 × 10, 100.",
           "register": {
             "key": "standard",
             "en": "Standard",

@@ -19,7 +19,7 @@
       "source_citation": "Wiktionary: daqqa",
       "source_title": "Wiktionary",
       "source_year": null,
-      "source_page": null,
+      "source_page": "https://en.wiktionary.org/wiki/daqqa",
       "source_publisher": "Wiktionary",
       "etymology_chain": [
         {
@@ -56,6 +56,11 @@
           "dialect": "Standard",
           "ipa": "/ˈdɐʔ.ʔɐ/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈdɐq.qɐ/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "alternative_forms": [],
@@ -70,7 +75,19 @@
       ],
       "audit_status": "verified",
       "theme": "Miscellaneous Remnants",
-      "theme_id": "misc_remnants"
+      "theme_id": "misc_remnants",
+      "source_rank_mappings": [
+        {
+          "source_form": "daqqa",
+          "rank": 625
+        }
+      ],
+      "rank": 625,
+      "source_frequency_rank": 625,
+      "source_form": "daqqa",
+      "audit_notes": "Raw nouns_time_calendar rank 625 (daqqa) mapped here. The source rank and “sometimes” gloss map to the adverb entry; raw POS field is inconsistent with its ID.",
+      "plural_forms": null,
+      "plural_form": null
     },
     {
       "id": "n-daqqa",
@@ -82,7 +99,7 @@
       "cv_pattern": "1v22a",
       "morph_pattern": "C1vC2C2a",
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: daqqa",
@@ -131,6 +148,11 @@
           "dialect": "Standard",
           "ipa": "/ˈdɐʔ.ʔɐ/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈdɐq.qɐ/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "noun_morphology": {
@@ -172,13 +194,13 @@
       "cv_pattern": "1v22ie3a",
       "morph_pattern": "C1vC2C2ieC3a",
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: nixxiegħa",
       "source_title": "Wiktionary",
       "source_year": null,
-      "source_page": null,
+      "source_page": "https://en.wiktionary.org/wiki/nixxieg%C4%A7a",
       "source_publisher": "Wiktionary",
       "etymology_chain": [
         {
@@ -238,7 +260,24 @@
       ],
       "audit_status": "verified",
       "theme": "Miscellaneous Remnants",
-      "theme_id": "misc_remnants"
+      "theme_id": "misc_remnants",
+      "source_rank_mappings": [
+        {
+          "source_form": "nixxiegħa",
+          "rank": 822
+        }
+      ],
+      "rank": 822,
+      "source_frequency_rank": 822,
+      "source_form": "nixxiegħa",
+      "audit_notes": "Raw nouns_time_calendar rank 822 (nixxiegħa) mapped here. Raw spring/stream sense maps to the existing canonical noun.",
+      "plural_forms": [
+        {
+          "form": "nixxigħat",
+          "pattern": "-at"
+        }
+      ],
+      "plural_form": null
     },
     {
       "id": "v-bered",

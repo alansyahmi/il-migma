@@ -6,6 +6,7 @@ import { Tabs, TabContent } from '@/components/ui/Tabs';
 import { Card, CardBody } from '@/components/ui/Card';
 import { RootPatternBadge } from './RootPatternBadge';
 import { MorphologyGrid } from './MorphologyGrid';
+import { MorphologicalFormMetadata } from './MorphologicalFormMetadata';
 import { AttestationReliability } from './AttestationReliability';
 import { EtymologyChain } from './EtymologyChain';
 import { AudioPlayer } from './AudioPlayer';
@@ -304,6 +305,7 @@ export function EntryCard({ entry, compact = false, linkToFull = false }: EntryC
                 <TabContent tabId="morphology" activeTab={activeTab}>
                     <div className="p-5 sm:p-6">
                         <MorphologyGrid entry={entry} />
+                        <MorphologicalFormMetadata entry={entry} />
                     </div>
                 </TabContent>
 

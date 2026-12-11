@@ -102,6 +102,17 @@ export function formatEtymologyConnector(relationship?: string, translate?: (key
         : cleanRelationship;
 }
 
+export function formatEtymologyRelationship(relationship?: string, translate?: (key: string) => string) {
+    const cleanRelationship = normalizeRelationshipValue(relationship);
+    if (!cleanRelationship) return '';
+    if (translate) {
+        const key = cleanRelationship.toLowerCase().replaceAll(/\s+/g, '-');
+        const translated = translate(key);
+        if (translated && translated.toLowerCase() !== key) return sentenceCase(translated);
+    }
+    return cleanRelationship;
+}
+
 export function normalizeDictionaryEtymologyChain(
     chain: any,
     translateLanguage: (language: string) => string = (language) => language,

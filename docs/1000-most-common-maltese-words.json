@@ -4357,7 +4357,7 @@
       "headword": "wara",
       "pos": "preposition",
       "gender": null,
-      "root_consonants": "w-r-j",
+      "root_consonants": "'-r-j",
       "stem": null,
       "cv_pattern": "1v2a",
       "morph_pattern": "C1vC2a",
@@ -33263,7 +33263,7 @@
         }
       ],
       "gender": "masculine",
-      "root_consonants": "w-k-l",
+      "root_consonants": "'-k-l",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_title": "Wiktionary",

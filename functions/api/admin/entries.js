@@ -223,6 +223,20 @@ export async function getEntryTableColumns(client) {
         }
     }
 
+    if (!existing.has('morphological_form_metadata')) {
+        try {
+            await client.execute("ALTER TABLE entries ADD COLUMN morphological_form_metadata TEXT");
+            columns.push('morphological_form_metadata');
+        } catch (error) {
+            const message = String(error?.message || error || '').toLowerCase();
+            if (!message.includes('duplicate column name') && !message.includes('already exists')) {
+                console.warn('Could not self-heal entries.morphological_form_metadata column:', error?.message || error);
+            } else {
+                columns.push('morphological_form_metadata');
+            }
+        }
+    }
+
     return columns;
 }
 
@@ -711,6 +725,7 @@ const ENTRY_WRITE_FIELD_ALLOWLIST = new Set([
     'etymology_chain',
     'etymology_notes',
     'usage_notes',
+    'morphological_form_metadata',
     'definitions',
     'usage_examples',
     'elative_form',

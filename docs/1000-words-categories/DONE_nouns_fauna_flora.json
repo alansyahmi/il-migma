@@ -1,0 +1,1935 @@
+{
+  "category_id": "nouns_fauna_flora",
+  "category_title": "Nouns: Animals & Plants",
+  "total_entries": 19,
+  "entries": [
+    {
+      "id": "n-bidla",
+      "headword": "bidla",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "b-d-l",
+      "stem": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: bidla",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/bidla",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "بَدْل",
+          "definition": "changing, exchange",
+          "pronunciation": "badl"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "change, alteration",
+          "text_mt": "Tibdil minn stat, kundizzjoni jew forma għal oħra.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Kien hemm bidla kbira fil-klima nazzjonali.",
+          "en": "There was a big change in the national climate."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈbɪd.lɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "bidliet",
+          "pattern": "-iet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "i--",
+      "vowel_set_pl": "i--",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 81,
+      "source_frequency_rank": 81,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests the feminine noun, root b-d-l, plural bidliet, and senses including change and modification.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "source_form": "bidla"
+    },
+    {
+      "rank": 92,
+      "source_frequency_rank": 92,
+      "id": "n-annimal",
+      "headword": "annimal",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-annimal-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "animale",
+          "definition": null,
+          "pronunciation": null
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "animal",
+          "text_mt": "Ħlejqa ħajja li tikber, titma’ u tirriproduċi ruħha, bħalma huma l-bnedmin u l-bhejjem.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɐn.nɪ.ˈmɐːl/",
+          "notes": "Wiktionary gives /an.nɪˈmaːl/: this supports final stress, three syllables, and long /aː/. Kept the project mappings /ɐ/ and /ɐː/."
+        }
+      ],
+      "audit_status": "verified",
+      "audit_notes": "The source form annimali is the plural of the Wiktionary lemma annimal. The normalized entry retains rank 92 and records the original form.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "plural_forms": [
+        {
+          "form": "annimali",
+          "pattern": "-i"
+        }
+      ],
+      "feminine_form": "annimala",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "annimala",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "annimali",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "source_form": "annimali",
+      "attestation_sources": [
+        {
+          "title": "Hekk aħjar! — Kunsill Nazzjonali tal-Ilsien Malti / Dipartiment tal-Kurrikulu",
+          "url": "https://malti.skola.edu.mt/wp-content/uploads/2013/06/hekkahjar-abbozz.pdf#page=17",
+          "note": "Uses annimal and annimali in a Maltese animal vocabulary list."
+        },
+        {
+          "title": "Wiktionary: annimal",
+          "url": "https://en.wiktionary.org/wiki/annimal",
+          "note": "Supports the normalized lemma, gender, feminine equivalent, plural, and Italian etymology."
+        }
+      ],
+      "plural_form": null
+    },
+    {
+      "id": "n-sejħa",
+      "headword": "sejħa",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "s-j-ħ",
+      "stem": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: sejħa",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/sej%C4%A7a",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "صَيْحَة",
+          "definition": "craze, cry, crying",
+          "pronunciation": "ṣajħaẗ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "call; vocation",
+          "text_mt": "Għajta biex tiġbed l-attenzjoni, jew stedina għal xogħol jew missjoni partikolari.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Kien hemm preżenza ċara ta' sejħa fit-tfassil tax-xogħol.",
+          "en": "There was a clear presence of call, vocation in the design of the work."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈsɛj.ħɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "sejħiet",
+          "pattern": "-iet"
+        },
+        {
+          "form": "sejħat",
+          "pattern": "-at"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "e--",
+      "vowel_set_pl": "e--",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 192,
+      "source_frequency_rank": 192,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests the feminine noun, root s-j-ħ, and plurals sejħiet and sejħat.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "source_form": "sejħa"
+    },
+    {
+      "rank": 214,
+      "source_frequency_rank": 214,
+      "id": "n-impjant",
+      "headword": "impjant",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "industrial plant; installation",
+          "text_mt": "Bini jew installazzjoni fejn isir xogħol jew proċess industrijali.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɪmp.jɐnt/",
+          "notes": "System-generated IPA and syllable break. The cited terminology source attests the word but gives no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "The source English gloss “plant” is ambiguous. The official glossary confirms the industrial-installation sense and plural impjanti, but this batch has no direct dictionary entry establishing the intended sense for rank 214.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "plural_forms": [
+        {
+          "form": "impjanti",
+          "pattern": "-i"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Glossarju ta’ termini ġeografiċi — Kunsill Nazzjonali tal-Ilsien Malti",
+          "url": "https://kunsilltalmalti.gov.mt/wp-content/uploads/2023/03/glossarjushih.pdf#page=18",
+          "note": "Attests impjant in pumping-station, sewage-treatment, and petrochemical-plant terms, with plural impjanti."
+        }
+      ],
+      "plural_form": null,
+      "source_form": "impjant"
+    },
+    {
+      "id": "n-siġra",
+      "headword": "siġra",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "s-ġ-r",
+      "stem": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: siġra",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/si%C4%A1ra",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "شَجَرَة",
+          "definition": null,
+          "pronunciation": "xaġaraẗ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "tree",
+          "text_mt": "Pjanta kbira b’zokk iebes u fergħat li jikbru ’l fuq mill-art.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Kien hemm preżenza ċara ta' siġra fit-tfassil tax-xogħol.",
+          "en": "There was a clear presence of tree in the design of the work."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈsɪd͡ʒ.rɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": "siġriet",
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "siġar",
+          "pattern": "1v2v3"
+        },
+        {
+          "form": "sġar",
+          "pattern": "12a3"
+        },
+        {
+          "form": "sġur",
+          "pattern": "12u3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "i--",
+      "vowel_set_pl": "i-a",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 228,
+      "source_frequency_rank": 228,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests the feminine noun, root s-ġ-r, tree sense, and plural forms siġar, sġar, and sġur. The listed alternative plural patterns are retained as source forms. Plural pattern notation now records the vowels in each written form explicitly.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "source_form": "siġra"
+    },
+    {
+      "rank": 260,
+      "source_frequency_rank": 260,
+      "id": "n-ħut",
+      "headword": "ħut",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "حُوت",
+          "definition": "fish",
+          "pronunciation": "ḥūt"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "fish (collective)",
+          "text_mt": "Ħlejjaq vertebrati li jgħixu fl-ilma u jieħdu n-nifs bil-garġi.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ħʊːt/",
+          "notes": "Wiktionary gives /ħuːt/: this supports a single syllable and long /uː/. Kept the project mapping /ʊː/."
+        }
+      ],
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests ħut as a masculine collective noun from Arabic ḥūt, with singulative ħuta and paucal ħutiet.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "is_collective": 1,
+      "singulative_form": "ħuta",
+      "paucal_form": "ħutiet",
+      "plural_forms": null,
+      "plural_form": null,
+      "source_form": "ħut",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ħut",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7ut",
+          "note": "Supports the collective noun, Arabic etymology, singulative, and paucal."
+        }
+      ]
+    },
+    {
+      "id": "n-żiemel",
+      "headword": "żiemel",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "ż-m-l",
+      "stem": null,
+      "cv_pattern": "1ie2e3",
+      "morph_pattern": "C1ieC2eC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: żiemel",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C5%BCiemel",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "زَامِل",
+          "definition": "horse or wild ass",
+          "pronunciation": "żâmil"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "horse; knight (chess)",
+          "text_mt": "Annimal domestiku kbir b’erba’ saqajn, li jista’ jintrikeb; fil-logħba taċ-ċess, biċċa li timxi f’forma ta’ L.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-żiemel ġera b'veloċità kbira fit-triq.",
+          "en": "The horse ran at high speed on the road."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈzɪː.mɛl/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": "debba",
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "żwiemel",
+          "pattern": "1wie2e3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "ie-e",
+      "vowel_set_pl": "ie-e",
+      "vowel_set_dual": null,
+      "vowel_set_opp": "e-a",
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 266,
+      "source_frequency_rank": 266,
+      "audit_status": "needs_review",
+      "audit_notes": "Wiktionary attests żiemel, plural żwiemel, and the chess sense. The raw related-entry IDs have no verified targets in this batch, so they are not carried forward. Pattern notation now records the vowels in the written form explicitly. Plural pattern notation now records the vowels in each written form explicitly.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "source_form": "żiemel"
+    },
+    {
+      "id": "n-injam",
+      "headword": "injam",
+      "pos": "noun",
+      "definitions": [
+        {
+          "text_en": "wood",
+          "text_mt": "Materjal iebes li jifforma z-zokk u l-friegħi tas-siġar u li jintuża għall-bini u għall-manifattura ta’ oġġetti.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "gender": "masculine",
+      "root_consonants": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "source_title": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/injam",
+      "source_citation": "Wiktionary: injam",
+      "source_publisher": "Wiktionary",
+      "tags": null,
+      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "lignami",
+          "definition": "wood",
+          "pronunciation": "linjami"
+        },
+        {
+          "relationship": "Derived from",
+          "language": "Latin",
+          "term": "lignum",
+          "definition": "firewood"
+        }
+      ],
+      "is_collective": 1,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "verb_form": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "alternative_forms": [
+        {
+          "headword": "njam",
+          "type": "orthographic"
+        }
+      ],
+      "related_entries": [],
+      "rank": 272,
+      "source_frequency_rank": 272,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary records masculine injam, its Sicilian source lignami, and variant njam; no plural is supplied, so none is added.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "stem": "-injam-",
+      "source_form": "injam",
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɪn.ˈjɐːm/",
+          "notes": "Wiktionary gives /ɪnˈjaːm/: this supports stress on the second syllable and long /aː/. Kept the project mappings /ɪ/ and /ɐː/."
+        }
+      ]
+    },
+    {
+      "id": "n-għasfur",
+      "headword": "għasfur",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "għ-s-f-r",
+      "stem": null,
+      "cv_pattern": "1v23v4",
+      "morph_pattern": "C1vC2C3vC4",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: għasfur",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7asfur",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "عَصْفُور",
+          "definition": "small bird, sparrow",
+          "pronunciation": "għaṣfûr"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "bird",
+          "text_mt": "Annimal vertebrat b’rix u ġwienaħ, li normalment ibid il-bajd.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Għasfur kien f'postu fil-bini u fl-użu ta' kuljum.",
+          "en": "The għasfur was in its proper place in daily use."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɐsˈfʊːr/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": "għasfura",
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "għasafar",
+          "pattern": "1v2v3v4"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "a-u",
+      "vowel_set_pl": "a-a",
+      "vowel_set_dual": null,
+      "vowel_set_opp": "a-u",
+      "verb_form": null,
+      "verb_type": "quadriliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 314,
+      "source_frequency_rank": 314,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests the masculine noun, root għ-s-f-r, plural għasafar, and feminine form għasfura.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "source_form": "għasfur"
+    },
+    {
+      "rank": 317,
+      "source_frequency_rank": 317,
+      "id": "n-kelb",
+      "headword": "kelb",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "k-l-b",
+      "stem": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "كَلْب",
+          "definition": "dog",
+          "pronunciation": "kalb"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "dog",
+          "text_mt": "Annimal domestiku tal-familja Canidae, li spiss jinżamm bħala sieħeb jew biex jgħin fix-xogħol.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/kɛlp/",
+          "notes": "Wiktionary gives /kɛlp/: the source confirms a single syllable and final devoicing, with no long-vowel mark."
+        }
+      ],
+      "audit_status": "verified",
+      "audit_notes": "The source form klieb is the plural of the Wiktionary lemma kelb. The normalized entry retains rank 317 and records the original plural source form.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "plural_forms": [
+        {
+          "form": "klieb",
+          "pattern": "12ie3"
+        }
+      ],
+      "feminine_form": "kelba",
+      "attestation_sources": [
+        {
+          "title": "Hekk aħjar! — Kunsill Nazzjonali tal-Ilsien Malti / Dipartiment tal-Kurrikulu",
+          "url": "https://malti.skola.edu.mt/wp-content/uploads/2013/06/hekkahjar-abbozz.pdf#page=17",
+          "note": "Lists kelb and klieb as singular and plural."
+        },
+        {
+          "title": "Wiktionary: kelb",
+          "url": "https://en.wiktionary.org/wiki/kelb",
+          "note": "Supports the normalized lemma, gender, root, plural, and feminine equivalent."
+        }
+      ],
+      "plural_form": null,
+      "source_form": "kelb"
+    },
+    {
+      "id": "n-triq",
+      "headword": "triq",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "t-r-q",
+      "stem": null,
+      "cv_pattern": "12v3",
+      "morph_pattern": "C1C2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "طَرِيق",
+          "definition": "path, way, road",
+          "pronunciation": "ṭarîq"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "street, road, path",
+          "text_mt": "Passaġġ mifrux u msemmi biex jimxu in-nies u l-karozzi.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Imxew fit-triq prinċipali tar-raħal sas-suq.",
+          "en": "They walked on the main street of the village to the market."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈtrɪːʔ/",
+          "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈtrɪːq/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": "triqat",
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "toroq",
+          "pattern": "1v2v3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "--i",
+      "vowel_set_pl": "o-o",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 350,
+      "source_frequency_rank": 350,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests triq (feminine, root t-r-q) with plural toroq. The two 1000-word rows (#350 toroq and #492 triq) are consolidated under lemma n-triq; both source forms and ranks are retained.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "source_form": "toroq",
+      "source_rank_mappings": [
+        {
+          "source_form": "toroq",
+          "rank": 350
+        },
+        {
+          "source_form": "triq",
+          "rank": 492
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: triq",
+          "url": "https://en.wiktionary.org/wiki/triq",
+          "note": "Supports the lemma, feminine gender, root, and plural toroq; the separate source row at rank 492 is preserved in source_rank_mappings."
+        }
+      ]
+    },
+    {
+      "id": "n-ħaxix",
+      "headword": "ħaxix",
+      "pos": "noun",
+      "definitions": [
+        {
+          "text_en": "grass; vegetable",
+          "text_mt": "Pjanti qosra b’zkuk irqaq; il-ħxejjex li jittieklu.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "gender": "masculine",
+      "root_consonants": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_title": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7axix",
+      "source_citation": "Wiktionary: ħaxix",
+      "source_publisher": "Wiktionary",
+      "tags": null,
+      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "حَشِيش",
+          "definition": "grass, hay, chaff",
+          "pronunciation": "ħaxîx"
+        }
+      ],
+      "is_collective": 1,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": "ħaxixa",
+      "dual_form": null,
+      "paucal_form": "ħaxixiet",
+      "feminine_form": null,
+      "masculine_form": "ħaxix",
+      "plural_forms": [
+        {
+          "form": "ħxejjex",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "verb_form": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "alternative_forms": [],
+      "related_entries": [],
+      "rank": 578,
+      "source_frequency_rank": 578,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests ħaxix as a masculine collective noun, with singulative ħaxixa, paucal ħaxixiet, and plural ħxejjex.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "source_form": "ħaxix",
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ħɐ.ˈʃɪːʃ/",
+          "notes": "Wiktionary gives /ħaˈʃiːʃ/: this supports second-syllable stress and long /iː/. Kept the project mappings /ɐ/ and /ɪː/."
+        }
+      ]
+    },
+    {
+      "id": "n-lok",
+      "headword": "lok",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "lok",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: lok",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/lok",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "locu",
+          "definition": "place, geographic location, ground",
+          "pronunciation": "loku"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "locus",
+          "definition": ": place ( referring to a specific location ) a passage of literature opportunity; cause; occasion; grounds"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "place; location",
+          "text_mt": "Ambjent jew żona speċifika assoċjata ma’ attività; ukoll opportunità jew raġuni għal xi ħaġa.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Ma kien hemm l-ebda lok għal dubju fid-deċiżjoni tiegħu.",
+          "en": "There was no room for doubt in his decision."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈlɔk/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "lokijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 623,
+      "source_frequency_rank": 623,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests masculine lok, plural lokijiet, and the sense place; the cited page also lists mkien and post as synonyms.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "source_form": "lok"
+    },
+    {
+      "id": "n-qattus",
+      "headword": "qattus",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "qattus",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Latin",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: qattus",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/qattus",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "cattus",
+          "definition": "though there are apparently Nubian words for cat that might also explain the -s in qattus"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "cat",
+          "text_mt": "Annimal mammiferu domestiku tal-familja Felidae.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-qattus kien qed jorqod sħun fuq is-sufan tas-salott.",
+          "en": "The cat was sleeping warmly on the living room sofa."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈʔɐt.tʊs/",
+          "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈqɐt.tʊs/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": "qattusa",
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "qtates",
+          "pattern": "-s"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 726,
+      "source_frequency_rank": 726,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests masculine qattus, plural qtates, feminine qattusa, and the cat sense. qaddis is a separate euphemistic form for a different sense, not an orthographic variant; unresolved raw related-entry IDs were removed.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "source_form": "qattus"
+    },
+    {
+      "rank": 768,
+      "source_frequency_rank": 768,
+      "id": "n-uċuħ-tar-raba",
+      "headword": "uċuħ tar-raba’",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "crops",
+          "text_mt": "Il-pjanti li jitkabbru fl-għelieqi għall-ikel jew għal skopijiet oħra.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈʊt͡ʃ.ʊħ tɐrˈrɐ.bɐ/",
+          "notes": "System IPA generated by component. Wiktionary gives raba’ /ˈra.ba/, confirming short vowels in that word; the compound source supplies no word-level IPA. Project vowel mappings are retained."
+        }
+      ],
+      "audit_status": "verified",
+      "audit_notes": "The expression is retained in its attested plural form and normalized with the final apostrophe. The Government Gazette uses it for crops; no singular lemma is inferred. Project grammar assignment: this plural phrase takes the gender of its lexical head uċuħ, the plural of masculine wiċċ; the consonant-final masculine rule applies to the head. The phrase is plural in meaning; masculine records the head noun’s lexical gender. Aquilina, Teach Yourself Maltese (1965), pp. 52–53.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "attestation_sources": [
+        {
+          "title": "Government of Malta Gazette — farmers support notice",
+          "url": "https://www.gov.mt/en/Government/DOI/Government%20Gazette/Government%20Notices/Documents/MAFA%20farmers%20Gaz%2012.7.pdf#page=2",
+          "note": "Uses uċuħ tar-raba’ for crops in an agricultural category."
+        },
+        {
+          "title": "Wiktionary: raba’ (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/raba%27",
+          "note": "Gives IPA /ˈra.ba/ for raba’ and describes short-vowel pronunciation; used to check that component of the compound."
+        }
+      ],
+      "plural_form": null,
+      "source_form": "uċuħ tar-raba’"
+    },
+    {
+      "rank": 777,
+      "source_frequency_rank": 777,
+      "id": "vn-lokalizzar",
+      "headword": "lokalizzar",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-lokalizz-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "localizing; locating",
+          "text_mt": "L-azzjoni li biha tinstab jew tiġi stabbilita l-pożizzjoni ta’ xi ħaġa.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/lɔk.ɐl.ˈɪt͡s.t͡sɐr/",
+          "notes": "System-generated IPA and syllable breaks. The cited lexicographic source confirms the lemma’s inclusion but provides no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "The entry is a verbal noun ending in -ar; masculine gender follows the project class rule for this verbal-noun suffix. Wiktionary-derived lexicographic evidence is noted in the existing review record; exact source review remains open.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "source_form": "lokalizzar",
+      "stem_affixes": [
+        {
+          "affix": "-ar",
+          "position": "suffix",
+          "source_form": "lokalizzar",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Reflections on Maltese lexicography: The OIM experience",
+          "url": "https://festschrift-stolz.de/html/04-Brincat.html",
+          "note": "Reports that Il-Miklem includes a LOKALIZZAR entry; this secondary account supports lexical attestation, not the precise definition."
+        }
+      ],
+      "plural_form": null
+    },
+    {
+      "id": "n-folja",
+      "headword": "folja",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-folj-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: folja",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/folja",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "foglia",
+          "definition": null,
+          "pronunciation": "folja"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "leaf (of a book); page; sheet",
+          "text_mt": "Biċċa ċatta u rqiqa li fuqha jista’ jinkiteb, jiġi stampat jew jitpinġi, speċjalment bħala wiċċ f’ktieb.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Kiteb in-noti tiegħu fuq folja bajda fil-klassi.",
+          "en": "He wrote his notes on a white sheet of paper in class."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈfɔl.jɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "folji",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 856,
+      "source_frequency_rank": 856,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests folja as a feminine loan from Italian foglia, plural folji, with senses leaf of a book, page, and sheet. The stem and endings are recorded for search as human-reviewed analysis; unverified related IDs were removed.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "folja",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "folji",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "source_form": "folja"
+    },
+    {
+      "id": "n-għalf",
+      "headword": "għalf",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "għ-l-f",
+      "stem": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: għalf",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7alf",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "عَلَف",
+          "definition": null,
+          "pronunciation": "għalaf"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "fodder; animal feed",
+          "text_mt": "Ikel mogħti lill-annimali, speċjalment lill-bhejjem.",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          },
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Għalf kien f'postu fil-bini u fl-użu ta' kuljum.",
+          "en": "The għalf was in its proper place in daily use."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɐlf/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 941,
+      "source_frequency_rank": 941,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests the masculine noun, root għ-l-f, inherited from Arabic ʕalaf, with the sense fodder.",
+      "theme": "Nouns: Animals & Plants",
+      "theme_id": "nouns_fauna_flora",
+      "source_form": "għalf"
+    },
+    {
+      "id": "n-fellus",
+      "headword": "fellus",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Latin",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: fellus; Aquilina, Maltese Meteorological and Agricultural Proverbs, p. 34",
+      "source_title": "Wiktionary: fellus; Maltese Meteorological and Agricultural Proverbs",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/fellus; https://www.um.edu.mt/library/oar/bitstream/123456789/20923/1/Maltese%20Meteorological%20and%20Agricultural%20Proverbs%20by%20J.%20Aquilina.%20%281961%29%281-80%29.pdf#page=34",
+      "source_publisher": "Wiktionary; University of Malta",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Latin",
+          "term": "pullus",
+          "definition": "young animal, chick",
+          "pronunciation": null
+        }
+      ],
+      "etymology_notes": "Ranked form flieles is the plural of fellus; the academic source traces the word to Latin pullus.",
+      "definitions": [
+        {
+          "text_en": "chick",
+          "text_mt": "Għasfur żgħir, speċjalment tiġieġa żgħira.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Kien hemm bidla kbira fil-klima nazzjonali.",
+          "en": "There was a big change in the national climate."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈfɛl.lʊs/",
+          "notes": "System-derived; vowel length and syllable division not independently verified."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "flieles",
+          "pattern": "1ie2e3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "i--",
+      "vowel_set_pl": "i--",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 881,
+      "source_frequency_rank": 881,
+      "audit_status": "needs_review",
+      "audit_notes": "Canonical masculine singular fellus; rank 881 source form flieles is its plural. Wiktionary and Aquilina support the lemma and plural; Latin etymology is included.",
+      "theme": "Nouns: Fauna & Flora",
+      "theme_id": "nouns_fauna_flora",
+      "source_form": "flieles",
+      "source_rank_mappings": [
+        {
+          "source_form": "flieles",
+          "rank": 881,
+          "pos_interpretation": "plural of masculine fellus",
+          "note": "Preserved as the source form and ranked plural."
+        }
+      ]
+    }
+  ]
+}

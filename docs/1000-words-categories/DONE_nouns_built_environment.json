@@ -1,0 +1,2306 @@
+{
+  "category_id": "nouns_built_environment",
+  "category_title": "Nouns: Home, Places & Buildings",
+  "total_entries": 20,
+  "entries": [
+    {
+      "rank": 62,
+      "source_frequency_rank": 62,
+      "id": "n-domiċilju",
+      "headword": "domiċilju",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-domiċilj-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian or Sicilian",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words #62 (“domiċilju” = home); Government Gazette of Malta (2023), masculine agreement “domiċilju tiegħu”; Maltese court judgment, plural “domiċilji”; Traina, Nuovo vocabolario siciliano-italiano, Domiciliu; Treccani, Vocabolario, domicilio and Latin etymology.",
+      "source_title": "1000 Most Common Maltese Words; Government Gazette of Malta; Maltese Court decision; Traina, Nuovo vocabolario siciliano-italiano; Treccani, Vocabolario: domicilio",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/; https://govcms.gov.mt/en/Government/DOI/Government%20Gazette/Documents/2023/05/Government%20Gazette%20-%2016th%20May.pdf#page=70; https://ecourts.gov.mt/onlineservices/Judgements/PrintPdf?CaseJudgementId=63440&JudgementId=0#page=5; https://it.wikisource.org/wiki/Nuovo_vocabolario_siciliano-italiano/DO; https://www.treccani.it/vocabolario/domicilio/",
+      "source_publisher": "1000mostcommonwords.com; Government of Malta; Courts of Justice; Wikisource; Istituto della Enciclopedia Italiana",
+      "etymology_chain": [
+        {
+          "relationship": "Possibly from",
+          "language": "Italian",
+          "term": "domicilio",
+          "pronunciation": "domiˈt͡ʃiljo",
+          "definition": "residence, domicile"
+        },
+        {
+          "relationship": "or",
+          "language": "Sicilian",
+          "term": "domiciliu",
+          "pronunciation": null,
+          "definition": "domicile"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "domicilium",
+          "pronunciation": null,
+          "definition": "dwelling, domicile"
+        }
+      ],
+      "etymology_notes": "The immediate donor into Maltese is not established. Traina attests Sicilian domiciliu as a legal term for a known dwelling, while Treccani gives Italian domicilio for a person's principal legal seat and also for home or residence, tracing it to Latin domicilium, from domus and the stem of colere. The entry keeps Italian and Sicilian as possible immediate donors without asserting a direct route.",
+      "definitions": [
+        {
+          "text_en": "residence, domicile",
+          "text_mt": "Post fejn persuna tgħix abitwalment jew tistabbilixxi s-sede ewlenija tal-affarijiet u l-interessi tagħha.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/dɔm.ɪt͡ʃ.ˈɪl.jʊ/",
+          "notes": "System-generated IPA and syllable breaks. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "approved",
+      "audit_notes": "Human reviewer approved masculine gender and preferred the gloss order “residence, domicile.” The noun is defined to cover habitual residence and the principal legal seat of a person's affairs and interests. Official Maltese court material attests masculine agreement and the plural domiċilji. Italian domicilio and Sicilian domiciliu are recorded as possible immediate donors, both traced to Latin domicilium; the immediate Maltese route remains uncertain. The -u suffix analysis and system-generated IPA remain explicitly flagged for human/source review.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "domiċilju",
+      "plural_form": null,
+      "plural_forms": [
+        {
+          "form": "domiċilji",
+          "pattern": "-i"
+        }
+      ],
+      "stem_affixes": [
+        {
+          "affix": "-u",
+          "position": "suffix",
+          "source_form": "domiċilju",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Government Gazette of Malta, 16 May 2023, legal notice 5416",
+          "url": "https://govcms.gov.mt/en/Government/DOI/Government%20Gazette/Documents/2023/05/Government%20Gazette%20-%2016th%20May.pdf#page=70",
+          "note": "Uses “domiċilju tiegħu” (“his domicile”), providing masculine agreement for the noun in Maltese context."
+        },
+        {
+          "title": "Maltese court judgment, plural domiċilji",
+          "url": "https://ecourts.gov.mt/onlineservices/Judgements/PrintPdf?CaseJudgementId=63440&JudgementId=0#page=5",
+          "note": "Attests the plural domiċilji in legal contexts, including domiċilju tal-oriġini and domiċilju tal-għażla."
+        },
+        {
+          "title": "Traina, Nuovo vocabolario siciliano-italiano: Domiciliu",
+          "url": "https://it.wikisource.org/wiki/Nuovo_vocabolario_siciliano-italiano/DO",
+          "note": "Attests Sicilian domiciliu as a masculine legal term meaning a domicile or dwelling known to the authorities."
+        },
+        {
+          "title": "Treccani, Vocabolario: domicilio",
+          "url": "https://www.treccani.it/vocabolario/domicilio/",
+          "note": "Defines Italian domicilio as a person's principal seat of affairs and interests and, more generally, a home or residence; traces it to Latin domicilium, from domus and the stem of colere."
+        }
+      ]
+    },
+    {
+      "id": "n-port",
+      "headword": "port",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-port-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: port",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/port",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "portu",
+          "definition": "port",
+          "pronunciation": "portu"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "portus",
+          "definition": "harbor, port"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "harbour",
+          "text_mt": "Post imħares fuq il-kosta fejn vapuri jistgħu jirmiġġaw u jgħabbu jew iħottu passiġġieri u merkanzija.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-vapur daħal fil-port il-Kbir kmieni filgħodu.",
+          "en": "The ship entered the Grand Harbour early in the morning."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈpɔrt/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "portijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 65,
+      "source_frequency_rank": 65,
+      "audit_status": "needs_review",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "port"
+    },
+    {
+      "rank": 107,
+      "source_frequency_rank": 107,
+      "id": "n-post",
+      "headword": "post",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-post-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "place",
+          "text_mt": "Żona jew sit identifikabbli fl-ispazju, bħal belt, kamra jew koordinata.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/pɔst/",
+          "notes": "System-generated monosyllabic IPA. The cited lexical source confirms the lemma and sense but provides no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync. Gender review: masculine by the regular Maltese rule for nouns ending in a consonant. J. Aquilina, Teach Yourself Maltese (1965), p. 52.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "post",
+      "plural_form": null,
+      "plural_forms": null
+    },
+    {
+      "rank": 209,
+      "source_frequency_rank": 209,
+      "id": "n-iskola",
+      "headword": "iskola",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-skol-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "school",
+          "text_mt": "Istituzzjoni fejn l-istudenti jirċievu tagħlim u edukazzjoni taħt il-gwida ta’ għalliema.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɪs.ˈkɔ.lɐ/",
+          "notes": "System-generated IPA and syllable breaks. The cited lexical source confirms the lemma and sense but provides no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync. Gender review: feminine by the regular Maltese noun rule for non-person nouns ending in -a; this is not one of the listed masculine exceptions. J. Aquilina, Teach Yourself Maltese (1965), p. 53.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "iskola",
+      "plural_form": null,
+      "plural_forms": null,
+      "stem_affixes": [
+        {
+          "affix": "i-",
+          "position": "prefix",
+          "source_form": "iskola",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "iskola",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review"
+    },
+    {
+      "id": "n-belt",
+      "headword": "belt",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "b-l-d",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: belt",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/belt",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "بَلَد",
+          "definition": "Land, area, city",
+          "pronunciation": "balad"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "city, town",
+          "text_mt": "Insedjament kbir b’popolazzjoni densa u b’servizzi u bini marbut mal-ħajja urbana.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [
+        "n-belt-kapitali",
+        "adj-belti",
+        "n-il-belt"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈbɛlt/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "bliet",
+          "pattern": "12ie3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 227,
+      "source_frequency_rank": 227,
+      "audit_status": "needs_review",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "belt"
+    },
+    {
+      "id": "n-kamra",
+      "headword": "kamra",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-kamr-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: kamra",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/kamra",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Sicilian",
+          "term": "càmmara",
+          "definition": "chamber, room, interior space",
+          "pronunciation": "kammara"
+        },
+        {
+          "relationship": "Ultimately from",
+          "language": "Latin",
+          "term": "camera",
+          "definition": "kamára"
+        },
+        {
+          "relationship": "From",
+          "language": "Ancient Greek",
+          "term": "καμάρα",
+          "definition": null,
+          "pronunciation": "kamara"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "room",
+          "text_mt": "Spazju f’bini magħluq b’ħitan u mgħotti b’saqaf.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "chamber",
+          "text_mt": "Spazju f’bini maħsub għal għan partikolari, bħal laqgħa jew attività ta’ istituzzjoni.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Dħalt fil-kamra tas-sodda biex nistrieħ wara jum twil xogħol.",
+          "en": "I entered the bedroom to rest after a long day of work."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈkɐm.rɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "kmamar",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 256,
+      "source_frequency_rank": 256,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests feminine noun kamra, plural kmamar, room and chamber senses, and Sicilian etymology.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "kamra",
+      "stem_affixes": [
+        {
+          "affix": "i-",
+          "position": "prefix",
+          "source_form": "kamra",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "kamra",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: kamra",
+          "url": "https://en.wiktionary.org/wiki/kamra",
+          "note": "Attests feminine noun kamra, plural kmamar, room and chamber senses, and Sicilian etymology."
+        }
+      ]
+    },
+    {
+      "id": "n-bieb",
+      "headword": "bieb",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "b-w-b",
+      "stem": null,
+      "cv_pattern": "1ie3",
+      "morph_pattern": "C1ieC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: bieb",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/bieb",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "بَاب",
+          "definition": null,
+          "pronunciation": "bâb"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "door, gate",
+          "text_mt": "Struttura li tinfetaħ u tingħalaq biex tħalli jew twaqqaf il-passaġġ minn fetħa f’bini jew f’ħajt.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Fetaħ il-bieb tad-dar biex jidħol.",
+          "en": "He opened the house door to enter."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈbɪːp/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": "bibejn",
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "bibien",
+          "pattern": "-ien"
+        },
+        {
+          "form": "bwieb",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "--ie",
+      "vowel_set_pl": "--i",
+      "vowel_set_dual": "--i",
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 324,
+      "source_frequency_rank": 324,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests masculine noun bieb, dual bibejn, plurals bibien or bwieb, and Arabic etymology. Pattern notation now records the vowels in the written form explicitly.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "bieb",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: bieb",
+          "url": "https://en.wiktionary.org/wiki/bieb",
+          "note": "Attests masculine noun bieb, dual bibejn, plurals bibien or bwieb, and Arabic etymology."
+        }
+      ]
+    },
+    {
+      "id": "n-biċċa",
+      "headword": "biċċa",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-biċċ-",
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Late Latin",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: biċċa",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/bi%C4%8B%C4%8Ba",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Ultimately from",
+          "language": "Late Latin",
+          "term": "pettia",
+          "definition": null
+        },
+        {
+          "relationship": "From",
+          "language": "Sicilian",
+          "term": "pezza or a variant of it",
+          "definition": null,
+          "pronunciation": "pezza or a variant of it"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "piece, portion",
+          "text_mt": "Porzjon jew unità separata minn ħaġa sħiħa.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "chess piece, game piece",
+          "text_mt": "Figura waħda fis-sett taċ-ċess, minbarra l-pedina, jew kontur simili f’logħba oħra.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "artistic creation",
+          "text_mt": "Xogħol artistiku magħmul bħala unità waħda.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "piece of cloth",
+          "text_mt": "Tul jew qatgħa ta’ drapp.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "coin",
+          "text_mt": "Munita waħda użata bħala mezz ta’ ħlas.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "fact, event",
+          "text_mt": "Fatt jew ġrajja waħda f’kuntest partikolari.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "concern, business",
+          "text_mt": "Kwistjoni jew xogħol li jinvolvi lil xi ħadd jew jitlob l-attenzjoni tiegħu.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈbɪt͡ʃ.t͡ʃɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": "biċċtejn",
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "bċejjeċ",
+          "pattern": null
+        },
+        {
+          "form": "biċċiet",
+          "pattern": "-iet"
+        },
+        {
+          "form": "bċieċ",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 342,
+      "source_frequency_rank": 342,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests feminine noun biċċa, dual biċċtejn, plurals bċejjeċ, biċċiet, or bċieċ, and the listed senses.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "biċċa",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "biċċa",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: biċċa",
+          "url": "https://en.wiktionary.org/wiki/bi%C4%8B%C4%8Ba",
+          "note": "Attests feminine noun biċċa, dual biċċtejn, plurals bċejjeċ, biċċiet, or bċieċ, and the listed senses."
+        }
+      ]
+    },
+    {
+      "id": "n-pożizzjoni",
+      "headword": "pożizzjoni",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-pożizz-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: pożizzjoni",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/po%C5%BCizzjoni",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "posizione",
+          "definition": "position",
+          "pronunciation": "posizione"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "position, place",
+          "text_mt": "Qagħda jew orjentazzjoni ta’ persuna jew ħaġa f’relazzjoni mal-inħawi.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "rank, grade",
+          "text_mt": "Grad jew status li persuna jew ħaġa għandha f’organizzazzjoni jew ġerarkija.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "occupation",
+          "text_mt": "Xogħol jew kariga li persuna tagħmel f’organizzazzjoni jew istituzzjoni.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Ħa pożizzjoni importanti fid-direttorat tal-gvern.",
+          "en": "He took an important position in the government directorate."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [
+        {
+          "headword": "posizzjoni",
+          "type": "orthographic"
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/pɔ.zɪtˈt͡sjɔː.nɪ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "pożizzjonijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 546,
+      "source_frequency_rank": 546,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests masculine noun pożizzjoni and plural pożizzjonijiet, with position, rank, and occupation senses.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "pożizzjoni",
+      "stem_affixes": [
+        {
+          "affix": "-izzjoni",
+          "position": "suffix",
+          "source_form": "pożizzjoni",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: pożizzjoni",
+          "url": "https://en.wiktionary.org/wiki/po%C5%BCizzjoni",
+          "note": "Attests masculine noun pożizzjoni and plural pożizzjonijiet, with position, rank, and occupation senses."
+        }
+      ]
+    },
+    {
+      "id": "n-razza",
+      "headword": "razza",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-razz-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: razza",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/razza",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "razza",
+          "definition": null,
+          "pronunciation": "razza"
+        },
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "razza",
+          "definition": null,
+          "pronunciation": "razza"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "race, breed, ethnicity",
+          "text_mt": "Grupp ta’ bnedmin jew annimali magħżul skont karatteristiċi jew dixxendenza komuni.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "L-użu ta' razza kien prominenti u utli ħafna fil-ħajja.",
+          "en": "The use of race, breed, ethnicity was prominent and very useful in life."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈrɐt.t͡sɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "razez",
+          "pattern": "1v2v3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 554,
+      "source_frequency_rank": 554,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests feminine noun razza, plural razez, race/breed/ethnicity sense, and Italian/Sicilian borrowing.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "razza",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "razza",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: razza",
+          "url": "https://en.wiktionary.org/wiki/razza",
+          "note": "Attests feminine noun razza, plural razez, race/breed/ethnicity sense, and Italian/Sicilian borrowing."
+        }
+      ]
+    },
+    {
+      "id": "n-maħżen",
+      "headword": "maħżen",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "ħ-ż-n",
+      "stem": null,
+      "cv_pattern": "ma12v3",
+      "morph_pattern": "maC1C2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: maħżen",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/ma%C4%A7%C5%BCen",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "مَخْزَن",
+          "definition": "warehouse, repository, barn",
+          "pronunciation": "maḣżan"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "warehouse, storage room",
+          "text_mt": "Post jew bini maħsub għall-ħażna ta’ merkanzija, prodotti jew provvisti.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Żammew il-kaxxi tal-merkanzija fil-maħżen ewlieni tal-port.",
+          "en": "They kept the cargo boxes in the port's main warehouse."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmɐħ.zɛn/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "mħażen",
+          "pattern": "m1v2v3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "--e",
+      "vowel_set_pl": "a-e",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 556,
+      "source_frequency_rank": 556,
+      "audit_status": "needs_review",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "maħżen"
+    },
+    {
+      "id": "n-ħajt",
+      "headword": "ħajt",
+      "pos": "noun",
+      "definitions": [
+        {
+          "text_en": "wall",
+          "text_mt": "Struttura wieqfa li tifred jew tagħlaq spazju f’bini.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "thread",
+          "text_mt": "Fergħa rqiqa u twila li tifforma xibka jew massa ta’ ħjut, bħax-xagħar jew drapp.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "gender": "masculine",
+      "root_consonants": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_title": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7ajt",
+      "source_citation": "Wiktionary: ħajt",
+      "source_publisher": "Wiktionary",
+      "tags": null,
+      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "حَائِط",
+          "definition": "wall, wall, paries",
+          "pronunciation": "ħâ'iṭ"
+        }
+      ],
+      "is_collective": 1,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": "ħajta",
+      "dual_form": null,
+      "paucal_form": "ħajtiet",
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "ħitan",
+          "pattern": null
+        },
+        {
+          "form": "ħjut",
+          "pattern": "12u3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "i-a",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "verb_form": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "alternative_forms": [],
+      "related_entries": [],
+      "rank": 564,
+      "source_frequency_rank": 564,
+      "audit_status": "needs_review",
+      "audit_notes": "Wiktionary distinguishes wall ħajt from collective thread ħajt, with different etymologies and number forms. Both senses are preserved, but the single-entry root remains unset pending a split or explicit homonym policy.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "ħajt",
+      "stem": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ħajt",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7ajt",
+          "note": "Distinguishes wall ħajt with plural ħitan from collective thread ħajt with singulative ħajta and plural ħjut."
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ħɐjt/",
+          "notes": "Wiktionary gives /ħajt/: this confirms a single syllable and no long-vowel mark. Kept the project diphthong mapping /ɐj/."
+        }
+      ]
+    },
+    {
+      "id": "n-bank",
+      "headword": "bank",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-bank-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: bank",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/bank",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "banco",
+          "definition": "desk",
+          "pronunciation": "banko"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "financial institution",
+          "text_mt": "Istituzzjoni li żżomm u tamministra flus, tagħti self u tipprovdi servizzi finanzjarji.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "submerged ridge or elevated area of seabed or riverbed",
+          "text_mt": "Medda ta’ qiegħ il-baħar jew xmara li togħla ’l fuq mill-inħawi ta’ madwarha.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈbɐnk/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "banek",
+          "pattern": "1v2v3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 646,
+      "source_frequency_rank": 646,
+      "audit_status": "needs_review",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "bank"
+    },
+    {
+      "id": "n-veloċità",
+      "headword": "veloċità",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-veloċ-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: veloċità",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/velo%C4%8Bit%C3%A0",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "velocità",
+          "definition": "velocity, speed, quickness",
+          "pronunciation": "veloċita"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "speed, velocity",
+          "text_mt": "Rata li biha persuna jew ħaġa timxi jew tinbidel f’medda ta’ żmien.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-veloċità tal-karozza kienet ta' mitt kilometru fis-siegħa.",
+          "en": "The car speed was one hundred kilometers per hour."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/vɛ.lɔ.t͡ʃɪˈtɐː/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "veloċitajiet",
+          "pattern": "-jiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 671,
+      "source_frequency_rank": 671,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests feminine noun veloċità, plural veloċitajiet, and Italian borrowing.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "veloċità",
+      "stem_affixes": [
+        {
+          "affix": "-ità",
+          "position": "suffix",
+          "source_form": "veloċità",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: veloċità",
+          "url": "https://en.wiktionary.org/wiki/velo%C4%8Bit%C3%A0",
+          "note": "Attests feminine noun veloċità, plural veloċitajiet, and Italian borrowing."
+        }
+      ]
+    },
+    {
+      "id": "n-qiegħ",
+      "headword": "qiegħ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "q-j-għ",
+      "stem": null,
+      "cv_pattern": "1ie3",
+      "morph_pattern": "C1ieC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: qiegħ",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/qieg%C4%A7",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "قَاع",
+          "definition": "bed, bedrock, bottom",
+          "pronunciation": "qâgħ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "bottom, floor",
+          "text_mt": "L-iktar parti baxxa ta’ reċipjent, spazju jew medda ta’ ilma.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Sabu l-ankra fil-qiegħ tal-baħar bil-vapur.",
+          "en": "They found the anchor at the bottom of the sea with the ship."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈʔɪːħ/",
+          "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈqɪːħ/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "qigħan",
+          "pattern": "-an"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "--ie",
+      "vowel_set_pl": "--i",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 689,
+      "source_frequency_rank": 689,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests masculine noun qiegħ, root q-j-għ, plural qigħan, and Arabic etymology. Pattern notation now records the vowels in the written form explicitly.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "qiegħ",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: qiegħ",
+          "url": "https://en.wiktionary.org/wiki/qieg%C4%A7",
+          "note": "Attests masculine noun qiegħ, root q-j-għ, plural qigħan, and Arabic etymology."
+        }
+      ]
+    },
+    {
+      "id": "n-istazzjon",
+      "headword": "istazzjon",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-stazzjon-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: istazzjon (Alternative spelling of stazzjon)",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/istazzjon",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "stazione",
+          "definition": null,
+          "pronunciation": "stazione"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "statio",
+          "definition": null
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "station",
+          "text_mt": "Post u bini fejn jieqfu jew jitilqu l-ferroviji, il-karozzi tal-linja jew mezzi oħra tat-trasport.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-ferrovija waslet fl-istazzjon ċentrali fuq il-ħin tagħha.",
+          "en": "The train arrived at the central station right on time."
+        }
+      ],
+      "related_entries": [
+        "n-stazzjon"
+      ],
+      "alternative_forms": [
+        {
+          "headword": "stazzjon",
+          "type": "orthographic"
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɪsˈtɐt.t͡sjɔn/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "stazzjonijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 867,
+      "source_frequency_rank": 867,
+      "audit_status": "needs_review",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "istazzjon"
+    },
+    {
+      "id": "n-suq",
+      "headword": "suq",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "s-w-q",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: suq",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/suq",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "سُوق",
+          "definition": null,
+          "pronunciation": "sûq"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "market, marketplace",
+          "text_mt": "Post fejn jinġabru bejjiegħa u xerrejja biex jinnegozjaw jew ibiegħu u jixtru oġġetti.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Ommna marret is-suq biex tixtri l-ħaxix u l-frott frisk.",
+          "en": "Our mother went to the market to buy fresh vegetables and fruit."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈsʊːʔ/",
+          "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈsʊːq/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "swieq",
+          "pattern": "12ie3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 878,
+      "source_frequency_rank": 878,
+      "audit_status": "needs_review",
+      "audit_notes": "Source entry cited for suq; verify the plural pattern before database sync.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "suq",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: suq",
+          "url": "https://en.wiktionary.org/wiki/suq",
+          "note": "Source entry cited for suq; verify the plural pattern before database sync."
+        }
+      ]
+    },
+    {
+      "rank": 887,
+      "source_frequency_rank": 887,
+      "id": "n-appoġġ",
+      "headword": "appoġġ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "Wiktionary: appoġġ; 1000 Most Common Maltese Words",
+      "source_title": "Wiktionary: appoġġ",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/appo%C4%A1%C4%A1; https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "support",
+          "text_mt": "Sostenn mogħti lil persuna, grupp jew attività biex titwettaq xi ħaġa jew tingħeleb diffikultà.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɐp.pɔd͡ʒt͡ʃ/",
+          "notes": "System-generated IPA and syllable breaks. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Masculine consonant-final abstract noun; plural appoġġi follows the -i pattern. Keep pending until direct plural attestation is added.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "appoġġ",
+      "plural_form": null,
+      "plural_forms": [
+        {
+          "form": "appoġġi",
+          "pattern": "-i"
+        }
+      ]
+    },
+    {
+      "id": "n-blokk",
+      "headword": "blokk",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-blokk-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: blokk",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/blokk",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "blocco",
+          "definition": null,
+          "pronunciation": "blokko"
+        },
+        {
+          "relationship": "Borrowed from",
+          "language": "English",
+          "term": "block",
+          "definition": null
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "block, coalition",
+          "text_mt": "Grupp ta’ bini marbut jew mibni bħala unità waħda.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "political coalition",
+          "text_mt": "Għaqda ta’ partiti jew gruppi li jaħdmu flimkien għal għan politiku.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Blokk ta' bini ġdid fil-belt nazzjonali.",
+          "en": "A block of new buildings in the national city."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈblɔkk/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "blokok",
+          "pattern": null
+        },
+        {
+          "form": "blokki",
+          "pattern": "-i"
+        },
+        {
+          "form": "blokkijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 951,
+      "source_frequency_rank": 951,
+      "audit_status": "needs_review",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "blokk"
+    },
+    {
+      "id": "n-ċans",
+      "headword": "ċans",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-ċans-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "English",
+      "source_id": "src-crowd",
+      "source_citation": "Glosbe: ċans (entry attributed to en.wiktionary.2016)",
+      "source_title": "Glosbe (Wiktionary contributor)",
+      "source_year": null,
+      "source_page": "https://glosbe.com/mt/mt/%C4%8Bans",
+      "source_publisher": "Glosbe",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "English",
+          "term": "chance",
+          "definition": "chance, opportunity"
+        },
+        {
+          "relationship": "From",
+          "language": "Old French",
+          "term": "cheance",
+          "definition": "chance, fortune; originally the fall of dice"
+        },
+        {
+          "relationship": "From",
+          "language": "Vulgar Latin",
+          "term": "*cadentia",
+          "definition": "that which falls out"
+        },
+        {
+          "relationship": "Formed from",
+          "language": "Latin",
+          "term": "cadens",
+          "definition": "present participle of cadere, ‘to fall’"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "cadere",
+          "definition": "to fall"
+        }
+      ],
+      "etymology_notes": "The Maltese form is an English loan adapted to Maltese spelling. English chance continues Old French cheance, from Vulgar Latin *cadentia, ultimately from Latin cadere (‘to fall’).",
+      "definitions": [
+        {
+          "text_en": "chance, opportunity",
+          "text_mt": "Possibbiltà li jiġri xi ħaġa jew li persuna tilħaq għan.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈt͡ʃɐns/",
+          "notes": "System IPA candidate using the project’s mapped symbols. Wiktionary places ċans among Maltese one-syllable words; the sources checked do not give a Maltese phonetic transcription or directly establish vowel duration, so vowel length follows the project system."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "ċansijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 979,
+      "source_frequency_rank": 979,
+      "audit_status": "verified",
+      "audit_notes": "Verified as a masculine noun meaning ‘chance; opportunity’ in the Glosbe entry, which credits en.wiktionary.2016. The National Council for the Maltese Language’s Deċiżjonijiet 2 explicitly gives the integrated plural ċansijiet (-ijiet). A University of Malta study identifies ċans as an English loan adapted in spelling and sometimes pronunciation. Etymology traced from English chance through Old French cheance and Vulgar Latin *cadentia to Latin cadere (‘to fall’). The house IPA /ˈt͡ʃɐns/ is a system candidate; the checked sources confirm one syllable but do not directly specify Maltese vowel length. Rank and source form retained. No Turso write made.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "ċans",
+      "attestation_sources": [
+        {
+          "title": "Glosbe: ċans (credited to en.wiktionary.2016)",
+          "url": "https://glosbe.com/mt/mt/%C4%8Bans",
+          "note": "Attests ċans as a masculine noun and attributes the entry to en.wiktionary.2016."
+        },
+        {
+          "title": "Deċiżjonijiet 2, Kunsill Nazzjonali tal-Ilsien Malti",
+          "url": "https://kunsilltalmalti.gov.mt/wp-content/uploads/2023/01/dec2shih.pdf#page=4",
+          "note": "Officially recommends the integrated plural ċansijiet with the suffix -ijiet."
+        },
+        {
+          "title": "Maltese: blending Semitic, Romance and Germanic lexemes, University of Malta",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/111564/1/Maltese.pdf#page=14",
+          "note": "Identifies ċans among English words adapted in Maltese spelling and sometimes pronunciation, corresponding to English chance."
+        },
+        {
+          "title": "Wiktionary: Maltese one-syllable words",
+          "url": "https://en.wiktionary.org/wiki/Category:Maltese_1-syllable_words",
+          "note": "Lists ċans among Maltese one-syllable words."
+        },
+        {
+          "title": "Etymonline: chance",
+          "url": "https://www.etymonline.com/word/chance",
+          "note": "Traces English chance through Old French cheance and Vulgar Latin *cadentia to Latin cadere."
+        }
+      ]
+    }
+  ]
+}

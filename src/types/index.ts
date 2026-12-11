@@ -18,6 +18,7 @@ export type POS =
   | 'numeral'
   | 'participle'
   | 'interrogative'
+  | 'prefix'
   | 'suffix';
 
 export type SourceLanguage = 'Semitic' | 'Romance' | 'English' | 'Other' | 'Maltese';
@@ -47,6 +48,13 @@ export interface BilingualRegister {
 }
 
 export type DefinitionRegister = string | BilingualRegister;
+
+export interface MorphologicalFormMetadata {
+    field: string;
+    form: string;
+    tags: string[];
+    nuance: string;
+}
 
 export interface Definition {
     id: string;
@@ -124,6 +132,7 @@ export interface Entry {
     etymologies?: EntryEtymologyChain[];
     etymology_notes?: string | null;
     usage_notes?: { en?: string | null; mt?: string | null } | string | null;
+    morphological_form_metadata?: MorphologicalFormMetadata[];
     phonetics?: Phonetic[];
     audio_files?: AudioFile[];
     tags?: string[];

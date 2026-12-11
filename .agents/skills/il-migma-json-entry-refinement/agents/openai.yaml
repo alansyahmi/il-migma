@@ -1,0 +1,3 @@
+interface:
+  display_name: "Il-Migma JSON Entry Refinement"
+  short_description: "Refine category JSON into DONE files, keeping raw sources unchanged"

@@ -1,0 +1,3597 @@
+{
+  "category_id": "nouns_nature_geography",
+  "category_title": "Nouns: Nature, Weather & Geography",
+  "total_entries": 34,
+  "entries": [
+    {
+      "id": "n-arja",
+      "headword": "arja",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-arj-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: arja",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/arja",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "ària",
+          "definition": null,
+          "pronunciation": "aria"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "āēr",
+          "definition": null,
+          "pronunciation": "aēr"
+        },
+        {
+          "relationship": "From",
+          "language": "Ancient Greek",
+          "term": "ᾱ̓ήρ",
+          "definition": null,
+          "pronunciation": "a̓ír"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "air, atmosphere",
+          "text_mt": "It-taħlita ta’ gassijiet li ddawwar id-Dinja u li minnha jieħdu n-nifs il-ħlejjaq.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "L-arja kienet friska kmieni filgħodu fil-muntanji.",
+          "en": "The air was fresh early in the morning in the mountains."
+        }
+      ],
+      "related_entries": [
+        "n-ajruport",
+        "n-malajr"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɐː.rjɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "arjiet",
+          "pattern": "-iet"
+        },
+        {
+          "form": "arijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 55,
+      "source_frequency_rank": 55,
+      "audit_status": "approved",
+      "audit_notes": "Human reviewer approved the feminine gender and both listed plural forms, arjiet and arijiet. The Romance stem analysis -arj- and suffix -a remain marked human_review; no other morphology was inferred.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "arja",
+      "tags": null,
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "arja",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review"
+    },
+    {
+      "id": "n-dinja",
+      "headword": "dinja",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "d-n-j",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: dinja",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/dinja",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "دُنْيَا",
+          "definition": null,
+          "pronunciation": "dunjâ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "world",
+          "text_mt": "Il-pjaneta li fuqha ngħixu, flimkien mal-ħajja u l-ambjent tagħha.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-kelma “dinja” dehret f'sentenza li tispjega world.",
+          "en": "The word “dinja” appeared in a sentence illustrating world."
+        }
+      ],
+      "related_entries": [
+        "adj-dinji"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈdɪː.njɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "dinjiet",
+          "pattern": "-iet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 95,
+      "source_frequency_rank": 95,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "dinja",
+      "tags": null
+    },
+    {
+      "id": "n-ilma",
+      "headword": "ilma",
+      "pos": "noun",
+      "definitions": [
+        {
+          "text_en": "water",
+          "text_mt": "Likwidu bla kulur u bla riħa, essenzjali għall-ħajja.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "gender": "masculine",
+      "root_consonants": "ع-l-m",
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "source_title": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/ilma",
+      "source_citation": "Wiktionary: ilma",
+      "source_publisher": "Wiktionary",
+      "tags": null,
+      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "مَاء",
+          "definition": "water, water, wet",
+          "pronunciation": "mâ'"
+        }
+      ],
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "verb_form": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "alternative_forms": [],
+      "related_entries": [],
+      "rank": 190,
+      "source_frequency_rank": 190,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Gender review: masculine. Wiktionary explicitly marks Maltese ilma masculine; this is also a listed masculine exception among nouns ending in -a in Aquilina, Teach Yourself Maltese (1965), p. 53.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "ilma",
+      "stem": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɪl.mɐ/",
+          "notes": "Wiktionary gives /ˈɪl.ma/: it supports initial stress, a two-syllable break, and no long-vowel mark. Kept the project mapping /ɐ/ for the final vowel."
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ilma (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/ilma",
+          "note": "Gives IPA /ˈɪl.ma/ and marks the two-syllable form."
+        }
+      ]
+    },
+    {
+      "id": "n-xemx",
+      "headword": "xemx",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "x-m-x",
+      "stem": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: xemx",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/xemx",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "شَمْس",
+          "definition": "sun, Sun, sol",
+          "pronunciation": "xams"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "sun",
+          "text_mt": "L-istilla li tipprovdi d-dawl u s-sħana ewlenin lis-sistema solari.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Ix-xemx kienet tiddi b'qawwa sħiħa fis-sajf.",
+          "en": "The sun was shining brightly in summer."
+        }
+      ],
+      "related_entries": [
+        "n-ħarqa-tax-xemx",
+        "n-xemxata",
+        "adj-xemxi"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈʃɛmʃ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "xmux",
+          "pattern": "12u3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "e--",
+      "vowel_set_pl": "--u",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 217,
+      "source_frequency_rank": 217,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests plural xmux; the pattern is normalized to 12u3.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "xemx",
+      "tags": null
+    },
+    {
+      "id": "n-bidu",
+      "headword": "bidu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-bid-",
+      "cv_pattern": "1v2u",
+      "morph_pattern": "C1vC2u",
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Uncertain",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: bidu",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/bidu",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "beginning, start",
+          "text_mt": "L-ewwel parti ta’ żmien, ġrajja jew proċess.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Fl-bidu tal-jum kulħadd beda x-xogħol.",
+          "en": "At the beginning of the day everyone started work."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈbɪː.dʊ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": "i--",
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 232,
+      "source_frequency_rank": 232,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "bidu",
+      "tags": null,
+      "stem_affixes": [
+        {
+          "affix": "-u",
+          "position": "suffix",
+          "source_form": "bidu",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review"
+    },
+    {
+      "id": "n-baħar",
+      "headword": "baħar",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "b-ħ-r",
+      "stem": null,
+      "cv_pattern": "1v2v3",
+      "morph_pattern": "C1vC2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: baħar",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/ba%C4%A7ar",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "بَحْر",
+          "definition": "Sea, abundance, course",
+          "pronunciation": "baħr"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "sea, ocean",
+          "text_mt": "Massa kbira ta’ ilma mielaħ li tkopri parti mill-wiċċ tad-Dinja.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "abundance, big quantity",
+          "text_mt": "Ammont kbir ħafna ta’ xi ħaġa.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [
+        "n-baħar-eġew",
+        "n-baħar-jonju",
+        "n-baħar-l-aħmar",
+        "n-baħar-l-isfar",
+        "n-baħar-mediterran",
+        "n-baħar-tal-irlanda",
+        "n-baqra-tal-baħar",
+        "n-ħanżir-il-baħar",
+        "n-ħmar-il-baħar",
+        "n-kelb-il-baħar",
+        "n-ljun-il-baħar",
+        "n-qattus-il-baħar",
+        "n-tiġieġ-tal-baħar",
+        "n-xatt-il-baħar",
+        "n-żiemel-tal-baħar"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈbɐ.ħɐr/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "ibħra",
+          "pattern": null
+        },
+        {
+          "form": "bħur",
+          "pattern": "12u3"
+        },
+        {
+          "form": "bħura",
+          "pattern": "12u3a"
+        },
+        {
+          "form": "bħar",
+          "pattern": "12a3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "a-a",
+      "vowel_set_pl": "---",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 237,
+      "source_frequency_rank": 237,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests root b-ħ-r, sea/ocean and abundance senses, and plurals ibħra, bħur, bħura, bħar. The u-vowel plural patterns use 12u3.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "baħar",
+      "tags": null
+    },
+    {
+      "rank": 261,
+      "source_frequency_rank": 261,
+      "id": "n-muntanja",
+      "headword": "muntanja",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "mountain",
+          "text_mt": "Art naturali li titla’ ’l fuq mill-inħawi ta’ madwarha.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/mʊn.ˈtɐn.jɐ/",
+          "notes": "Wiktionary gives /munˈtan.ja/: it supports second-syllable stress and the three-syllable division; no long vowel is marked. Kept project vowel mappings."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Normalized source form muntanji (rank 261) to lemma muntanja, with plural muntanji. Original source row is preserved in the rank mapping. Gender review: feminine by the regular Maltese noun rule for non-person nouns ending in -a; this is not one of the listed masculine exceptions. J. Aquilina, Teach Yourself Maltese (1965), p. 53.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "muntanji",
+      "source_rank_mappings": [
+        {
+          "source_form": "muntanji",
+          "rank": 261
+        }
+      ],
+      "plural_form": null,
+      "plural_forms": [
+        {
+          "form": "muntanji",
+          "pattern": "-i"
+        }
+      ],
+      "tags": null
+    },
+    {
+      "id": "n-xmara",
+      "headword": "xmara",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "x-m-r",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: xmara",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/xmara",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "ciumara jew sciumara",
+          "definition": "river",
+          "pronunciation": "xumara jew xumara"
+        },
+        {
+          "relationship": "Ultimately from",
+          "language": "Latin",
+          "term": "flūmen",
+          "definition": "a river",
+          "pronunciation": "flūmen"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "river",
+          "text_mt": "Kors naturali ta’ ilma li jgħaddi minn fuq l-art lejn baħar, lag jew kors ikbar.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-xmara kienet mimlija ilma wara x-xita.",
+          "en": "The river was full of water after the rain."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈʃmɐː.rɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "xmajjar",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 296,
+      "source_frequency_rank": 296,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "xmara",
+      "tags": null
+    },
+    {
+      "id": "n-riħ",
+      "headword": "riħ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "r-y-ħ",
+      "stem": null,
+      "cv_pattern": "1v3",
+      "morph_pattern": "C1vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: riħ",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/ri%C4%A7",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "رِيح",
+          "definition": "aroma, flatulence, flatus",
+          "pronunciation": "rîħ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "wind",
+          "text_mt": "Moviment tal-arja.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "direction",
+          "text_mt": "Punt fuq il-boxxla li jindika naħa jew direzzjoni partikolari.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "L-użu ta' riħ kien prominenti u utli ħafna fil-ħajja.",
+          "en": "The use of wind was prominent and very useful in life."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈrɪːħ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "rjieħ",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "--i",
+      "vowel_set_pl": "--ie",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 330,
+      "source_frequency_rank": 330,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary directly attests the cited Maltese lemma and at least the listed core sense or inflection. The extra senses and any unconfirmed pattern remain flagged for human review.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "riħ",
+      "tags": null
+    },
+    {
+      "id": "n-nar",
+      "headword": "nar",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "n-w-r",
+      "stem": null,
+      "cv_pattern": "1v3",
+      "morph_pattern": "C1vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: nar",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/nar",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "نَار",
+          "definition": "bonfire, fire, flame",
+          "pronunciation": "nâr"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "fire",
+          "text_mt": "Kombustjoni li tipproduċi sħana u dawl.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "fireworks",
+          "text_mt": "Murtali u apparat pirotekniku li jinħaraq u jagħti dawl jew ħoss waqt festa.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Xgħalu n-nar fil-fuklar biex jsaħħnu l-kamra.",
+          "en": "They lit the fire in the hearth to warm the room."
+        }
+      ],
+      "related_entries": [
+        "n-aħmar-nar",
+        "n-ġobon-tan-nar",
+        "n-karozza-tan-nar",
+        "n-nar-tat-tiben"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈnɐr/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "nirien",
+          "pattern": "-ien"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "--a",
+      "vowel_set_pl": "--i",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 339,
+      "source_frequency_rank": 339,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary directly attests the cited Maltese lemma and at least the listed core sense or inflection. The extra senses and any unconfirmed pattern remain flagged for human review.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "nar",
+      "tags": null
+    },
+    {
+      "id": "n-qamar",
+      "headword": "qamar",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "q-m-r",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: qamar",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/qamar",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "قَمَر",
+          "definition": "moon, Moon, Qamar",
+          "pronunciation": "qamar"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "moon",
+          "text_mt": "Korp ċelesti naturali li jdur madwar pjaneta u jidher jiddi bil-lejl.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-qamar kien kwil u jiddi fuq il-baħar kollu bil-lejl.",
+          "en": "The moon was full and shining over the entire sea at night."
+        }
+      ],
+      "related_entries": [
+        "adj-qamri"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ʔɐˈmɐːr/",
+          "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/qɐˈmɐːr/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "qmura",
+          "pattern": null
+        },
+        {
+          "form": "oqmra",
+          "pattern": null
+        },
+        {
+          "form": "qomra",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 364,
+      "source_frequency_rank": 364,
+      "audit_status": "verified",
+      "audit_notes": "Plural forms are retained from raw source pending direct paradigm review; broken plural patterns left null.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "qamar",
+      "tags": null
+    },
+    {
+      "id": "n-gżira",
+      "headword": "gżira",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "g-z-r",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: gżira",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C5%BCira",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "جَزِيرَة",
+          "definition": null,
+          "pronunciation": "ġażîraẗ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "island",
+          "text_mt": "Art imdawra kompletament bil-baħar.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Gżira kien f'postu fil-bini u fl-użu ta' kuljum.",
+          "en": "The gżira was in its proper place in daily use."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [
+        {
+          "headword": "ġżira",
+          "type": "orthographic"
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɡzɪː.rɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "gżejjer",
+          "pattern": null
+        },
+        {
+          "form": "gżiriet",
+          "pattern": "-iet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 365,
+      "source_frequency_rank": 365,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary directly attests the cited Maltese lemma and at least the listed core sense or inflection. The extra senses and any unconfirmed pattern remain flagged for human review.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "gżira",
+      "tags": null
+    },
+    {
+      "id": "n-borra",
+      "headword": "borra",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "b-r-r",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: borra",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/borra",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "burra",
+          "definition": null,
+          "pronunciation": "burra"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "boreas",
+          "definition": "north wind"
+        },
+        {
+          "relationship": "From",
+          "language": "Ancient Greek",
+          "term": "Βορέᾱς",
+          "definition": null,
+          "pronunciation": "voreās"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "snow, sleet",
+          "text_mt": "Preċipitazzjoni magħmula minn kristalli tas-silġ jew qxur imħallta mal-ilma.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈbɔr.rɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 391,
+      "source_frequency_rank": 391,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "borra",
+      "tags": null
+    },
+    {
+      "id": "n-stilla",
+      "headword": "stilla",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "s-t-l",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: stilla",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/stilla",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "stidda",
+          "definition": null,
+          "pronunciation": "stidda"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "stēlla",
+          "definition": null,
+          "pronunciation": "stēlla"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "star",
+          "text_mt": "Korp ċelesti li jipproduċi d-dawl u s-sħana tiegħu stess.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Kien hemm preżenza ċara ta' stilla fit-tfassil tax-xogħol.",
+          "en": "There was a clear presence of star in the design of the work."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [
+        {
+          "headword": "istilla",
+          "type": "orthographic"
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈstɪl.lɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "stilel",
+          "pattern": null
+        },
+        {
+          "form": "stilli",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 416,
+      "source_frequency_rank": 416,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "stilla",
+      "tags": null
+    },
+    {
+      "id": "n-oċean",
+      "headword": "oċean",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-oċean-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: oċean",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/o%C4%8Bean",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "oceano",
+          "definition": "ocean",
+          "pronunciation": "oċeano"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "ocean",
+          "text_mt": "Waħda mill-mases enormi ta’ ilma mielaħ li jifirdu l-kontinenti.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-vapur qsam l-oċean fit-tieni ġimgħa tal-vjaġġ.",
+          "en": "The ship crossed the ocean in the second week of voyage."
+        }
+      ],
+      "related_entries": [
+        "adj-oċeaniku",
+        "n-oċeanja",
+        "n-oċeanografija",
+        "n-oċeanografu",
+        "n-oċean-antartiku",
+        "n-oċean-artiku",
+        "n-oċean-atlantiku",
+        "n-oċean-indjan",
+        "n-oċean-paċifiku"
+      ],
+      "alternative_forms": [
+        {
+          "headword": "oċjan",
+          "type": "orthographic"
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɔˈt͡ʃɛː.ɐn/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "oċeani",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 438,
+      "source_frequency_rank": 438,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "oċean",
+      "tags": null,
+      "stem_affixes": [
+        {
+          "affix": "-ean",
+          "position": "suffix",
+          "source_form": "oċean",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review"
+    },
+    {
+      "id": "n-xita",
+      "headword": "xita",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "x-y-t",
+      "stem": null,
+      "cv_pattern": "1v2a",
+      "morph_pattern": "C1vC2a",
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: xita",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/xita",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "شِتَاء",
+          "definition": "winter, rainy season, rain",
+          "pronunciation": "xitâ'"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "rain",
+          "text_mt": "Ilma li jinżel mis-sħab f’forma ta’ qtar.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Ix-xita bdiet nieżla b'qawwa fit-triq.",
+          "en": "The rain started falling heavily in the street."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈʃɪː.tɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": "i--",
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 494,
+      "source_frequency_rank": 494,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "xita",
+      "tags": null
+    },
+    {
+      "rank": 499,
+      "source_frequency_rank": 499,
+      "id": "n-avviż",
+      "headword": "avviż",
+      "pos": "noun",
+      "gender": "m",
+      "root_consonants": null,
+      "stem": "-avviż-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "notice",
+          "text_mt": "Messaġġ jew komunikazzjoni li tinforma lill-pubbliku jew lil persuna dwar xi ħaġa.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɐv.vɪs/",
+          "notes": "System-generated IPA. The Maltese CV pronunciation dictionary includes l-avviż with the segment sequence /l ɐ v v ɪ z/; it does not mark word stress or vowel length. Project final devoicing is retained."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Consonant-final noun; masculine gender assigned under the project Maltese noun-gender rule. Loanword source does not override the attested Maltese paradigm.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "avviż",
+      "plural_form": null,
+      "plural_forms": null,
+      "tags": null,
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Montreal Forced Aligner, Maltese CV dictionary v2.0.0",
+          "url": "https://github.com/MontrealCorpusTools/mfa-models/blob/main/dictionary/maltese/cv/v2.0.0/maltese_cv.dict",
+          "note": "Provides a phoneme sequence for the word (or its article-bearing form); it does not encode stress or vowel length."
+        }
+      ]
+    },
+    {
+      "id": "n-vuċi",
+      "headword": "vuċi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-vuċ-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: vuċi",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/vu%C4%8Bi",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "vuci",
+          "definition": "Sound uttered by the mouth, especially by human beings in speech or song; sound thus uttered considered as possessing some special quality or character",
+          "pronunciation": "vuxi"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "vōx",
+          "definition": "voice",
+          "pronunciation": "vōx"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "voice",
+          "text_mt": "Il-ħoss li joħroġ mill-apparat vokali meta persuna titkellem jew tkanta.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Kelli vuċi ħelwa u mimlija emozzjoni meta kantat.",
+          "en": "She had a sweet voice filled with emotion when singing."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈvʊː.t͡ʃɪ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "vuċijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 500,
+      "source_frequency_rank": 500,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "vuċi",
+      "tags": null,
+      "stem_affixes": [
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "vuċi",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review"
+    },
+    {
+      "id": "n-silġ",
+      "headword": "silġ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "s-l-ġ",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: silġ",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/sil%C4%A1",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "ثَلْج",
+          "definition": null,
+          "pronunciation": "ṫalġ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "snow",
+          "text_mt": "Preċipitazzjoni ta’ kristalli ffriżati li jinġabru f’qxur u jaqgħu mill-atmosfera.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "ice",
+          "text_mt": "Ilma ffriżat fi stat solidu.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Kien hemm ħafna silġ fuq it-toroq matul ix-xitwa u kien kiesaħ.",
+          "en": "There was a lot of ice on the roads during winter and it was cold."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈsɪlt͡ʃ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 1,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": "silġa",
+      "dual_form": null,
+      "paucal_form": "silġiet",
+      "feminine_form": "silġa",
+      "masculine_form": "silġ",
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 527,
+      "source_frequency_rank": 527,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "silġ",
+      "tags": null
+    },
+    {
+      "id": "n-par",
+      "headword": "par",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-par-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: par",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/par",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "paru",
+          "definition": "equal, pair, peer",
+          "pronunciation": "paru"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "pair, couple",
+          "text_mt": "Żewġ persuni jew oġġetti meqjusa flimkien jew li jaqblu ma’ xulxin.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Ixtra par żraben ġodda għat-tieġ tiegħu.",
+          "en": "He bought a pair of new shoes for his wedding."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈpɐr/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "pari",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 530,
+      "source_frequency_rank": 530,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "par",
+      "tags": null,
+      "stem_affixes": [],
+      "stem_affix_review": "human_review"
+    },
+    {
+      "rank": 538,
+      "source_frequency_rank": 538,
+      "id": "n-mewġa",
+      "headword": "mewġa",
+      "pos": "noun",
+      "gender": "f",
+      "root_consonants": "m-w-ġ",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "wave",
+          "text_mt": "Moviment jew nefħa li tinfirex fuq wiċċ l-ilma jew f’mezz ieħor.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmɛw.d͡ʒɐ/",
+          "notes": "System-generated IPA and syllable break. Wiktionary lists mewġa as the singulative of mewġ but gives IPA only for mewġ, not this form; no word-specific vowel-length mark is available."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Noun ending in -a; feminine gender assigned under the project Maltese noun-gender rule.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "mewġa",
+      "plural_form": null,
+      "plural_forms": null,
+      "tags": null
+    },
+    {
+      "id": "n-foresta",
+      "headword": "foresta",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-forest-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: foresta",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/foresta",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "foresta",
+          "definition": null,
+          "pronunciation": "foresta"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "forest, woodland",
+          "text_mt": "Medda kbira ta’ art mgħottija b’siġar u veġetazzjoni selvaġġa.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Mxejjen fil-foresta densa taħt id-dell tas-siġar.",
+          "en": "They walked in the dense forest under the shade of the trees."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/fɔˈrɛs.tɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "foresti",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 552,
+      "source_frequency_rank": 552,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "foresta",
+      "tags": null,
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "foresta",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review"
+    },
+    {
+      "id": "n-tieqa",
+      "headword": "tieqa",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: tieqa",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/tieqa",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "طاقة",
+          "definition": "window",
+          "pronunciation": "ṭâqẗ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "window",
+          "text_mt": "Ftuħ f’ħajt jew f’vettura li jħalli jidħol id-dawl u l-arja u jista’ jingħalaq b’ħġieġ.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Fetaħ it-tieqa biex tidħol l-arja friska tal-għodwa.",
+          "en": "He opened the window to let in the fresh morning air."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈtɪː.ʔɐ/",
+          "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈtɪː.qɐ/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "twieqi",
+          "pattern": null
+        },
+        {
+          "form": "tiqan",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 555,
+      "source_frequency_rank": 555,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests feminine tieqa, plural twieqi and obsolete tiqan. The raw plural is retained with that status; uncertain patterns are null.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "tieqa",
+      "tags": null
+    },
+    {
+      "id": "n-ferrovija",
+      "headword": "ferrovija",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-ferrov-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: ferrovija",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/ferrovija",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "ferrovia",
+          "definition": "railway / railroad",
+          "pronunciation": "ferrovia"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "railway, train",
+          "text_mt": "Sistema ta’ trasport fuq binarji, jew vettura li timxi fuq dawk il-binarji.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-ferrovija ta' Malta kienet tgħaqqad il-Belt mal-Rabat.",
+          "en": "The Malta railway used to connect Valletta with Rabat."
+        }
+      ],
+      "related_entries": [
+        "n-ferrovjier"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/fɛr.rɔˈvɪː.jɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "ferroviji",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 558,
+      "source_frequency_rank": 558,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "ferrovija",
+      "tags": null,
+      "stem_affixes": [
+        {
+          "affix": "-ija",
+          "position": "suffix",
+          "source_form": "ferrovija",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review"
+    },
+    {
+      "id": "n-sema",
+      "headword": "sema",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "s-m-w",
+      "stem": null,
+      "cv_pattern": "1v2a",
+      "morph_pattern": "C1vC2a",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: sema",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/sema",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "سَمَاء",
+          "definition": "sky, heaven, firmament",
+          "pronunciation": "samâ'"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "sky, heaven",
+          "text_mt": "L-ispazju viżibbli ’l fuq mill-wiċċ tal-pjaneta.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Is-sema kienet ikkulurita bir-roża mal-estinzjoni tax-xemx.",
+          "en": "The sky was colored pink with the sunset."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈsɛː.mɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "smewwiet",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "e--",
+      "vowel_set_pl": "--e",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 568,
+      "source_frequency_rank": 568,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary directly attests the cited Maltese lemma and at least the listed core sense or inflection. The extra senses and any unconfirmed pattern remain flagged for human review. User review: gender set to feminine as requested; Wiktionary also records masculine usage, while this entry's example uses feminine agreement.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "sema",
+      "tags": null
+    },
+    {
+      "id": "n-gass",
+      "headword": "gass",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-gass-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "English",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: gass",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/gass",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "English",
+          "term": "gas",
+          "definition": null
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "gas (state of matter)",
+          "text_mt": "Stat tal-materja li m’għandux forma jew volum fiss.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "gas, wind, flatus",
+          "text_mt": "Taħlita ta’ arja u prodotti diġestivi li tinġabar fl-imsaren u tista’ toħroġ mill-ġisem.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "accelerator",
+          "text_mt": "Pedala jew lieva f’vettura li tikkontrolla l-provvista tal-fjuwil u żżid il-veloċità.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Gass kien f'postu fil-bini u fl-użu ta' kuljum.",
+          "en": "The gass was in its proper place in daily use."
+        }
+      ],
+      "related_entries": [
+        "adj-gassuż",
+        "n-gażoġenu",
+        "n-gażolina",
+        "n-gażometru",
+        "n-gażuż",
+        "v-ggassja"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɡɐss/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "gassijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 588,
+      "source_frequency_rank": 588,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "gass",
+      "tags": null,
+      "stem_affixes": [],
+      "stem_affix_review": "human_review"
+    },
+    {
+      "rank": 603,
+      "source_frequency_rank": 603,
+      "id": "n-uffiċċju",
+      "headword": "uffiċċju",
+      "pos": "noun",
+      "gender": "m",
+      "root_consonants": null,
+      "stem": "-uffiċċj-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "office",
+          "text_mt": "Post fejn persuna jew organizzazzjoni tagħmel xogħol amministrattiv jew professjonali.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ʊf.ˈfɪt͡ʃt͡ʃ.jʊ/",
+          "notes": "System-generated IPA and syllable breaks. The Maltese CV pronunciation dictionary includes uffiċċju with the segment sequence /ʊ f f ɪ t͡ʃ t͡ʃ j ʊ/ but does not mark stress or vowel length."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Maltese loan noun ending in -u; masculine gender recorded for the singular lemma.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "uffiċċju",
+      "plural_form": null,
+      "plural_forms": null,
+      "tags": null,
+      "stem_affixes": [
+        {
+          "affix": "-ju",
+          "position": "suffix",
+          "source_form": "uffiċċju",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Montreal Forced Aligner, Maltese CV dictionary v2.0.0",
+          "url": "https://github.com/MontrealCorpusTools/mfa-models/blob/main/dictionary/maltese/cv/v2.0.0/maltese_cv.dict",
+          "note": "Provides a phoneme sequence for the word (or its article-bearing form); it does not encode stress or vowel length."
+        }
+      ]
+    },
+    {
+      "rank": 678,
+      "source_frequency_rank": 678,
+      "id": "n-sħaba",
+      "headword": "sħaba",
+      "pos": "noun",
+      "gender": "f",
+      "root_consonants": "s-ħ-b",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "cloud",
+          "text_mt": "Massa viżibbli ta’ qtar tal-ilma jew kristalli tas-silġ li tinġarr fl-atmosfera.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈsħɐː.bɐ/",
+          "notes": "Wiktionary gives /ˈsħaː.ba/: it confirms initial stress, the two-syllable break, and a long vowel. Kept the project mapping /ɐː/."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Noun ending in -a; feminine gender assigned under the project Maltese noun-gender rule.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "sħaba",
+      "plural_form": null,
+      "plural_forms": null,
+      "tags": null
+    },
+    {
+      "id": "n-ġebel",
+      "headword": "ġebel",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "ġ-b-l",
+      "stem": null,
+      "cv_pattern": "1v2v3",
+      "morph_pattern": "C1vC2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: ġebel",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A1ebel",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "جَبَل",
+          "definition": "mountain, rock",
+          "pronunciation": "ġabal"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "stone, stones",
+          "text_mt": "Materjal iebes u solidu li jifforma parti mill-qoxra tad-Dinja, jew biċċa minnu.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Ġebel kien f'postu fil-bini u fl-użu ta' kuljum.",
+          "en": "The ġebel was in its proper place in daily use."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈd͡ʒɛ.bɛl/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 1,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": "ġebla",
+      "dual_form": null,
+      "paucal_form": "ġebliet",
+      "feminine_form": "ġebla",
+      "masculine_form": "ġebel",
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": "e-e",
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": "e--",
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 681,
+      "source_frequency_rank": 681,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary directly attests the cited Maltese lemma and at least the listed core sense or inflection. The extra senses and any unconfirmed pattern remain flagged for human review.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "ġebel",
+      "tags": null
+    },
+    {
+      "id": "adv-daqsxejn",
+      "headword": "daqsxejn",
+      "pos": "adverb",
+      "gender": null,
+      "root_consonants": null,
+      "stem": "-daqsxejn-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Uncertain",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: daqsxejn",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/daqsxejn",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "somewhat, fairly, rather",
+          "text_mt": "Sa ċertu punt, iżda mhux ħafna.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Uża l-espressjoni 'daqsxejn' b'mod xieraq fid-diskors.",
+          "en": "Used the expression 'somewhat, fairly, rather' appropriately in speech."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈdɐʔs.ʃɛjn/",
+          "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈdɐqs.ʃɛjn/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 731,
+      "source_frequency_rank": 731,
+      "audit_status": "needs_review",
+      "audit_notes": "Rank 731 source form daqsxejn is an adverb meaning “somewhat, fairly, rather”; corrected the placeholder noun POS while preserving the source rank and form.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "daqsxejn",
+      "tags": null,
+      "stem_affixes": [],
+      "stem_affix_review": "human_review"
+    },
+    {
+      "rank": 732,
+      "source_frequency_rank": 732,
+      "id": "n-kosta",
+      "headword": "kosta",
+      "pos": "noun",
+      "gender": "f",
+      "root_consonants": null,
+      "stem": "-kost-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "coast",
+          "text_mt": "Medda ta’ art maġenb il-baħar.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈkɔs.tɐ/",
+          "notes": "System-generated IPA and syllable break. The Maltese CV pronunciation dictionary includes il-kosta with the segment sequence /ɪ l k ɔ s t ɐ/, but does not mark stress or vowel length."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Noun ending in -a; feminine under the project Maltese noun-gender rule.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "kosta",
+      "plural_form": null,
+      "plural_forms": null,
+      "tags": null,
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "kosta",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Montreal Forced Aligner, Maltese CV dictionary v2.0.0",
+          "url": "https://github.com/MontrealCorpusTools/mfa-models/blob/main/dictionary/maltese/cv/v2.0.0/maltese_cv.dict",
+          "note": "Provides a phoneme sequence for the word (or its article-bearing form); it does not encode stress or vowel length."
+        }
+      ]
+    },
+    {
+      "id": "n-ramel",
+      "headword": "ramel",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "r-m-l",
+      "stem": null,
+      "cv_pattern": "1v2v3",
+      "morph_pattern": "C1vC2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: ramel",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/ramel",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "رَمْل",
+          "definition": "sand",
+          "pronunciation": "raml"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "sand",
+          "text_mt": "Ħbub żgħar ta’ blat jew minerali, spiss miġbura max-xatt jew fid-deżert.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "It-tfal lagħbu bir-ramel fuq ix-xatt ta' Għajn Tuffieħa.",
+          "en": "The children played with the sand on Għajn Tuffieħa beach."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [
+        {
+          "headword": "ramal",
+          "type": "orthographic"
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈrɐ.mɛl/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "irmla",
+          "pattern": null
+        },
+        {
+          "form": "rmiel",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "a-e",
+      "vowel_set_pl": "---",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 737,
+      "source_frequency_rank": 737,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "ramel",
+      "tags": null
+    },
+    {
+      "rank": 761,
+      "source_frequency_rank": 761,
+      "id": "n-prattika",
+      "headword": "prattika",
+      "pos": "noun",
+      "gender": "f",
+      "root_consonants": null,
+      "stem": "-prattik-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "practice",
+          "text_mt": "Attività jew għarfien miksub billi wieħed jagħmel xi ħaġa ripetutament.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/prɐt.ˈtɪ.kɐ/",
+          "notes": "System-generated IPA and syllable breaks. The Maltese CV pronunciation dictionary includes prattika with the segment sequence /p r ɐ t t ɪ k ɐ/ but does not mark stress or vowel length."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Maltese loan noun ending in -a; feminine gender recorded for the singular lemma.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "prattika",
+      "plural_form": null,
+      "plural_forms": null,
+      "tags": null,
+      "stem_affixes": [
+        {
+          "affix": "-ika",
+          "position": "suffix",
+          "source_form": "prattika",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Montreal Forced Aligner, Maltese CV dictionary v2.0.0",
+          "url": "https://github.com/MontrealCorpusTools/mfa-models/blob/main/dictionary/maltese/cv/v2.0.0/maltese_cv.dict",
+          "note": "Provides a phoneme sequence for the word (or its article-bearing form); it does not encode stress or vowel length."
+        }
+      ]
+    },
+    {
+      "id": "n-wied",
+      "headword": "wied",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "w-d-y",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: wied",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/wied",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "وادٍ",
+          "definition": "bottleneck, canyon, dale",
+          "pronunciation": "wâdin"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "valley",
+          "text_mt": "Medda baxxa ta’ art bejn għoljiet jew muntanji.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "stream",
+          "text_mt": "Kors żgħir ta’ ilma li jgħaddi mill-qiegħ ta’ depressjoni twila bejn għoljiet.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-wied kien mimli ilma wara x-xita l-kbira.",
+          "en": "The valley was full of water after heavy rain."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈwɪːt/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "widien",
+          "pattern": "-ien"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 946,
+      "source_frequency_rank": 946,
+      "audit_status": "needs_review",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "theme": "Nouns: Nature, Weather & Geography",
+      "theme_id": "nouns_nature_geography",
+      "source_form": "wied",
+      "tags": null
+    }
+  ],
+  "source_row_mappings": [
+    {
+      "source_form": "rebbiegħa",
+      "source_id": "n-rebbiegħa",
+      "rank": 663,
+      "target_entry_id": "n-rebbiegħa",
+      "target_file": "DONE_time_calendar.json",
+      "mapping_note": "Spring season is already represented by the canonical entry in the time-calendar DONE batch."
+    }
+  ],
+  "source_rows_total": 36
+}

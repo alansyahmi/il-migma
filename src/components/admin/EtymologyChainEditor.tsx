@@ -63,8 +63,8 @@ export function EtymologyChainEditor({
 
     const relationshipChoices = mergeRelationshipChoices(
         relationshipOptions.length > 0
-            ? [...relationshipOptions, 'or', 'and']
-            : [defaultRelationship, 'Borrowed from', 'Calqued from', 'Metathesis of', 'Related to', 'Variant of', 'or', 'and']
+            ? [...relationshipOptions, 'Possibly from', 'or', 'and']
+            : [defaultRelationship, 'Borrowed from', 'Possibly from', 'Calqued from', 'Metathesis of', 'Related to', 'Variant of', 'or', 'and']
     );
 
     const updateStep = (index: number, key: EtymologyFieldKey, value: string) => {

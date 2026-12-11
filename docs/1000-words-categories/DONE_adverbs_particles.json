@@ -1,7 +1,7 @@
 {
   "category_id": "adverbs_particles",
   "category_title": "Adverbs & Modal Particles",
-  "total_entries": 40,
+  "total_entries": 46,
   "entries": [
     {
       "id": "part-se",
@@ -122,7 +122,7 @@
       "definitions": [
         {
           "text_en": "also, too, as well",
-          "text_mt": "Juri żieda, inklużjoni jew tkomplija ta' persuna, oġġett jew fatt ieħor; barra minn hekk.",
+          "text_mt": "Juri żieda, inklużjoni jew tkomplija ta' persuna, oġġett jew fatt ieħor, barra minn hekk.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -286,7 +286,7 @@
       "definitions": [
         {
           "text_en": "plus, with the addition of",
-          "text_mt": "Jindika operazzjoni aritmetika ta' żieda fejn numru jew ammont jingħadd ma' ieħor; flimkien ma'.",
+          "text_mt": "Jindika operazzjoni aritmetika ta' żieda fejn numru jew ammont jingħadd ma' ieħor, flimkien ma'.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -446,7 +446,7 @@
       "definitions": [
         {
           "text_en": "out, outside, outdoors, abroad",
-          "text_mt": "Fi spazju miftuħ u mhux ġewwa bini jew post magħluq; f'art barranija jew f'pajjiż ieħor; fil-beraħ.",
+          "text_mt": "Fi spazju miftuħ u mhux ġewwa bini jew post magħluq, f'art barranija jew f'pajjiż ieħor, fil-beraħ.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -517,7 +517,7 @@
       "definitions": [
         {
           "text_en": "again, another time, once more",
-          "text_mt": "F'okkażjoni oħra jew fi żmien li għad irid jiġi; mill-ġdid.",
+          "text_mt": "F’okkażjoni differenti, aktar tard jew bħala ripetizzjoni.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -592,7 +592,7 @@
       "definitions": [
         {
           "text_en": "a little, slightly, a bit",
-          "text_mt": "Fi kwantità żgħira, fi grad limitat jew għal tul ta' ħin qasir; mhux wisq.",
+          "text_mt": "Fi kwantità żgħira, fi grad limitat jew għal tul ta' ħin qasir, mhux wisq.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -757,7 +757,7 @@
       "definitions": [
         {
           "text_en": "much, a lot, very, greatly",
-          "text_mt": "Fi kwantità jew fi grad kbir; b'mod abbundanti jew b'intensità qawwija.",
+          "text_mt": "Fi kwantità jew fi grad kbir, b'mod abbundanti jew b'intensità qawwija.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -825,7 +825,7 @@
       "definitions": [
         {
           "text_en": "too, too much, excessively, exceedingly",
-          "text_mt": "Fi grad jew f'ammont li jaqbeż il-kejl normali jew il-limitu mixtieq; bil-kbir.",
+          "text_mt": "Fi grad jew f'ammont li jaqbeż il-kejl normali jew il-limitu mixtieq, bil-kbir.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -979,7 +979,7 @@
       "definitions": [
         {
           "text_en": "more, further",
-          "text_mt": "F'ammont, fi grad jew f'livell akbar; b'mod superjuri jew b'żieda ma' dak li kien hemm.",
+          "text_mt": "F'ammont, fi grad jew f'livell akbar, b'mod superjuri jew b'żieda ma' dak li kien hemm.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1056,7 +1056,7 @@
       "definitions": [
         {
           "text_en": "now, at present, immediately",
-          "text_mt": "Fil-mument preżenti, fil-ħin attwali; minnufih.",
+          "text_mt": "Fil-mument preżenti, fil-ħin attwali, minnufih.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1120,7 +1120,7 @@
       "definitions": [
         {
           "text_en": "never, at no time",
-          "text_mt": "F'ebda żmien, f'ebda ħin jew f'ebda okkażjoni; bl-ebda mod fil-passat jew fil-futur.",
+          "text_mt": "F'ebda żmien, f'ebda ħin jew f'ebda okkażjoni, bl-ebda mod fil-passat jew fil-futur.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1145,6 +1145,11 @@
           "dialect": "Standard",
           "ipa": "/ʔɐtː/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/qɐtː/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "rank": 173,
@@ -1186,7 +1191,7 @@
       "definitions": [
         {
           "text_en": "late, at a late hour",
-          "text_mt": "Fi żmien li għadda wara l-ħin stabbilit jew mistenni; mhux kmieni.",
+          "text_mt": "Fi żmien qrib it-tmiem ta’ ġurnata, attività jew perjodu.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1252,7 +1257,7 @@
       "definitions": [
         {
           "text_en": "together, jointly, mutually",
-          "text_mt": "F'kumpanija ta' xulxin, f'għaqda waħda jew b'kooperazzjoni bejn tnejn jew aktar; spalla ma' spalla.",
+          "text_mt": "F'kumpanija ta' xulxin, f'għaqda waħda jew b'kooperazzjoni bejn tnejn jew aktar, spalla ma' spalla.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1318,7 +1323,7 @@
       "definitions": [
         {
           "text_en": "always, constantly, forever",
-          "text_mt": "F'kull żmien, b'mod kontinwu u bla waqfien; tul il-ħin kollu.",
+          "text_mt": "F'kull żmien, b'mod kontinwu u bla waqfien, tul il-ħin kollu.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1385,7 +1390,7 @@
       "definitions": [
         {
           "text_en": "often, frequently",
-          "text_mt": "B'ripetizzjoni kontinwa f'intervalli qosra ta' ħin; ħafna drabi.",
+          "text_mt": "B'ripetizzjoni kontinwa f'intervalli qosra ta' ħin, ħafna drabi.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1505,6 +1510,11 @@
           "dialect": "Standard",
           "ipa": "/ˌɐwnˈfuːʔ/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˌɐwnˈfuːq/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "rank": 206,
@@ -1546,7 +1556,7 @@
       "definitions": [
         {
           "text_en": "far, far away, at a distance",
-          "text_mt": "F'distanza kbira fi spazju jew fi żmien; mhux fil-qrib.",
+          "text_mt": "F’distanza kbira fi spazju jew fi żmien.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1617,7 +1627,7 @@
       "definitions": [
         {
           "text_en": "fast, quickly, swiftly",
-          "text_mt": "B'ħeffa kbira, fi żmien qasir u b'moviment mgħaġġel; f'ħakka t'għajn.",
+          "text_mt": "B'ħeffa kbira, fi żmien qasir u b'moviment mgħaġġel, f'ħakka t'għajn.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1647,7 +1657,7 @@
       "rank": 217,
       "source_frequency_rank": 217,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Corrected spurious Latin/Arabic etymology chain to Sicilian aria loan compound.",
+      "audit_notes": "Refined to Il-Miġma standard. Corrected spurious Latin and Arabic etymology chain to Sicilian aria loan compound.",
       "theme": "Adverbs & Modal Particles",
       "theme_id": "adverbs_particles"
     },
@@ -1683,7 +1693,7 @@
       "definitions": [
         {
           "text_en": "early, in good time",
-          "text_mt": "Fil-bidu ta' perjodu jew qabel il-ħin mistenni; mhux tard.",
+          "text_mt": "Fi żmien qrib il-bidu ta’ ġurnata, attività jew perjodu.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1749,7 +1759,7 @@
       "definitions": [
         {
           "text_en": "less, fewer",
-          "text_mt": "F'ammont, fi grad jew f'livell iżgħar; b'mod inferjuri jew bi tnaqqis.",
+          "text_mt": "F'ammont, fi grad jew f'livell iżgħar, b'mod inferjuri jew bi tnaqqis.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1775,6 +1785,11 @@
           "dialect": "Standard",
           "ipa": "/ˈɪn.ʔɐs/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈɪn.qɐs/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "rank": 249,
@@ -1823,7 +1838,7 @@
       "definitions": [
         {
           "text_en": "slowly, gently, step by step",
-          "text_mt": "Mingħajr għaġla, pass wara pass u b'attenzjoni; bil-ftit il-ftit.",
+          "text_mt": "Mingħajr għaġla, pass wara pass u b'attenzjoni, bil-ftit il-ftit.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1889,7 +1904,7 @@
       "definitions": [
         {
           "text_en": "maybe, perhaps, possibly",
-          "text_mt": "B'mod probabbli iżda mhux ċert; jista' jkun li.",
+          "text_mt": "B'mod probabbli iżda mhux ċert, jista' jkun li.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1960,7 +1975,7 @@
       "definitions": [
         {
           "text_en": "suddenly, all of a sudden",
-          "text_mt": "B'mod għarrieda u bla mistenni; ħabta u sabta.",
+          "text_mt": "B'mod għarrieda u bla mistenni, ħabta u sabta.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1971,7 +1986,7 @@
         },
         {
           "text_en": "at once, simultaneously, together",
-          "text_mt": "F'mument wieħed u fl-istess waqt; f'salt wieħed.",
+          "text_mt": "F'mument wieħed u fl-istess waqt, f'salt wieħed.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -2005,12 +2020,18 @@
           "dialect": "Standard",
           "ipa": "/fˈdɐʔ.ʔɐ/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/fˈdɐq.qɐ/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
-      "rank": 263,
-      "source_frequency_rank": 263,
+      "rank": 512,
+      "source_frequency_rank": 512,
       "audit_status": "verified",
-      "audit_notes": "ID normalized from n- to adv-. Populated missing Maltese definitions for both sudden and simultaneous senses.",
+      "audit_notes": "ID normalized from n- to adv-. Rank corrected to 512: the raw row 512 is f’daqqa, glossed “sudden”; rank 263 is ladarba. Populated Maltese definitions for both sudden and simultaneous senses.",
+      "source_form": "f’daqqa",
       "theme": "Adverbs & Modal Particles",
       "theme_id": "adverbs_particles"
     },
@@ -2046,7 +2067,7 @@
       "definitions": [
         {
           "text_en": "rather, quite, fairly, somewhat",
-          "text_mt": "Fi grad konsiderevoli iżda mhux estrem; sa ċertu punt jew relattivament.",
+          "text_mt": "Fi grad konsiderevoli iżda mhux estrem, sa ċertu punt jew relattivament.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -2190,7 +2211,7 @@
       "definitions": [
         {
           "text_en": "please, if you please",
-          "text_mt": "Formola ta' korteżija użata meta ssir talba, xewqa jew mistoqsija b'mod edukat u ġentili; bil-qalb kollha.",
+          "text_mt": "Formola ta' korteżija użata meta ssir talba, xewqa jew mistoqsija b'mod edukat u ġentili, bil-qalb kollha.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -2272,7 +2293,7 @@
       "definitions": [
         {
           "text_en": "right here, here, just here",
-          "text_mt": "Propju f'dan il-post jew f'din il-pożizzjoni eżatta fejn jinsab il-kelliem; f'dan il-punt preċiż.",
+          "text_mt": "Propju f'dan il-post jew f'din il-pożizzjoni eżatta fejn jinsab il-kelliem, f'dan il-punt preċiż.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -2545,7 +2566,7 @@
       "definitions": [
         {
           "text_en": "right there, over there, in that exact place",
-          "text_mt": "Propju f'dak il-post jew f'dik il-pożizzjoni determinata 'l bogħod mill-kelliem; f'dak il-punt preċiż.",
+          "text_mt": "Propju f'dak il-post jew f'dik il-pożizzjoni determinata 'l bogħod mill-kelliem, f'dak il-punt preċiż.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -2759,7 +2780,7 @@
       "rank": 46,
       "source_frequency_rank": 46,
       "audit_status": "verified",
-      "audit_notes": "Added as full lemma for dialectal/archaic variant sa.",
+      "audit_notes": "Added as full lemma for dialectal and archaic variant sa.",
       "theme": "Adverbs & Modal Particles",
       "theme_id": "adverbs_particles"
     },
@@ -2892,7 +2913,7 @@
         },
         {
           "text_en": "so, therefore, as a consequence",
-          "text_mt": "B'riżultat ta' dan, għaldaqstant jew għal din ir-raġuni; konsegwentement.",
+          "text_mt": "B'riżultat ta' dan, għaldaqstant jew għal din ir-raġuni, konsegwentement.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -2979,7 +3000,7 @@
       "definitions": [
         {
           "text_en": "again, another time, once more",
-          "text_mt": "F'okkażjoni oħra jew fi żmien ieħor li għad irid jiġi; mill-ġdid.",
+          "text_mt": "F’okkażjoni li għad trid isseħħ, jew biex terġa’ sseħħ azzjoni.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -3068,7 +3089,7 @@
       "definitions": [
         {
           "text_en": "up here, above",
-          "text_mt": "F'post jew f'pożizzjoni aktar 'il fuq qrib il-kelliem; f'livell superjuri fl-istess post.",
+          "text_mt": "F'post jew f'pożizzjoni aktar 'il fuq qrib il-kelliem, f'livell superjuri fl-istess post.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -3114,6 +3135,11 @@
           "dialect": "Standard",
           "ipa": "/ˌɐwnˈfuːʔ/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˌɐwnˈfuːq/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "rank": 207,
@@ -3122,6 +3148,460 @@
       "audit_notes": "Solid orthographic variant lemma for hawn fuq; reciprocal links verified.",
       "theme": "Adverbs & Modal Particles",
       "theme_id": "adverbs_particles"
+    },
+    {
+      "id": "adv-isfel",
+      "headword": "isfel",
+      "rank": 196,
+      "source_frequency_rank": 196,
+      "pos": "adverb",
+      "gender": null,
+      "root_consonants": "s-f-l",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: isfel",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/isfel",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "أَسْفَل",
+          "pronunciation": "ʔasfal",
+          "definition": "lower, below"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "down",
+          "text_mt": "Fil-parti ta’ taħt jew f’livell aktar baxx.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "downstairs",
+          "text_mt": "Fil-parti inferjuri ta’ bini jew f’dik id-direzzjoni.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɪs.fɛl/",
+          "notes": null
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 196,
+          "source_form": "isfel",
+          "source_file": "nouns_abstract_cognition.json",
+          "source_pos": "noun",
+          "note": "The raw category labels this adverb as a noun; Wiktionary attests the down and downstairs adverb senses."
+        }
+      ],
+      "audit_status": "verified",
+      "audit_notes": "Moved out of the noun-labelled source category after checking the Maltese Wiktionary entry, which classifies isfel as an adverb and gives the senses “down” and “downstairs.” Wiktionary traces it to Arabic أَسْفَل and gives /ˈɪs.fɛl/. Source: https://en.wiktionary.org/wiki/isfel.",
+      "theme": "Adverbs & Particles",
+      "theme_id": "adverbs_particles"
+    },
+    {
+      "id": "intj-iva",
+      "headword": "iva",
+      "rank": 394,
+      "source_frequency_rank": 394,
+      "pos": "interjection",
+      "gender": null,
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: iva",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/iva",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "إِي وَ",
+          "pronunciation": "ʔī wa-",
+          "definition": "yes, by..."
+        }
+      ],
+      "etymology_notes": "Wiktionary explains the form as an inherited expression whose original oath complement was omitted.",
+      "definitions": [
+        {
+          "text_en": "yes",
+          "text_mt": "Kelma ta’ tweġiba li tesprimi qbil, affermazzjoni jew aċċettazzjoni.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [
+        {
+          "form": "ijwa",
+          "label": "colloquial"
+        },
+        {
+          "form": "ija",
+          "label": "colloquial"
+        },
+        {
+          "form": "iwa",
+          "label": "colloquial"
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈiː.va/",
+          "notes": null
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 394,
+          "source_form": "iva",
+          "source_file": "nouns_abstract_cognition.json",
+          "source_pos": "noun",
+          "note": "The raw category labels this interjection as a noun; Wiktionary lists Maltese iva as an interjection meaning “yes.”"
+        }
+      ],
+      "audit_status": "verified",
+      "audit_notes": "Moved from the noun-labelled source category after checking the Maltese Wiktionary entry, which classifies iva as an interjection meaning “yes,” gives colloquial forms ijwa, ija, and iwa, and traces the form to Arabic. Source: https://en.wiktionary.org/wiki/iva.",
+      "theme": "Adverbs & Particles",
+      "theme_id": "adverbs_particles"
+    },
+    {
+      "id": "adv-pereżempju",
+      "headword": "pereżempju",
+      "pos": "adverb",
+      "gender": null,
+      "root_consonants": null,
+      "stem": "-eżempj-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": null,
+      "source_citation": "Kunsill Nazzjonali tal-Ilsien Malti, Deċiżjonijiet 1, Lista Alfabetika, “pereżempju [= bħala eżempju]”; Treccani: per esempio.",
+      "source_title": "Deċiżjonijiet 1; Treccani: per esempio",
+      "source_year": null,
+      "source_page": "https://kunsilltalmalti.gov.mt/wp-content/uploads/2023/01/Lista-Alfabetika.pdf#page=8; https://www.treccani.it/vocabolario/ricerca/per%20esempio/",
+      "source_publisher": "Kunsill Nazzjonali tal-Ilsien Malti; Istituto della Enciclopedia Italiana",
+      "etymology_chain": [
+        {
+          "relationship": "Formed from",
+          "language": "Maltese",
+          "term": "per + eżempju",
+          "pronunciation": null,
+          "definition": "by way of example"
+        },
+        {
+          "relationship": "Corresponds to",
+          "language": "Italian",
+          "term": "per esempio",
+          "pronunciation": "per esempio",
+          "definition": "for example"
+        }
+      ],
+      "etymology_notes": "A lexicalized Maltese adverbial expression corresponding to Italian per esempio; the National Council’s spelling list records the fused spelling pereżempju.",
+      "definitions": [
+        {
+          "text_en": "for example, for instance",
+          "text_mt": "Jintroduċi każ jew element partikolari li jservi biex juri jew jiċċara dak li ntqal.",
+          "register": "standard",
+          "nuance": "Adverbial expression."
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Xi frott, pereżempju t-tuffieħ u l-larinġ, fih ħafna vitamini.",
+          "en": "Some fruit, for example apples and oranges, contains many vitamins."
+        }
+      ],
+      "related_entries": [
+        {
+          "target_entry_id": "n-eżempju",
+          "relationship_type": "related"
+        }
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/pɛr.ɛz.ˈɛmp.jʊ/",
+          "notes": "System-generated IPA and syllable breaks. Deċiżjonijiet 1 and Treccani support the spelling and meaning but do not give a word-specific IPA or vowel-length marking; no source-supported length adjustment was available."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Added as a separate adverb. The National Council’s Deċiżjonijiet 1 list explicitly records pereżempju with the gloss “as an example.” Its structure corresponds to Italian per esempio. The project stem strips the lexicalized per- component and final -u for search, recording both as human-reviewed affixes. No frequency rank is assigned.",
+      "theme": "Adverbs & Modal Particles",
+      "theme_id": "adverbs_particles",
+      "source_form": "pereżempju",
+      "rank": null,
+      "source_frequency_rank": null,
+      "stem_affixes": [
+        {
+          "affix": "per-",
+          "position": "prefix",
+          "source_form": "pereżempju",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-u",
+          "position": "suffix",
+          "source_form": "pereżempju",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Kunsill Nazzjonali tal-Ilsien Malti, Deċiżjonijiet 1, Lista Alfabetika, p. 8",
+          "url": "https://kunsilltalmalti.gov.mt/wp-content/uploads/2023/01/Lista-Alfabetika.pdf#page=8",
+          "note": "Records pereżempju and glosses it as “bħala eżempju.”"
+        },
+        {
+          "title": "Treccani: per esempio",
+          "url": "https://www.treccani.it/vocabolario/ricerca/per%20esempio/",
+          "note": "Attests the Italian phrase per esempio with the meaning “for example.”"
+        }
+      ]
+    },
+    {
+      "id": "adv-għad",
+      "headword": "għad",
+      "pos": "adverb",
+      "gender": null,
+      "root_consonants": "għ-j-d",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: għad (Maltese, adverb; pronominal suffixes)",
+      "source_title": "Wiktionary: għad",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7ad",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "عَادَ",
+          "pronunciation": "ʕāda",
+          "definition": "to return; to do again"
+        }
+      ],
+      "etymology_notes": "Wiktionary separates the adverb meaning “still; yet” from the homographic verb meaning “to repeat, say again.”",
+      "definitions": [
+        {
+          "text_en": "still; yet",
+          "text_mt": "Tindika li stat jew azzjoni għadu għaddej, jew li xi ħaġa għadha ma seħħitx.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/aːt/",
+          "notes": "Wiktionary IPA."
+        }
+      ],
+      "rank": null,
+      "source_frequency_rank": null,
+      "audit_status": "needs_review",
+      "audit_notes": "Rank 537 source form għadhom was tagged as a noun but is an adverbial/pronominal form of għad (“still, yet”). Wiktionary explicitly lists the adverb and says it takes pronominal suffixes; the 3pl form is mapped here. The complete suffix paradigm remains to be source-checked.",
+      "theme": "Adverbs & Modal Particles",
+      "theme_id": "adverbs_particles",
+      "source_form": null,
+      "source_rank_mappings": [
+        {
+          "source_form": "għadhom",
+          "rank": 537,
+          "source_pos": "noun",
+          "normalized_pos": "adverb",
+          "note": "3pl pronominal form of għad, “still; yet”."
+        }
+      ],
+      "pronominal_forms": {
+        "3pl": "għadhom"
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: għad",
+          "url": "https://en.wiktionary.org/wiki/g%C4%A7ad",
+          "note": "Distinguishes the adverb “still; yet” from the verb “to repeat”; notes use with pronominal suffixes and gives għadni as an example."
+        }
+      ]
+    },
+    {
+      "rank": 569,
+      "source_frequency_rank": 569,
+      "id": "adv-abbord",
+      "headword": "abbord",
+      "pos": "adverb",
+      "gender": null,
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "aboard; on board",
+          "text_mt": "Fuq jew ġewwa mezz tat-trasport, speċjalment vapur jew ajruplan.",
+          "register": "standard",
+          "nuance": "Jista’ wkoll jintuża bħala adpożizzjoni qabel isem ta’ mezz tat-trasport."
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɐb.bɔrt/",
+          "notes": "System-generated IPA candidate. No direct Wiktionary IPA page was found. Syllable breaks follow the project generator; vowel length remains system-derived. System output: /ˈɐb.bɔrt/."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Human reviewer approved adverb as the primary POS and asked to note adpositional use. Rank 569 and raw source form abbord are preserved; the original English gloss “board” is erroneous. Glosbe attests the meaning “aboard” and labels the usage adverb/adposition.",
+      "theme": "Adverbs & Modal Particles",
+      "theme_id": "adverbs_particles",
+      "source_form": "abbord",
+      "plural_forms": [],
+      "plural_form": null,
+      "attestation_sources": [
+        {
+          "title": "Glosbe: abbord",
+          "url": "https://glosbe.com/mt/en/abbord",
+          "note": "Attests “aboard” and labels abbord as both adverb and adposition; the example uses it without an expressed complement."
+        }
+      ]
+    },
+    {
+      "id": "adv-inkella",
+      "headword": "inkella",
+      "pos": "adverb",
+      "definitions": [
+        {
+          "text_en": "else, otherwise",
+          "text_mt": "Kelma li tintroduċi alternattiva jew riżultat differenti minn dak imsemmi."
+        }
+      ],
+      "gender": null,
+      "root_consonants": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "source_title": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/inkella",
+      "source_citation": "1000 Most Common Maltese Words #652; Wiktionary: inkella",
+      "source_publisher": "Wiktionary",
+      "tags": null,
+      "etymology_notes": null,
+      "etymology_chain": [],
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "verb_form": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "alternative_forms": [
+        {
+          "headword": "nkella",
+          "type": "orthographic"
+        },
+        {
+          "headword": "jonkella",
+          "type": "orthographic"
+        }
+      ],
+      "related_entries": [],
+      "rank": 652,
+      "source_frequency_rank": 652,
+      "audit_status": "verified",
+      "audit_notes": "Rank 652 is the adverb inkella (“else, otherwise”), as directly classified by the Maltese Wiktionary entry. The source form and rank are retained; moved from the abstract-noun batch to the adverbs batch. Wiktionary also records nkella as an informal alternative after a vowel, and jonkella/jankella as alternatives. Source: https://en.wiktionary.org/wiki/inkella.",
+      "theme": "Adverbs & Modal Particles",
+      "theme_id": "adverbs_particles",
+      "source_form": "inkella",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: inkella (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/inkella",
+          "note": "Provides word-specific IPA used to check vowel length and syllable division; stored transcription uses project vowel mappings."
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɪn.ˈkɛl.lɐ/",
+          "notes": "Wiktionary gives /ɪnˈkɛl.la/. Stored IPA uses project vowel mappings and source-supported syllable division, vowel length, and stress. System candidate: /ɪn.ˈkɛl.lɐ/."
+        }
+      ]
     }
   ]
 }

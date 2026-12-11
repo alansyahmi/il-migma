@@ -32,6 +32,7 @@ import { normalizeEntryDefinitions, normalizeRootEtymologyChain, parseUsageNotes
 import { resolveEntryMorphologyMode } from '@/lib/adminSchema';
 import { applyInflectableToggle } from '@/lib/inflectionState';
 import { resolveTagLabel } from '@/lib/tagLabel';
+import { MorphologicalFormMetadataEditor } from './MorphologicalFormMetadataEditor';
 import {
     compactPluralRows,
     normalizePluralFormRows,
@@ -3839,6 +3840,15 @@ export function EntryFormModal({ entry, onClose, onSaved, getToken, initialForm,
                             </div>
                         ))}
                     </fieldset>
+
+                    <MorphologicalFormMetadataEditor
+                        form={form as Record<string, any>}
+                        value={(form as any).morphological_form_metadata}
+                        onChange={items => set('morphological_form_metadata', items)}
+                        t={t}
+                        labelClassName={label}
+                        inputClassName={inp}
+                    />
 
                     {/* Usage Notes */}
                     <fieldset className="border border-border-light rounded-lg p-4 space-y-3">

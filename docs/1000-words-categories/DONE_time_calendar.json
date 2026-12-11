@@ -1,7 +1,7 @@
 {
   "category_id": "time_calendar",
   "category_title": "Time, Days & Calendar",
-  "total_entries": 73,
+  "total_entries": 76,
   "tag_taxonomy": [
     "time",
     "!time",
@@ -11,7 +11,8 @@
     "holidays",
     "religion",
     "customs",
-    "!rgħajn"
+    "!rgħajn",
+    "archaic"
   ],
   "batches_included": [
     "batch_1_days_week",
@@ -29,7 +30,7 @@
       "cv_pattern": "12v3n",
       "morph_pattern": "C1C2vC3n",
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Kaptan Pawlu Bugeja, Kelmet il-Malti, p. 149 (PDF p. 167); Wiktionary: Tnejn",
@@ -50,7 +51,7 @@
       "definitions": [
         {
           "text_en": "Monday",
-          "text_mt": "It-tieni jum tal-ġimgħa wara l-Ħadd u qabel it-Tlieta, l-ewwel jum tal-ġimgħa tax-xogħol.",
+          "text_mt": "L-ewwel jum tax-xogħol f’ħafna postijiet u l-bidu tal-iskeda tax-xogħol ta’ sebat ijiem.",
           "register": "standard",
           "nuance": ""
         }
@@ -117,7 +118,7 @@
       "cv_pattern": "12â3a",
       "morph_pattern": "C1C2âC3a",
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: Tlieta",
@@ -138,7 +139,7 @@
       "definitions": [
         {
           "text_en": "Tuesday",
-          "text_mt": "It-tielet jum tal-ġimgħa wara t-Tnejn u qabel l-Erbgħa, it-tieni jum tal-ġimgħa tax-xogħol.",
+          "text_mt": "It-tieni jum tax-xogħol f’ċiklu standard ta’ sebat ijiem.",
           "register": "standard",
           "nuance": ""
         }
@@ -205,7 +206,7 @@
       "cv_pattern": "v123a",
       "morph_pattern": "vC1C2C3a",
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Kaptan Pawlu Bugeja, Kelmet il-Malti, p. 25 (PDF p. 43); Wiktionary: Erbgħa",
@@ -226,7 +227,7 @@
       "definitions": [
         {
           "text_en": "Wednesday",
-          "text_mt": "Ir-raba' jum tal-ġimgħa wara t-Tlieta u qabel il-Ħamis.",
+          "text_mt": "It-tielet jum tax-xogħol f’ċiklu standard ta’ sebat ijiem.",
           "register": "standard",
           "nuance": ""
         }
@@ -293,7 +294,7 @@
       "cv_pattern": "1v2î3",
       "morph_pattern": "C1vC2îC3",
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Kaptan Pawlu Bugeja, Kelmet il-Malti, p. 50 (PDF p. 68); Wiktionary: Ħamis",
@@ -314,7 +315,7 @@
       "definitions": [
         {
           "text_en": "Thursday",
-          "text_mt": "Il-ħames jum tal-ġimgħa wara l-Erbgħa u qabel il-Ġimgħa.",
+          "text_mt": "Ir-raba’ jum tax-xogħol f’ċiklu standard ta’ sebat ijiem.",
           "register": "standard",
           "nuance": ""
         }
@@ -388,11 +389,11 @@
       "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
-      "source_citation": "Kelmet il-Malti (Bugeja); Wiktionary, p. p. 35",
-      "source_title": "Kelmet il-Malti (Bugeja); Wiktionary",
+      "source_citation": "Kelmet il-Malti (Bugeja); Wiktionary, p. p. 35 National Literacy Agency (2022), A Bilingual Glossary of Mathematics Terms: The Early and Junior Years, “week” entry; Wiktionary: ġimgħa.",
+      "source_title": "Kelmet il-Malti (Bugeja); Wiktionary; National Literacy Agency glossary; Wiktionary: ġimgħa",
       "source_year": null,
-      "source_page": "p. 35",
-      "source_publisher": "Kelmet il-Malti, Wiktionary",
+      "source_page": "p. 35; https://nla.gov.mt/wp-content/uploads/2023/12/A-Bilingual-Glossary-of-Mathematics-Terms-The-Early-and-Junior-Years.pdf; https://en.wiktionary.org/wiki/%C4%A1img%C4%A7a",
+      "source_publisher": "Kelmet il-Malti, Wiktionary; National Literacy Agency",
       "etymology_chain": [
         {
           "relationship": "Inherited from",
@@ -406,7 +407,13 @@
       "definitions": [
         {
           "text_en": "Friday",
-          "text_mt": "Is-sitt jum tal-perjodu ta' sebat ijiem wara l-Ħamis u qabel is-Sibt.",
+          "text_mt": "Il-ħames jum tax-xogħol f’ċiklu standard ta’ sebat ijiem, u l-jum tat-talb kongregazzjonali tal-Musulmani.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "week (period of seven consecutive days)",
+          "text_mt": "Ċiklu kalendarju ta’ sebat ijiem konsekuttivi.",
           "register": "standard",
           "nuance": ""
         }
@@ -433,7 +440,7 @@
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "proper",
-        "dual_form": null,
+        "dual_form": "ġimagħtejn",
         "plural_forms": [
           {
             "form": "Ġimgħat",
@@ -448,12 +455,7 @@
         "morph_pattern": null
       },
       "alternative_forms": [],
-      "related_entries": [
-        {
-          "target_entry_id": "n-ġimgħa-2",
-          "relationship_type": "related"
-        }
-      ],
+      "related_entries": [],
       "tags": [
         "time",
         "days of the week"
@@ -461,7 +463,36 @@
       "audit_status": "verified",
       "batch": "batch_1_days_week",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_rank_mappings": [
+        {
+          "source_form": "Ġimgħa",
+          "rank": 431
+        }
+      ],
+      "rank": 431,
+      "source_frequency_rank": 431,
+      "source_form": "Ġimgħa",
+      "audit_notes": "Raw nouns_time_calendar rank 431 (Ġimgħa) mapped here. Capitalized source form and Friday sense match the existing weekday entry. Wiktionary attests plural Ġimgħat for the Friday noun. The separate week sense was consolidated under this same noun lemma; its seven-day-cycle gloss and dual form ġimagħtejn are preserved.",
+      "plural_forms": [
+        {
+          "form": "Ġimgħat",
+          "pattern": "-at"
+        }
+      ],
+      "plural_form": null,
+      "attestation_sources": [
+        {
+          "title": "National Literacy Agency, A Bilingual Glossary of Mathematics Terms: The Early and Junior Years (2022), “week”",
+          "url": "https://nla.gov.mt/wp-content/uploads/2023/12/A-Bilingual-Glossary-of-Mathematics-Terms-The-Early-and-Junior-Years.pdf",
+          "note": "Attests ġimgħa as a seven-day week."
+        },
+        {
+          "title": "Wiktionary: ġimgħa",
+          "url": "https://en.wiktionary.org/wiki/%C4%A1img%C4%A7a",
+          "note": "Attests the lemma and inflectional forms."
+        }
+      ]
     },
     {
       "id": "n-sibt",
@@ -473,7 +504,7 @@
       "cv_pattern": "1v23",
       "morph_pattern": "C1vC2C3",
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Kaptan Pawlu Bugeja, Kelmet il-Malti, p. 130 (PDF p. 148); Wiktionary: Sibt",
@@ -494,7 +525,7 @@
       "definitions": [
         {
           "text_en": "Saturday",
-          "text_mt": "Is-seba' u l-aħħar jum tal-ġimgħa wara l-Ġimgħa u qabel il-Ħadd.",
+          "text_mt": "Jum ta’ mistrieħ għal ħafna nies, li fih jintemm iċ-ċiklu tax-xogħol ta’ sebat ijiem.",
           "register": "standard",
           "nuance": ""
         },
@@ -562,7 +593,7 @@
       "cv_pattern": "2v33",
       "morph_pattern": "C2vC3C3",
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Kaptan Pawlu Bugeja, Kelmet il-Malti, p. 49 (PDF p. 67); Wiktionary: Ħadd",
@@ -583,7 +614,7 @@
       "definitions": [
         {
           "text_en": "Sunday",
-          "text_mt": "L-ewwel jum tal-ġimgħa tradizzjonali u l-jum ta' mistrieħ wara s-Sibt u qabel it-Tnejn.",
+          "text_mt": "Jum ta’ mistrieħ jew qima għal ħafna Nsara, u l-ewwel jum tal-kalendarju liturġiku f’xi tradizzjonijiet.",
           "register": "standard",
           "nuance": ""
         }
@@ -636,93 +667,6 @@
       "theme_id": "time_calendar"
     },
     {
-      "id": "n-ġimgħa-2",
-      "headword": "ġimgħa",
-      "pos": "noun",
-      "gender": "feminine",
-      "root_consonants": "ġ-m-għ",
-      "stem": null,
-      "cv_pattern": "1v23a",
-      "morph_pattern": "C1vC2C3a",
-      "is_loanword": 0,
-      "is_inflectable": 1,
-      "source_language": "Arabic",
-      "source_id": "src-wiktionary",
-      "source_citation": "Kaptan Pawlu Bugeja, Kelmet il-Malti, p. 35 (PDF p. 53); National Literacy Agency. (2022). A Bilingual Glossary of Mathematics Terms: The Early and Junior Years, “week” entry; Wiktionary: ġimgħa.",
-      "source_title": "Kelmet il-Malti (Bugeja); Wiktionary",
-      "source_year": null,
-      "source_page": "https://nla.gov.mt/wp-content/uploads/2023/12/A-Bilingual-Glossary-of-Mathematics-Terms-The-Early-and-Junior-Years.pdf; https://en.wiktionary.org/wiki/%C4%A1img%C4%A7a",
-      "source_publisher": "Kelmet il-Malti, Wiktionary",
-      "etymology_chain": [
-        {
-          "relationship": "Inherited from",
-          "language": "Arabic",
-          "term": "جُمْعَة",
-          "definition": "week, gathering",
-          "pronunciation": "ġumgħaẗ"
-        }
-      ],
-      "etymology_notes": null,
-      "definitions": [
-        {
-          "text_en": "week (period of seven consecutive days)",
-          "text_mt": "Perjodu ta' sebat ijiem konsekuttivi, mit-Tnejn sal-Ħadd jew minn kwalunkwe jum sal-istess jum ta' wara.",
-          "register": "standard",
-          "nuance": ""
-        }
-      ],
-      "usage_examples": [
-        {
-          "mt": "Din il-ġimgħa għandna ħafna xogħol sas-Sibt.",
-          "en": "This week we have a lot of work until Saturday.",
-          "text_mt": "Din il-ġimgħa għandna ħafna xogħol sas-Sibt.",
-          "text_en": "This week we have a lot of work until Saturday."
-        }
-      ],
-      "usage_notes": {
-        "mt": "Għandha forma duali 'ġimagħtejn' (żewġ ġimgħat). Bħala isem ta' jum tinkiteb b'ittra kapitali ('il-Ġimgħa').",
-        "en": "Has the dual form 'ġimagħtejn' (two weeks). Capitalized as 'il-Ġimgħa' when referring to Friday."
-      },
-      "phonetics": [
-        {
-          "dialect": "Standard",
-          "ipa": "/ˈd͡ʒɪ.mɐː/",
-          "notes": null
-        }
-      ],
-      "noun_morphology": {
-        "gender": "feminine",
-        "noun_type": "unit",
-        "dual_form": "ġimagħtejn",
-        "plural_forms": [
-          {
-            "form": "ġimgħat",
-            "pattern": "-at"
-          }
-        ],
-        "is_collective": 0,
-        "is_singulative": 0,
-        "vowel_set_sg": "i--",
-        "vowel_set_pl": "i--",
-        "form_plural_pattern": "-at",
-        "morph_pattern": "C1vC2C3a"
-      },
-      "alternative_forms": [],
-      "related_entries": [
-        {
-          "target_entry_id": "n-ġimgħa",
-          "relationship_type": "related"
-        }
-      ],
-      "tags": [
-        "!time"
-      ],
-      "audit_status": "verified",
-      "batch": "batch_1_days_week",
-      "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
-    },
-    {
       "id": "n-festa",
       "headword": "festa",
       "pos": "noun",
@@ -732,7 +676,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Sicilian",
       "source_id": "src-wiktionary",
       "source_citation": "Kaptan Pawlu Bugeja, Kelmet il-Malti, p. 28 (PDF p. 46); Wiktionary: festa",
@@ -825,6 +769,95 @@
       "theme_id": "time_calendar"
     },
     {
+      "id": "n-btala",
+      "headword": "btala",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "b-t-l",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: btala",
+      "source_title": "Wiktionary: btala",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/btala",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "بِطَالَة",
+          "definition": "work stoppage, free time, holiday",
+          "pronunciation": "biṭāla"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "holiday, time off",
+          "text_mt": "Perjodu li fih wieħed jieqaf mix-xogħol jew mill-iskola biex jistrieħ jew iqatta’ ħin liberu.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈptaː.la/",
+          "notes": "Two syllables; Wiktionary marks the first vowel as long."
+        }
+      ],
+      "noun_morphology": {
+        "gender": "feminine",
+        "noun_type": "common",
+        "dual_form": null,
+        "plural_forms": [
+          {
+            "form": "btajjel",
+            "pattern": null
+          }
+        ],
+        "is_collective": 0,
+        "is_singulative": 0,
+        "vowel_set_sg": null,
+        "vowel_set_pl": null,
+        "form_plural_pattern": null,
+        "morph_pattern": null
+      },
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "n-festa",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "n-għid",
+          "relationship_type": "related"
+        }
+      ],
+      "tags": [
+        "holidays"
+      ],
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests the feminine noun, plural btajjel, and inheritance from Arabic. The definition is phrased for the holiday/time-off sense.",
+      "theme": "Time, Days & Calendar",
+      "theme_id": "time_calendar",
+      "source_form": "btala",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: btala",
+          "url": "https://en.wiktionary.org/wiki/btala",
+          "note": "Attests btala as a feminine noun with plural btajjel, meaning free time or holiday, inherited from Arabic بِطَالَة. Also records IPA /ˈptaː.la/."
+        }
+      ]
+    },
+    {
       "id": "n-għid",
       "headword": "għid",
       "pos": "noun",
@@ -834,7 +867,7 @@
       "cv_pattern": "1v3",
       "morph_pattern": "C1vC3",
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Kaptan Pawlu Bugeja, Kelmet il-Malti, p. 45 (PDF p. 63); Wiktionary: għid",
@@ -866,8 +899,8 @@
           "nuance": ""
         },
         {
-          "text_en": "Easter (with definite article: l-Għid)",
-          "text_mt": "Il-festa ewlenija Nisranija li tfakkar il-Qawmien ta' Kristu (meta tintuża bl-artiklu definit b'ittra kapitali).",
+          "text_en": "Easter (used with the definite article)",
+          "text_mt": "Il-festa ewlenija Nisranija li tfakkar il-Qawmien ta’ Kristu, u li tintuża bl-artiklu definit.",
           "register": "standard",
           "nuance": ""
         }
@@ -966,6 +999,290 @@
       "theme_id": "time_calendar"
     },
     {
+      "id": "n-l-għid-il-kbir",
+      "headword": "l-Għid il-Kbir",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "għ-j-d",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: l-Għid il-Kbir; Malti.mt: Ħadd il-Għid",
+      "source_title": "Wiktionary: l-Għid il-Kbir; Malti.mt: Ħadd il-Għid",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/l-G%C4%A7id_il-Kbir",
+      "source_publisher": "Wiktionary; Malti.mt",
+      "etymology_chain": [],
+      "etymology_notes": "Fixed Christian feast name built from għid and kbir; used for Easter.",
+      "definitions": [
+        {
+          "text_en": "Easter, the Christian feast of the Resurrection",
+          "text_mt": "Il-festa Nisranija li tfakkar il-qawmien ta’ Ġesù Kristu mill-mewt.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈlɛj.t‿ɪlˈɡbiːr/",
+          "notes": "Wiktionary also records /ˈlaj-/ as a variant."
+        },
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈlaj.t‿ɪlˈɡbiːr/",
+          "notes": null
+        },
+        {
+          "dialect": "Archaic",
+          "ipa": "/ˈləˤj.t‿ɪlˈɡbiːr/",
+          "notes": null
+        }
+      ],
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "common",
+        "dual_form": null,
+        "plural_forms": [],
+        "is_collective": 0,
+        "is_singulative": 0,
+        "vowel_set_sg": null,
+        "vowel_set_pl": null,
+        "form_plural_pattern": null,
+        "morph_pattern": null
+      },
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "n-għid",
+          "relationship_type": "related"
+        }
+      ],
+      "tags": [
+        "holidays",
+        "religion"
+      ],
+      "audit_status": "verified",
+      "audit_notes": "The phrase is listed as a fixed feast name under għid in Wiktionary. Malti.mt identifies Ħadd il-Għid as a variant of l-Għid il-Kbir and defines the Resurrection feast.",
+      "theme": "Time, Days & Calendar",
+      "theme_id": "time_calendar",
+      "source_form": "l-Għid il-Kbir",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: l-Għid il-Kbir",
+          "url": "https://en.wiktionary.org/wiki/l-G%C4%A7id_il-Kbir",
+          "note": "Attests pronunciation with syllable division and long vowel, including /ɛj/, /aj/, and archaic forms."
+        },
+        {
+          "title": "Wiktionary: għid",
+          "url": "https://en.wiktionary.org/wiki/G%C4%A7id",
+          "note": "Lists l-Għid il-Kbir as the Easter feast and as a fixed expression derived from għid."
+        },
+        {
+          "title": "Malti.mt: Ħadd il-Għid",
+          "url": "https://malti.mt/glossarji/hadd-il-ghid/",
+          "note": "Identifies l-Għid il-Kbir as a variant and defines it as the Christian feast of the Resurrection."
+        }
+      ]
+    },
+    {
+      "id": "n-għid-il-ħamsin",
+      "headword": "Għid il-Ħamsin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "għ-j-d",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: Għid il-Ħamsin; Is-Seminarju tal-Arċisqof: Għid il-Ħamsin",
+      "source_title": "Wiktionary: Għid il-Ħamsin; Is-Seminarju tal-Arċisqof",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/G%C4%A7id_il-%C4%A6amsin",
+      "source_publisher": "Wiktionary; Is-Seminarju tal-Arċisqof",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "عِيد الْخَمْسِين",
+          "definition": "festival of the fifty",
+          "pronunciation": "ʕīd al-ḵamsīn"
+        }
+      ],
+      "etymology_notes": "Fixed Christian feast name; literally “festival of the fifty”.",
+      "definitions": [
+        {
+          "text_en": "Pentecost, Whitsunday",
+          "text_mt": "Il-festa Nisranija li tfakkar l-inżul tal-Ispirtu s-Santu fuq l-Appostli.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˌɛj.t‿ɪl.ħamˈsiːn/",
+          "notes": "Wiktionary records this pronunciation and an /aj/ variant."
+        },
+        {
+          "dialect": "Standard",
+          "ipa": "/ˌaj.t‿ɪl.ħamˈsiːn/",
+          "notes": null
+        },
+        {
+          "dialect": "Archaic",
+          "ipa": "/ˌəˤj.t‿ɪl.ħamˈsiːn/",
+          "notes": null
+        }
+      ],
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "common",
+        "dual_form": null,
+        "plural_forms": [],
+        "is_collective": 0,
+        "is_singulative": 0,
+        "vowel_set_sg": null,
+        "vowel_set_pl": null,
+        "form_plural_pattern": null,
+        "morph_pattern": null
+      },
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "n-għid",
+          "relationship_type": "derived"
+        }
+      ],
+      "tags": [
+        "holidays",
+        "religion"
+      ],
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests the term, pronunciation, and Arabic etymology. The Archdiocesan Seminary source confirms its Christian observance and the commemoration of the Holy Spirit descending on the Apostles.",
+      "theme": "Time, Days & Calendar",
+      "theme_id": "time_calendar",
+      "source_form": "Għid il-Ħamsin",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: Għid il-Ħamsin",
+          "url": "https://en.wiktionary.org/wiki/G%C4%A7id_il-%C4%A6amsin",
+          "note": "Attests the phrase as a masculine noun meaning Pentecost/Whitsunday and gives its Arabic etymology and IPA. Also records an archaic pronunciation."
+        },
+        {
+          "title": "Is-Seminarju tal-Arċisqof: Għid il-Ħamsin",
+          "url": "https://seminary.org.mt/2017/06/ghid-il-hamsin/",
+          "note": "Confirms the phrase and its association with the descent of the Holy Spirit on the Apostles."
+        }
+      ]
+    },
+    {
+      "id": "n-għid-il-ħamiem",
+      "headword": "Għid il-Ħamiem",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "għ-j-d",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: Għid il-Ħamiem; Behold, “Il-Vara l-Kbira … għalfejn ‘il-Kbira’?”",
+      "source_title": "Wiktionary: Għid il-Ħamiem; Behold",
+      "source_year": 2024,
+      "source_page": "https://en.wiktionary.org/wiki/G%C4%A7id_il-%C4%A6amiem",
+      "source_publisher": "Wiktionary; Archdiocese of Malta",
+      "etymology_chain": [],
+      "etymology_notes": "Fixed traditional feast name formed from għid and ħamiem. Also attested with the spelling Għid il-Ħammiem.",
+      "definitions": [
+        {
+          "text_en": "Epiphany, the Christian feast",
+          "text_mt": "L-isem tradizzjonali tal-festa Nisranija tal-Epifanija.",
+          "register": "archaic",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɛj.t‿ɪl.ħaˈmɪːm/",
+          "notes": "Wiktionary also records /ˈaj-/ and an archaic pronunciation."
+        },
+        {
+          "dialect": "Archaic",
+          "ipa": "/ˈəˤj.t‿ɪl.ħaˈmɪːm/",
+          "notes": null
+        }
+      ],
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "common",
+        "dual_form": null,
+        "plural_forms": [],
+        "is_collective": 0,
+        "is_singulative": 0,
+        "vowel_set_sg": null,
+        "vowel_set_pl": null,
+        "form_plural_pattern": null,
+        "morph_pattern": null
+      },
+      "alternative_forms": [
+        {
+          "form": "Għid il-Ħammiem",
+          "type": "spelling variant",
+          "notes": "Attested as an alternative spelling in a University of Malta article."
+        }
+      ],
+      "related_entries": [
+        {
+          "target_entry_id": "n-għid",
+          "relationship_type": "derived"
+        }
+      ],
+      "tags": [
+        "holidays",
+        "religion",
+        "archaic"
+      ],
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary defines the term as Epiphany and records its pronunciation; the Archdiocese of Malta also identifies Għid il-Ħammiem as a name for Epiphany. A University of Malta article discusses the alternative spelling with double m.",
+      "theme": "Time, Days & Calendar",
+      "theme_id": "time_calendar",
+      "source_form": "Għid il-Ħamiem",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: Għid il-Ħamiem",
+          "url": "https://en.wiktionary.org/wiki/G%C4%A7id_il-%C4%A6amiem",
+          "note": "Attests the masculine noun meaning Epiphany and records its pronunciation. Also records a variant /ˈaj-/ and an archaic pronunciation."
+        },
+        {
+          "title": "Behold: Il-Vara l-Kbira … għalfejn “il-Kbira”?",
+          "url": "https://behold.mt/il-vara-l-kbira-ghalfejn-il-kbira/",
+          "note": "Archdiocese of Malta source identifies Għid il-Ħammiem as Epiphany."
+        },
+        {
+          "title": "University of Malta: Mill-Kalendarju tal-Bidwi",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/40158/1/Mill-Kalendarju%20tal-Bidwi.pdf#page=2",
+          "note": "Discusses the historical name and alternative spelling Għid il-Ħammiem."
+        }
+      ]
+    },
+    {
       "id": "n-jum",
       "headword": "jum",
       "pos": "noun",
@@ -981,7 +1298,7 @@
       "source_citation": "Wiktionary: jum",
       "source_title": "Wiktionary",
       "source_year": null,
-      "source_page": null,
+      "source_page": "https://en.wiktionary.org/wiki/jum",
       "source_publisher": "Wiktionary",
       "etymology_chain": [
         {
@@ -996,13 +1313,13 @@
       "definitions": [
         {
           "text_en": "day (period of 24 hours)",
-          "text_mt": "Medda ta' żmien ta' erba' u għoxrin siegħa, minn nofsillejl sa nofsillejl ta' wara.",
+          "text_mt": "Perjodu ta' erba' u għoxrin siegħa li fih id-Dinja ddur darba fuq l-assi tagħha.",
           "register": "standard",
           "nuance": ""
         },
         {
           "text_en": "day, daytime (waking hours)",
-          "text_mt": "Il-perjodu tal-ġurnata meta wieħed ikun imqajjem jew meta tiddi x-xemx.",
+          "text_mt": "Il-ħin bejn tlugħ u nżul ix-xemx, meta jkun hemm dawl naturali.",
           "register": "standard",
           "nuance": ""
         }
@@ -1064,7 +1381,25 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_rank_mappings": [
+        {
+          "source_form": "jum",
+          "rank": 177
+        }
+      ],
+      "rank": 177,
+      "source_frequency_rank": 177,
+      "source_form": "jum",
+      "audit_notes": "Raw nouns_time_calendar rank 177 (jum) mapped here. Raw source row has two senses, 24-hour day and daytime; both map to canonical jum. Wiktionary attests dual jumejn and plural jiem.",
+      "plural_forms": [
+        {
+          "form": "jiem",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "dual_form": "jumejn"
     },
     {
       "id": "n-ġurnata",
@@ -1076,7 +1411,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Sicilian",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: ġurnata",
@@ -1097,13 +1432,13 @@
       "definitions": [
         {
           "text_en": "day (lived or working span)",
-          "text_mt": "Il-medda sħiħa ta' jum meqjusa skont il-ħajja, ix-xogħol jew it-temp li jkun fiha.",
+          "text_mt": "Il-perjodu sħiħ ta’ attività, xogħol jew mistrieħ li persuna tgħaddi minnu f’24 siegħa.",
           "register": "standard",
           "nuance": ""
         },
         {
           "text_en": "daytime (from dawn to dusk)",
-          "text_mt": "Is-sigħat tad-dawl minn sbieħ il-jum sa nżul ix-xemx.",
+          "text_mt": "Il-parti bid-dawl naturali li tibda ma’ tlugħ ix-xemx u tispiċċa ma’ nżulha.",
           "register": "standard",
           "nuance": ""
         }
@@ -1169,7 +1504,7 @@
       "cv_pattern": "12â3",
       "morph_pattern": "C1C2âC3",
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: nhar",
@@ -2517,7 +2852,7 @@
       "cv_pattern": "1v23a",
       "morph_pattern": "C1vC2C3a",
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: għodwa",
@@ -2613,7 +2948,7 @@
       "cv_pattern": "1v2u",
       "morph_pattern": "C1vC2u",
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: għodu",
@@ -2706,7 +3041,7 @@
       "source_citation": "Wiktionary: filgħodu",
       "source_title": "Wiktionary",
       "source_year": null,
-      "source_page": null,
+      "source_page": "https://en.wiktionary.org/wiki/filg%C4%A7odu",
       "source_publisher": "Wiktionary",
       "etymology_chain": [
         {
@@ -2770,7 +3105,19 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_rank_mappings": [
+        {
+          "source_form": "filgħodu",
+          "rank": 475
+        }
+      ],
+      "rank": 475,
+      "source_frequency_rank": 475,
+      "source_form": "filgħodu",
+      "audit_notes": "Raw nouns_time_calendar rank 475 (filgħodu) mapped here. The raw row has a noun POS field, but its adverb ID and “in the morning” gloss map to the existing adverb.",
+      "plural_forms": null,
+      "plural_form": null
     },
     {
       "id": "adv-fil-għodu",
@@ -2866,7 +3213,7 @@
       "source_citation": "Wiktionary: nofsinhar",
       "source_title": "Wiktionary",
       "source_year": null,
-      "source_page": null,
+      "source_page": "https://en.wiktionary.org/wiki/nofsinhar",
       "source_publisher": "Wiktionary",
       "etymology_chain": [
         {
@@ -2887,7 +3234,7 @@
         },
         {
           "text_en": "south",
-          "text_mt": "Id-direzzjoni kardinali opposta għat-Tramuntana, lejn in-naħa fejn tidher ix-xemx f'nofs il-jum.",
+          "text_mt": "Direzzjoni kardinali lejn ir-reġjun tal-Antartika.",
           "register": "standard",
           "nuance": ""
         }
@@ -2907,7 +3254,7 @@
       "phonetics": [
         {
           "dialect": "Standard",
-          "ipa": "/nɔf.sɪˈnːɐːr/",
+          "ipa": "/nɔf.sɪˈnaːr/",
           "notes": null
         }
       ],
@@ -2940,7 +3287,8 @@
         {
           "target_entry_id": "n-nofsillejl",
           "relationship_type": "antonym"
-        }
+        },
+        "n-qibla"
       ],
       "tags": [
         "!time"
@@ -2948,7 +3296,19 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_rank_mappings": [
+        {
+          "source_form": "nofsinhar",
+          "rank": 340
+        }
+      ],
+      "rank": 340,
+      "source_frequency_rank": 340,
+      "source_form": "nofsinhar",
+      "audit_notes": "Raw nouns_time_calendar rank 340 (nofsinhar) mapped here. Both noon and south senses are represented. IPA spelling corrected to match the cited Wiktionary pronunciation without an unsupported final-syllable geminate.",
+      "plural_forms": null,
+      "plural_form": null
     },
     {
       "id": "n-waranofsinhar",
@@ -2960,7 +3320,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Maltese",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: waranofsinhar",
@@ -3077,7 +3437,7 @@
       "definitions": [
         {
           "text_en": "afternoon",
-          "text_mt": "Il-medda tal-ġurnata wara nofsinhar sa filgħaxija, miktuba mifruda f'żewġ kelmiet.",
+          "text_mt": "Il-medda tal-ġurnata li tibda wara nofs il-jum u tintemm filgħaxija.",
           "register": "standard",
           "nuance": ""
         }
@@ -3145,7 +3505,7 @@
       "cv_pattern": "1v2i3a",
       "morph_pattern": "C1vC2iC3a",
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: għaxija",
@@ -3246,7 +3606,7 @@
       "source_citation": "Wiktionary: filgħaxija",
       "source_title": "Wiktionary",
       "source_year": null,
-      "source_page": null,
+      "source_page": "https://en.wiktionary.org/wiki/filg%C4%A7axija",
       "source_publisher": "Wiktionary",
       "etymology_chain": [
         {
@@ -3315,7 +3675,19 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_rank_mappings": [
+        {
+          "source_form": "filgħaxija",
+          "rank": 939
+        }
+      ],
+      "rank": 939,
+      "source_frequency_rank": 939,
+      "source_form": "filgħaxija",
+      "audit_notes": "Raw nouns_time_calendar rank 939 (filgħaxija) mapped here. Raw “in the evening” row maps to the existing adverb entry.",
+      "plural_forms": null,
+      "plural_form": null
     },
     {
       "id": "n-filgħaxija",
@@ -3327,7 +3699,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: filgħaxija",
@@ -3504,7 +3876,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: fil-għaxija",
@@ -3670,7 +4042,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: flgħaxija",
@@ -3759,13 +4131,13 @@
       "cv_pattern": "1v23",
       "morph_pattern": "C1vC2C3",
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: lejl",
       "source_title": "Wiktionary",
       "source_year": null,
-      "source_page": null,
+      "source_page": "https://en.wiktionary.org/wiki/lejl",
       "source_publisher": "Wiktionary",
       "etymology_chain": [
         {
@@ -3780,7 +4152,7 @@
       "definitions": [
         {
           "text_en": "night, nighttime",
-          "text_mt": "Il-perjodu ta' dlam bejn l-inżul u t-tlugħ tax-xemx.",
+          "text_mt": "Il-perjodu bejn inżul u tlugħ ix-xemx.",
           "register": "standard",
           "nuance": ""
         }
@@ -3850,7 +4222,28 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_rank_mappings": [
+        {
+          "source_form": "lejl",
+          "rank": 246
+        }
+      ],
+      "rank": 246,
+      "source_frequency_rank": 246,
+      "source_form": "lejl",
+      "audit_notes": "Raw nouns_time_calendar rank 246 (lejl) mapped here. Raw night noun maps to the existing canonical noun.",
+      "plural_forms": [
+        {
+          "form": "ljieli",
+          "pattern": null
+        },
+        {
+          "form": "lejlijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null
     },
     {
       "id": "n-lejla",
@@ -3862,7 +4255,7 @@
       "cv_pattern": "1v23a",
       "morph_pattern": "C1vC2C3a",
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: lejla",
@@ -3980,7 +4373,7 @@
       "definitions": [
         {
           "text_en": "midnight",
-          "text_mt": "Nofs il-lejl eżatt, meta tintemm ġurnata u tibda oħra fis-siegħa tnax ta' billejl.",
+          "text_mt": "Il-punt ta’ 00:00 meta tinbidel id-data kalendarja.",
           "register": "standard",
           "nuance": ""
         }
@@ -4077,7 +4470,7 @@
       "definitions": [
         {
           "text_en": "midnight",
-          "text_mt": "Il-punt ċentrali tal-lejl fis-siegħa tnax ta' billejl, miktub f'forma mifruda ta' 'nofsillejl'.",
+          "text_mt": "Il-mument li jikkorrispondi għall-ħin 00:00 u jaqsam il-perjodu ta’ billejl f’żewġ partijiet.",
           "register": "standard",
           "nuance": ""
         }
@@ -4166,7 +4559,7 @@
       "definitions": [
         {
           "text_en": "by day, during the day, in the daytime",
-          "text_mt": "Matul is-sigħat tad-dawl tax-xemx, bil-maqlub ta' billejl.",
+          "text_mt": "Matul is-sigħat meta x-xemx tkun fuq l-orizzont u d-dawl naturali jdawwal l-inħawi.",
           "register": "standard",
           "nuance": ""
         }
@@ -4240,7 +4633,7 @@
       "definitions": [
         {
           "text_en": "by night, at night, overnight",
-          "text_mt": "Matul is-sigħat tad-dlam wara nżul ix-xemx, bil-maqlub ta' binhar.",
+          "text_mt": "Matul il-perjodu bejn inżul u tlugħ ix-xemx, meta jkun hemm dlam.",
           "register": "standard",
           "nuance": ""
         }
@@ -4320,7 +4713,7 @@
       "definitions": [
         {
           "text_en": "January",
-          "text_mt": "L-ewwel xahar tas-sena, li jiġi wara Diċembru u qabel Frar.",
+          "text_mt": "L-ewwel xahar fis-sena kalendarja.",
           "register": "standard",
           "nuance": ""
         }
@@ -4404,7 +4797,7 @@
       "definitions": [
         {
           "text_en": "February",
-          "text_mt": "It-tieni xahar tas-sena, bejn Jannar u Marzu.",
+          "text_mt": "It-tieni xahar fis-sena kalendarja, b’28 jum jew 29 f’sena biżestili.",
           "register": "standard",
           "nuance": ""
         }
@@ -4488,7 +4881,7 @@
       "definitions": [
         {
           "text_en": "March",
-          "text_mt": "It-tielet xahar tas-sena, bejn Frar u April.",
+          "text_mt": "It-tielet xahar fis-sena kalendarja.",
           "register": "standard",
           "nuance": ""
         }
@@ -4571,8 +4964,8 @@
       "etymology_notes": "Hull (2019, pp. 134–135) identifies April among the unequivocally Sicilian month names. The legacy Test DB export records Latin, which may refer to the ultimate etymon rather than the immediate donor.",
       "definitions": [
         {
-          "text_en": "April",
-          "text_mt": "Ir-raba’ xahar tas-sena, bejn Marzu u Mejju.",
+          "text_en": "fourth month of the Gregorian calendar",
+          "text_mt": "Ir-raba’ xahar fis-sena kalendarja.",
           "register": "standard",
           "nuance": ""
         }
@@ -4656,7 +5049,7 @@
       "definitions": [
         {
           "text_en": "May",
-          "text_mt": "Il-ħames xahar tas-sena, bejn April u Ġunju.",
+          "text_mt": "Il-ħames xahar fis-sena kalendarja.",
           "register": "standard",
           "nuance": ""
         }
@@ -4740,7 +5133,7 @@
       "definitions": [
         {
           "text_en": "June",
-          "text_mt": "Is-sitt xahar tas-sena, bejn Mejju u Lulju.",
+          "text_mt": "Is-sitt xahar fis-sena kalendarja.",
           "register": "standard",
           "nuance": ""
         }
@@ -4824,7 +5217,7 @@
       "definitions": [
         {
           "text_en": "July",
-          "text_mt": "Is-seba’ xahar tas-sena, bejn Ġunju u Awwissu.",
+          "text_mt": "Is-seba’ xahar fis-sena kalendarja.",
           "register": "standard",
           "nuance": ""
         }
@@ -4908,7 +5301,7 @@
       "definitions": [
         {
           "text_en": "August",
-          "text_mt": "It-tmien xahar tas-sena, bejn Lulju u Settembru.",
+          "text_mt": "It-tmien xahar fis-sena kalendarja.",
           "register": "standard",
           "nuance": ""
         }
@@ -4992,7 +5385,7 @@
       "definitions": [
         {
           "text_en": "September",
-          "text_mt": "Id-disa’ xahar tas-sena, bejn Awwissu u Ottubru.",
+          "text_mt": "Id-disa’ xahar fis-sena kalendarja.",
           "register": "standard",
           "nuance": ""
         }
@@ -5076,7 +5469,7 @@
       "definitions": [
         {
           "text_en": "October",
-          "text_mt": "L-għaxar xahar tas-sena, bejn Settembru u Novembru.",
+          "text_mt": "L-għaxar xahar fis-sena kalendarja.",
           "register": "standard",
           "nuance": ""
         }
@@ -5160,7 +5553,7 @@
       "definitions": [
         {
           "text_en": "November",
-          "text_mt": "Il-ħdax-il xahar tas-sena, bejn Ottubru u Diċembru.",
+          "text_mt": "Il-ħdax-il xahar fis-sena kalendarja.",
           "register": "standard",
           "nuance": ""
         }
@@ -5244,7 +5637,7 @@
       "definitions": [
         {
           "text_en": "December",
-          "text_mt": "It-tnax-il xahar tas-sena, bejn Novembru u Jannar.",
+          "text_mt": "It-tnax-il xahar fis-sena kalendarja, li jagħlaq iċ-ċiklu annwali.",
           "register": "standard",
           "nuance": ""
         }
@@ -5301,7 +5694,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-nla",
       "source_citation": "National Literacy Agency. (2022). A Bilingual Glossary of Mathematics Terms: The Early and Junior Years, Measurement: Time., “Spring, Summer, Autumn, Winter” entry; Wiktionary: rebbiegħa.",
@@ -5322,7 +5715,7 @@
       "definitions": [
         {
           "text_en": "spring (season)",
-          "text_mt": "L-istaġun li jiġi wara x-xitwa u qabel is-sajf.",
+          "text_mt": "Staġun moderat li fih it-temp jibda jissaħħan u l-pjanti jerġgħu jibdew jikbru.",
           "register": "standard",
           "nuance": ""
         }
@@ -5372,7 +5765,24 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_rank_mappings": [
+        {
+          "source_form": "rebbiegħa",
+          "rank": 663
+        }
+      ],
+      "rank": 663,
+      "source_frequency_rank": 663,
+      "source_form": "rebbiegħa",
+      "plural_forms": [
+        {
+          "form": "rebbigħat",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "audit_notes": "Raw nouns_nature_geography rank 663 is mapped to this existing canonical season entry. Wiktionary is cited for the lemma; plural pattern left unset pending morphology review."
     },
     {
       "id": "n-sajf",
@@ -5384,7 +5794,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-nla",
       "source_citation": "National Literacy Agency. (2022). A Bilingual Glossary of Mathematics Terms: The Early and Junior Years, Measurement: Time., “Spring, Summer, Autumn, Winter” entry; Wiktionary: sajf.",
@@ -5405,7 +5815,7 @@
       "definitions": [
         {
           "text_en": "summer (season)",
-          "text_mt": "L-istaġun l-aktar sħun tas-sena, bejn ir-rebbiegħa u l-ħarifa.",
+          "text_mt": "L-istaġun l-aktar sħun tas-sena, meta l-ġranet ikunu twal u t-temperaturi għoljin.",
           "register": "standard",
           "nuance": ""
         }
@@ -5455,7 +5865,24 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_rank_mappings": [
+        {
+          "source_form": "sajf",
+          "rank": 557
+        }
+      ],
+      "rank": 557,
+      "source_frequency_rank": 557,
+      "source_form": "sajf",
+      "audit_notes": "Raw nouns_time_calendar rank 557 (sajf) mapped here. Raw summer noun maps to the canonical season entry. Wiktionary attests plural sjuf; the pattern is 12u3.",
+      "plural_forms": [
+        {
+          "form": "sjuf",
+          "pattern": "12u3"
+        }
+      ],
+      "plural_form": null
     },
     {
       "id": "n-ħarifa",
@@ -5467,7 +5894,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-nla",
       "source_citation": "National Literacy Agency. (2022). A Bilingual Glossary of Mathematics Terms: The Early and Junior Years, Measurement: Time., “Spring, Summer, Autumn, Winter” entry; Wiktionary: ħarifa.",
@@ -5488,7 +5915,7 @@
       "definitions": [
         {
           "text_en": "autumn, fall (season)",
-          "text_mt": "L-istaġun li jiġi wara s-sajf u qabel ix-xitwa.",
+          "text_mt": "Staġun li fih it-temp jibda jiksaħ u ħafna siġar jitilfu l-weraq.",
           "register": "standard",
           "nuance": ""
         }
@@ -5554,7 +5981,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-nla",
       "source_citation": "National Literacy Agency. (2022). A Bilingual Glossary of Mathematics Terms: The Early and Junior Years, Measurement: Time., “Spring, Summer, Autumn, Winter” entry; Wiktionary: xitwa.",
@@ -5575,7 +6002,7 @@
       "definitions": [
         {
           "text_en": "winter (season)",
-          "text_mt": "L-istaġun l-aktar kiesaħ tas-sena, bejn il-ħarifa u r-rebbiegħa.",
+          "text_mt": "L-istaġun l-aktar kiesaħ tas-sena, meta l-ġranet ikunu qosra u t-temperaturi jitbaxxew.",
           "register": "standard",
           "nuance": ""
         }
@@ -5625,7 +6052,24 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_rank_mappings": [
+        {
+          "source_form": "xitwa",
+          "rank": 571
+        }
+      ],
+      "rank": 571,
+      "source_frequency_rank": 571,
+      "source_form": "xitwa",
+      "audit_notes": "Raw nouns_time_calendar rank 571 (xitwa) mapped here. Raw winter noun maps to the canonical season entry.",
+      "plural_forms": [
+        {
+          "form": "xtiewi",
+          "pattern": null
+        }
+      ],
+      "plural_form": null
     },
     {
       "id": "n-ħin",
@@ -5658,7 +6102,7 @@
       "definitions": [
         {
           "text_en": "time, period, moment",
-          "text_mt": "Tul ta’ żmien li fih isseħħ xi ħaġa, jew mument partikolari meta sseħħ.",
+          "text_mt": "Dimensjoni li fiha l-ġrajjiet jitqiegħdu f’ordni u d-durata tagħhom tista’ titkejjel.",
           "register": "standard",
           "nuance": ""
         }
@@ -5704,7 +6148,24 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_rank_mappings": [
+        {
+          "source_form": "ħin",
+          "rank": 43
+        }
+      ],
+      "rank": 43,
+      "source_frequency_rank": 43,
+      "source_form": "ħin",
+      "audit_notes": "Raw nouns_time_calendar rank 43 (ħin) mapped here. Raw source rank for the canonical time noun.",
+      "plural_forms": [
+        {
+          "form": "ħinijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null
     },
     {
       "id": "n-medda",
@@ -5716,10 +6177,10 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
-      "source_citation": "Wiktionary: medda.",
+      "source_citation": "Wiktionary: medda. 1000 Most Common Maltese Words #982 (source form stretch; mapped as a noun to the spatial sense).",
       "source_title": "Wiktionary",
       "source_year": null,
       "source_page": "https://en.wiktionary.org/wiki/medda",
@@ -5733,11 +6194,17 @@
           "definition": "period, duration, span of time"
         }
       ],
-      "etymology_notes": null,
+      "etymology_notes": "Wiktionary derives medda from Arabic مُدَّة (mudda, “while, length of time”) and gives the plural meded.",
       "definitions": [
         {
           "text_en": "span, interval, period of time",
-          "text_mt": "Tul ta’ żmien bejn il-bidu u t-tmiem ta’ xi ħaġa.",
+          "text_mt": "Sezzjoni kontinwa ta’ spazju jew żmien, b’bidu u tmiem magħrufa.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "length, stretch",
+          "text_mt": "Sezzjoni ta’ spazju li testendi minn punt għal ieħor, bħal biċċa art jew triq.",
           "register": "standard",
           "nuance": ""
         }
@@ -5776,14 +6243,47 @@
         "morph_pattern": null
       },
       "alternative_forms": [],
-      "related_entries": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-medd",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "v-mtedd",
+          "relationship_type": "related"
+        }
+      ],
       "tags": [
         "time"
       ],
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_rank_mappings": [
+        {
+          "source_form": "medda",
+          "rank": 241
+        }
+      ],
+      "rank": 241,
+      "source_frequency_rank": 241,
+      "source_form": "medda",
+      "audit_notes": "Raw nouns_time_calendar rank 241 (medda) mapped here. Time-span sense maps to the canonical time entry; a duplicate ID exists in another DONE batch and is not copied. The duplicate entry in the action-creation batch was consolidated here; its spatial “length, stretch” sense, source citation, and verb links are retained. Human reviewer approved mapping English-only source rank #982 (raw ID n-stretch, gloss “stretch”) to this noun’s spatial sense; the entry’s primary rank remains #241.",
+      "plural_forms": [
+        {
+          "form": "meded",
+          "pattern": "1v2v3"
+        }
+      ],
+      "plural_form": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: medda",
+          "url": "https://en.wiktionary.org/wiki/medda",
+          "note": "Attests spatial and temporal senses, feminine gender, plural meded, and Arabic etymology from مُدَّة (mudda)."
+        }
+      ]
     },
     {
       "id": "n-perjodu",
@@ -5795,7 +6295,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Italian",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: perjodu.",
@@ -5868,7 +6368,33 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_rank_mappings": [
+        {
+          "source_form": "perjodu",
+          "rank": 782
+        }
+      ],
+      "rank": 782,
+      "source_frequency_rank": 782,
+      "source_form": "perjodu",
+      "audit_notes": "Raw nouns_time_calendar rank 782 (perjodu) mapped here. Raw source rank maps to the canonical loan noun.",
+      "plural_forms": [
+        {
+          "form": "perjodi",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "stem_affixes": [
+        {
+          "affix": "-u",
+          "position": "suffix",
+          "source_form": "perjodu",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review"
     },
     {
       "id": "n-sena",
@@ -5880,7 +6406,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "National Literacy Agency. (2022). A Bilingual Glossary of Mathematics Terms: The Early and Junior Years, Measurement: Time., “year” entry; Wiktionary: sena.",
@@ -5901,7 +6427,7 @@
       "definitions": [
         {
           "text_en": "year",
-          "text_mt": "Perjodu kalendarju ta’ tnax-il xahar, magħmul minn 365 jum jew 366 fi sena biżestili.",
+          "text_mt": "Perjodu ta’ 365 jum, jew 366 fil-kalendarju biżestili, li fih id-Dinja ddur darba madwar ix-Xemx.",
           "register": "standard",
           "nuance": ""
         }
@@ -5947,7 +6473,17 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_form": "sena",
+      "source_rank_mappings": [
+        {
+          "source_form": "sena",
+          "rank": 117
+        }
+      ],
+      "rank": 117,
+      "source_frequency_rank": 117,
+      "audit_notes": "The Body & Anatomy source row also lists sena at rank 117; that source rank is merged here to avoid duplicate lemma IDs."
     },
     {
       "id": "n-xahar",
@@ -5959,7 +6495,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Arabic",
       "source_id": "src-aquilina-1973",
       "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary. Journal of Maltese Studies, 8, p. 56; National Literacy Agency. (2022). A Bilingual Glossary of Mathematics Terms: The Early and Junior Years, Measurement: Time., “month” entry; Wiktionary: xahar.",
@@ -5980,13 +6516,13 @@
       "definitions": [
         {
           "text_en": "month",
-          "text_mt": "Wieħed mit-tnax-il perjodu li fihom tinqasam is-sena kalendarja.",
+          "text_mt": "Perjodu kalendarju ta’ bejn 28 u 31 jum, wieħed minn tnax-il sehem f’ċiklu annwali.",
           "register": "standard",
           "nuance": ""
         },
         {
           "text_en": "monthly pay, salary",
-          "text_mt": "Il-ħlas li jingħata lil ħaddiem għal kull xahar ta’ xogħol.",
+          "text_mt": "Il-ħlas regolari li jingħata lil ħaddiem bħala kumpens għax-xogħol.",
           "register": "standard",
           "nuance": ""
         }
@@ -6033,7 +6569,25 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_rank_mappings": [
+        {
+          "source_form": "xahar",
+          "rank": 590
+        }
+      ],
+      "rank": 590,
+      "source_frequency_rank": 590,
+      "source_form": "xahar",
+      "audit_notes": "Raw nouns_time_calendar rank 590 (xahar) mapped here. Both month and monthly-pay senses map to the existing entry. Wiktionary attests dual xahrejn and plural xhur.",
+      "plural_forms": [
+        {
+          "form": "xhur",
+          "pattern": "12u3"
+        }
+      ],
+      "plural_form": null,
+      "dual_form": "xahrejn"
     },
     {
       "id": "n-staġun",
@@ -6045,14 +6599,14 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
-      "is_inflectable": 1,
-      "source_language": "Italian",
-      "source_id": "src-nla",
-      "source_citation": "National Literacy Agency. (2022). A Bilingual Glossary of Mathematics Terms: The Early and Junior Years, Measurement: Time., “season” entry (staġun, plural staġuni); Wiktionary: staġun.",
-      "source_title": "A Bilingual Glossary of Mathematics Terms: The Early and Junior Years; Wiktionary",
-      "source_year": 2022,
-      "source_page": "https://nla.gov.mt/wp-content/uploads/2023/12/A-Bilingual-Glossary-of-Mathematics-Terms-The-Early-and-Junior-Years.pdf; https://en.wiktionary.org/wiki/sta%C4%A1un",
-      "source_publisher": "National Literacy Agency, Malta; Wiktionary",
+      "is_inflectable": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
       "etymology_chain": [
         {
           "relationship": "Borrowed from",
@@ -6110,7 +6664,12 @@
         "form_plural_pattern": "-i",
         "morph_pattern": null
       },
-      "alternative_forms": [],
+      "alternative_forms": [
+        {
+          "headword": "istaġun",
+          "type": "source form"
+        }
+      ],
       "related_entries": [],
       "tags": [
         "!time",
@@ -6119,7 +6678,18 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "rank": 907,
+      "source_frequency_rank": 907,
+      "source_form": "istaġun",
+      "audit_notes": "The frequency-list form istaġun is mapped to the existing canonical lemma staġun. The source form and rank are preserved; the canonical entry already records masculine gender, plural staġuni, pronunciation, and Sicilian/Latin etymology.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: staġun",
+          "url": "https://en.wiktionary.org/wiki/sta%C4%A1un",
+          "note": "Labels staġun masculine, gives plural staġuni, and lists istaġun as an alternative form."
+        }
+      ]
     },
     {
       "id": "n-siegħa",
@@ -6151,7 +6721,7 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "hour",
+          "text_en": "hour, a unit of time equal to 60 minutes",
           "text_mt": "Perjodu ta’ sittin minuta.",
           "register": "standard",
           "nuance": ""
@@ -6203,7 +6773,29 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_rank_mappings": [
+        {
+          "source_form": "siegħa",
+          "rank": 453
+        }
+      ],
+      "rank": 453,
+      "source_frequency_rank": 453,
+      "source_form": "siegħa",
+      "audit_notes": "Raw nouns_time_calendar rank 453 (siegħa) mapped here. Raw hour noun maps to the canonical entry. Wiktionary attests sigħat and lists swiegħi as obsolete; that status is retained in this audit note.",
+      "plural_forms": [
+        {
+          "form": "sigħat",
+          "pattern": "-at"
+        },
+        {
+          "form": "swiegħi",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "dual_form": "sagħtejn"
     },
     {
       "id": "n-minuta",
@@ -6215,7 +6807,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Italian",
       "source_id": "src-wiktionary",
       "source_citation": "National Literacy Agency. (2022). A Bilingual Glossary of Mathematics Terms: The Early and Junior Years, Measurement: Time., “minute” entry; Wiktionary: minuta.",
@@ -6241,8 +6833,8 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "minute (unit of time)",
-          "text_mt": "Perjodu ta’ sittin sekonda, jiġifieri wieħed minn sittin ta’ siegħa.",
+          "text_en": "minute, a unit of time equal to 60 seconds or one sixtieth of an hour",
+          "text_mt": "Perjodu ta’ sittin sekonda.",
           "register": "standard",
           "nuance": ""
         }
@@ -6288,7 +6880,33 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "source_rank_mappings": [
+        {
+          "source_form": "minuta",
+          "rank": 441
+        }
+      ],
+      "rank": 441,
+      "source_frequency_rank": 441,
+      "source_form": "minuta",
+      "audit_notes": "Raw nouns_time_calendar rank 441 (minuta) mapped here. Raw unit-of-time rank maps to the canonical loan noun.",
+      "plural_forms": [
+        {
+          "form": "minuti",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "minuta",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review"
     },
     {
       "id": "n-sekonda",
@@ -6300,7 +6918,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
-      "is_inflectable": 1,
+      "is_inflectable": 0,
       "source_language": "Italian",
       "source_id": "src-wiktionary",
       "source_citation": "National Literacy Agency. (2022). A Bilingual Glossary of Mathematics Terms: The Early and Junior Years, Measurement: Time., “second” entry; Wiktionary: sekonda.",
@@ -6326,8 +6944,8 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "second (unit of time)",
-          "text_mt": "Unità ta’ ħin ugwali għal wieħed minn sittin ta’ minuta.",
+          "text_en": "second, a unit of time equal to one sixtieth of a minute",
+          "text_mt": "Unità bażika tal-ħin fis-Sistema Internazzjonali ta’ Unitajiet.",
           "register": "standard",
           "nuance": ""
         }

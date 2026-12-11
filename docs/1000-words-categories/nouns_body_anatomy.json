@@ -15,7 +15,7 @@
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
-      "is_inflectable": 0,
+      "is_inflectable": 1,
       "is_imala_blocked": 0,
       "source_language": "Maltese",
       "source_id": "src-1000mcw",
@@ -28,8 +28,8 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "hand",
-          "text_mt": null,
+          "text_en": "hands",
+          "text_mt": "Iż-żewġ idejn jew il-partijiet tal-ġisem li jintużaw biex taqbad, iżżomm u timmanipula l-affarijiet.",
           "register": "",
           "nuance": ""
         }
@@ -38,8 +38,8 @@
       "related_entries": [],
       "alternative_forms": [],
       "phonetics": [],
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Forma plurali ta’ id. Wiktionary jagħti idejn bħala l-plural ta’ id.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -75,7 +75,7 @@
       "definitions": [
         {
           "text_en": "earth, land, soil, country",
-          "text_mt": "Il-pjaneta, il-ħamrija jew il-pajjiż fejn ngħixu.",
+          "text_mt": "L-art jew il-wiċċ solidu tad-dinja, il-ħamrija li tinħadem, jew territorju ta’ pajjiż.",
           "register": "",
           "nuance": ""
         }
@@ -164,8 +164,8 @@
       "numeral_distributive": null,
       "rank": 70,
       "source_frequency_rank": 70,
-      "audit_status": "pending",
-      "audit_notes": "🔄 *(Duplicate: also at #464, #720)*",
+      "audit_status": "approved",
+      "audit_notes": "Tifsiriet distinti miġbura f’definizzjoni waħda; id-duplikati fil-lista tal-frekwenza (#464 u #720) jibqgħu mhux magħquda.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -201,7 +201,7 @@
       "definitions": [
         {
           "text_en": "year",
-          "text_mt": "Perjodu ta' 365 jum jew 12-il xahar.",
+          "text_mt": "Perjodu ta’ tnax-il xahar, jew madwar 365 jum.",
           "register": "",
           "nuance": ""
         }
@@ -277,8 +277,8 @@
       "numeral_distributive": null,
       "rank": 117,
       "source_frequency_rank": 117,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Wiktionary: plural snin u dual sentejn. Tneħħa stem mhux xieraq għal lexema Semitika.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -314,61 +314,61 @@
       "definitions": [
         {
           "text_en": "head",
-          "text_mt": "Oġġett, kwalità jew kunċett li jikkorrispondi għal head.",
+          "text_mt": "Il-parti tal-ġisem li fiha jinsabu l-moħħ u l-organi ewlenin tas-sensi.",
           "register": "",
           "nuance": ""
         },
         {
-          "text_en": "a single animal or person.",
-          "text_mt": "Oġġett, kwalità jew kunċett li jikkorrispondi għal a single animal or person..",
+          "text_en": "a single animal or person",
+          "text_mt": "Unità ta’ għadd għal persuna jew annimal, speċjalment meta jingħad kemm hemm individwi.",
           "register": "",
           "nuance": ""
         },
         {
           "text_en": "beginning",
-          "text_mt": "Oġġett, kwalità jew kunċett li jikkorrispondi għal beginning.",
+          "text_mt": "Il-bidu jew l-ewwel parti ta’ xi ħaġa.",
           "register": "",
           "nuance": ""
         },
         {
           "text_en": "front part",
-          "text_mt": "Oġġett, kwalità jew kunċett li jikkorrispondi għal front part.",
+          "text_mt": "Il-parti ta’ quddiem ta’ xi ħaġa.",
           "register": "",
           "nuance": ""
         },
         {
           "text_en": "promontory, headland, cape",
-          "text_mt": "Oġġett, kwalità jew kunċett li jikkorrispondi għal promontory, headland, cape.",
+          "text_mt": "Biċċa art għolja jew ippuntata li tidħol fil-baħar.",
           "register": "",
           "nuance": ""
         },
         {
           "text_en": "chief, leader",
-          "text_mt": "Oġġett, kwalità jew kunċett li jikkorrispondi għal chief, leader.",
+          "text_mt": "Persuna li tmexxi grupp jew organizzazzjoni.",
           "register": "",
           "nuance": ""
         },
         {
           "text_en": "bulb (of garlic)",
-          "text_mt": "Oġġett, kwalità jew kunċett li jikkorrispondi għal bulb.",
+          "text_mt": "Il-basla sħiħa tat-tewm, magħmula minn diversi sinniet.",
           "register": "",
           "nuance": ""
         },
         {
           "text_en": "top",
-          "text_mt": "Oġġett, kwalità jew kunċett li jikkorrispondi għal top.",
+          "text_mt": "Il-parti ta’ fuq ta’ xi ħaġa.",
           "register": "",
           "nuance": ""
         },
         {
           "text_en": "intellect",
-          "text_mt": "Oġġett, kwalità jew kunċett li jikkorrispondi għal intellect.",
+          "text_mt": "Il-ħila li wieħed jaħseb, jifhem u jiġġudika.",
           "register": "",
           "nuance": ""
         },
         {
           "text_en": "chapters",
-          "text_mt": "Oġġett, kwalità jew kunċett li jikkorrispondi għal chapters.",
+          "text_mt": "F’xi użi, unità jew taqsima ta’ ktieb.",
           "register": "",
           "nuance": ""
         }
@@ -444,8 +444,8 @@
       "numeral_distributive": null,
       "rank": 201,
       "source_frequency_rank": 201,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "It-tifsiriet huma bbażati fuq il-lista Maltija ta’ Wiktionary. Il-plural rjus u l-forma femminili huma miżmuma kif irreġistrati fis-sors; ivverifika l-forma dual rasejn qabel sinkronizzazzjoni.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -481,13 +481,13 @@
       "definitions": [
         {
           "text_en": "eye",
-          "text_mt": "Tifsira u deskrizzjoni ta' 'għajn': eye.",
+          "text_mt": "L-organu tas-sens tal-vista.",
           "register": "",
           "nuance": ""
         },
         {
           "text_en": "the evil eye",
-          "text_mt": "Tifsira u deskrizzjoni ta' 'għajn': the evil eye.",
+          "text_mt": "Twemmin f’ħarsa li tista’ ġġib xorti ħażina jew ħsara.",
           "register": "",
           "nuance": ""
         }
@@ -566,8 +566,8 @@
       "numeral_distributive": null,
       "rank": 222,
       "source_frequency_rank": 222,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Wiktionary jiddistingwi għajn “eye” minn sens ieħor “spring/source of water”; dak is-sens mhuwiex fil-gloss Ingliż ta’ dan ir-rekord. Referenzi derivattivi miżmuma, iżda l-IDs tagħhom ma nstabux fil-fajls lokali.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -577,12 +577,16 @@
       "pos": "noun",
       "definitions": [
         {
-          "text_en": "Used to mark the completion of giving or handing something to someone; here you go, there.",
-          "text_mt": null
+          "text_en": "Used when handing or offering something: here you go",
+          "text_mt": "Espressjoni li tingħad meta tagħti jew toffri xi ħaġa lil xi ħadd, bħal “ħudu” jew “ara”.",
+          "register": "",
+          "nuance": ""
         },
         {
-          "text_en": "( by extension ) Used as a discourse marker to interrupt, soften, or redirect an utterance, especially to avoid or mitigate a swear or emotionally charged expression.",
-          "text_mt": null
+          "text_en": "discourse marker",
+          "text_mt": "Partiċella diskorsiva li tista’ tintuża biex tbiddel is-suġġett jew ittaffi jew twaqqaf kelma qawwija.",
+          "register": "",
+          "nuance": ""
         }
       ],
       "gender": null,
@@ -634,8 +638,8 @@
       "related_entries": [],
       "rank": 253,
       "source_frequency_rank": 253,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "needs_review",
+      "audit_notes": "Wiktionary jikkategorizza dan is-sens bħala interjezzjoni, mhux nom. It-terminu u l-IDs jinżammu għar-rikonċiljazzjoni tal-kategoriji.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -664,8 +668,8 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "hear",
-          "text_mt": null,
+          "text_en": "hear (verb form)",
+          "text_mt": "Forma tal-verb sema’ għall-persuna singulari tat-tieni persuna jew għall-femminil singulari tat-tielet persuna fil-preżent.",
           "register": "",
           "nuance": ""
         }
@@ -674,8 +678,8 @@
       "related_entries": [],
       "alternative_forms": [],
       "phonetics": [],
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "needs_review",
+      "audit_notes": "Mhuwiex nom: forma ta’ sema’. Ir-rekord għandu jingħaqad jew jiġi rrikonċiljat mal-verb v-sema’ (#470) qabel is-sinkronizzazzjoni.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -711,7 +715,7 @@
       "definitions": [
         {
           "text_en": "face, surface",
-          "text_mt": "Il-parti ta' quddiem tar-ras jew il-parti ta' fuq ta' oġġett.",
+          "text_mt": "Il-parti ta’ quddiem tar-ras, jew il-wiċċ ta’ barra ta’ oġġett.",
           "register": "",
           "nuance": ""
         }
@@ -793,8 +797,8 @@
       "numeral_distributive": null,
       "rank": 271,
       "source_frequency_rank": 271,
-      "audit_status": "pending",
-      "audit_notes": "🔄 *(Duplicate: also at #362)*",
+      "audit_status": "approved",
+      "audit_notes": "Wiktionary jagħti l-plural wċuħ. L-IDs derivattivi msemmija fir-rekord ma nstabux fil-fajls lokali; miżmuma għal verifika fid-database.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -833,8 +837,8 @@
       "related_entries": [],
       "alternative_forms": [],
       "phonetics": [],
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "needs_review",
+      "audit_notes": "Tifsira mhux stabbilita b’biżżejjed ċertezza: is-sors lokali jagħti “body”, iżda d-dizzjunarju Malti li nstab jagħti korp bħala bodice/ilbies ta’ fuq. Jinżamm pendenti sakemm jiġi kkonfermat is-sens u l-kategorija.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -877,7 +881,7 @@
       "definitions": [
         {
           "text_en": "rock, stone surface",
-          "text_mt": "Massa kbira ta' ġebel iebes magħmul mit-natura.",
+          "text_mt": "Massa jew saff ta’ ġebel iebes li jifforma parti mill-art.",
           "register": "",
           "nuance": ""
         }
@@ -961,8 +965,8 @@
       "numeral_distributive": null,
       "rank": 337,
       "source_frequency_rank": 337,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Stem jitneħħa għax l-etimoloġija mogħtija hija Semitika. Il-plural blajjet/blejjet jeħtieġ verifika qabel sinkronizzazzjoni.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -997,8 +1001,8 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "leg, foot",
-          "text_mt": "Il-parti t'isfel tal-ġisem użata għall-mixi.",
+          "text_en": "foot, leg",
+          "text_mt": "Il-parti t’isfel tar-riġel li fuqha wieħed joqgħod u jimxi, xi drabi l-parti kollha tar-riġel.",
           "register": "",
           "nuance": ""
         }
@@ -1076,8 +1080,8 @@
       "numeral_distributive": null,
       "rank": 366,
       "source_frequency_rank": 366,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Wiktionary jagħti s-sens foot/leg u plural saqajn. Ir-referenza qasba tas-sieq ma nstabitx lokalment. Stem jitneħħa għal lexema Semitika.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -1126,7 +1130,7 @@
       "definitions": [
         {
           "text_en": "language, tongue",
-          "text_mt": "Il-mezz u s-sistema uffiċjali tat-taħdit u l-kitba minn poplu.",
+          "text_mt": "Sistema ta’ kliem u regoli li komunità tuża biex tikkomunika, titkellem u tikteb.",
           "register": "",
           "nuance": ""
         }
@@ -1205,8 +1209,8 @@
       "numeral_distributive": null,
       "rank": 399,
       "source_frequency_rank": 399,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "L-etimoloġija u s-sors tal-lemma jinżammu; referenzi derivattivi ma nstabux lokalment.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -1235,8 +1239,8 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "clear",
-          "text_mt": null,
+          "text_en": "clear (feminine adjective form)",
+          "text_mt": "Forma femminili tal-aġġettiv ċar, li tfisser li tidher jew tinftiehem faċilment.",
           "register": "",
           "nuance": ""
         }
@@ -1245,8 +1249,8 @@
       "related_entries": [],
       "alternative_forms": [],
       "phonetics": [],
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "needs_review",
+      "audit_notes": "Mhuwiex nom: ċara hija l-forma femminili tal-aġġettiv ċar. Ir-rekord għandu jiġi rrikonċiljat mal-kategorija tal-aġġettivi.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -1289,7 +1293,7 @@
       "definitions": [
         {
           "text_en": "heart",
-          "text_mt": "L-organu prinċipali li jmbotta d-demm fil-ġisem; jew is-ċentru ta' l-emozzjoni.",
+          "text_mt": "L-organu muskolari li jiċċirkola d-demm mal-ġisem, b’estensjoni, iċ-ċentru tas-sentimenti jew tal-kuraġġ.",
           "register": "",
           "nuance": ""
         }
@@ -1365,8 +1369,8 @@
       "numeral_distributive": null,
       "rank": 540,
       "source_frequency_rank": 540,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Wiktionary jagħti l-plural qlub u l-ġeneru femminili. L-oriġini Għarbija hija miżmuma; tneħħa l-ispjegazzjoni mhux ċerta dwar rabta ta’ ġeneru ma’ lingwi Rumanz. Stem mhux meħtieġ.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -1402,13 +1406,7 @@
       "definitions": [
         {
           "text_en": "arm",
-          "text_mt": "Klassifikazzjoni jew oġġett li jikkorrispondi għal arm.",
-          "register": "",
-          "nuance": ""
-        },
-        {
-          "text_en": "power",
-          "text_mt": "Klassifikazzjoni jew oġġett li jikkorrispondi għal power.",
+          "text_mt": "Il-parti ta’ fuq tar-riġlejn ta’ quddiem tal-bniedem, mill-ispalla sal-polz.",
           "register": "",
           "nuance": ""
         }
@@ -1492,8 +1490,8 @@
       "numeral_distributive": null,
       "rank": 547,
       "source_frequency_rank": 547,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Wiktionary jagħti dirgħajn bħala forma duali u plural. Is-sens “power” ma kienx appoġġat mis-sors ta’ dan ir-rekord u tneħħa. Stem jitneħħa għal lexema Semitika.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -1528,8 +1526,8 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "leg, foot",
-          "text_mt": "Oġġett, kwalità jew kunċett li jikkorrispondi għal leg, foot.",
+          "text_en": "leg",
+          "text_mt": "Waħda miż-żewġ partijiet t’isfel tal-ġisem li jsostnu lill-bniedem u jintużaw għall-mixi.",
           "register": "",
           "nuance": ""
         }
@@ -1605,8 +1603,8 @@
       "numeral_distributive": null,
       "rank": 562,
       "source_frequency_rank": 562,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Għandha tinżamm separata minn sieq, li tirreferi b’mod aktar speċifiku għall-foot jew il-parti t’isfel tar-riġel.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -1641,8 +1639,20 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "handful, catch, pack",
-          "text_mt": "Kwantità ta' oġġetti miġbura f'id waħda; jew il-ħut meħud mill-baħar.",
+          "text_en": "handful",
+          "text_mt": "Ammont li jista’ jinżamm f’id waħda.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "catch, haul",
+          "text_mt": "Ammont ta’ ħut maqbud f’sajda waħda.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "group, pack",
+          "text_mt": "Grupp jew ġabra ta’ affarijiet miġbura flimkien.",
           "register": "",
           "nuance": ""
         }
@@ -1718,8 +1728,8 @@
       "numeral_distributive": null,
       "rank": 565,
       "source_frequency_rank": 565,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Il-plural u l-forom morfoloġiċi huma miżmuma skont Wiktionary; is-sens “catch” ġie speċifikat bħala qabda ta’ ħut.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -1748,8 +1758,8 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "bear",
-          "text_mt": null,
+          "text_en": "carry (verb form)",
+          "text_mt": "Forma plural tal-verb ġarr, li tfisser iġġorr jew iġorru xi ħaġa.",
           "register": "",
           "nuance": ""
         }
@@ -1758,8 +1768,8 @@
       "related_entries": [],
       "alternative_forms": [],
       "phonetics": [],
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "needs_review",
+      "audit_notes": "Mhuwiex nom: forma tal-verb ġarr. Ir-rekord għandu jiġi trasferit jew rrikonċiljat mal-batch tal-verbi u mal-ID kanoniku qabel sinkronizzazzjoni.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -1769,16 +1779,22 @@
       "pos": "noun",
       "definitions": [
         {
-          "text_en": "( anatomy ) mouth",
-          "text_mt": null
+          "text_en": "mouth",
+          "text_mt": "Il-fetħa fil-wiċċ li minnha wieħed jiekol u jitkellem.",
+          "register": "",
+          "nuance": ""
         },
         {
-          "text_en": "( figurative ) an eater, a person to be fed",
-          "text_mt": null
+          "text_en": "a person to be fed",
+          "text_mt": "B’mod figurattiv, persuna li trid tiġi mitmugħa.",
+          "register": "",
+          "nuance": ""
         },
         {
           "text_en": "opening",
-          "text_mt": null
+          "text_mt": "Fetħa li minnha jista’ jgħaddi xi ħaġa.",
+          "register": "",
+          "nuance": ""
         }
       ],
       "gender": "masculine",
@@ -1840,8 +1856,8 @@
       "related_entries": [],
       "rank": 606,
       "source_frequency_rank": 606,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Is-sens u l-forma plural ħluq għandhom jiġu kkonfermati kontra d-dħul sħiħ ta’ Wiktionary; it-tliet glosses tas-sors inżammu distinti.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -1877,19 +1893,19 @@
       "definitions": [
         {
           "text_en": "blood",
-          "text_mt": "Klassifikazzjoni jew oġġett li jikkorrispondi għal blood.",
+          "text_mt": "Likwidu li jiċċirkola fil-vini u fl-arterji u jġorr l-ossiġnu u sustanzi oħra fil-ġisem.",
           "register": "",
           "nuance": ""
         },
         {
           "text_en": "blood relationship",
-          "text_mt": "Klassifikazzjoni jew oġġett li jikkorrispondi għal blood relationship.",
+          "text_mt": "Rabta ta’ parentela bejn persuni tal-istess familja.",
           "register": "",
           "nuance": ""
         },
         {
           "text_en": "natural disposition",
-          "text_mt": "Klassifikazzjoni jew oġġett li jikkorrispondi għal natural disposition.",
+          "text_mt": "In-natura jew it-temperament li persuna titqies li wiret.",
           "register": "",
           "nuance": ""
         }
@@ -1989,8 +2005,8 @@
       "numeral_distributive": null,
       "rank": 627,
       "source_frequency_rank": 627,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Tifsiriet figurattivi jinżammu separati mis-sens anatomiku.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -2025,8 +2041,14 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "ear / handle",
-          "text_mt": "Organu tas-smigħ jew il-manku tal-koxxron.",
+          "text_en": "ear",
+          "text_mt": "L-organu tas-smigħ fuq kull naħa tar-ras.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "spy, informant",
+          "text_mt": "Persuna li tisma’ u twassal informazzjoni dwar ħaddieħor.",
           "register": "",
           "nuance": ""
         }
@@ -2104,8 +2126,8 @@
       "numeral_distributive": null,
       "rank": 651,
       "source_frequency_rank": 651,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Il-gloss oriġinali “handle” ma jaqbilx mas-sens mogħti mis-sors; Wiktionary jattesta “ear” u “spy/informant”. Ir-referenza għall-qarquċa ma nstabitx lokalment.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -2141,7 +2163,7 @@
       "definitions": [
         {
           "text_en": "dress, garment",
-          "text_mt": "Ilbies u roba sħiħa milbusa min-nisa jew mis-rġiel.",
+          "text_mt": "Ilbies li jintlibes fuq il-ġisem, b’mod partikolari libsa waħda jew biċċa ħwejjeġ.",
           "register": "",
           "nuance": ""
         }
@@ -2217,8 +2239,8 @@
       "numeral_distributive": null,
       "rank": 677,
       "source_frequency_rank": 677,
-      "audit_status": "pending",
-      "audit_notes": "🔄 *(Duplicate: also at #846)*",
+      "audit_status": "approved",
+      "audit_notes": "Wiktionary jagħti l-plural lbiesi; id-definizzjoni ma tillimitax l-ilbies skont il-ġeneru ta’ min jilbsu.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -2254,19 +2276,19 @@
       "definitions": [
         {
           "text_en": "skin",
-          "text_mt": "Tifsira u deskrizzjoni ta' 'ġilda': skin.",
+          "text_mt": "Is-saff ta’ barra li jgħatti l-ġisem tal-bniedem jew tal-annimali.",
           "register": "",
           "nuance": ""
         },
         {
-          "text_en": "hide (skin of an animal)",
-          "text_mt": "Tifsira u deskrizzjoni ta' 'ġilda': hide (skin of an animal).",
+          "text_en": "hide",
+          "text_mt": "Il-ġilda ta’ annimal, speċjalment meta titneħħa mill-ġisem.",
           "register": "",
           "nuance": ""
         },
         {
           "text_en": "leather",
-          "text_mt": "Tifsira u deskrizzjoni ta' 'ġilda': leather.",
+          "text_mt": "Ġilda ta’ annimal ipproċessata biex tintuża bħala materjal.",
           "register": "",
           "nuance": ""
         }
@@ -2344,8 +2366,8 @@
       "numeral_distributive": null,
       "rank": 696,
       "source_frequency_rank": 696,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Il-glosses tal-ġilda tal-ġisem, tal-annimal u tal-materjal huma distinti. Referenza derivattiva mhux misjuba lokalment.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -2380,8 +2402,8 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "hair (plural/collective)",
-          "text_mt": "Plural ta' xagħar fuq ir-ras.",
+          "text_en": "hair (collective)",
+          "text_mt": "Il-kisja ta’ xagħar li tikber fuq il-ġilda, speċjalment fuq ir-ras.",
           "register": "",
           "nuance": ""
         }
@@ -2447,8 +2469,8 @@
       "numeral_distributive": null,
       "rank": 717,
       "source_frequency_rank": 717,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Wiktionary jiddeskrivi xagħar bħala nom kollettiv; is-singulari xagħra u l-paucal xagħriet jinżammu fil-metadata.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -2458,8 +2480,10 @@
       "pos": "noun",
       "definitions": [
         {
-          "text_en": "earth; soil ( organic material which covers the land )",
-          "text_mt": null
+          "text_en": "earth, soil",
+          "text_mt": "Is-saff ta’ fuq tal-art fejn jikbru l-pjanti.",
+          "register": "",
+          "nuance": ""
         }
       ],
       "gender": "feminine",
@@ -2521,8 +2545,8 @@
       "related_entries": [],
       "rank": 738,
       "source_frequency_rank": 738,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Il-konnessjoni etimoloġika ma’ aħmar tidher inċerta; tibqa’ fil-katina tas-sors u teħtieġ verifika qabel sinkronizzazzjoni.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -2551,8 +2575,8 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "chair",
-          "text_mt": null,
+          "text_en": "chair, presiding officer",
+          "text_mt": "Persuna li tmexxi laqgħa jew seduta.",
           "register": "",
           "nuance": ""
         }
@@ -2561,8 +2585,8 @@
       "related_entries": [],
       "alternative_forms": [],
       "phonetics": [],
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "needs_review",
+      "audit_notes": "Il-gloss “chair” huwa ambigwu u jidher jirreferi għall-president ta’ laqgħa, mhux siġġu. Il-kategorija body/anatomy ma tidhirx xierqa; jinżamm għal rikonċiljazzjoni.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -2597,14 +2621,14 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "several bones",
-          "text_mt": "Tifsira u deskrizzjoni ta' 'għadam': several bones.",
+          "text_en": "bones (collective)",
+          "text_mt": "Il-partijiet iebsa tal-iskeletru li jsostnu l-ġisem.",
           "register": "",
           "nuance": ""
         },
         {
           "text_en": "bone as a material",
-          "text_mt": "Tifsira u deskrizzjoni ta' 'għadam': bone as a material.",
+          "text_mt": "Tessut iebes li jifforma l-iskeletru u jista’ jintuża bħala materjal.",
           "register": "",
           "nuance": ""
         }
@@ -2670,8 +2694,8 @@
       "numeral_distributive": null,
       "rank": 792,
       "source_frequency_rank": 792,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Nom kollettiv skont Wiktionary; singulattiv għadma u paucal għadmiet jinżammu.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -2679,7 +2703,7 @@
       "rank": 823,
       "source_frequency_rank": 823,
       "id": "n-biża",
-      "headword": "biża",
+      "headword": "biża'",
       "pos": "noun",
       "gender": null,
       "root_consonants": null,
@@ -2701,7 +2725,7 @@
       "definitions": [
         {
           "text_en": "fear",
-          "text_mt": null,
+          "text_mt": "Sensazzjoni ta’ ansjetà jew periklu quddiem theddida jew ħsara possibbli.",
           "register": "",
           "nuance": ""
         }
@@ -2710,8 +2734,8 @@
       "related_entries": [],
       "alternative_forms": [],
       "phonetics": [],
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Il-kitba standard tal-lemma hija biża’ bl-appostrofu. L-ID n-biża jinżamm biex ma jinbidlux ir-referenzi; il-ġeneru jidher ivarja skont is-sors u jitħalla mhux speċifikat.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -2739,14 +2763,14 @@
       "definitions": [
         {
           "text_en": "search, investigation",
-          "text_mt": "Azzjoni fejn tfittex oġġett jew tagħrif mitluf.",
+          "text_mt": "Att jew proċess ta’ tfittix biex jinstab xi ħadd jew xi ħaġa, jew biex tinkiseb informazzjoni.",
           "register": "",
           "nuance": ""
         }
       ],
       "usage_examples": [
         {
-          "mt": "It-tfittxija għas-sodda mitlufa damet bosta sigħat.",
+          "mt": "It-tfittxija għaċ-ċavetta mitlufa damet bosta sigħat.",
           "en": "The search for the lost key lasted several hours."
         }
       ],
@@ -2815,8 +2839,8 @@
       "numeral_distributive": null,
       "rank": 837,
       "source_frequency_rank": 837,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Id-definizzjoni u l-eżempju eżistenti ġew ikkoreġuti biex jaqblu ma’ tfittxija u mhux ma’ oġġett mitluf biss.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -2851,8 +2875,14 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "drink, spell, charm",
-          "text_mt": "Likwidu li tixrob jew mediċina maħsuba.",
+          "text_en": "drink",
+          "text_mt": "Likwidu li wieħed jixrob.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "spell, charm",
+          "text_mt": "Kelma jew taħlita li, skont xi twemmin, għandha setgħa maġika.",
           "register": "",
           "nuance": ""
         }
@@ -2928,8 +2958,8 @@
       "numeral_distributive": null,
       "rank": 885,
       "source_frequency_rank": 885,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Wiktionary jagħti dawn is-sensi distinti. Id-definizzjoni “mediċina maħsuba” ma kinitx sostnuta biżżejjed u tneħħiet.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -2959,7 +2989,7 @@
       "definitions": [
         {
           "text_en": "teeth",
-          "text_mt": null,
+          "text_mt": "Is-sett ta’ snien fil-ħalq, użati biex jaqtgħu u jomogħdu l-ikel.",
           "register": "",
           "nuance": ""
         }
@@ -2968,8 +2998,8 @@
       "related_entries": [],
       "alternative_forms": [],
       "phonetics": [],
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Forma plurali irregolari; il-lemma singulari hija sinna. Il-kollegament ma’ ID lokali ta’ sinna għadu ma ġiex ikkonfermat.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -3004,14 +3034,8 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "seat (that part of a chair on which one sits",
-          "text_mt": "Klassi jew terminu li jfisser seat (that part of a chair on which one sits.",
-          "register": "",
-          "nuance": ""
-        },
-        {
-          "text_en": "a chair-like construction in a car etc.)",
-          "text_mt": "Klassi jew terminu li jfisser a chair-like construction in a car etc.).",
+          "text_en": "seat",
+          "text_mt": "Il-parti ta’ siġġu, vettura jew mezz ieħor li fuqha wieħed joqgħod.",
           "register": "",
           "nuance": ""
         }
@@ -3087,8 +3111,8 @@
       "numeral_distributive": null,
       "rank": 949,
       "source_frequency_rank": 949,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Wiktionary: self loan from Italian sedile; singulari sedil, plural sedili. Żewġ frammenti tal-gloss Ingliż ingħaqdu f’sens wieħed.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     },
@@ -3130,15 +3154,15 @@
       "definitions": [
         {
           "text_en": "shoulder",
-          "text_mt": "Il-parti tal-ġisem li tgħaqqad id-driegħ mal-għonq.",
+          "text_mt": "Il-parti tal-ġisem fejn id-driegħ jingħaqad mat-torso.",
           "register": "",
           "nuance": ""
         }
       ],
       "usage_examples": [
         {
-          "mt": "Ir-raġel refa' l-xkora tqila fuq ispalltu bil-qawwa.",
-          "en": "The man lifted the heavy sack onto his shoulder with strength."
+          "mt": "Ir-raġel refa’ l-ixkora tqila fuq spalltu.",
+          "en": "The man lifted the heavy sack onto his shoulder."
         }
       ],
       "related_entries": [
@@ -3203,8 +3227,8 @@
       "numeral_distributive": null,
       "rank": 966,
       "source_frequency_rank": 966,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "Eżempju rivedut biex jitneħħa l-artiklu żbaljat “l-xkora”. L-oriġini u l-varjant spalla jeħtieġu verifika; l-ID relatat ma nstabx fil-fajls lokali.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy"
     }

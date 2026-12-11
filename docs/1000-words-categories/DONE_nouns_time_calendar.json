@@ -1,0 +1,154 @@
+{
+  "category_id": "nouns_time_calendar",
+  "category_title": "Nouns: Time, Seasons & Calendar",
+  "total_entries": 0,
+  "entries": [],
+  "source_rows_total": 16,
+  "source_row_mappings": [
+    {
+      "source_form": "ħin",
+      "source_id": "n-ħin",
+      "rank": 43,
+      "source_pos": "noun",
+      "target_entry_id": "n-ħin",
+      "target_file": "DONE_time_calendar.json",
+      "mapping_note": "Raw source rank for the canonical time noun."
+    },
+    {
+      "source_form": "jum",
+      "source_id": "n-jum",
+      "rank": 177,
+      "source_pos": "noun",
+      "target_entry_id": "n-jum",
+      "target_file": "DONE_time_calendar.json",
+      "mapping_note": "Raw source row has two senses, 24-hour day and daytime; both map to canonical jum."
+    },
+    {
+      "source_form": "medda",
+      "source_id": "n-medda",
+      "rank": 241,
+      "source_pos": "noun",
+      "target_entry_id": "n-medda",
+      "target_file": "DONE_time_calendar.json",
+      "mapping_note": "Time-span sense maps to the canonical time entry; a duplicate ID exists in another DONE batch and is not copied."
+    },
+    {
+      "source_form": "lejl",
+      "source_id": "n-lejl",
+      "rank": 246,
+      "source_pos": "noun",
+      "target_entry_id": "n-lejl",
+      "target_file": "DONE_time_calendar.json",
+      "mapping_note": "Raw night noun maps to the existing canonical noun."
+    },
+    {
+      "source_form": "nofsinhar",
+      "source_id": "n-nofsinhar",
+      "rank": 340,
+      "source_pos": "noun",
+      "target_entry_id": "n-nofsinhar",
+      "target_file": "DONE_time_calendar.json",
+      "mapping_note": "Both noon and south senses are already represented in the canonical entry."
+    },
+    {
+      "source_form": "Ġimgħa",
+      "source_id": "n-ġimgħa",
+      "rank": 431,
+      "source_pos": "noun",
+      "target_entry_id": "n-ġimgħa",
+      "target_file": "DONE_time_calendar.json",
+      "mapping_note": "Capitalized source form and Friday sense match the existing weekday entry."
+    },
+    {
+      "source_form": "minuta",
+      "source_id": "n-minuta",
+      "rank": 441,
+      "source_pos": "noun",
+      "target_entry_id": "n-minuta",
+      "target_file": "DONE_time_calendar.json",
+      "mapping_note": "Raw unit-of-time rank maps to the canonical loan noun."
+    },
+    {
+      "source_form": "siegħa",
+      "source_id": "n-siegħa",
+      "rank": 453,
+      "source_pos": "noun",
+      "target_entry_id": "n-siegħa",
+      "target_file": "DONE_time_calendar.json",
+      "mapping_note": "Raw hour noun maps to the canonical entry."
+    },
+    {
+      "source_form": "filgħodu",
+      "source_id": "adv-filgħodu",
+      "rank": 475,
+      "source_pos": "noun",
+      "target_entry_id": "adv-filgħodu",
+      "target_file": "DONE_time_calendar.json",
+      "mapping_note": "The raw row has a noun POS field, but its adverb ID and “in the morning” gloss map to the existing adverb."
+    },
+    {
+      "source_form": "sajf",
+      "source_id": "n-sajf",
+      "rank": 557,
+      "source_pos": "noun",
+      "target_entry_id": "n-sajf",
+      "target_file": "DONE_time_calendar.json",
+      "mapping_note": "Raw summer noun maps to the canonical season entry."
+    },
+    {
+      "source_form": "xitwa",
+      "source_id": "n-xitwa",
+      "rank": 571,
+      "source_pos": "noun",
+      "target_entry_id": "n-xitwa",
+      "target_file": "DONE_time_calendar.json",
+      "mapping_note": "Raw winter noun maps to the canonical season entry."
+    },
+    {
+      "source_form": "xahar",
+      "source_id": "n-xahar",
+      "rank": 590,
+      "source_pos": "noun",
+      "target_entry_id": "n-xahar",
+      "target_file": "DONE_time_calendar.json",
+      "mapping_note": "Both month and monthly-pay senses map to the existing entry."
+    },
+    {
+      "source_form": "daqqa",
+      "source_id": "adv-daqqa",
+      "rank": 625,
+      "source_pos": "noun",
+      "target_entry_id": "adv-daqqa",
+      "target_file": "DONE_misc_remnants.json",
+      "mapping_note": "The source rank and “sometimes” gloss map to the adverb entry; raw POS field is inconsistent with its ID."
+    },
+    {
+      "source_form": "perjodu",
+      "source_id": "n-perjodu",
+      "rank": 782,
+      "source_pos": "noun",
+      "target_entry_id": "n-perjodu",
+      "target_file": "DONE_time_calendar.json",
+      "mapping_note": "Raw source rank maps to the canonical loan noun."
+    },
+    {
+      "source_form": "nixxiegħa",
+      "source_id": "n-nixxiegħa",
+      "rank": 822,
+      "source_pos": "noun",
+      "target_entry_id": "n-nixxiegħa",
+      "target_file": "DONE_misc_remnants.json",
+      "mapping_note": "Raw spring/stream sense maps to the existing canonical noun."
+    },
+    {
+      "source_form": "filgħaxija",
+      "source_id": "adv-filgħaxija",
+      "rank": 939,
+      "source_pos": "noun",
+      "target_entry_id": "adv-filgħaxija",
+      "target_file": "DONE_time_calendar.json",
+      "mapping_note": "Raw “in the evening” row maps to the existing adverb entry."
+    }
+  ],
+  "audit_notes": "Every raw row is represented by a source-row mapping to an existing canonical DONE entry. No duplicate dictionary entries were created."
+}

@@ -1,0 +1,2006 @@
+{
+  "category_id": "nouns_objects_materials",
+  "category_title": "Nouns: Objects, Tools & Materials",
+  "total_entries": 18,
+  "entries": [
+    {
+      "id": "n-paġna",
+      "headword": "paġna",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-paġn-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: paġna",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/pa%C4%A1na",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "pagina",
+          "definition": "variant of pàggina",
+          "pronunciation": "paġina"
+        },
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "pàgina",
+          "definition": "variant of pàggina",
+          "pronunciation": "paġina"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "pāgina",
+          "definition": "a written page, leaf, sheet ( transferred ) a piece of writing a ( bronze ) plaque on the pedestal for statues listing the person 's titles, offices and merits ( Medieval Latin ) a legal document ( charter, will )",
+          "pronunciation": "pāgina"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "page",
+          "text_mt": "Wiċċ ta’ ktieb, gazzetta jew dokument li jġorr test jew immaġni.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Fetaħ il-paġna għaxra tal-ktieb biex jaqra l-kapitlu.",
+          "en": "He opened page ten of the book to read the chapter."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈpɐd͡ʒ.nɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "paġni",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 204,
+      "source_frequency_rank": 204,
+      "audit_status": "needs_review",
+      "audit_notes": "Wiktionary attests feminine paġna, plural paġni, and Italian/Sicilian origin. Affix segmentation is recorded as human review.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "paġna",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "paġna",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "n-karta",
+      "headword": "karta",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-kart-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: karta",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/karta",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "carta",
+          "definition": null,
+          "pronunciation": "karta"
+        },
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "carta",
+          "definition": null,
+          "pronunciation": "karta"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "charta",
+          "definition": "papyrus, paper"
+        },
+        {
+          "relationship": "From",
+          "language": "Ancient Greek",
+          "term": "χάρτης",
+          "definition": "sheet of paper; paper",
+          "pronunciation": "ħartis"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "paper",
+          "text_mt": "Materjal irqiq magħmul minn fibri, użat għall-kitba, l-istampar u l-ippakkjar.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "sheet of paper",
+          "text_mt": "Folja waħda magħmula mill-materjal użat għall-kitba jew l-istampar.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "card",
+          "text_mt": "Biċċa materjal riġidu li fuqha jkun hemm informazzjoni jew stampa.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "documents",
+          "text_mt": "Dokumenti jew karti li juru informazzjoni jew jagħtu prova uffiċjali.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Kiteb in-noti tiegħu fuq karta bajda b'pinna bajda.",
+          "en": "He wrote his notes on a white sheet of paper with a black pen."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈkɐr.tɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 285,
+      "source_frequency_rank": 285,
+      "audit_status": "needs_review",
+      "audit_notes": "Raw plural karten was removed because it is not attested on the cited Maltese entry. The plural paradigm and senses need a Maltese source check.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "karta",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "karta",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "n-rota",
+      "headword": "rota",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-rot-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: rota",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/rota",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "rota",
+          "definition": null,
+          "pronunciation": "rota"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "rota",
+          "definition": null
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "wheel",
+          "text_mt": "Parti ċirkolari li ddur fuq fus u tgħin vettura jew magna timxi.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "bicycle",
+          "text_mt": "Vettura ħafifa b’żewġ roti, misjuqa bil-pedali.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈrɔː.tɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "roti",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 356,
+      "source_frequency_rank": 356,
+      "audit_status": "approved",
+      "audit_notes": "Human reviewer approved the wheel and bicycle senses and plural roti. Wiktionary attests feminine rota, plural roti, the wheel and bicycle senses, and borrowing from Sicilian rota, ultimately from Latin rota. The generic example was removed because no source attestation was identified. No direct Il-Miklem entry was located during this review. Stem -rot- and suffix -a remain recorded as human review.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "rota",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "rota",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: rota",
+          "url": "https://en.wiktionary.org/wiki/rota",
+          "note": "Attests Maltese feminine rota, plural roti, wheel and bicycle senses, and the Sicilian-to-Latin etymology."
+        }
+      ]
+    },
+    {
+      "id": "n-magna",
+      "headword": "magna",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-magn-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: magna",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/magna",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "màchina",
+          "definition": "automobile, machine",
+          "pronunciation": "makhina"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "machine, engine",
+          "text_mt": "Apparat magħmul minn partijiet li jaħdmu flimkien biex iwettaq xogħol jew jipproduċi moviment.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-magna tal-karozza bdiet taħdem bla ebda storbju.",
+          "en": "The car engine started working without any noise."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [
+        {
+          "headword": "makna",
+          "type": "orthographic"
+        },
+        {
+          "headword": "makina",
+          "type": "orthographic"
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmɐɡ.nɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "magni",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 411,
+      "source_frequency_rank": 411,
+      "audit_status": "needs_review",
+      "audit_notes": "Raw source cites Wiktionary but this pass did not isolate the Maltese section; plural and stem remain needs review.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "magna",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "magna",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "n-kaxxa",
+      "headword": "kaxxa",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-kaxx-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: kaxxa",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/kaxxa",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "cascia",
+          "definition": "box",
+          "pronunciation": "kaxa"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "box, case, chest",
+          "text_mt": "Kontenitur b’ġnub u qiegħ, u spiss b’għatu, li fih jinżammu jew jinġarru oġġetti.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "pot, kitty",
+          "text_mt": "Fond komuni li fih jinġabru flus għal għan jew nefqa partikolari.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "plot",
+          "text_mt": "Katina ta’ ġrajjiet li fuqha tinbena storja jew dramm.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Ftaħt il-kaxxa tal-injam u sibt ittri antiki fiha.",
+          "en": "I opened the wooden box and found old letters inside it."
+        }
+      ],
+      "related_entries": [
+        "n-kaxxabank",
+        "n-kaxxaforti",
+        "n-kaxxarizz",
+        "n-kaxxettun",
+        "n-kaxxier",
+        "n-kexxun"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈkɐʃ.ʃɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "kaxxi",
+          "pattern": "-i"
+        },
+        {
+          "form": "kaxex",
+          "pattern": "1v2v3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 417,
+      "source_frequency_rank": 417,
+      "audit_status": "needs_review",
+      "audit_notes": "The raw file’s three English glosses combine box, money kitty, and plot senses; the sense split and plural kaxex need a further source check. Wiktionary directly attests kaxxa and kaxxi.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "kaxxa",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "kaxxa",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "n-sodda",
+      "headword": "sodda",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "s-d-d",
+      "stem": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: sodda",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/sodda",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "سُدّة",
+          "definition": "door, threshold; seat, bed",
+          "pronunciation": "suddẗ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "bed",
+          "text_mt": "Għamara li fuqha persuna timtedd biex torqod jew tistrieħ.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "It-tifel mar jorqod fis-sodda tiegħu f'ħin uffiċjali.",
+          "en": "The boy went to sleep in his bed at an official time."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈsɔd.dɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "sodod",
+          "pattern": "1v2v3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "o--",
+      "vowel_set_pl": "o-o",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 504,
+      "source_frequency_rank": 504,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests feminine sodda, root s-d-d, inherited Arabic source, and plural sodod.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "sodda",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "tags": null
+    },
+    {
+      "rank": 550,
+      "source_frequency_rank": 550,
+      "id": "n-materjal",
+      "headword": "materjal",
+      "pos": "noun",
+      "gender": "m",
+      "root_consonants": null,
+      "stem": "-materjal-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "material",
+          "text_mt": "Sustanza jew taħlita ta’ sustanzi li minnha ssir xi ħaġa jew li tintuża għal għan partikolari.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/mɐt.ˈɛr.jɐl/",
+          "notes": "System-generated IPA and syllable breaks. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Raw row has no Maltese source citation; headword, sense, and inflection need an attested Maltese source. Glosbe explicitly labels Maltese materjal as a masculine noun; gender recorded from that attestation.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "materjal",
+      "plural_form": null,
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "tags": null,
+      "plural_forms": null,
+      "attestation_sources": [
+        {
+          "title": "Glosbe, English–Maltese dictionary: “material”",
+          "url": "https://glosbe.com/en/mt/material",
+          "note": "Labels materjal as a masculine noun."
+        }
+      ]
+    },
+    {
+      "id": "n-ħġieġ",
+      "headword": "ħġieġ",
+      "pos": "noun",
+      "definitions": [
+        {
+          "text_en": "glass",
+          "text_mt": "Materjal iebes u fraġli, ġeneralment trasparenti, magħmul bit-tidwib tar-ramel u sustanzi oħra.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "gender": "masculine",
+      "root_consonants": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_title": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7%C4%A1ie%C4%A1",
+      "source_citation": "Wiktionary: ħġieġ",
+      "source_publisher": "Wiktionary",
+      "tags": null,
+      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "زُجاج",
+          "definition": "glass",
+          "pronunciation": "zujâj"
+        }
+      ],
+      "is_collective": 1,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": "ħġieġa",
+      "dual_form": null,
+      "paucal_form": "ħġiġiet",
+      "feminine_form": "ħġieġa",
+      "masculine_form": "ħġieġ",
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "verb_form": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "alternative_forms": [
+        {
+          "headword": "żġieġ",
+          "type": "orthographic variant"
+        }
+      ],
+      "related_entries": [],
+      "rank": 577,
+      "source_frequency_rank": 577,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests collective ħġieġ, singulative ħġieġa and paucal ħġiġiet. The Arabic pronunciation is provided for the foreign-script etymon.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "ħġieġ",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "stem": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ħd͡ʒɪːt͡ʃ/",
+          "notes": "Wiktionary gives /ˈħd͡ʒɪːt͡ʃ/: it confirms a single syllable and long /ɪː/. The system candidate agrees; the stress mark is omitted for a monosyllable."
+        }
+      ]
+    },
+    {
+      "id": "n-ċavetta",
+      "headword": "ċavetta",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-ċavett-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: ċavetta",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%8Bavetta",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "ciavetta",
+          "definition": null,
+          "pronunciation": "xavetta"
+        },
+        {
+          "relationship": "Of",
+          "language": "Latin",
+          "term": "clavis",
+          "definition": null
+        },
+        {
+          "relationship": "Cognate to",
+          "language": "Italian",
+          "term": "chiavetta",
+          "definition": null,
+          "pronunciation": "khiavetta"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "key",
+          "text_mt": "Oġġett żgħir tal-metall jew materjal ieħor li jintuża biex jiftaħ jew jagħlaq serratura.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/t͡ʃɐˈvɛt.tɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "ċwievet",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 690,
+      "source_frequency_rank": 690,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests feminine ċavetta, plural ċwievet, key sense, and Sicilian source ciavetta. The exact plural pattern remains a human morphological analysis. The pattern is left unset because the raw radical template is not valid for the loanword.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "ċavetta",
+      "stem_affixes": [
+        {
+          "affix": "-etta",
+          "position": "suffix",
+          "source_form": "ċavetta",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "n-ħadid",
+      "headword": "ħadid",
+      "pos": "noun",
+      "definitions": [
+        {
+          "text_en": "iron",
+          "text_mt": "Element kimiku metalliku, użat waħdu jew f’ligi biex isiru għodod u strutturi.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "gender": "masculine",
+      "root_consonants": "ħ-d-d",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_title": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7adid",
+      "source_citation": "Wiktionary: ħadid",
+      "source_publisher": "Wiktionary",
+      "tags": null,
+      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "حَدِيد",
+          "definition": "barbell, iron, iron",
+          "pronunciation": "ħadîd"
+        }
+      ],
+      "is_collective": 1,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": "ħadida",
+      "dual_form": null,
+      "paucal_form": "ħadidiet",
+      "feminine_form": "ħadida",
+      "masculine_form": "ħadid",
+      "plural_forms": [
+        {
+          "form": "ħdejjed",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "a-i",
+      "vowel_set_pl": "e-e",
+      "vowel_set_dual": null,
+      "vowel_set_opp": "a-i-a",
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "verb_form": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "alternative_forms": [],
+      "related_entries": [
+        "n-ħadida-tal-mogħdija"
+      ],
+      "rank": 691,
+      "source_frequency_rank": 691,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary directly attests root ħ-d-d, collective use, singulative ħadida, plural ħdejjed, and paucal ħadidiet.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "ħadid",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "stem": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ħɐ.ˈdɪːt/",
+          "notes": "Wiktionary gives /ħaˈdiːt/: it supports second-syllable stress and long /iː/. Kept the project mappings /ɐ/ and /ɪː/; system candidate /ˈħɐd.ɪt/ had the wrong stress, length, and break."
+        }
+      ]
+    },
+    {
+      "rank": 709,
+      "source_frequency_rank": 709,
+      "id": "n-metall",
+      "headword": "metall",
+      "pos": "noun",
+      "gender": "m",
+      "root_consonants": null,
+      "stem": "-metall-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "metal",
+          "text_mt": "Materjal li normalment imexxi s-sħana u l-elettriku, u li jista’ jiġi ffurmat jew maħdum.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmɛt.ɐll/",
+          "notes": "System-generated IPA and syllable break. The cited 1000-word source confirms the lemma and gloss but provides no word-specific vowel-length marking; word-final /ll/ can vary in length."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Raw row has no Maltese source citation; headword, sense, and inflection need an attested Maltese source. Consonant-final inanimate Maltese noun; masculine under the project gender rule; source-level sense review remains open.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "metall",
+      "plural_form": null,
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "tags": null,
+      "plural_forms": null
+    },
+    {
+      "id": "n-arloġġ",
+      "headword": "arloġġ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-arloġġ-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: arloġġ",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/arlo%C4%A1%C4%A1",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "raloggiu",
+          "definition": null,
+          "pronunciation": "ralogġu"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "hōrologium",
+          "definition": null,
+          "pronunciation": "hōrologium"
+        },
+        {
+          "relationship": "Borrowed from",
+          "language": "Ancient Greek",
+          "term": "ὡρολόγιον",
+          "definition": null,
+          "pronunciation": "orolójon"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "clock, watch",
+          "text_mt": "Apparat li jkejjel u juri l-ħin.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "L-arloġġ tal-ħajt daqq fit-tnax ta' nofsinhar.",
+          "en": "The wall clock struck twelve noon."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɐr.lɔd͡ʒt͡ʃ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "arloġġi",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 831,
+      "source_frequency_rank": 831,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary directly attests the cited lemma, sense, and/or inflection. Maltese Il-Miklem additional check was not available through the current browser source.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "arloġġ",
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "rank": 862,
+      "source_frequency_rank": 862,
+      "id": "n-korda",
+      "headword": "korda",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-kord-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "cord",
+          "text_mt": "Ħabel irqiq jew ġabra ta’ wajers magħqudin li tintuża biex torbot, tgħaqqad jew tmexxi sinjal jew kurrent.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈkɔr.dɐ/",
+          "notes": "System-generated IPA and syllable break. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Gender assigned feminine under the project rule for the noun ending in -a. The cited Maltese lexical entry gives plural kordi; other lexical review remains open.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "korda",
+      "plural_form": null,
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "korda",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null,
+      "plural_forms": null,
+      "attestation_sources": [
+        {
+          "title": "Viccionari: korda",
+          "url": "https://ca.wiktionary.org/wiki/korda",
+          "note": "Maltese entry labels korda feminine and gives plural kordi."
+        }
+      ]
+    },
+    {
+      "id": "n-qoxra",
+      "headword": "qoxra",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "q-x-r",
+      "stem": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: qoxra",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/qoxra",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "قِشْرَة",
+          "definition": "peel, bark, cortex",
+          "pronunciation": "qixraẗ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "bark, shell, rind, crust, book cover",
+          "text_mt": "Saff ta’ barra li jgħatti jew jipproteġi frotta, siġra, bajda, oġġett jew ktieb.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Neħħew il-qoxra tal-larinġa qabel ma kielha.",
+          "en": "They removed the orange peel before he ate it."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [
+        {
+          "headword": "qixra",
+          "type": "orthographic"
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈʔɔʃ.rɐ/",
+          "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈqɔʃ.rɐ/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": "qoxriet",
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "qxur",
+          "pattern": "12u3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "o--",
+      "vowel_set_pl": "--u",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 899,
+      "source_frequency_rank": 899,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests qxur as the plural of qoxra. Pattern normalized to 12u3, matching the vowel u in the attested broken plural.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "qoxra",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "tags": null
+    },
+    {
+      "id": "n-azzar",
+      "headword": "azzar",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-azzar-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: azzar",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/azzar",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "azzaru",
+          "definition": null,
+          "pronunciation": "azzaru"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "aciarium",
+          "definition": null
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "steel",
+          "text_mt": "Liga tal-ħadid u tal-karbonju, iebsa u b’saħħitha, użata fil-bini u fil-manifattura.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [
+        "v-azzara",
+        "adj-azzari"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɐtˈt͡sɐːr/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 920,
+      "source_frequency_rank": 920,
+      "audit_status": "needs_review",
+      "audit_notes": "Wiktionary is cited in the raw row, but the cited page and sense were not confirmed in this pass; stem segmentation remains human review.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "azzar",
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "n-ħabel",
+      "headword": "ħabel",
+      "pos": "noun",
+      "definitions": [
+        {
+          "text_en": "rope",
+          "text_mt": "Ħaġa twila u flessibbli magħmula minn fibri jew wajers mibrumin flimkien, użata biex jintrabat jew jinġarr piż.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "enclosure, strip",
+          "text_mt": "Strixxa jew faxxa li tagħlaq jew tissepara biċċa art.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "coil spring",
+          "text_mt": "Molla magħmula minn materjal imdawwar f’forma ta’ spirali.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "gender": "masculine",
+      "root_consonants": "ħ-b-l",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_title": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7abel",
+      "source_citation": "Wiktionary: ħabel",
+      "source_publisher": "Wiktionary",
+      "tags": null,
+      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "حَبْل",
+          "definition": "beam, cable, cord",
+          "pronunciation": "ħabl"
+        }
+      ],
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "ħbula",
+          "pattern": null
+        },
+        {
+          "form": "eħbiel",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "a-e",
+      "vowel_set_pl": "u-a",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "verb_form": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "alternative_forms": [],
+      "related_entries": [],
+      "rank": 935,
+      "source_frequency_rank": 935,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests the three senses and plural ħbula; eħbiel is marked there as restricted to some place names.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "ħabel",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "stem": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈħɐ.bɛl/",
+          "notes": "Wiktionary gives /ˈħa.bɛl/: it confirms initial stress, the two-syllable break, and no long-vowel mark. Kept the project mapping /ɐ/."
+        }
+      ]
+    },
+    {
+      "id": "n-għodda",
+      "headword": "għodda",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "għ-d-d",
+      "stem": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: għodda",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7odda",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "عُدَّة",
+          "definition": null,
+          "pronunciation": "għuddaẗ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "tool",
+          "text_mt": "Oġġett maħsub biex jgħin persuna twettaq xogħol.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "instrument",
+          "text_mt": "Apparat li jintuża biex titwettaq ħidma jew titkejjel xi ħaġa.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Għodda kien f'postu fil-bini u fl-użu ta' kuljum.",
+          "en": "The għodda was in its proper place in daily use."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɔd.dɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "għodod",
+          "pattern": "1v2v3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "o--",
+      "vowel_set_pl": "o-o",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 942,
+      "source_frequency_rank": 942,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests root għ-d-d and the shared sense tool, instrument, plural għodod.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "għodda",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "tags": null
+    },
+    {
+      "id": "n-proprjetà",
+      "headword": "proprjetà",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-proprjet-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: proprjetà; Government of Malta, Kif tagħżel proprjetà",
+      "source_title": "Wiktionary: proprjetà; Government of Malta: Kif tagħżel proprjetà",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/proprjet%C3%A0; https://www.gov.mt/mt/Life%20Events/Pages/Moving%20to%20Malta/Kif-taghzel-propjeta.aspx",
+      "source_publisher": "Wiktionary; Government of Malta",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "proprietà",
+          "definition": null,
+          "pronunciation": "proprieta"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "property",
+          "text_mt": "Art, bini jew oġġett li jkun legalment ta’ persuna jew entità.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Bnew proprjetà ġdida fl-inħawi tar-Rabat.",
+          "en": "They built a new property in the Rabat area."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [
+        {
+          "headword": "propjetà",
+          "type": "orthographic"
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/prɔp.rjɛˈtɐː/",
+          "notes": "Wiktionary gives /prɔp.rjɛˈtaː/. The project vowel mapping is retained for final long /aː/; syllable division follows the source."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "proprjetajiet",
+          "pattern": "-iet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 985,
+      "source_frequency_rank": 985,
+      "audit_status": "verified",
+      "audit_notes": "Rank 985 is verified as the feminine noun proprjetà, borrowed from Italian proprietà, with plural proprjetajiet. Wiktionary attests the noun, gender, plural, IPA, and property sense; Government of Malta uses it for real estate/property. The definition is limited to property owned by a person or entity, especially land or buildings. The stem segmentation -proprjet- + -à remains marked human_review.",
+      "theme": "Nouns: Objects, Tools & Materials",
+      "theme_id": "nouns_objects_materials",
+      "source_form": "proprjetà",
+      "stem_affixes": [
+        {
+          "affix": "-à",
+          "position": "suffix",
+          "source_form": "proprjetà",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: proprjetà",
+          "url": "https://en.wiktionary.org/wiki/proprjet%C3%A0",
+          "note": "Attests the feminine noun, plural proprjetajiet, Italian etymology, IPA /prɔp.rjɛˈtaː/, and the property sense."
+        },
+        {
+          "title": "Government of Malta: Kif tagħżel proprjetà",
+          "url": "https://www.gov.mt/mt/Life%20Events/Pages/Moving%20to%20Malta/Kif-taghzel-propjeta.aspx",
+          "note": "Confirms current Maltese use of proprjetà for property and real estate."
+        }
+      ]
+    }
+  ],
+  "source_row_mappings": [
+    {
+      "source_form": "xierqa",
+      "rank": 871,
+      "target_entry_id": "adj-xieraq",
+      "target_file": "DONE_adj_quality_evaluation.json",
+      "mapping_note": "Feminine source form normalized to masculine adjective lemma xieraq; Wiktionary identifies xieraq as the active participle of xeraq (to suit, befit)."
+    },
+    {
+      "source_form": "ktieb",
+      "source_id": "n-ktieb",
+      "rank": 251,
+      "target_entry_id": "n-ktieb",
+      "target_file": "DONE_verbs_action_creation.json",
+      "mapping_note": "Canonical noun already exists in the audited root-family batch; raw rank is attached there to avoid a duplicate ID."
+    }
+  ],
+  "source_rows_total": 20
+}

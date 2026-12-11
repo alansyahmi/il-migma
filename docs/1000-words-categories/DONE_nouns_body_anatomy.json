@@ -1,0 +1,3077 @@
+{
+  "category_id": "nouns_body_anatomy",
+  "category_title": "Nouns: Body & Anatomy",
+  "total_entries": 28,
+  "entries": [
+    {
+      "rank": 64,
+      "source_frequency_rank": 64,
+      "id": "n-id",
+      "headword": "id",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "hands",
+          "text_mt": "Iż-żewġ idejn jew il-partijiet tal-ġisem li jintużaw biex taqbad, iżżomm u timmanipula l-affarijiet.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɪt/",
+          "notes": "System-generated. The cited lexical sources attest the lemma and forms but provide no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests feminine noun id and plural idejn.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "idejn",
+      "source_rank_mappings": [
+        {
+          "source_form": "idejn",
+          "rank": 64
+        }
+      ],
+      "plural_forms": [
+        {
+          "form": "idejn",
+          "pattern": "-ejn"
+        }
+      ],
+      "plural_form": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: id",
+          "url": "https://en.wiktionary.org/wiki/id",
+          "note": "Attests feminine noun id and plural idejn."
+        }
+      ],
+      "dual_form": "idejn"
+    },
+    {
+      "id": "n-art",
+      "headword": "art",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "'-r-d",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: art",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/art",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "أَرْض",
+          "definition": null,
+          "pronunciation": "arḍ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "earth, land, soil, country",
+          "text_mt": "Il-wiċċ solidu tal-pjaneta, il-ħamrija li tinħadem jew it-territorju ta’ pajjiż.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Ħadmu l-art b'impenn kbir fir-rebbiegħa.",
+          "en": "They worked the land with great commitment in spring."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [
+        {
+          "headword": "ard",
+          "type": "orthographic"
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɐrt/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "artijiet",
+          "pattern": "-ijiet"
+        },
+        {
+          "form": "iradi",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 70,
+      "source_frequency_rank": 70,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against Wiktionary: attests artijiet and obsolete iradi. Both are retained with their status recorded.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "art",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: art",
+          "url": "https://en.wiktionary.org/wiki/art",
+          "note": "Attests feminine noun art, plural artijiet, and obsolete plural iradi; inherited from Arabic أَرْض (ʔarḍ)."
+        }
+      ]
+    },
+    {
+      "id": "n-ras",
+      "headword": "ras",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "r-'-s",
+      "stem": null,
+      "cv_pattern": "1v3",
+      "morph_pattern": "C1vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: ras",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/ras",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "رَأْس",
+          "definition": "head, vertex, acme",
+          "pronunciation": "ra's"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "head",
+          "text_mt": "Il-parti tal-ġisem li fiha jinsabu l-moħħ u l-organi ewlenin tas-sensi.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "a single animal or person",
+          "text_mt": "Unità ta’ għadd għal persuna jew annimal, speċjalment meta jingħad kemm hemm individwi.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "beginning",
+          "text_mt": "Il-bidu jew l-ewwel parti ta’ xi ħaġa.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "front part",
+          "text_mt": "Il-parti ta’ quddiem ta’ xi ħaġa.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "promontory, headland, cape",
+          "text_mt": "Biċċa art għolja jew ippuntata li tidħol fil-baħar.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "chief, leader",
+          "text_mt": "Persuna li tmexxi grupp jew organizzazzjoni.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "bulb (of garlic)",
+          "text_mt": "Il-basla sħiħa tat-tewm, magħmula minn diversi sinniet.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "top",
+          "text_mt": "Il-parti ta’ fuq ta’ xi ħaġa.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "intellect",
+          "text_mt": "Il-ħila li wieħed jaħseb, jifhem u jiġġudika.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "chapters",
+          "text_mt": "F’xi użi, unità jew taqsima ta’ ktieb.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "L-użu ta' ras kien prominenti u utli ħafna fil-ħajja.",
+          "en": "The use of head was prominent and very useful in life."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈrɐs/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": "rasejn",
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "rjus",
+          "pattern": "12u3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "---",
+      "vowel_set_pl": "---",
+      "vowel_set_dual": "--a",
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 201,
+      "source_frequency_rank": 201,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests feminine noun ras, uncommon dual rasejn, and plural rjus.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "ras",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ras",
+          "url": "https://en.wiktionary.org/wiki/ras",
+          "note": "Attests feminine noun ras, uncommon dual rasejn, and plural rjus."
+        }
+      ]
+    },
+    {
+      "id": "n-għajn",
+      "headword": "għajn",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "għ-y-n",
+      "stem": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: għajn",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7ajn",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "عَيْن",
+          "definition": null,
+          "pronunciation": "għajn"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "eye",
+          "text_mt": "L-organu tas-sens tal-vista.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "the evil eye",
+          "text_mt": "Twemmin f’ħarsa li tista’ ġġib xorti ħażina jew ħsara.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Għajn kien f'postu fil-bini u fl-użu ta' kuljum.",
+          "en": "The għajn was in its proper place in daily use."
+        }
+      ],
+      "related_entries": [
+        "v-għajjen",
+        "n-għatu-tal-għajn"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɐjn/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": "għajnejn",
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "għajnejn",
+          "pattern": "-ejn"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "a--",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 222,
+      "source_frequency_rank": 222,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests feminine noun għajn, eye sense, and plural għajnejn.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "għajn",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: għajn",
+          "url": "https://en.wiktionary.org/wiki/g%C4%A7ajn",
+          "note": "Attests feminine noun għajn, eye sense, and plural għajnejn."
+        }
+      ]
+    },
+    {
+      "id": "intj-ħa",
+      "headword": "ħa",
+      "pos": "interjection",
+      "definitions": [
+        {
+          "text_en": "Used when handing or offering something: here you go",
+          "text_mt": "Espressjoni li tingħad meta tagħti jew toffri xi ħaġa lil xi ħadd, bħal “ħudu” jew “ara”.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "discourse marker",
+          "text_mt": "Partiċella diskorsiva li tista’ tintuża biex tbiddel is-suġġett jew ittaffi jew twaqqaf kelma qawwija.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "gender": null,
+      "root_consonants": "'-ħ-d",
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "source_title": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7a",
+      "source_citation": "Wiktionary: ħa",
+      "source_publisher": "Wiktionary",
+      "tags": null,
+      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "أَخَذَ",
+          "definition": "chow, eat, get",
+          "pronunciation": "aḣađa"
+        }
+      ],
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "verb_form": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "alternative_forms": [],
+      "related_entries": [],
+      "rank": 253,
+      "source_frequency_rank": 253,
+      "audit_status": "needs_review",
+      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "ħa",
+      "stem": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ħɐː/",
+          "notes": "Wiktionary gives /ħaː/; retained the project vowel mapping /ɐː/. The source indicates a long vowel and a single syllable."
+        }
+      ]
+    },
+    {
+      "id": "n-wiċċ",
+      "headword": "wiċċ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "w-ċ-ċ",
+      "stem": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: wiċċ",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/wi%C4%8B%C4%8B",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "وَجْه",
+          "definition": "face, facet, persona",
+          "pronunciation": "waġh"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "face, surface",
+          "text_mt": "Il-parti ta’ quddiem tar-ras jew il-parti esterna ta’ oġġett.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Naddaf wiċċu mill-ilma wara l-mistrieħ.",
+          "en": "He cleaned his face with water after rest."
+        }
+      ],
+      "related_entries": [
+        "n-twiċċeċ",
+        "n-twiċċiċ",
+        "n-weċċa",
+        "n-wiċċeċ",
+        "n-wiċċieni"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈwɪt͡ʃt͡ʃ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "wċuħ",
+          "pattern": "12uħ"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "i--",
+      "vowel_set_pl": "---",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 271,
+      "source_frequency_rank": 271,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests masculine noun wiċċ, face sense, plural wċuħ, root w-ċ-ċ, and Arabic etymology.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "wiċċ",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: wiċċ",
+          "url": "https://en.wiktionary.org/wiki/wi%C4%8B%C4%8B",
+          "note": "Attests masculine noun wiċċ, face sense, plural wċuħ, root w-ċ-ċ, and Arabic etymology."
+        }
+      ]
+    },
+    {
+      "rank": 316,
+      "source_frequency_rank": 316,
+      "id": "n-korp",
+      "headword": "korp",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "body",
+          "text_mt": "Il-parti ewlenija tal-ġisem li tinsab bejn l-għonq, id-dirgħajn u r-riġlejn.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/kɔrp/",
+          "notes": "System-generated monosyllabic IPA. The cited 1000-word source provides no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "The torso sense is attested in Kliem u Storja under KORP, distinct from the separate clothing sense bodice. Gender, plural, and full morphology still need direct lexicographic verification before database sync. Gender review: masculine by the regular Maltese rule for nouns ending in a consonant. J. Aquilina, Teach Yourself Maltese (1965), p. 52.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "korp",
+      "plural_form": null,
+      "attestation_sources": [
+        {
+          "title": "Kliem u Storja: KORP",
+          "url": "https://kliemustorja.com/k/",
+          "note": "Defines korp as the trunk of the body, and separately as a woman's bodice. This entry uses the trunk/body sense."
+        }
+      ]
+    },
+    {
+      "id": "n-blat",
+      "headword": "blat",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "b-l-t",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: blat",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/blat",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "بَلَاط",
+          "definition": "tiles, paved surface",
+          "pronunciation": "balâṭ"
+        },
+        {
+          "relationship": "From",
+          "language": "Ancient Greek",
+          "term": "πλατεῖα",
+          "definition": null,
+          "pronunciation": "platia"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "rock, stone surface",
+          "text_mt": "Massa jew saff ta’ ġebel iebes li jifforma parti mill-art.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Bnew id-dar fuq il-blat solidu tar-raħal.",
+          "en": "They built the house on the solid rock of the village."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈblɐt/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 1,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": "blata",
+      "dual_form": null,
+      "paucal_form": "blatiet",
+      "feminine_form": "blata",
+      "masculine_form": "blat",
+      "plural_forms": [
+        {
+          "form": "blajjet",
+          "pattern": "12vjjv3"
+        },
+        {
+          "form": "blejjet",
+          "pattern": "12vjjv3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 337,
+      "source_frequency_rank": 337,
+      "audit_status": "needs_review",
+      "audit_notes": "Wiktionary page lookup did not resolve the Maltese entry in this pass. A Maltese dictionary source supports blat and blajjet; the competing plural blejjet remains unverified.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "blat"
+    },
+    {
+      "id": "n-sieq",
+      "headword": "sieq",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "s-w-q",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: sieq",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/sieq",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "سَاق",
+          "definition": null,
+          "pronunciation": "sâq"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "foot, leg",
+          "text_mt": "Il-parti t’isfel tar-riġel li fuqha wieħed joqgħod u jimxi, xi drabi l-parti kollha tar-riġel.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Kisser siequ meta waqa' minn fuq is-sellum u mar l-sptar.",
+          "en": "He broke his leg when he fell from the ladder and went to the hospital."
+        }
+      ],
+      "related_entries": [
+        "n-qasba-tas-sieq"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈsɪːʔ/",
+          "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈsɪːq/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "saqajn",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 366,
+      "source_frequency_rank": 366,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests feminine noun sieq, plural saqajn, foot/leg sense, and Arabic etymology.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "sieq",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: sieq",
+          "url": "https://en.wiktionary.org/wiki/sieq",
+          "note": "Attests feminine noun sieq, plural saqajn, foot/leg sense, and Arabic etymology."
+        }
+      ]
+    },
+    {
+      "id": "n-lingwa",
+      "headword": "lingwa",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-lingw-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: lingwa",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/lingwa",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "lingua",
+          "definition": null,
+          "pronunciation": "lingua"
+        },
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "lingua",
+          "definition": null,
+          "pronunciation": "lingua"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "lingua",
+          "definition": "the tongue"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "language, tongue",
+          "text_mt": "Sistema ta’ kliem u regoli li komunità tuża biex tikkomunika, titkellem u tikteb.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-Malti huwa l-lingwa nazzjonali u uffiċjali tal-pajjiż.",
+          "en": "Maltese is the national and official language of the country."
+        }
+      ],
+      "related_entries": [
+        "n-lingwaġġ",
+        "adj-lingwistiku"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈlɪnɡ.wɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "lingwi",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 399,
+      "source_frequency_rank": 399,
+      "audit_status": "needs_review",
+      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "lingwa",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "lingwa",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review"
+    },
+    {
+      "rank": 446,
+      "source_frequency_rank": 446,
+      "id": "adj-ċar",
+      "headword": "ċar",
+      "pos": "adjective",
+      "gender": null,
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "clear (feminine adjective form)",
+          "text_mt": "Forma femminili tal-aġġettiv, li tindika li xi ħaġa tidher jew tinftiehem faċilment.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/t͡ʃɐːr/",
+          "notes": "Wiktionary gives /t͡ʃaːr/; retained the project vowel mapping /ɐː/. The source confirms a long vowel and a single syllable."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "The source form ċara is feminine singular of ċar; it is mapped to the adjective lemma and should be reconciled with the adjective batch.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "ċara",
+      "source_rank_mappings": [
+        {
+          "source_form": "ċara",
+          "rank": 446
+        }
+      ]
+    },
+    {
+      "id": "n-qalb",
+      "headword": "qalb",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "q-l-b",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: qalb",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/qalb",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "قَلْب",
+          "definition": "heart, anagram, inwardness",
+          "pronunciation": "qalb"
+        },
+        {
+          "relationship": "From",
+          "language": "Italian",
+          "term": "cuore ) are masculine",
+          "definition": null,
+          "pronunciation": "kuore ) are maskuline"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "heart",
+          "text_mt": "L-organu muskolari li jiċċirkola d-demm mal-ġisem, b’estensjoni, iċ-ċentru tas-sentimenti jew tal-kuraġġ.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Qalbu bdiet tħabbat malajr mill-emozzjoni kbira.",
+          "en": "His heart started beating fast from great emotion."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈʔɐlp/",
+          "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈqɐlp/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "qlub",
+          "pattern": "12u3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 540,
+      "source_frequency_rank": 540,
+      "audit_status": "needs_review",
+      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "qalb"
+    },
+    {
+      "id": "n-driegħ",
+      "headword": "driegħ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "d-r-għ",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: driegħ",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/drieg%C4%A7",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "ذِرَاع",
+          "definition": null,
+          "pronunciation": "đirâgħ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "arm",
+          "text_mt": "Il-parti ta’ fuq tar-riġlejn ta’ quddiem tal-bniedem, mill-ispalla sal-polz.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-kelma “driegħ” dehret f'sentenza li tispjega arm.",
+          "en": "The word “driegħ” appeared in a sentence illustrating arm."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈdrɪːħ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": "dirgħajn",
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "dirgħajn",
+          "pattern": null
+        },
+        {
+          "form": "idirgħa",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 547,
+      "source_frequency_rank": 547,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests masculine noun driegħ, dual dirgħajn, and plural dirgħajn or idirgħa.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "driegħ",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: driegħ",
+          "url": "https://en.wiktionary.org/wiki/drieg%C4%A7",
+          "note": "Attests masculine noun driegħ, dual dirgħajn, and plural dirgħajn or idirgħa."
+        }
+      ]
+    },
+    {
+      "id": "n-riġel",
+      "headword": "riġel",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "r-ġ-l",
+      "stem": null,
+      "cv_pattern": "1v2v3",
+      "morph_pattern": "C1vC2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: riġel",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/ri%C4%A1el",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "رِجْل",
+          "definition": "leg, foot, paw",
+          "pronunciation": "riġl"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "leg",
+          "text_mt": "Waħda miż-żewġ partijiet t’isfel tal-ġisem li jsostnu lill-bniedem u jintużaw għall-mixi.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "L-użu ta' riġel kien prominenti u utli ħafna fil-ħajja.",
+          "en": "The use of leg, foot was prominent and very useful in life."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈrɪ.d͡ʒɛl/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "riġlejn",
+          "pattern": "1i23ejn"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "i-e",
+      "vowel_set_pl": "i--",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 562,
+      "source_frequency_rank": 562,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests feminine noun riġel, root r-ġ-l, and plural riġlejn.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "riġel",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: riġel",
+          "url": "https://en.wiktionary.org/wiki/ri%C4%A1el",
+          "note": "Attests feminine noun riġel, root r-ġ-l, and plural riġlejn."
+        }
+      ]
+    },
+    {
+      "id": "n-qabda",
+      "headword": "qabda",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "q-b-d",
+      "stem": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: qabda",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/qabda",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "قَبْضَة",
+          "definition": "fist, grasp, authority",
+          "pronunciation": "qabḍaẗ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "handful",
+          "text_mt": "Ammont li jista’ jinżamm f’id waħda.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "catch, haul",
+          "text_mt": "Ammont ta’ ħut maqbud f’sajda waħda.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "group, pack",
+          "text_mt": "Grupp jew ġabra ta’ affarijiet miġbura flimkien.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Is-sajjieda rritornaw lejn il-port b'qabda kbira ta' ħut frisk.",
+          "en": "The fishermen returned to port with a large catch of fresh fish."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈʔɐb.dɐ/",
+          "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈqɐb.dɐ/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": "qabdtejn",
+      "paucal_form": "qabdiet",
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "qbadi",
+          "pattern": "12a3i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "--a",
+      "vowel_set_dual": "a--",
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 565,
+      "source_frequency_rank": 565,
+      "audit_status": "needs_review",
+      "audit_notes": "The form qbadi is retained with pattern 12a3i; the plural and root need confirmation from a direct Maltese dictionary.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "qabda"
+    },
+    {
+      "rank": 592,
+      "source_frequency_rank": 592,
+      "id": "v-ġorr",
+      "headword": "ġorr",
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "carry (verb form)",
+          "text_mt": "Forma plural tal-verb ġarr, li tfisser iġġorr jew iġorru xi ħaġa.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/d͡ʒɔrr/",
+          "notes": "System-generated monosyllabic IPA. The cited lexical source provides no word-specific IPA or vowel-length marking; final /r/ length is not marked in the system output."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "The source form iġorru is an inflected verb form. It is mapped to ġorr pending cross-file rank mapping.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "iġorru",
+      "source_rank_mappings": [
+        {
+          "source_form": "iġorru",
+          "rank": 592
+        }
+      ]
+    },
+    {
+      "id": "n-ħalq",
+      "headword": "ħalq",
+      "pos": "noun",
+      "definitions": [
+        {
+          "text_en": "mouth",
+          "text_mt": "Il-fetħa fil-wiċċ li minnha wieħed jiekol u jitkellem.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "a person to be fed",
+          "text_mt": "B’mod figurattiv, persuna li trid tiġi mitmugħa.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "opening",
+          "text_mt": "Fetħa li minnha jista’ jgħaddi xi ħaġa.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "gender": "masculine",
+      "root_consonants": "ħ-l-q",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_title": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7alq",
+      "source_citation": "Wiktionary: ħalq",
+      "source_publisher": "Wiktionary",
+      "tags": null,
+      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "حَلْق",
+          "definition": "throat",
+          "pronunciation": "ħalq"
+        }
+      ],
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "ħluq",
+          "pattern": "12u3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "verb_form": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "alternative_forms": [],
+      "related_entries": [],
+      "rank": 606,
+      "source_frequency_rank": 606,
+      "audit_status": "needs_review",
+      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "ħalq",
+      "stem": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ħɐlʔ/",
+          "notes": "Wiktionary gives /ħalʔ/; retained the project vowel mapping /ɐ/. The source confirms a single syllable and no long-vowel mark."
+        }
+      ]
+    },
+    {
+      "id": "n-demm",
+      "headword": "demm",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "d-m-m",
+      "stem": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: demm",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/demm",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "دَم",
+          "definition": null,
+          "pronunciation": "dam"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "blood",
+          "text_mt": "Likwidu li jiċċirkola fil-vini u fl-arterji u jġorr l-ossiġnu u sustanzi oħra fil-ġisem.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "blood relationship",
+          "text_mt": "Rabta ta’ parentela bejn persuni tal-istess familja.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "natural disposition",
+          "text_mt": "In-natura jew it-temperament li persuna titqies li wiret.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-kelma “demm” dehret f'sentenza li tispjega blood.",
+          "en": "The word “demm” appeared in a sentence illustrating blood."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈdɛmm/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "dmija",
+          "pattern": "12ija"
+        },
+        {
+          "form": "dmum",
+          "pattern": "12u3"
+        },
+        {
+          "form": "dmiem",
+          "pattern": null
+        },
+        {
+          "form": "dmijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "e--",
+      "vowel_set_pl": "---",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 627,
+      "source_frequency_rank": 627,
+      "audit_status": "needs_review",
+      "audit_notes": "The supplied plural variants are retained. Only dmum is patterned as 12u3; dmiem remains unpatterned pending direct lexicographic verification.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "demm"
+    },
+    {
+      "id": "n-widna",
+      "headword": "widna",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "'-d-n",
+      "stem": null,
+      "cv_pattern": "wi23a",
+      "morph_pattern": "wiC2C3a",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: widna",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/widna",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "أُذُن",
+          "definition": "ear, handle, ear",
+          "pronunciation": "uđun"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "ear",
+          "text_mt": "L-organu tas-smigħ fuq kull naħa tar-ras.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "spy, informant",
+          "text_mt": "Persuna li tisma’ u twassal informazzjoni dwar ħaddieħor.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-widna tal-kikkra inkisret waqt il-ħasil.",
+          "en": "The cup's handle broke during washing."
+        }
+      ],
+      "related_entries": [
+        "n-qarquċa-tal-widna"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈwɪd.nɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": "widintejn",
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "widnejn",
+          "pattern": "wi23vj3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "i-a",
+      "vowel_set_pl": "i-e",
+      "vowel_set_dual": "i-i",
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 651,
+      "source_frequency_rank": 651,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests root ’-d-n, feminine noun widna, dual widintejn, and plural widnejn.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "widna",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: widna",
+          "url": "https://en.wiktionary.org/wiki/widna",
+          "note": "Attests root ’-d-n, feminine noun widna, dual widintejn, and plural widnejn."
+        }
+      ]
+    },
+    {
+      "id": "n-ġilda",
+      "headword": "ġilda",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "ġ-l-d",
+      "stem": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: ġilda",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A1ilda",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "جِلْدَة",
+          "definition": "skin, lash, stripe",
+          "pronunciation": "ġildaẗ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "skin",
+          "text_mt": "Is-saff ta’ barra li jgħatti l-ġisem tal-bniedem jew tal-annimali.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "hide",
+          "text_mt": "Il-kisja ta’ barra li tgħatti l-ġisem ta’ annimal, speċjalment wara li titneħħa.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "leather",
+          "text_mt": "Materjal magħmul mill-kisja ta’ annimal wara t-tindif u l-ikkunzar.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Ġilda kien f'postu fil-bini u fl-użu ta' kuljum.",
+          "en": "The ġilda was in its proper place in daily use."
+        }
+      ],
+      "related_entries": [
+        "n-alakka"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈd͡ʒɪl.dɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "ġlud",
+          "pattern": "12u3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "i--",
+      "vowel_set_pl": "--u",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 696,
+      "source_frequency_rank": 696,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests root ġ-l-d, feminine noun ġilda, plural ġlud, and the skin/hide/leather senses.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "ġilda",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ġilda",
+          "url": "https://en.wiktionary.org/wiki/%C4%A1ilda",
+          "note": "Attests root ġ-l-d, feminine noun ġilda, plural ġlud, and the skin/hide/leather senses."
+        }
+      ]
+    },
+    {
+      "id": "n-xagħar",
+      "headword": "xagħar",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "x-għ-r",
+      "stem": null,
+      "cv_pattern": "1v2v3",
+      "morph_pattern": "C1vC2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: xagħar",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/xag%C4%A7ar",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "شَعْر",
+          "definition": "bristle, hair, head of hair",
+          "pronunciation": "xagħr"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "hair (collective)",
+          "text_mt": "Fibri rqaq li jikbru mill-ġilda, speċjalment fuq ir-ras.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Naddfet ix-xagħar tagħha b'xampù tajjeb.",
+          "en": "She cleaned her hair with a good shampoo."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈʃɐːr/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 1,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": "xagħra",
+      "dual_form": null,
+      "paucal_form": "xagħriet",
+      "feminine_form": "xagħra",
+      "masculine_form": "xagħar",
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": "a-a",
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": "a--",
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 717,
+      "source_frequency_rank": 717,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests root x-għ-r, masculine collective noun xagħar, singulative xagħra, and paucal xagħriet.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "xagħar",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: xagħar",
+          "url": "https://en.wiktionary.org/wiki/xag%C4%A7ar",
+          "note": "Attests root x-għ-r, masculine collective noun xagħar, singulative xagħra, and paucal xagħriet."
+        }
+      ]
+    },
+    {
+      "id": "n-ħamrija",
+      "headword": "ħamrija",
+      "pos": "noun",
+      "definitions": [
+        {
+          "text_en": "earth, soil",
+          "text_mt": "Is-saff ta’ fuq tal-art fejn jikbru l-pjanti.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "gender": "feminine",
+      "root_consonants": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_title": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7amrija",
+      "source_citation": "Wiktionary: ħamrija",
+      "source_publisher": "Wiktionary",
+      "tags": null,
+      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Of",
+          "language": "Arabic",
+          "term": "حُمَر",
+          "definition": "asphalt, bitumen, pitch",
+          "pronunciation": "ħumar"
+        }
+      ],
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "ħamrijiet",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "a-i",
+      "vowel_set_pl": "a-i-ie",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "verb_form": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "alternative_forms": [],
+      "related_entries": [],
+      "rank": 738,
+      "source_frequency_rank": 738,
+      "audit_status": "needs_review",
+      "audit_notes": "The raw root and etymology attribution are not established by the sources checked. Retain the headword, gloss and plural, with root unset pending a direct dictionary source.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "ħamrija",
+      "stem": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ħɐm.ˈrɪː.jɐ/",
+          "notes": "Wiktionary gives /ħamˈriːja/: it supports stress on the second syllable and long /iː/. Kept the project mappings /ɐ/ and /ɪː/ and split the final sequence into syllables."
+        }
+      ]
+    },
+    {
+      "rank": 753,
+      "source_frequency_rank": 753,
+      "id": "n-president",
+      "headword": "president",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "chair, presiding officer",
+          "text_mt": "Persuna li tmexxi laqgħa jew seduta.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/prɛs.ˈɪd.ɛnt/",
+          "notes": "System-generated. The cited 1000-word source confirms the spelling and sense but provides no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary labels Maltese president as masculine. Grammatical gender remains masculine when the officeholder is a woman; no unsupported feminine noun form is added.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "president",
+      "plural_form": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: president (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/president",
+          "note": "Labels Maltese president as a masculine noun."
+        }
+      ]
+    },
+    {
+      "id": "n-għadam",
+      "headword": "għadam",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "għ-d-m",
+      "stem": null,
+      "cv_pattern": "1v2v3",
+      "morph_pattern": "C1vC2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: għadam",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7adam",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "عَظْم",
+          "definition": null,
+          "pronunciation": "għaẓm"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "bones (collective)",
+          "text_mt": "Il-partijiet iebsa tal-iskeletru li jsostnu l-ġisem.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "bone as a material",
+          "text_mt": "Tessut iebes li jifforma l-iskeletru u jista’ jintuża bħala materjal.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Għadam kien f'postu fil-bini u fl-użu ta' kuljum.",
+          "en": "The għadam was in its proper place in daily use."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɐ.dɐm/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 1,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": "għadma",
+      "dual_form": null,
+      "paucal_form": "għadmiet",
+      "feminine_form": "għadma",
+      "masculine_form": "għadam",
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": "a-a",
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": "a--",
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 792,
+      "source_frequency_rank": 792,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests root għ-d-m, masculine collective noun għadam, singulative għadma, and paucal għadmiet.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "għadam",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: għadam",
+          "url": "https://en.wiktionary.org/wiki/g%C4%A7adam",
+          "note": "Attests root għ-d-m, masculine collective noun għadam, singulative għadma, and paucal għadmiet."
+        }
+      ]
+    },
+    {
+      "id": "vn-tfittxija",
+      "headword": "tfittxija",
+      "pos": "verbal_noun",
+      "gender": "feminine",
+      "root_consonants": "f-t-x",
+      "stem": null,
+      "cv_pattern": "t1v223ija",
+      "morph_pattern": "tC1vC2C2C3ija",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Uncertain",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: tfittxija",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/tfittxija",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "search, investigation",
+          "text_mt": "Att jew proċess ta’ tfittix biex jinstab xi ħadd jew xi ħaġa, jew biex tinkiseb informazzjoni.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "It-tfittxija għaċ-ċavetta mitlufa damet bosta sigħat.",
+          "en": "The search for the lost key lasted several hours."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/tfɪttˈʃɪː.jɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "tfittxijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": [
+        {
+          "form": "tfittxijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "vowel_set_sg": "i--",
+      "vowel_set_pl": "i--",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 837,
+      "source_frequency_rank": 837,
+      "audit_status": "needs_review",
+      "audit_notes": "The form appears to be a verbal noun; verify its parent verb and record the cross-file link after that verb is located.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "tfittxija",
+      "source_rank_mappings": [
+        {
+          "source_form": "tfittxija",
+          "rank": 837
+        }
+      ]
+    },
+    {
+      "id": "n-xarba",
+      "headword": "xarba",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "x-r-b",
+      "stem": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: xarba",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/xarba",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "شَرْبَة",
+          "definition": "draft, drink, mouthful",
+          "pronunciation": "xarbaẗ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "drink",
+          "text_mt": "Likwidu li wieħed jixrob.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "spell, charm",
+          "text_mt": "Kelma jew taħlita li, skont xi twemmin, għandha setgħa maġika.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Ħa xarba ilma kiesaħ wara t-tħassib twil.",
+          "en": "He took a cold drink of water after long effort."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈʃɐr.bɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "xarbiet",
+          "pattern": "-iet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "a--",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 885,
+      "source_frequency_rank": 885,
+      "audit_status": "verified",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests root x-r-b, feminine noun xarba, plural xarbiet, and drink/spell senses.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "xarba",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: xarba",
+          "url": "https://en.wiktionary.org/wiki/xarba",
+          "note": "Attests root x-r-b, feminine noun xarba, plural xarbiet, and drink/spell senses."
+        }
+      ]
+    },
+    {
+      "id": "n-sedil",
+      "headword": "sedil",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-sedil-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: sedil",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/sedil",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "sedile",
+          "definition": "seat (in a vehicle)",
+          "pronunciation": "sedile"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "seat",
+          "text_mt": "Il-parti ta’ siġġu, vettura jew mezz ieħor li fuqha wieħed joqgħod.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Kien hemm preżenza ċara ta' sedil fit-tfassil tax-xogħol.",
+          "en": "There was a clear presence of seat ( that part of a chair on which one sits in the design of the work."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈsɛː.dɪl/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "sedili",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 949,
+      "source_frequency_rank": 949,
+      "audit_status": "needs_review",
+      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "sedil",
+      "stem_affixes": [
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "sedili",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review"
+    },
+    {
+      "id": "n-ispalla",
+      "headword": "ispalla",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-spall-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: ispalla (Alternative spelling of spalla)",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/ispalla",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "spalla or an older variant of Sicilian spadda",
+          "definition": null,
+          "pronunciation": "spalla or an older variant of siċilian spadda"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "spatula",
+          "definition": null
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "shoulder",
+          "text_mt": "Punt fuq il-ġenb tat-torso li jippermetti l-moviment tal-parti ta’ quddiem tad-dirgħajn.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Ir-raġel refa’ l-ixkora tqila fuq spalltu.",
+          "en": "The man lifted the heavy sack onto his shoulder."
+        }
+      ],
+      "related_entries": [
+        "n-spalla"
+      ],
+      "alternative_forms": [
+        {
+          "headword": "spalla",
+          "type": "orthographic"
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɪsˈpɐl.lɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 966,
+      "source_frequency_rank": 966,
+      "audit_status": "needs_review",
+      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.",
+      "theme": "Nouns: Body & Anatomy",
+      "theme_id": "nouns_body_anatomy",
+      "source_form": "ispalla",
+      "stem_affixes": [
+        {
+          "affix": "i-",
+          "position": "prefix",
+          "source_form": "ispalla",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "ispalla",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review"
+    }
+  ],
+  "source_row_mappings": [
+    {
+      "source_form": "tisma",
+      "rank": 265,
+      "target_entry_id": "v-sema",
+      "target_file": "DONE_verbs_cognition_senses.json"
+    },
+    {
+      "source_form": "sena",
+      "rank": 117,
+      "target_entry_id": "n-sena",
+      "target_file": "DONE_time_calendar.json"
+    },
+    {
+      "source_form": "libsa",
+      "rank": 677,
+      "target_entry_id": "n-libsa",
+      "target_file": "DONE_verbs_daily_social.json"
+    },
+    {
+      "source_form": "biża'",
+      "rank": 823,
+      "target_entry_id": "vn-biża",
+      "note": "The ranked noun is already represented by the specific verbal-noun entry vn-biża in the verb family file."
+    },
+    {
+      "source_form": "snien",
+      "rank": 898,
+      "target_entry_id": "n-sinna",
+      "note": "Ranked form snien is the broken plural of feminine singular sinna; canonical entry n-sinna already exists."
+    }
+  ]
+}

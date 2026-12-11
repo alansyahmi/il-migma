@@ -120,6 +120,7 @@ CREATE TABLE IF NOT EXISTS entries (
   etymology_chain       TEXT, -- JSON array of EtymologyNode objects
   etymology_notes       TEXT,
   usage_notes           TEXT, -- JSON object { en, mt } or string
+  morphological_form_metadata TEXT, -- JSON array of per-derived-form tags and nuance
   definitions           TEXT NOT NULL DEFAULT '[]', -- JSON array of sense objects
   usage_examples        TEXT NOT NULL DEFAULT '[]', -- JSON array of entry-level examples
   created_at            TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now')),

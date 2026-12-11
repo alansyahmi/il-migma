@@ -32,7 +32,7 @@ const AdminConfigContext = createContext<AdminConfigContextType | undefined>(und
 
 // Fallbacks for critical lists
 const FALLBACKS: Record<string, string[]> = {
-    pos: ['verb', 'noun', 'adjective', 'adverb', 'preposition', 'conjunction', 'particle', 'article', 'pronoun', 'determiner', 'interrogative', 'numeral', 'interjection', 'participle'],
+    pos: ['verb', 'noun', 'adjective', 'adverb', 'preposition', 'conjunction', 'particle', 'article', 'pronoun', 'determiner', 'interrogative', 'prefix', 'numeral', 'interjection', 'participle'],
     gender: ['masculine', 'feminine', 'common'],
     participle_type: ['active', 'passive'],
     participle_gender: ['masculine', 'feminine', 'plural', 'common', 'both'],
@@ -202,6 +202,7 @@ export const AdminConfigProvider: React.FC<{ children: React.ReactNode }> = ({ c
                 return dedupeBy(items.map(i => i.value), (value) => value);
             }
             const values = dedupeBy(items.map(i => i.key), (value) => value);
+            if (category === 'pos' && !values.includes('prefix')) values.push('prefix');
             return category === 'verb_class' ? ensureVerbClassFallbackValues(values) : values;
         }
         const fallbacks = FALLBACKS[category] || [];

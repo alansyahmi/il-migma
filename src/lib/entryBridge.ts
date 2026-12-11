@@ -27,6 +27,7 @@ import { NUMERAL_MORPHOLOGY_DB_FIELD_KEYS } from './numeralMorphology.ts';
 import { applyVerbMorphologyCompatibility, VERB_MORPHOLOGY_DB_FIELD_KEYS } from './verbMorphology.ts';
 import { isHiddenTag } from './tagLabel.ts';
 import { isFunctionWordInflectionPos, resolveEntryInflectableValue } from './inflectionState.ts';
+import { currentMorphologicalFormMetadata, normalizeMorphologicalFormMetadata, type MorphologicalFormMetadata } from './morphologicalFormMetadata.ts';
 
 export const INITIAL_FORM_STATE = {
     id: '',
@@ -103,6 +104,7 @@ export const INITIAL_FORM_STATE = {
     form_masc_pattern: '',
     form_plural_pattern: '',
     plural_forms: [] as PluralFormRow[],
+    morphological_form_metadata: [] as MorphologicalFormMetadata[],
     dual_pattern: '',
     paucal_form: '',
     augmentative_form: '',
@@ -116,7 +118,7 @@ export const INITIAL_FORM_STATE = {
     _manualFormMasc: false,
     synonyms: [] as { id: string; headword: string; gloss_en: string; gloss_mt: string }[],
     antonyms: [] as { id: string; headword: string; gloss_en: string; gloss_mt: string }[],
-    related_entries: [] as { id: string; headword: string; gloss_en: string; gloss_mt: string }[],
+    related_entries: [] as { id: string; headword: string; gloss_en: string; gloss_mt: string; relationship_type?: string }[],
     alternative_forms: [] as { id: string; headword: string; gloss_en: string; gloss_mt: string }[],
     numeral_type: '',
     form_attributive_short: '',
@@ -294,6 +296,7 @@ num.plural_forms AS num_plural_forms,
  WHERE r.entry_id = e.id AND r.relationship_type = 'antonym') AS rel_antonyms,
 (SELECT json_group_array(json_object(
     'id', r.target_entry_id, 
+    'relationship_type', r.relationship_type,
     'headword', t.headword, 
     'pos', t.pos,
     'numeral_type', tnum.numeral_type,
@@ -319,7 +322,7 @@ num.plural_forms AS num_plural_forms,
  LEFT JOIN adj_morphology tam ON tam.entry_id = t.id
  LEFT JOIN participle_morphology tpm ON tpm.entry_id = t.id
  LEFT JOIN numeral_morphology tnum ON tnum.entry_id = t.id
- WHERE r.entry_id = e.id AND r.relationship_type = 'related') AS rel_related,
+ WHERE r.entry_id = e.id AND r.relationship_type NOT IN ('synonym', 'antonym')) AS rel_related,
 (SELECT json_group_array(json_object(
     'id', a.id, 
     'entry_id', a.entry_id,
@@ -629,6 +632,7 @@ export function entryToForm(entry: any, initialFormOverrides: Partial<AdminForm>
             (form as any)[key] = full[key];
         }
     });
+    form.morphological_form_metadata = normalizeMorphologicalFormMetadata(full.morphological_form_metadata);
     const parsedEntryNotes = parseUsageNotes(full.usage_notes);
     if (parsedEntryNotes) {
         form.usage_notes = parsedEntryNotes;
@@ -897,6 +901,8 @@ export function entryToForm(entry: any, initialFormOverrides: Partial<AdminForm>
         }
     });
 
+    form.morphological_form_metadata = currentMorphologicalFormMetadata(form, form.morphological_form_metadata);
+
     return form;
 }
 
@@ -906,7 +912,7 @@ export function buildLoadedEntryPatch(full: any, _prev: AdminForm): Partial<Admi
     const patch: Partial<AdminForm> = {};
     (patch as any)._manualFormMasc = false;
 
-    const coreFields = ['id', 'headword', 'pos', 'gender', 'definitions', 'usage_examples', 'usage_example', 'usage_example_en', 'phonetics', 'tags', 'is_loanword', 'is_inflectable_singular', 'is_inflectable_plural', 'is_inflectable'];
+    const coreFields = ['id', 'headword', 'pos', 'gender', 'definitions', 'usage_examples', 'usage_example', 'usage_example_en', 'phonetics', 'tags', 'is_loanword', 'is_inflectable_singular', 'is_inflectable_plural', 'is_inflectable', 'morphological_form_metadata'];
 
     Object.keys(fullForm).forEach(key => {
         const val = (fullForm as any)[key];
@@ -928,6 +934,7 @@ export function formToPayload(form: AdminForm): Record<string, any> {
 
     return buildAdminEntryPayload({
         ...form,
+        morphological_form_metadata: currentMorphologicalFormMetadata(form, form.morphological_form_metadata),
         related_entries: Array.isArray(form.related_entries) ? form.related_entries : [],
         plural_forms: normalizedPluralRows,
         alternative_forms: Array.isArray((form as any).alternative_forms)
@@ -950,6 +957,7 @@ export function hydrateEntryRow(row: Record<string, unknown> | undefined | null)
     payload.tags = parseJsonArray(row.rel_tags || row.tags);
     payload.definitions = parseJsonArray(row.definitions);
     payload.etymology_chain = parseJsonArray(row.etymology_chain);
+    payload.morphological_form_metadata = normalizeMorphologicalFormMetadata(row.morphological_form_metadata);
     const parsedUsageNotes = parseUsageNotes(row.usage_notes);
     if (parsedUsageNotes) {
         payload.usage_notes = parsedUsageNotes;

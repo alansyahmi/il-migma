@@ -610,7 +610,7 @@ export function EntryManager() {
 
     const availablePosList = useMemo(() => {
         return posOptions && posOptions.length > 0 ? posOptions : [
-            'noun', 'verb', 'adjective', 'adverb', 'preposition', 'conjunction', 'particle', 'article', 'pronoun', 'determiner', 'interrogative', 'numeral', 'interjection', 'participle'
+            'noun', 'verb', 'adjective', 'adverb', 'preposition', 'conjunction', 'particle', 'article', 'pronoun', 'determiner', 'interrogative', 'prefix', 'numeral', 'interjection', 'participle'
         ];
     }, [posOptions]);
 
@@ -2118,6 +2118,7 @@ const POS_ALIAS_GROUPS: Record<string, string[]> = {
     determiner: ['determiner', 'det'],
     pronoun: ['pronoun', 'pron'],
     interrogative: ['interrogative', 'int', 'intg'],
+    prefix: ['prefix', 'pref'],
     numeral: ['numeral', 'num'],
     interjection: ['interjection', 'intj'],
     participle: ['participle', 'ptcp'],

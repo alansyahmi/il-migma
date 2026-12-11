@@ -1,0 +1,3388 @@
+{
+  "category_id": "nouns_people_society",
+  "category_title": "Nouns: People, Family & Society",
+  "total_entries": 32,
+  "entries": [
+    {
+      "rank": 80,
+      "source_frequency_rank": 80,
+      "id": "n-raġel",
+      "headword": "raġel",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "r-ġ-l",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-1000mcw",
+      "source_citation": "Wiktionary: raġel",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/ra%C4%A1el",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "رَاجِل",
+          "definition": "man",
+          "pronunciation": "râjil"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "man, husband",
+          "text_mt": "Persuna adulta tas-sess maskili.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "male (of an animal)",
+          "text_mt": "Annimal tas-sess maskili.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [
+        {
+          "headword": "irġiel",
+          "type": "variant"
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈrɐː.d͡ʒɛl/",
+          "notes": "Wiktionary gives /ˈraː.d͡ʒɛl/: it confirms initial stress, the break before /d͡ʒ/, and long /aː/. Kept the project mapping /ɐː/; system candidate /ˈrɐd͡ʒ.ɛl/ placed the break differently."
+        }
+      ],
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests root r-ġ-l, meanings man and husband, and plural rġiel. The raw source form irġiel is preserved as rank 80; Wiktionary also lists irġiel as an alternative basic form of rġiel.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "irġiel",
+      "plural_forms": [
+        {
+          "form": "rġiel",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "source_rank_mappings": [
+        {
+          "source_form": "irġiel",
+          "rank": 80
+        }
+      ]
+    },
+    {
+      "id": "n-omm",
+      "headword": "omm",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "'-m-m",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: omm",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/omm",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "أُمّ",
+          "definition": "mother, mum, mama",
+          "pronunciation": "umm"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "mother",
+          "text_mt": "Il-ġenitur femminili ta’ wild.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "L-omm kienet tipproteġi lill-uliedha b'imħabba kbira.",
+          "en": "The mother protected her children with great love."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɔmm/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": "missier",
+      "plural_forms": [
+        {
+          "form": "ommijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 94,
+      "source_frequency_rank": 94,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests feminine omm, inherited Arabic أُمّ (ʔumm), and plural ommijiet.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "omm",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "tags": null
+    },
+    {
+      "id": "n-missier",
+      "headword": "missier",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-missier-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: missier",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/missier",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Cognate with",
+          "language": "French",
+          "term": "monsieur",
+          "definition": null
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "father",
+          "text_mt": "Il-ġenitur maskili ta’ wild.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Missier it-tifel kien jaħdem bħala bidwi fil-kampanja.",
+          "en": "The child's father was working as a farmer in the countryside."
+        }
+      ],
+      "related_entries": [
+        "n-missierna"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/mɪsˈsɪːr/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": "omm",
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "missirijiet",
+          "pattern": "-ijiet"
+        },
+        {
+          "form": "misserijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 100,
+      "source_frequency_rank": 100,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary identifies the word as borrowed from older Sicilian misseri and attests both plurals missirijiet and misserijiet.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "missier",
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "n-xogħol",
+      "headword": "xogħol",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "x-għ-l",
+      "stem": null,
+      "cv_pattern": "1v2v3",
+      "morph_pattern": "C1vC2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: xogħol",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/xog%C4%A7ol",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "شُغْل",
+          "definition": "work, line, chore",
+          "pronunciation": "xughl"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "work, employment, job",
+          "text_mt": "Attività fiżika jew mentali li titwettaq biex jinħoloq, jinbidel jew jinkiseb riżultat.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Mar għax-xogħol fit-tmien tas-siegħa filgħodu.",
+          "en": "He went to work at eight o'clock in the morning."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈʃɔːl/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "xogħlijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "o-o",
+      "vowel_set_pl": "o--",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 103,
+      "source_frequency_rank": 103,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests root x-għ-l, work, labour, business and job senses, and plural xogħlijiet.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "xogħol",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "tags": null
+    },
+    {
+      "id": "n-bniedem",
+      "headword": "bniedem",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: bniedem",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/bniedem",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "اِبْن آدَم",
+          "definition": "man, human",
+          "pronunciation": "abn âdam"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "human being, person",
+          "text_mt": "Membru tal-ispeċi umana, ikun xi jkun is-sess jew l-età tiegħu.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Kull bniedem għandu dritt għall-paċi u d-dinjità.",
+          "en": "Every human has a right to peace and dignity."
+        }
+      ],
+      "related_entries": [
+        "n-adam",
+        "n-iben",
+        "n-tadam"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈbnɪː.dɛm/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": "bniedma",
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 116,
+      "source_frequency_rank": 116,
+      "audit_status": "needs_review",
+      "audit_notes": "Semitic compound/lexicalized form. Root analysis is left unset pending review; the stem field is null.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "bniedem",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "tags": null
+    },
+    {
+      "id": "n-tifel",
+      "headword": "tifel",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "t-f-l",
+      "stem": null,
+      "cv_pattern": "1v2v3",
+      "morph_pattern": "C1vC2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: tifel",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/tifel",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "طِفْل",
+          "definition": "child",
+          "pronunciation": "ṭifl"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "boy, male child",
+          "text_mt": "Wild jew persuna żagħżugħa tas-sess maskili.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "child",
+          "text_mt": "Persuna li għadha ma laħqitx l-età adulta, irrispettivament mis-sess.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "It-tifel mar jilgħab bil-ballun fil-pjazza.",
+          "en": "The boy went to play with the ball in the square."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈtɪ.fɛl/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": "tifla",
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "tfal",
+          "pattern": "12a3"
+        },
+        {
+          "form": "subien",
+          "pattern": "-ien"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "i-e",
+      "vowel_set_pl": "--a",
+      "vowel_set_dual": null,
+      "vowel_set_opp": "i--",
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 146,
+      "source_frequency_rank": 146,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests root t-f-l, senses boy and child, and plurals tfal and subien. The raw rank 279 tfal row is mapped to this lemma. Plural pattern notation now records the vowels in each written form explicitly.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "tifel",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "tags": null,
+      "source_rank_mappings": [
+        {
+          "source_form": "tfal",
+          "rank": 279
+        }
+      ]
+    },
+    {
+      "id": "n-mod",
+      "headword": "mod",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-mod-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: mod",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/mod",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "modu",
+          "definition": null,
+          "pronunciation": "modu"
+        },
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "modo",
+          "definition": null,
+          "pronunciation": "modo"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "modus",
+          "definition": null
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "manner, way",
+          "text_mt": "Il-forma jew il-metodu li bih issir xi ħaġa jew taġixxi persuna.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Kiteb id-dokument b'mod professjonali u ċar.",
+          "en": "He wrote the document in a professional clear manner."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmɔt/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "modi",
+          "pattern": "-i"
+        },
+        {
+          "form": "modijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 157,
+      "source_frequency_rank": 157,
+      "audit_status": "needs_review",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "mod",
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "adv-għandha",
+      "headword": "għandha",
+      "pos": "adverb",
+      "gender": null,
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Uncertain",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: għandha",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7andha",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "she has, it has, at her or it, to her or it",
+          "text_mt": "Forma pronominali femminili singulari ta’ għand, li tesprimi pussess jew relazzjoni ta’ post u direzzjoni.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Għandha kien f'postu fil-bini u fl-użu ta' kuljum.",
+          "en": "The għandha was in its proper place in daily use."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɐnˈdːɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 174,
+      "source_frequency_rank": 174,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary classifies għandha as the third-person feminine singular pronominal form of għand, used adverbially and in the sense she/it has.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "għandha",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "tags": null
+    },
+    {
+      "id": "n-nies",
+      "headword": "nies",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "w-n-s",
+      "stem": null,
+      "cv_pattern": "2ie3",
+      "morph_pattern": "C2ieC3",
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: nies",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/nies",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "نَاس",
+          "definition": "people, man, folk",
+          "pronunciation": "nâs"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "people, society",
+          "text_mt": "Grupp ta’ bnedmin meqjus bħala komunità jew bħala l-membri tagħha.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "In-nies kollha tar-raħal inġabru fil-pjazza prinċipali.",
+          "en": "All the village people gathered in the main square."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈnɪːs/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 1,
+      "is_singulative": 0,
+      "collective_form": "nies",
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": "ie--",
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 186,
+      "source_frequency_rank": 186,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests root w-n-s, inherited Arabic نَاس (nās), and collective meanings people and society. Pattern notation now records the vowels in the written form explicitly.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "nies",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "tags": null
+    },
+    {
+      "id": "n-ħabib",
+      "headword": "ħabib",
+      "pos": "noun",
+      "definitions": [
+        {
+          "text_en": "friend",
+          "text_mt": "Persuna li magħha wieħed għandu relazzjoni ta’ għożża, fiduċja u kumpanija.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "gender": "masculine",
+      "root_consonants": "ħ-b-b",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_title": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7abib",
+      "source_citation": "Wiktionary: ħabib",
+      "source_publisher": "Wiktionary",
+      "tags": null,
+      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "حَبِيب",
+          "definition": "darling, beloved, sweetheart",
+          "pronunciation": "ħabîb"
+        }
+      ],
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": "ħabiba",
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "ħbieb",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "a-i",
+      "vowel_set_pl": "ie",
+      "vowel_set_dual": null,
+      "vowel_set_opp": "a-i-a",
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "verb_form": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "alternative_forms": [],
+      "related_entries": [
+        "n-ħbiberija"
+      ],
+      "rank": 257,
+      "source_frequency_rank": 257,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests root ħ-b-b, inherited Arabic حَبِيب (ḥabīb), plural ħbieb, and feminine ħabiba.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "ħabib",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "stem": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ħɐ.ˈbɪːp/",
+          "notes": "Wiktionary gives /ħaˈbiːp/: it supports second-syllable stress and long /iː/. Kept the project mappings /ɐ/ and /ɪː/; system candidate /ˈħɐb.ɪp/ had the wrong stress, length, and break."
+        }
+      ]
+    },
+    {
+      "id": "n-familja",
+      "headword": "familja",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-familj-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: familja",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/familja",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "famiglia",
+          "definition": "family",
+          "pronunciation": "familja"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "family",
+          "text_mt": "Grupp ta’ persuni marbuta b’parentela, żwieġ jew adozzjoni.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-familja kollha inġabret madwar il-mejda għall-ikla tal-Ħadd.",
+          "en": "The whole family gathered around the table for Sunday lunch."
+        }
+      ],
+      "related_entries": [
+        "n-familista",
+        "adj-familjari",
+        "n-familjarità",
+        "n-familjarizzazzjoni",
+        "adv-familjarment",
+        "v-ffamiljarizza"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/fɐˈmɪl.jɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "familji",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 318,
+      "source_frequency_rank": 318,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests feminine familja, borrowed from Italian famiglia, and plural familji.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "familja",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "familja",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "n-ċomb",
+      "headword": "ċomb",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-ċomb-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: ċomb",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%8Bomb",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "ciummu",
+          "definition": null,
+          "pronunciation": "xummu"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "plumbum",
+          "definition": null
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "lead (chemical element)",
+          "text_mt": "Element kimiku metalliku tqil, artab u tossiku, bis-simbolu Pb.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈt͡ʃɔmp/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 408,
+      "source_frequency_rank": 408,
+      "audit_status": "needs_review",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "ċomb",
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "n-figura",
+      "headword": "figura",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-figur-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: figura",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/figura",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "figura",
+          "definition": "figure ( all senses )",
+          "pronunciation": "figura"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "figūra",
+          "definition": "shape, form, figure",
+          "pronunciation": "figūra"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "figure, shape",
+          "text_mt": "Forma jew kontorn li jidher jew jitfassal.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "personage, personality",
+          "text_mt": "Persuna magħrufa jew li għandha rwol partikolari f’qasam jew ġrajja.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Figura storika li ddominat it-tieni nofs tas-seklu.",
+          "en": "A historical figure who dominated the second half of the century."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/fɪˈɡʊː.rɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "figuri",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 415,
+      "source_frequency_rank": 415,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests feminine figura, Italian origin, and plural figuri. The personage sense in the raw row is retained for human review.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "figura",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "figura",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "n-persuna",
+      "headword": "persuna",
+      "pos": "noun",
+      "gender": "f",
+      "root_consonants": null,
+      "stem": "-persun-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Uncertain",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: persuna",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/persuna",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "person, individual",
+          "text_mt": "Individwu uman wieħed.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Kull persuna għandha d-drittijiet fundamentali tagħha.",
+          "en": "Every person has their fundamental rights."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/pɛrˈsʊː.nɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "persuni",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 488,
+      "source_frequency_rank": 488,
+      "audit_status": "needs_review",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Noun ending in -a; feminine gender assigned under the project Maltese noun-gender rule.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "persuna",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "persuna",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "rank": 575,
+      "source_frequency_rank": 575,
+      "id": "n-istrument",
+      "headword": "istrument",
+      "pos": "noun",
+      "gender": "m",
+      "root_consonants": null,
+      "stem": "-strument-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "instrument",
+          "text_mt": "Oġġett jew apparat li jintuża biex titwettaq ħidma, titkejjel xi ħaġa jew tindaqq mużika.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɪst.ˈrʊm.ɛnt/",
+          "notes": "System-generated IPA and syllable breaks. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Consonant-final inanimate Maltese noun; masculine gender assigned under the project Maltese noun-gender rule.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "istrument",
+      "plural_form": null,
+      "plural_forms": [
+        {
+          "form": "strumenti",
+          "pattern": "-i"
+        }
+      ],
+      "stem_affixes": [
+        {
+          "affix": "i-",
+          "position": "prefix",
+          "source_form": "istrument",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "n-żerriegħa",
+      "headword": "żerriegħa",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "ż-r-għ",
+      "stem": null,
+      "cv_pattern": "1e22ie3a",
+      "morph_pattern": "C1eC2C2ieC3a",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: żerriegħa",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C5%BCerrieg%C4%A7a",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "زَرِّيعَة",
+          "definition": "seed",
+          "pronunciation": "żarrîgħaẗ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "seed",
+          "text_mt": "Parti minn pjanta li tista’ tiġġermina u tagħti pjanta ġdida.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "semen, sperm",
+          "text_mt": "Fluwidu jew ċelloli riproduttivi maskili li jistgħu jiffertilizzaw ovum.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Ħawwel iż-żerriegħa fil-ħamrija friska.",
+          "en": "He planted the seed in fresh soil."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/zɛrˈrɪː.jɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": "żerrigħat",
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "żrieragħ",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "e-ie",
+      "vowel_set_pl": "--ie",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 615,
+      "source_frequency_rank": 615,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests root ż-r-għ, the seed and semen senses, plural żrieragħ, and paucal żerrigħat. Plural pattern is unset because the radical mapping is nontrivial. Pattern notation now records the vowels in the written form explicitly.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "żerriegħa",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "tags": null
+    },
+    {
+      "id": "n-mara",
+      "headword": "mara",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: mara",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/mara",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "اِمْرَأة",
+          "definition": "woman; wife",
+          "pronunciation": "amra'ẗ"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "woman",
+          "text_mt": "Persuna adulta tas-sess femminili.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "wife",
+          "text_mt": "Persuna adulta li għandha rabta taż-żwieġ ma’ persuna oħra.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-mara tiegħu kienet taħdem bħala professur fl-università.",
+          "en": "His wife was working as a professor at the university."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmɐː.rɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": "raġel",
+      "plural_forms": [
+        {
+          "form": "nisa",
+          "pattern": null
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 621,
+      "source_frequency_rank": 621,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests feminine mara, meanings woman and wife, and plural nisa. The raw nisa rank 906 row is mapped here.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "mara",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "tags": null,
+      "source_rank_mappings": [
+        {
+          "source_form": "nisa",
+          "rank": 906
+        }
+      ]
+    },
+    {
+      "rank": 660,
+      "source_frequency_rank": 660,
+      "id": "n-mument",
+      "headword": "mument",
+      "pos": "noun",
+      "gender": "m",
+      "root_consonants": null,
+      "stem": "-mument-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "moment",
+          "text_mt": "Punt stabbilit fis-sekwenza tal-ġrajjiet, jew intervall qasir ħafna.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmʊm.ɛnt/",
+          "notes": "System-generated IPA and syllable break. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Consonant-final inanimate Maltese noun; masculine gender assigned under the project Maltese noun-gender rule.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "mument",
+      "plural_form": null,
+      "plural_forms": [
+        {
+          "form": "mumenti",
+          "pattern": "-i"
+        }
+      ],
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "rank": 688,
+      "source_frequency_rank": 688,
+      "id": "n-esperiment",
+      "headword": "esperiment",
+      "pos": "noun",
+      "gender": "m",
+      "root_consonants": null,
+      "stem": "-esperiment-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "experiment",
+          "text_mt": "Prova jew proċedura magħmula biex tiġi ttestjata idea jew osservat riżultat.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɛs.pɛr.ˈɪm.ɛnt/",
+          "notes": "System-generated IPA and syllable breaks. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Consonant-final inanimate Maltese noun; masculine gender assigned under the project Maltese noun-gender rule.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "esperiment",
+      "plural_form": null,
+      "plural_forms": [
+        {
+          "form": "esperimenti",
+          "pattern": "-i"
+        }
+      ],
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "n-ġlieda",
+      "headword": "ġlieda",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "ġ-l-d",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: ġlieda",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A1lieda",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "جِلاد",
+          "definition": "sword fight",
+          "pronunciation": "ġilâd"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "fight, quarrel, argument",
+          "text_mt": "Konfrontazzjoni jew nuqqas ta’ qbil qawwi bejn persuni jew gruppi.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "fighting",
+          "text_mt": "Azzjoni ta’ ġlied bejn persuni jew gruppi.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Ġlieda kien f'postu fil-bini u fl-użu ta' kuljum.",
+          "en": "The ġlieda was in its proper place in daily use."
+        }
+      ],
+      "related_entries": [
+        "v-ġġieled"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈd͡ʒlɪː.dɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "ġlidiet",
+          "pattern": "-iet"
+        },
+        {
+          "form": "ġlied",
+          "pattern": "12ie3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 744,
+      "source_frequency_rank": 744,
+      "audit_status": "needs_review",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "ġlieda",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "tags": null
+    },
+    {
+      "id": "n-tabib",
+      "headword": "tabib",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "t-b-b",
+      "stem": null,
+      "cv_pattern": "1v2v3",
+      "morph_pattern": "C1vC2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: tabib",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/tabib",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "طَبِيب",
+          "definition": "doctor, physician, Dr",
+          "pronunciation": "ṭabîb"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "doctor",
+          "text_mt": "Professjonist fil-mediċina li jeżamina, jagħmel dijanjosi u jikkura l-mard.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Is-sajjied mar għand it-tabib biex jiċċekkja saħħtu.",
+          "en": "The fisherman went to the doctor to check his health."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈtɐ.bɪp/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": "tabiba",
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "tobba",
+          "pattern": "1o23a"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "a-i",
+      "vowel_set_pl": "o--",
+      "vowel_set_dual": null,
+      "vowel_set_opp": "a-i",
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 764,
+      "source_frequency_rank": 764,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary attests root t-b-b, masculine tabib, plural tobba, and feminine tabiba.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "tabib",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "tags": null
+    },
+    {
+      "rank": 770,
+      "source_frequency_rank": 770,
+      "id": "n-element",
+      "headword": "element",
+      "pos": "noun",
+      "gender": "m",
+      "root_consonants": null,
+      "stem": "-element-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "basic component",
+          "text_mt": "Komponent bażiku meħtieġ biex tinbena sistema jew ħaġa sħiħa.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɛl.ˈɛm.ɛnt/",
+          "notes": "System-generated IPA and syllable breaks. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Consonant-final inanimate Maltese noun; masculine gender assigned under the project Maltese noun-gender rule.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "element",
+      "plural_form": null,
+      "plural_forms": [
+        {
+          "form": "elementi",
+          "pattern": "-i"
+        }
+      ],
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "rank": 772,
+      "source_frequency_rank": 772,
+      "id": "n-istudent",
+      "headword": "istudent",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-student-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "Wiktionary: student; Maltese Language Mechanics, “Forming Masculine and Feminine Nouns”; 1000 Most Common Maltese Words",
+      "source_title": "Wiktionary: student; Maltese Language Mechanics",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/student; https://maltese-language.me/mechanics/nouns",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "student",
+          "text_mt": "Persuna li tistudja f’istituzzjoni edukattiva jew taħt it-tmexxija ta’ għalliem.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈstʊd.ɛnt/",
+          "notes": "System-generated IPA and syllable break. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Masculine gender and feminine studenta recorded from Maltese Language Mechanics; plural studenti retained from Wiktionary. The raw ranked form istudent is preserved.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "istudent",
+      "plural_form": null,
+      "plural_forms": [
+        {
+          "form": "studenti",
+          "pattern": "-i"
+        }
+      ],
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "tags": null,
+      "feminine_form": "studenta",
+      "masculine_form": "istudent"
+    },
+    {
+      "id": "n-kaptan",
+      "headword": "kaptan",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-kaptan-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: kaptan",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/kaptan",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "capitanu",
+          "definition": "captain",
+          "pronunciation": "kapitanu"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "captain",
+          "text_mt": "Mexxej jew uffiċjal responsabbli minn bastiment, ajruplan jew tim.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-kaptan tal-vapur ta l-ordnijiet biex itellgħu l-ankra.",
+          "en": "The ship's captain gave orders to raise the anchor."
+        }
+      ],
+      "related_entries": [
+        "n-kapitana",
+        "n-kapitanerija"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/kɐpˈtɐːn/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": "kaptana",
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "kaptani",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 800,
+      "source_frequency_rank": 800,
+      "audit_status": "needs_review",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "kaptan",
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "n-folla",
+      "headword": "folla",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": null,
+      "stem": "-foll-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: folla",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/folla",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "folla and jew or from an older",
+          "definition": "perhaps subseded",
+          "pronunciation": "folla and jew or from an older"
+        },
+        {
+          "relationship": "Of",
+          "language": "Sicilian",
+          "term": "fuḍḍa",
+          "definition": null,
+          "pronunciation": "fudda"
+        },
+        {
+          "relationship": "Derived from",
+          "language": "Latin",
+          "term": "fullare",
+          "definition": "to bump, trample"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "crowd, throng",
+          "text_mt": "Għadd kbir ta’ persuni miġbura fl-istess post.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-folla tan-nies inġabret fil-pjazza biex tisma' d-diskors.",
+          "en": "The crowd of people gathered in the square to hear the speech."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈfɔl.lɐ/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "folol",
+          "pattern": "1o2o3"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 810,
+      "source_frequency_rank": 810,
+      "audit_status": "needs_review",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "folla",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "folla",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "n-ġenitur",
+      "headword": "ġenitur",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-ġenitur-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: ġenitur",
+      "source_title": "Wiktionary: ġenitur",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A1enitur",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "genituri",
+          "definition": null,
+          "pronunciation": "ġenituri"
+        },
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "genitore",
+          "definition": null,
+          "pronunciation": "ġenitore"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "genitor",
+          "definition": "parent, father, sire, begetter, procreator"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "parent",
+          "text_mt": "Adult li jkun nissel wild jew adottah.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Ġenitur kien f'postu fil-bini u fl-użu ta' kuljum.",
+          "en": "The ġenitur was in its proper place in daily use."
+        }
+      ],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/d͡ʒɛ.nɪˈtʊːr/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "ġenituri",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 853,
+      "source_frequency_rank": 853,
+      "audit_status": "needs_review",
+      "audit_notes": "Wiktionary labels ġenitur masculine; it refers to a parent of either sex, so no sex-specific feminine form is added.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "ġenitur",
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "rank": 874,
+      "source_frequency_rank": 874,
+      "id": "n-segment",
+      "headword": "segment",
+      "pos": "noun",
+      "gender": "m",
+      "root_consonants": null,
+      "stem": "-segment-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "section, portion",
+          "text_mt": "Parti distinta minn ħaġa sħiħa, linja, diskors jew proċess.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈsɛɡ.mɛnt/",
+          "notes": "System-generated IPA and syllable break. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Consonant-final inanimate Maltese noun; masculine gender assigned under the project Maltese noun-gender rule.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "segment",
+      "plural_form": null,
+      "plural_forms": [
+        {
+          "form": "segmenti",
+          "pattern": "-i"
+        }
+      ],
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "tags": null
+    },
+    {
+      "id": "n-zokkor",
+      "headword": "zokkor",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: zokkor",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/zokkor",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "سُكَّر",
+          "definition": "diabetes, glucose, sugar",
+          "pronunciation": "sukkar"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "sugar",
+          "text_mt": "Sustanza ħelwa u kristallina użata fl-ikel u fix-xorb.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "diabetes",
+          "text_mt": "Marda li fiha l-livell ta’ glukożju fid-demm ikun għoli.",
+          "register": "",
+          "nuance": ""
+        },
+        {
+          "text_en": "term of endearment",
+          "text_mt": "Kelma ta’ għożża li biha persuna tindirizza lil xi ħadd maħbub.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Żied iz-zokkor mal-kafe filgħodu.",
+          "en": "He added sugar to the coffee in the morning."
+        }
+      ],
+      "related_entries": [
+        "n-zukkariera",
+        "adj-zokkri"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈt͡sɔk.kɔr/",
+          "notes": null
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 1,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": "zokkra",
+      "dual_form": null,
+      "paucal_form": "zokkriet",
+      "feminine_form": "zokkra",
+      "masculine_form": "zokkor",
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 902,
+      "source_frequency_rank": 902,
+      "audit_status": "needs_review",
+      "audit_notes": "Sugar sense retained. Diabetes and endearment senses from the raw gloss need a direct Maltese source check.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "zokkor",
+      "stem_affixes": null,
+      "stem_affix_review": null,
+      "tags": null
+    },
+    {
+      "id": "n-mużiċist",
+      "headword": "mużiċist",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-mużiċ-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-wiktionary",
+      "source_citation": "Government of Malta press release: new appointments within the Malta Philharmonic Orchestra; University of Malta, Tneħħilhom il-Kappell.; Teatru Malta: Raquel Sammut (feminine mużiċista and plural mużiċisti).; Treccani: musicista (Italian cognate).",
+      "source_title": "Government of Malta: Malta Philharmonic Orchestra appointments; University of Malta: Tneħħilhom il-Kappell; Teatru Malta: Raquel Sammut; Treccani: musicista",
+      "source_year": null,
+      "source_page": "https://www.gov.mt/en/Government/DOI/Press%20Releases/Pages/2024/04/26/pr240698.aspx; https://www.um.edu.mt/services/campus1037/ondemand/malteselanguagehistoryculture/tneilhomil-kappell/; https://teatrumalta.org.mt/artists/raquel-sammut/; https://www.treccani.it/vocabolario/musicista/",
+      "source_publisher": "Government of Malta; University of Malta; Teatru Malta; Istituto della Enciclopedia Italiana",
+      "etymology_chain": [
+        {
+          "relationship": "Cognate with",
+          "language": "Italian",
+          "term": "musicista",
+          "definition": "musician"
+        }
+      ],
+      "etymology_notes": "Non-Arabic Romance-family form related to mużika. Stem segmentation is recorded as a searchable human-review analysis.",
+      "definitions": [
+        {
+          "text_en": "musician",
+          "text_mt": "Persuna li tikteb jew tesegwixxi mużika, jew iddoqq strument mużikali.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [
+        {
+          "target_entry_id": "n-mużika",
+          "relationship_type": "related"
+        }
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/mʊz.ˈɪt͡ʃ.ɪst/",
+          "notes": "System-generated IPA and syllable breaks. The cited lexical sources attest the noun but provide no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": "mużiċista",
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "mużiċisti",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": null,
+      "source_frequency_rank": null,
+      "audit_status": "verified",
+      "audit_notes": "Added as the canonical spelling for Wiktionary’s apparent related-term typo mużiċst. The exact form mużiċist is attested by the Government of Malta and University of Malta sources. Cognate Italian musicista is recorded; searchable stem and suffix segmentation remain human_review. Human reviewer approved the entry as presented on 2026-12-07. Attested feminine mużiċista and plural mużiċisti are recorded from Teatru Malta. The Maltese feminine mużiċista and plural mużiċisti are directly attested; Italian musicista provides the source-language gender and number comparison. Human reviewer approved the family entry and its proposed gender/number metadata on 2026-12-08.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "mużiċist",
+      "stem_affixes": [
+        {
+          "affix": "-ist",
+          "position": "suffix",
+          "source_form": "mużiċist",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Government of Malta press release: new appointments within the Malta Philharmonic Orchestra",
+          "url": "https://www.gov.mt/en/Government/DOI/Press%20Releases/Pages/2024/04/26/pr240698.aspx",
+          "note": "Directly uses mużiċist for a person who is also a university senior lecturer."
+        },
+        {
+          "title": "University of Malta: Tneħħilhom il-Kappell",
+          "url": "https://www.um.edu.mt/services/campus1037/ondemand/malteselanguagehistoryculture/tneilhomil-kappell/",
+          "note": "Lists the Maltese title Mużiċist in the programme description."
+        },
+        {
+          "title": "Teatru Malta: Raquel Sammut",
+          "url": "https://teatrumalta.org.mt/artists/raquel-sammut/",
+          "note": "Uses Mużiċista as the feminine singular and mużiċisti as the plural."
+        },
+        {
+          "title": "Treccani: musicista",
+          "url": "https://www.treccani.it/vocabolario/musicista/",
+          "note": "Italian musicista is common-gender; masculine plural musicisti."
+        }
+      ]
+    },
+    {
+      "id": "n-mużikant",
+      "headword": "mużikant",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-mużik-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-wiktionary",
+      "source_citation": "University of Malta, Soċjetà Fil. Nicolò Isouard — Mosta 2004; Treccani: musicante (source-language gender and number model).",
+      "source_title": "University of Malta, Soċjetà Fil. Nicolò Isouard — Mosta 2004; Treccani: musicante",
+      "source_year": null,
+      "source_page": "https://www.um.edu.mt/library/oar/bitstream/123456789/107887/1/MuZika%20u%20Baned%20-%20part%201.pdf#page=2; https://www.treccani.it/vocabolario/musicante/",
+      "source_publisher": "University of Malta, Soċjetà Fil. Nicolò Isouard — Mosta 2004; Istituto della Enciclopedia Italiana",
+      "etymology_chain": [
+        {
+          "relationship": "Cognate with",
+          "language": "Italian",
+          "term": "musicante",
+          "definition": "musician, instrumentalist"
+        }
+      ],
+      "etymology_notes": "Non-Arabic Romance-family form related to mużika. Stem segmentation is recorded as a searchable human-review analysis.",
+      "definitions": [
+        {
+          "text_en": "musician, instrumentalist",
+          "text_mt": "Persuna li ddoqq strument jew tagħmel mużika.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [
+        {
+          "target_entry_id": "n-mużika",
+          "relationship_type": "related"
+        }
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/mʊz.ˈɪk.ɐnt/",
+          "notes": "System-generated IPA and syllable breaks. The cited lexical sources attest the noun but provide no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": "mużikanta",
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "mużikanti",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": null,
+      "source_frequency_rank": null,
+      "audit_status": "verified",
+      "audit_notes": "Added as an attested related form of mużika. Source: University of Malta, Soċjetà Fil. Nicolò Isouard — Mosta 2004. The Romance stem and suffix segmentation are searchable human-review analyses. Human reviewer approved the entry as presented on 2026-12-08. Per user direction, feminine mużikanta and plural mużikanti are recorded as human_review adaptations of the Italian musicante pair; the Maltese forms themselves are not directly attested in the sources cited. Human reviewer approved the family entry and its proposed gender/number metadata on 2026-12-08.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "mużikant",
+      "stem_affixes": [
+        {
+          "affix": "-ant",
+          "position": "suffix",
+          "source_form": "mużikant",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "University of Malta, Soċjetà Fil. Nicolò Isouard — Mosta 2004",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/107887/1/MuZika%20u%20Baned%20-%20part%201.pdf#page=2",
+          "note": "Attests the Maltese form mużikant."
+        },
+        {
+          "title": "Treccani: musicante",
+          "url": "https://www.treccani.it/vocabolario/musicante/",
+          "note": "Italian musicante is masculine/feminine with plural musicanti."
+        }
+      ]
+    },
+    {
+      "id": "n-mużikologu",
+      "headword": "mużikologu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": "-mużikolog-",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Italian",
+      "source_id": "src-wiktionary",
+      "source_citation": "University of Malta, L-Istorja tal-Opra f’Malta; Sara Abela, L-Innijiet Reliġjużi Maltin: it-temi u l-lirika tagħhom (feminine form mużikologa).; Treccani: musicologo (source-language gender and number model).",
+      "source_title": "University of Malta, L-Istorja tal-Opra f’Malta; Sara Abela, L-Innijiet Reliġjużi Maltin; Treccani: musicologo",
+      "source_year": null,
+      "source_page": "https://www.um.edu.mt/services/campus1037/ondemand/malteselanguagehistoryculture/l-istorjatal-oprafmalta/; https://malti.mt/wp-content/uploads/2025/03/L-innijiet_religjuzi_Maltin_it-temi_u_llirika_tagghhom_2023.pdf#page=4; https://www.treccani.it/vocabolario/musicologo/",
+      "source_publisher": "University of Malta, L-Istorja tal-Opra f’Malta; malti.mt; Istituto della Enciclopedia Italiana",
+      "etymology_chain": [
+        {
+          "relationship": "Cognate with",
+          "language": "Italian",
+          "term": "musicologo",
+          "definition": "musicologist"
+        }
+      ],
+      "etymology_notes": "Non-Arabic Romance-family form related to mużika. Stem segmentation is recorded as a searchable human-review analysis.",
+      "definitions": [
+        {
+          "text_en": "musicologist",
+          "text_mt": "Studjuż li jirriċerka l-mużika u l-istorja, it-teorija jew il-kultura tagħha.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [
+        {
+          "target_entry_id": "n-mużika",
+          "relationship_type": "related"
+        }
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/mʊz.ɪk.ɔl.ˈɔ.ɡʊ/",
+          "notes": "System-generated IPA and syllable breaks. The cited lexical sources attest the noun but provide no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": "mużikologa",
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "mużikologi",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": null,
+      "source_frequency_rank": null,
+      "audit_status": "verified",
+      "audit_notes": "Added as an attested related form of mużika. Source: University of Malta, L-Istorja tal-Opra f’Malta. The Romance stem and suffix segmentation are searchable human-review analyses. Attested feminine form mużikologa is recorded in feminine_form. Human reviewer approved the entry, including feminine form mużikologa, on 2026-12-08. Per user direction, plural mużikologi is recorded as a human_review Maltese adaptation of Italian musicologi; feminine mużikologa has separate direct Maltese attestation. Human reviewer approved the family entry and its proposed gender/number metadata on 2026-12-08.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "mużikologu",
+      "stem_affixes": [
+        {
+          "affix": "-u",
+          "position": "suffix",
+          "source_form": "mużikologu",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "University of Malta, L-Istorja tal-Opra f’Malta",
+          "url": "https://www.um.edu.mt/services/campus1037/ondemand/malteselanguagehistoryculture/l-istorjatal-oprafmalta/",
+          "note": "Attests the Maltese form mużikologu."
+        },
+        {
+          "title": "Sara Abela, L-Innijiet Reliġjużi Maltin: it-temi u l-lirika tagħhom",
+          "url": "https://malti.mt/wp-content/uploads/2025/03/L-innijiet_religjuzi_Maltin_it-temi_u_llirika_tagghhom_2023.pdf#page=4",
+          "note": "Attests the feminine form Mużikologa for a female musicologist."
+        },
+        {
+          "title": "Treccani: musicologo",
+          "url": "https://www.treccani.it/vocabolario/musicologo/",
+          "note": "Italian musicologo has feminine musicologa and masculine plural musicologi (also popular -ghi)."
+        }
+      ]
+    },
+    {
+      "rank": null,
+      "source_frequency_rank": null,
+      "id": "n-sinjur",
+      "headword": "sinjur",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 1,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Sicilian",
+      "source_id": "src-1000mcw",
+      "source_citation": "Wiktionary: sinjur; Cassar, Maltese meteorological and calendar proverbs, entry 4.8.2",
+      "source_title": "Wiktionary; Maltese meteorological and calendar proverbs",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/sinjur; https://www.academia.edu/45176217/Cassar_Mario_Maltese_Meteorological_and_Calendar_Proverbs_in_I_proverbi_meteorologici_Ai_confini_dell%E2%80%99Europa_romanza_eds_J_E_Gargallo_Gil_et_al_Alessandria_Edizione_dell%E2%80%99Orso_2011_177_206",
+      "source_publisher": "Wiktionary; Edizioni dell’Orso",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Sicilian",
+          "term": "signuri",
+          "definition": "lord, gentleman",
+          "pronunciation": null
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "senior",
+          "definition": "older; elder",
+          "pronunciation": null
+        }
+      ],
+      "etymology_notes": "Borrowed via Sicilian signuri; the related feminine form sinjura is also attested.",
+      "definitions": [
+        {
+          "text_en": "gentleman; lord, master",
+          "text_mt": "Raġel li jingħata t-titlu ta’ rispett jew li għandu awtorità jew ġid.",
+          "register": "",
+          "nuance": "As a form of address, “Mister/Sir”."
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [
+        "adj-sinjur"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/sɪn.ˈjʊr/",
+          "notes": "System-generated IPA candidate; mapped system vowels and syllable breaks."
+        }
+      ],
+      "audit_status": "needs_review",
+      "audit_notes": "Human reviewer approved retaining the noun reading separately from the adjective. Wiktionary-derived entry gives masculine noun sinjur, plural sinjuri, feminine sinjura; lexical sense needs final editorial review.",
+      "theme": "Nouns: People, Family & Society",
+      "theme_id": "nouns_people_society",
+      "source_form": "sinjur",
+      "plural_forms": [
+        {
+          "form": "sinjuri",
+          "pattern": "-i"
+        }
+      ],
+      "plural_form": null,
+      "feminine_form": "sinjura",
+      "masculine_form": null,
+      "source_rank_mappings": []
+    }
+  ],
+  "source_rows_total": 30,
+  "source_row_mappings": [
+    {
+      "source_form": "irġiel",
+      "source_id": "n-irġiel",
+      "rank": 80,
+      "target_entry_id": "n-raġel",
+      "target_file": "DONE_nouns_people_society.json",
+      "mapping_note": "Irġiel is an inflected plural source form of canonical raġel."
+    },
+    {
+      "source_form": "tfal",
+      "source_id": "n-tfal",
+      "rank": 279,
+      "target_entry_id": "n-tifel",
+      "target_file": "DONE_nouns_people_society.json",
+      "mapping_note": "Tfal is the plural of canonical tifel."
+    },
+    {
+      "source_form": "nisa",
+      "source_id": "n-nisa",
+      "rank": 906,
+      "target_entry_id": "n-mara",
+      "target_file": "DONE_nouns_people_society.json",
+      "mapping_note": "Nisa is the plural of canonical mara."
+    }
+  ]
+}

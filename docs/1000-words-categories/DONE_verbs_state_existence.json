@@ -1,11 +1,13 @@
 {
   "category_id": "verbs_state_existence",
   "category_title": "Verbs: Existence, State & Modals",
-  "total_entries": 6,
+  "total_entries": 48,
   "entries": [
     {
       "id": "v-kien",
       "headword": "kien",
+      "rank": 6,
+      "source_frequency_rank": 6,
       "pos": "verb",
       "gender": null,
       "root_consonants": "k-w-n",
@@ -34,7 +36,7 @@
       "definitions": [
         {
           "text_en": "to be, exist (copula and auxiliary verb)",
-          "text_mt": "Verb ewlieni li jesprimi l-eżistenza, l-istat jew il-passat flimkien ma' verb ieħor.",
+          "text_mt": "Jesprimi l-eżistenza jew qagħda fil-passat, u jintuża wkoll bħala awżiljarju qabel verb ieħor.",
           "register": "standard",
           "nuance": ""
         }
@@ -48,8 +50,8 @@
         }
       ],
       "usage_notes": {
-        "mt": "Verb vojt ewlieni (k-w-n) bl-imperfett 'jkun' u l-imperattiv 'kun'; jintuża bħala awżiljarju għall-passat u l-futur.",
-        "en": "Core hollow verb (k-w-n) with imperfect 'jkun' and imperative 'kun'; serves as the main copula and tense auxiliary."
+        "mt": "Meta jintuża waħdu, l-imperfett jista’ jirreferi għall-futur. Il-preżent ta’ verb ikun normalment jingħad bil-pronom tas-suġġett mingħajr verb.",
+        "en": "Used on its own, the imperfective can refer to the future. Present-tense ‘to be’ is normally expressed by the subject pronoun without a verb."
       },
       "phonetics": [
         {
@@ -65,21 +67,129 @@
         "transitivity": "intransitive",
         "perfective_3sgm": "kien",
         "imperfective_3sgm": "jkun",
+        "imperative_sg": "kun",
         "verbal_noun": "kewn",
+        "active_participle": null,
+        "passive_participle": null,
         "vowel_set_perf": "ie--",
         "vowel_set_impf": "u--",
-        "vowel_set_impv": "u--"
+        "vowel_set_impv": "u--",
+        "imperative_pl": "kunu"
       },
       "alternative_forms": [],
-      "related_entries": [],
+      "related_entries": [
+        {
+          "target_entry_id": "vn-kewn",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "vn-kjien",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "n-mkien",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "adv-mkien",
+          "relationship_type": "related"
+        }
+      ],
       "tags": [],
       "audit_status": "verified",
+      "audit_notes": "Pass 1: audited the k-w-n family against Wiktionary and VerbMT. Wiktionary’s four-term roster comprises kien, kewn, kjien, and mkien; the first three were already represented, and this pass adds the missing mkien noun and homographic adverb with separate IDs n-mkien and adv-mkien. Kien’s two directly listed verbal nouns remain vn-kewn and vn-kjien. Wiktionary and VerbMT attest no active or passive participle for kien. Il-Miklem searches returned no direct headword article for kien, kewn, kjien, or mkien. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_k-w-n; https://en.wiktionary.org/wiki/kien; https://en.wiktionary.org/wiki/kewn; https://en.wiktionary.org/wiki/kjien; https://en.wiktionary.org/wiki/mkien; https://verb.mt/k/kien. Refined the definition to distinguish existential and copular use from auxiliary use. Added the source-attested imperatives kun and kunu. Wiktionary lists verbal nouns kewn and kjien, with kewn stored here. Rank metadata maps #6 kien, #12 jkun, #198 kien, and #427 kien to this canonical verb; #6 is primary.\n\nAudit round 2 of 2: checked Wiktionary's k-w-n roster against the local family. All four terms are represented: kien, kewn, kjien, and mkien. The two homographic mkien senses remain separate noun and adverb IDs; kewn and kjien remain the two linked verbal nouns. No active or passive participle is claimed. Il-Miklem searches in the previous pass produced no direct headword attestation for this family. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_k-w-n; https://en.wiktionary.org/wiki/kien; https://en.wiktionary.org/wiki/kewn; https://en.wiktionary.org/wiki/kjien; https://en.wiktionary.org/wiki/mkien; https://verb.mt/k/kien.",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence"
+    },
+    {
+      "id": "v-kell",
+      "headword": "kell-",
+      "rank": 15,
+      "source_frequency_rank": 15,
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: kell",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": null,
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Univerbation",
+          "language": "Maltese",
+          "term": "kien + l-",
+          "definition": "A composite form expressing possession, literally “was to”."
+        }
+      ],
+      "etymology_notes": "Wiktionary analyzes kell- as a univerbation of kien (“was”) and l- (“to”). The person suffix marks the possessor.",
+      "definitions": [
+        {
+          "text_en": "to have",
+          "text_mt": "Jesprimi l-pussess ta’ ħaġa jew l-appartenenza tagħha lil xi ħadd.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "to have to, must",
+          "text_mt": "Jesprimi obbligu, ħtieġa jew inevitabbiltà li titwettaq l-azzjoni indikata mill-verb li jsegwi.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Kelli ktieb.",
+          "en": "I had a book."
+        },
+        {
+          "mt": "Kelli nikteb ktieb.",
+          "en": "I had to write a book."
+        }
+      ],
+      "usage_notes": {
+        "mt": "Psewdo-verb li juri pussess jew obbligu. Il-passat juża kell- u l-futur ikoll-, segwiti minn suffiss personali li juri l-pussessur. Il-preżent tal-pussess normalment jingħata bil-psewdo-verb għandu.",
+        "en": "A possessive and modal pseudo-verb. The past uses kell- and the future ikoll-, each followed by a personal suffix marking the possessor. Present possession is normally expressed by the related pseudo-verb għandu."
+      },
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/kɛll/",
+          "notes": null
+        }
+      ],
+      "verb_morphology": {
+        "form": "pseudo-verb",
+        "class": "defective",
+        "type": "pseudo-verb",
+        "perfective_3sgm": "kellu",
+        "imperfective_3sgm": "ikollu"
+      },
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-għandu",
+          "relationship_type": "related"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "audit_notes": "Merged source rows #15 jkollhom (have) and #28 kellhom (had) under Wiktionary’s canonical pseudo-verb kell-. Recorded the 3sgm forms kellu and ikollu. Wiktionary gives the imperfective stem ikoll- and suffix forms such as ikollhom. Rank #15 is primary, with #28 retained as the same lexeme’s past form. Marked this as a pseudo-verb and did not assign an Arabic root or Form I to X pattern. Linked the present possessive/modal pseudo-verb għandu (v-għandu), the same temporal pseudo-verb family.",
       "theme": "Verbs: Existence, State & Modals",
       "theme_id": "verbs_state_existence"
     },
     {
       "id": "v-seta",
       "headword": "seta'",
+      "rank": 36,
+      "source_frequency_rank": 36,
       "pos": "verb",
       "gender": null,
       "root_consonants": "s-t-għ",
@@ -99,16 +209,22 @@
         {
           "relationship": "Inherited from",
           "language": "Arabic",
-          "term": "اِسْتَطَاعَ",
-          "pronunciation": "istaṭâgħa",
-          "definition": "to be able to, can"
+          "term": "اِسْطَاعَ",
+          "pronunciation": "isṭâgħa",
+          "definition": "to be able"
         }
       ],
-      "etymology_notes": null,
+      "etymology_notes": "From the contracted Arabic form اِسْطَاعَ, itself a contraction of اِسْتَطَاعَ. Reanalyzed in Maltese as a Form I verb of root s-t-għ.",
       "definitions": [
         {
           "text_en": "can, to be able to, may",
           "text_mt": "Ikollu l-ħila, il-kapaċità jew il-permess li jagħmel xi ħaġa.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "to be well off",
+          "text_mt": "Ikollu ġid jew mezzi biżżejjed biex jgħix komdu.",
           "register": "standard",
           "nuance": ""
         }
@@ -122,8 +238,8 @@
         }
       ],
       "usage_notes": {
-        "mt": "Verb modali ewlieni bl-imperfett 'jista'' (3sg.m) u 'jistgħu' (3pl), u l-imperattiv 'ista'' / 'istgħu'.",
-        "en": "Core modal verb with imperfect 'jista'' (3sg.m), 'jistgħu' (3pl), and imperative 'ista'' / 'istgħu'."
+        "mt": "Verb modali ewlieni bl-imperfett “jista’” (3sg.m) u “jistgħu” (3pl), u bl-imperattiv “ista’” (sing.) u “istgħu” (pl.).",
+        "en": "Core modal verb with imperfect 3sgm “jista’” and 3pl “jistgħu”, and imperative singular “ista’” and plural “istgħu”."
       },
       "phonetics": [
         {
@@ -139,34 +255,140 @@
         "transitivity": "intransitive",
         "perfective_3sgm": "seta'",
         "imperfective_3sgm": "jista'",
-        "verbal_noun": null,
+        "imperative_sg": "ista'",
+        "verbal_noun": "setgħa",
+        "active_participle": null,
+        "passive_participle": "mistgħi",
         "vowel_set_perf": "e-a",
         "vowel_set_impf": "i-a",
-        "vowel_set_impv": "i-a"
+        "vowel_set_impv": "i-a",
+        "imperative_pl": "istgħu"
       },
-      "alternative_forms": [],
-      "related_entries": [],
+      "alternative_forms": [
+        {
+          "headword": "sata’",
+          "type": "variant",
+          "notes": "Wiktionary-listed alternative form of seta’.",
+          "target_entry_id": "v-seta"
+        }
+      ],
+      "related_entries": [
+        {
+          "target_entry_id": "vn-setgħa",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "pp-mistgħi",
+          "relationship_type": "passive_participle"
+        }
+      ],
       "tags": [
         "!irregular"
       ],
       "audit_status": "verified",
+      "audit_notes": "Pass 1: audited the s-t-għ family against Wiktionary and VerbMT. Wiktionary lists five root pages: seta’, its variant sata’, verbal noun setgħa, adjective setgħan, and its variant setgħani. Both alternative forms are already recorded on their canonical entries; setgħa and setgħan have dedicated IDs vn-setgħa and adj-setgħan, and mistgħi has dedicated passive-participle ID pp-mistgħi. No active participle or further source-supported root member was found. Il-Miklem searches did not surface a direct headword entry for this family. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_s-t-g%C4%A7; https://en.wiktionary.org/wiki/seta%27; https://en.wiktionary.org/wiki/setg%C4%A7a; https://en.wiktionary.org/wiki/setg%C4%A7an; https://verb.mt/gh/seta. Added the Wiktionary-attested verbal noun setgħa and past participle mistgħi. Added the attested singular and plural imperatives ista’ and istgħu. Added the source-attested sense to be well off. Corrected the Arabic etymon to contracted اِسْطَاعَ and retained the project-helper pronunciation. Rank metadata maps #36 jista, #178 jistgħu, #195 jista, and #233 jista to this modal verb; #36 is primary.\n\nAudit round 2 of 2: rechecked Wiktionary's five-page s-t-għ roster. Seta’ and its variant sata’, the verbal noun setgħa, adjective setgħan and its variant setgħani, and the attested passive participle mistgħi are all represented with their existing IDs or alternative-form records. No active participle or further source-supported family member was found. The Il-Miklem searches recorded in pass one yielded no direct headword entry. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_s-t-g%C4%A7; https://en.wiktionary.org/wiki/seta%27; https://en.wiktionary.org/wiki/setg%C4%A7a; https://en.wiktionary.org/wiki/setg%C4%A7an; https://verb.mt/gh/seta.",
       "theme": "Verbs: Existence, State & Modals",
       "theme_id": "verbs_state_existence"
     },
     {
-      "id": "v-deher",
-      "headword": "deher",
+      "id": "v-għandu",
+      "headword": "għandu",
+      "rank": 72,
+      "source_frequency_rank": 72,
       "pos": "verb",
       "gender": null,
-      "root_consonants": "d-h-r",
+      "root_consonants": null,
       "stem": null,
-      "cv_pattern": "1e2e3",
-      "morph_pattern": "C1eC2eC3",
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: għandu; Vanhove et al., “The grammaticalisation of modal auxiliaries in Maltese”",
+      "source_title": "Wiktionary; Vanhove, Miller & Caubet",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7and",
+      "source_publisher": "Wiktionary; LLACAN/CNRS",
+      "etymology_chain": [],
+      "etymology_notes": "The present pseudo-verb is historically related to the preposition għand (“at, to”), with personal suffixes marking the possessor.",
+      "definitions": [
+        {
+          "text_en": "to have; to have to, must",
+          "text_mt": "Juri li xi ħaġa hija fil-pussess ta’ xi ħadd; qabel verb ieħor, jista’ jesprimi obbligu jew ħtieġa.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Naqbel li għandhom jivvutaw aktar nies.",
+          "en": "I agree that more people should vote."
+        }
+      ],
+      "usage_notes": {
+        "mt": "Psewdo-verb possessiv li jieħu suffissi personali; fil-funzjoni modali, jesprimi obbligu jew ħtieġa.",
+        "en": "A possessive pseudo-verb with personal inflections; in its modal use, it expresses obligation or necessity."
+      },
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɐːn.dʊ/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "verb_morphology": {
+        "form": "pseudo-verb",
+        "class": "defective",
+        "type": "pseudo-verb",
+        "present_3sgm": "għandu",
+        "present_3pl": "għandhom"
+      },
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-kell",
+          "relationship_type": "related"
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 72,
+          "source_form": "għandhom",
+          "source_file": "nouns_abstract_cognition.json",
+          "source_pos": "noun",
+          "note": "Raw source gloss “must”; Wiktionary lists għand-hom as the positive third-person plural form, and the modal pseudo-verb analysis is supported by Vanhove et al."
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "audit_notes": "Moved from the noun-labelled raw category row at rank 72 after checking the form and modal use. Wiktionary lists għand-hom among the positive personal forms of għand; Vanhove, Miller & Caubet discuss għand- as a possessive pseudo-verb with modal obligation/necessity use. Sources: https://en.wiktionary.org/wiki/g%C4%A7and; https://llacan.cnrs.fr/publications/10_Arabic_modalsREV.pdf#page=8. The example sentence is adapted from Vanhove et al.",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: għandu (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/g%C4%A7andu",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "v-twettaq",
+      "headword": "twettaq",
+      "rank": 252,
+      "source_frequency_rank": 252,
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": "w-t-q",
+      "stem": null,
+      "cv_pattern": "t1e22a3",
+      "morph_pattern": "tC1eC2C2aC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
-      "source_citation": "Wiktionary: deher",
+      "source_citation": "Wiktionary: twettaq",
       "source_title": "Wiktionary",
       "source_year": null,
       "source_page": null,
@@ -175,61 +397,85 @@
         {
           "relationship": "Inherited from",
           "language": "Arabic",
-          "term": "ظَهَرَ",
-          "pronunciation": "ẓahara",
-          "definition": "to appear, become visible"
+          "term": "تَوَثَّقَ",
+          "pronunciation": "tawaṫṫaqa",
+          "definition": "to be confirmed, made firm"
         }
       ],
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "to appear, seem, become visible",
-          "text_mt": "Jintlemaħ mill-għajn, jidher b'ċertu mod jew jagħti l-impressjoni li hu hekk.",
+          "text_en": "to materialize, take place",
+          "text_mt": "Xi ħaġa li kienet maħsuba jew ippjanata ssir realtà.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "to be confirmed",
+          "text_mt": "Jinstab li huwa veru wara kontroll jew verifika.",
           "register": "standard",
           "nuance": ""
         }
       ],
       "usage_examples": [
         {
-          "mt": "Minn hawn jidhru l-gżejjer kollha fit-tarf tal-orizzont.",
-          "en": "From here all the islands appear on the edge of the horizon.",
-          "text_mt": "Minn hawn jidhru l-gżejjer kollha fit-tarf tal-orizzont.",
-          "text_en": "From here all the islands appear on the edge of the horizon."
+          "mt": "Il-proġett kollu twettaq skont l-iskeda miftiehma.",
+          "en": "The entire project was carried out according to the agreed schedule.",
+          "text_mt": "Il-proġett kollu twettaq skont l-iskeda miftiehma.",
+          "text_en": "The entire project was carried out according to the agreed schedule."
         }
       ],
-      "usage_notes": {
-        "mt": "Verb qawwi tat-Tieni Koniugazzjoni b''h' siekta fil-morfema tan-nofs (imperfett: 'jidher', plural 'jidhru').",
-        "en": "Strong Form I verb with silent medial 'h' (imperfect 'jidher', 3pl 'jidhru')."
-      },
+      "usage_notes": null,
       "phonetics": [
         {
           "dialect": "Standard",
-          "ipa": "/ˈdɛːr/",
+          "ipa": "/ˈtwɛt.tɐʔ/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈtwɛt.tɐq/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "verb_morphology": {
-        "form": "I",
-        "class": "strong",
-        "weak_class": null,
+        "form": "V",
+        "class": "weak",
+        "weak_class": "assimilative",
         "transitivity": "intransitive",
-        "perfective_3sgm": "deher",
-        "imperfective_3sgm": "jidher",
-        "verbal_noun": "duhur",
-        "vowel_set_perf": "e-e",
-        "vowel_set_impf": "i-e",
-        "vowel_set_impv": "i-e"
+        "perfective_3sgm": "twettaq",
+        "imperfective_3sgm": "jitwettaq",
+        "imperative_sg": "twettaq",
+        "verbal_noun": "twettiq",
+        "active_participle": null,
+        "passive_participle": null,
+        "vowel_set_perf": "e-a",
+        "vowel_set_impf": "e-a",
+        "vowel_set_impv": "e-a",
+        "imperative_pl": "twettqu"
       },
       "alternative_forms": [],
-      "related_entries": [],
+      "related_entries": [
+        {
+          "target_entry_id": "vn-twettiq",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "v-wettaq",
+          "relationship_type": "related"
+        }
+      ],
       "tags": [],
       "audit_status": "verified",
       "theme": "Verbs: Existence, State & Modals",
-      "theme_id": "verbs_state_existence"
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Pass 1: audited the w-t-q family against Wiktionary and VerbMT. Wiktionary’s four-term root roster—twettaq, twettiq, wetqa, and wettaq—is represented in this file. Added missing noun wetqa as n-wetqa (plural wetqiet); Wiktionary does not identify it as a verbal noun. The file also includes mwettaq as the directly attested Form II past participle of wettaq, outside that four-term root-page count. Neither verb has a directly attested active participle. Il-Miklem searches did not surface a direct headword entry for this family. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_w-t-q; https://en.wiktionary.org/wiki/twettaq; https://en.wiktionary.org/wiki/wettaq; https://en.wiktionary.org/wiki/wetqa; https://verb.mt/w/wettaq. Added the attested imperatives twettaq and twettqu. Aligned both definitions with Wiktionary’s mediopassive senses: be confirmed, materialize, or take place. Retained verbal noun twettiq. Source rank #252 is the direct lemma form. Linked to the newly added base verb wettaq, which Wiktionary identifies as its mediopassive parent.\n\nAudit round 2 of 2: rechecked Wiktionary's four-member w-t-q roster—twettaq, twettiq, wetqa, and wettaq—and confirmed each has a dedicated local record. Wetqa remains an ordinary feminine noun rather than an asserted verbal noun. The additional source-attested passive participle mwettaq is linked to wettaq. Neither base verb has a directly attested active participle. The Il-Miklem search from pass one yielded no direct headword attestation. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_w-t-q; https://en.wiktionary.org/wiki/twettaq; https://en.wiktionary.org/wiki/wettaq; https://en.wiktionary.org/wiki/wetqa; https://verb.mt/w/wettaq."
     },
     {
       "id": "v-beda",
       "headword": "beda",
+      "rank": 258,
+      "source_frequency_rank": 258,
       "pos": "verb",
       "gender": null,
       "root_consonants": "b-d-j",
@@ -258,7 +504,7 @@
       "definitions": [
         {
           "text_en": "to begin, start, commence",
-          "text_mt": "Jagħmel l-ewwel pass ta' azzjoni, xogħol jew proċess ġdid.",
+          "text_mt": "Jibda jwettaq azzjoni, xogħol jew proċess billi jagħmel l-ewwel pass.",
           "register": "standard",
           "nuance": ""
         }
@@ -286,94 +532,157 @@
         "transitivity": "ambitransitive",
         "perfective_3sgm": "beda",
         "imperfective_3sgm": "jibda",
+        "imperative_sg": "ibda",
         "verbal_noun": "bidu",
+        "active_participle": "biedi",
+        "passive_participle": "mibdi",
         "vowel_set_perf": "e-a",
         "vowel_set_impf": "i-a",
-        "vowel_set_impv": "i-a"
+        "vowel_set_impv": "i-a",
+        "imperative_pl": "ibdew"
       },
       "alternative_forms": [],
-      "related_entries": [],
+      "related_entries": [
+        {
+          "target_entry_id": "vn-bidu",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "ap-biedi",
+          "relationship_type": "active_participle"
+        },
+        {
+          "target_entry_id": "pp-mibdi",
+          "relationship_type": "passive_participle"
+        },
+        {
+          "target_entry_id": "v-nbeda",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "vn-bedu",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "vn-bidi",
+          "relationship_type": "verbal_noun"
+        }
+      ],
       "tags": [
         "!Hamzated"
       ],
       "audit_status": "verified",
+      "audit_notes": "Pass 1: audited the b-d-j family against Wiktionary, VerbMT, and Il-Miklem. Wiktionary’s six-term roster—bdejju, beda, bedu, bidi, bidu, and nbeda—is represented in this file. The verb’s dedicated verbal nouns (bidu, bedu, bidi), Form VII nbeda, and the separately attested active and passive participles (biedi, mibdi) are linked to their own IDs. Il-Miklem independently attests Bidu as ‘Beginning, start, commencement.’ No further source-supported family member or active participle assignment was found. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_b-d-j; https://en.wiktionary.org/wiki/beda; https://verb.mt/b/beda; https://www.ilmiklem.com/encyclopedia/category/pozizzjoni-jew-stadju/. Added the Wiktionary-attested active participle biedi, past participle mibdi, and singular and plural imperatives ibda and ibdew. Retained bidu as the stored verbal noun; Wiktionary also lists bedu and bidi. Source rank #258 is the direct lemma form.\n\nAudit round 2 of 2: rechecked Wiktionary's six-member b-d-j roster—bdejju, beda, bedu, bidi, bidu, and nbeda—and confirmed all are represented. The three verbal nouns remain distinct IDs; the active participle biedi, passive participle mibdi, and Form VII nbeda remain linked to their parent. Il-Miklem independently attests bidu as ‘beginning, start, commencement’; no additional directly attested family lemma was identified. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_b-d-j; https://en.wiktionary.org/wiki/beda; https://verb.mt/b/beda; Il-Miklem, “Bidu” (source page recorded on vn-bidu): https://www.ilmiklem.com/encyclopedia/category/pozizzjoni-jew-stadju/.",
       "theme": "Verbs: Existence, State & Modals",
       "theme_id": "verbs_state_existence"
     },
     {
-      "id": "v-twettaq",
-      "headword": "twettaq",
+      "id": "v-deher",
+      "headword": "deher",
+      "rank": 275,
+      "source_frequency_rank": 275,
       "pos": "verb",
       "gender": null,
-      "root_consonants": "w-t-q",
+      "root_consonants": "d-h-r",
       "stem": null,
-      "cv_pattern": "t1e22a3",
-      "morph_pattern": "tC1eC2C2aC3",
+      "cv_pattern": "1e2e3",
+      "morph_pattern": "C1eC2eC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
-      "source_citation": "Wiktionary: twettaq",
-      "source_title": "Wiktionary",
+      "source_citation": "Wiktionary: deher (root d-h-r, paradigm and derivatives); VerbMT: deher (Form I, root d-h-r, paradigm)",
+      "source_title": "Wiktionary: deher; VerbMT: deher",
       "source_year": null,
-      "source_page": null,
-      "source_publisher": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/deher; https://verb.mt/d/deher",
+      "source_publisher": "Wiktionary; VerbMT",
       "etymology_chain": [
         {
           "relationship": "Inherited from",
           "language": "Arabic",
-          "term": "تَوَثَّقَ",
-          "pronunciation": "tawaṫṫaqa",
-          "definition": "to be confirmed, made firm"
+          "term": "ظَهَرَ",
+          "pronunciation": "ẓahara",
+          "definition": "to appear, become visible"
         }
       ],
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "to be carried out, fulfilled, realized",
-          "text_mt": "Jseħħ u jitlesta fil-prattika wara li jkun ġie ppjanat jew imwiegħed.",
+          "text_en": "to appear, seem, become visible",
+          "text_mt": "Jintlemaħ mill-għajn, jew jagħti lil min josserva l-impressjoni li jinsab f'ċertu stat jew għandu xi kwalità.",
           "register": "standard",
           "nuance": ""
         }
       ],
       "usage_examples": [
         {
-          "mt": "Il-proġett kollu twettaq skont l-iskeda miftiehma.",
-          "en": "The entire project was carried out according to the agreed schedule.",
-          "text_mt": "Il-proġett kollu twettaq skont l-iskeda miftiehma.",
-          "text_en": "The entire project was carried out according to the agreed schedule."
+          "mt": "Minn hawn jidhru l-gżejjer kollha fit-tarf tal-orizzont.",
+          "en": "From here all the islands appear on the edge of the horizon.",
+          "text_mt": "Minn hawn jidhru l-gżejjer kollha fit-tarf tal-orizzont.",
+          "text_en": "From here all the islands appear on the edge of the horizon."
         }
       ],
-      "usage_notes": null,
+      "usage_notes": {
+        "mt": "Verb qawwi tal-ewwel forma b''h' siekta fl-għerq (imperfett: 'jidher', plural 'jidhru').",
+        "en": "Strong Form I verb with silent medial 'h' (imperfect 'jidher', 3pl 'jidhru')."
+      },
       "phonetics": [
         {
           "dialect": "Standard",
-          "ipa": "/ˈtwɛt.tɐʔ/",
+          "ipa": "/ˈdɛːr/",
           "notes": null
         }
       ],
       "verb_morphology": {
-        "form": "V",
-        "class": "weak",
-        "weak_class": "assimilative",
+        "form": "I",
+        "class": "strong",
+        "weak_class": null,
         "transitivity": "intransitive",
-        "perfective_3sgm": "twettaq",
-        "imperfective_3sgm": "jitwettaq",
-        "verbal_noun": "twettiq",
-        "vowel_set_perf": "e-a",
-        "vowel_set_impf": "e-a",
-        "vowel_set_impv": "e-a"
+        "perfective_3sgm": "deher",
+        "imperfective_3sgm": "jidher",
+        "imperative_sg": "idher",
+        "verbal_noun": "dhur",
+        "active_participle": "dieher",
+        "passive_participle": "midhur",
+        "vowel_set_perf": "e-e",
+        "vowel_set_impf": "i-e",
+        "vowel_set_impv": "i-e",
+        "imperative_pl": "idhru"
       },
       "alternative_forms": [],
-      "related_entries": [],
+      "related_entries": [
+        {
+          "target_entry_id": "vn-dhur",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "ap-dieher",
+          "relationship_type": "active_participle"
+        },
+        {
+          "target_entry_id": "pp-midhur",
+          "relationship_type": "passive_participle"
+        },
+        {
+          "target_entry_id": "n-dehra",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "n-dhura",
+          "relationship_type": "related"
+        }
+      ],
       "tags": [],
       "audit_status": "verified",
+      "audit_notes": "Pass 1 root audit (d-h-r): Wiktionary’s six-term roster (deher, midhur, dieher, dhur, dehra, dhura) is represented by dedicated records in this family. Wiktionary and VerbMT independently confirm Form I deher, root d-h-r, imperfect jidher, imperatives idher/idhru, and the specific verbal noun dhur, active participle dieher, and passive participle midhur. The derivative entries retain dedicated IDs vn-dhur, ap-dieher, and pp-midhur. Targeted Il-Miklem searches for deher, dhur, dehra, dieher, and midhur surfaced thematic pages but no direct headword entry, so no direct Il-Miklem attestation is claimed. No additional source-attested root form was identified in this pass. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_d-h-r; https://en.wiktionary.org/wiki/deher; https://verb.mt/d/deher; Il-Miklem thematic search: Viżjoni, Dehra w Ħars.\n\nAudit round 2 of 2: checked Wiktionary's six-member d-h-r roster—deher, midhur, dieher, dhur, dehra, and dhura—and confirmed the dedicated verb, verbal noun, active participle, passive participle, and both related nouns are present. VerbMT independently confirms the verb paradigm and participial forms. The Il-Miklem thematic search recorded in pass one did not produce a direct headword entry, so no direct Il-Miklem attestation is claimed. No additional source-attested family member was found. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_d-h-r; https://en.wiktionary.org/wiki/deher; https://en.wiktionary.org/wiki/dehra; https://verb.mt/d/deher.",
       "theme": "Verbs: Existence, State & Modals",
       "theme_id": "verbs_state_existence"
     },
     {
       "id": "v-tħallas",
       "headword": "tħallas",
+      "rank": 674,
+      "source_frequency_rank": 674,
       "pos": "verb",
       "gender": null,
       "root_consonants": "ħ-l-s",
@@ -402,7 +711,7 @@
       "definitions": [
         {
           "text_en": "to be paid, settled",
-          "text_mt": "Jirċievi l-ħlas mistħoqq għal xogħol jew servizz, inkella jiġi saldat bħala kont jew dejn.",
+          "text_mt": "Jingħata l-ħlas dovut għal xogħol jew servizz, jew jiġi saldat kont jew dejn.",
           "register": "standard",
           "nuance": ""
         }
@@ -430,17 +739,3290 @@
         "transitivity": "intransitive",
         "perfective_3sgm": "tħallas",
         "imperfective_3sgm": "jitħallas",
+        "imperative_sg": "tħallas",
         "verbal_noun": "tħallis",
+        "active_participle": null,
+        "passive_participle": null,
         "vowel_set_perf": "a-a",
         "vowel_set_impf": "a-a",
-        "vowel_set_impv": "a-a"
+        "vowel_set_impv": "a-a",
+        "imperative_pl": "tħallsu"
+      },
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "vn-tħallis",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "audit_notes": "Pass 1: audited the ħ-l-s family against the Wiktionary root category and individual entries, plus VerbMT where available. All 14 category members are represented: bla ħlas, ħallas, ħeles, ħelles, ħellies, ħelsien, ħieles, ħlas, taħlis, teħlis, tħallas, tħallis, tħelles, and tħellis. Dedicated IDs preserve the attested verbal nouns (vn-ħlas, vn-taħlis, vn-teħlis, vn-tħallis, vn-tħellis, vn-ħelsien), active participle ap-ħieles, and passive participles pp-meħlus and pp-mħallas/pp-mħelles. No directly attested active participle was found for ħallas, ħelles, tħallas, or tħelles; ħellies remains a separately attested agent noun. Il-Miklem searches did not surface a direct entry for this family. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_%C4%A7-l-s; https://en.wiktionary.org/wiki/%C4%A7allas; https://en.wiktionary.org/wiki/%C4%A7eles; https://en.wiktionary.org/wiki/%C4%A7elles; https://en.wiktionary.org/wiki/t%C4%A7allas; https://en.wiktionary.org/wiki/t%C4%A7elles; https://verb.mt/he. Existing rank #674 is the direct lemma form. No additional root member was missing, and no Turso write made.\n\nAudit round 2 of 2: rechecked the 14-member Wiktionary ħ-l-s category roster—bla ħlas, ħallas, ħeles, ħelles, ħellies, ħelsien, ħieles, ħlas, taħlis, teħlis, tħallas, tħallis, tħelles, and tħellis—and confirmed all are represented. Verbal nouns and participles retain specific IDs; ħellies remains a separately attested agent noun, and no unsupported active participle was added. The provisional adjective analysis of bla ħlas remains needs_review. Il-Miklem searches from pass one yielded no direct headword entry, so no additional Il-Miklem form is asserted. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_%C4%A7-l-s; https://en.wiktionary.org/wiki/%C4%A7allas; https://en.wiktionary.org/wiki/%C4%A7eles; https://en.wiktionary.org/wiki/%C4%A7elles; https://en.wiktionary.org/wiki/t%C4%A7allas; https://en.wiktionary.org/wiki/t%C4%A7elles; https://verb.mt/he.",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence"
+    },
+    {
+      "id": "vn-kewn",
+      "headword": "kewn",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "k-w-n",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: kewn; kien",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/kien",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "كَوْن",
+          "pronunciation": "kawn",
+          "definition": "being, existence"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "existence, being (philosophy)",
+          "text_mt": "L-istat jew il-fatt li xi ħaġa teżisti.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "X’inhu l-għan ta’ kewn il-bniedem?",
+          "en": "What is the purpose of human existence?",
+          "text_mt": "X’inhu l-għan ta’ kewn il-bniedem?",
+          "text_en": "What is the purpose of human existence?"
+        }
+      ],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/kɛwn/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-kien",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Backfilled the local ID from n-kewn to vn-kewn (Turso retains n-kewn; migration is required before sync). Wiktionary gives the philosophical sense “existence, being,” identifies masculine gender, and traces the noun to Arabic كَوْن. The Arabic pronunciation was generated with the project helper. The example is taken from Wiktionary.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "kewn",
+        "plural_forms": []
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: kewn (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/kewn",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "vn-kjien",
+      "headword": "kjien",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "k-w-n",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: kien; kewn",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/kjien",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "existence, being (synonym of kewn)",
+          "text_mt": "L-istat jew il-fatt li xi ħaġa teżisti.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/kjɪːn/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-kien",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Backfilled the local ID from n-kjien to vn-kjien (Turso retains n-kjien; migration is required before sync). Wiktionary's kien entry directly lists kewn or kjien as its verbal nouns, and the kjien entry identifies it as a masculine synonym of kewn. No separate plural is asserted. Source: https://en.wiktionary.org/wiki/kien and https://en.wiktionary.org/wiki/kjien.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "kjien",
+        "plural_forms": []
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: kjien (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/kjien",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "vn-setgħa",
+      "headword": "setgħa",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "s-t-għ",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: setgħa",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/setg%C4%A7a",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": "Wiktionary treats setgħa as the verbal noun of seta’ and notes semantic influence from Italian potere or Sicilian putiri.",
+      "definitions": [
+        {
+          "text_en": "power, authority, ability",
+          "text_mt": "Il-ħila li persuna tagħmel xi ħaġa jew tieħu deċiżjonijiet.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-kunsill għandu s-setgħa jieħu deċiżjoni f’dan il-każ.",
+          "en": "The council has the authority to make a decision in this case.",
+          "text_mt": "Il-kunsill għandu s-setgħa jieħu deċiżjoni f’dan il-każ.",
+          "text_en": "The council has the authority to make a decision in this case."
+        }
+      ],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈsɛ.tɐ/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-seta",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Backfilled the local ID from n-setgħa to vn-setgħa (Turso retains n-setgħa; migration is required before sync). Corrected the entry to a feminine verbal noun, added the attested plural setgħat, and linked it to v-seta. Wiktionary identifies it as the verbal noun of seta’ and notes semantic influence from Italian potere or Sicilian putiri.",
+      "noun_morphology": {
+        "gender": "feminine",
+        "noun_type": "verbal_noun",
+        "singular_form": "setgħa",
+        "plural_forms": [
+          {
+            "form": "setgħat",
+            "pattern": "-at"
+          }
+        ]
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: setgħa (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/setg%C4%A7a",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "vn-bidu",
+      "headword": "bidu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "b-d-j",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: bidu; beda; Il-Miklem: Bidu (beginning, start, commencement)",
+      "source_title": "Wiktionary; Il-Miklem: Bidu",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/bidu; https://www.ilmiklem.com/encyclopedia/category/pozizzjoni-jew-stadju/",
+      "source_publisher": "Wiktionary; Il-Miklem",
+      "etymology_chain": [
+        {
+          "relationship": "Derived from",
+          "language": "Maltese",
+          "term": "beda",
+          "definition": "to begin, start"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "beginning, start",
+          "text_mt": "Il-punt jew il-mument li fih tibda azzjoni, avveniment jew proċess.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Fil-bidu Alla ħalaq is-sema u l-art.",
+          "en": "In the beginning God created heaven and earth.",
+          "text_mt": "Fil-bidu Alla ħalaq is-sema u l-art.",
+          "text_en": "In the beginning God created heaven and earth."
+        }
+      ],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈbɪ.dʊ/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-beda",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Backfilled the local ID from n-bidu to vn-bidu (Turso retains n-bidu; migration is required before sync). Replaced the malformed generic definition with the attested verbal-noun sense “beginning, start.” Wiktionary directly gives the example used here. Il-Miklem independently lists Bidu in its position/state category and glosses it “Beginning, start, commencement”: https://www.ilmiklem.com/encyclopedia/category/pozizzjoni-jew-stadju/.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "bidu",
+        "plural_forms": []
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: bidu (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/bidu",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "vn-bedu",
+      "headword": "bedu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "b-d-j",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: bedu; beda",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/bedu",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Derived from",
+          "language": "Maltese",
+          "term": "beda",
+          "definition": "to begin, start"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "beginning, start",
+          "text_mt": "Il-punt jew il-mument li fih tibda azzjoni, avveniment jew proċess.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "home page (computing)",
+          "text_mt": "Il-paġna ewlenija ta’ sit web, minn fejn l-utent jista’ jiftaħ it-taqsimiet l-oħra.",
+          "register": "standard",
+          "nuance": "computing"
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈbɛ.dʊ/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-beda",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Backfilled the local ID from n-bedu to vn-bedu (Turso retains n-bedu; migration is required before sync). Wiktionary lists both the verbal-noun sense of beda, ‘beginning, start’, and the computing sense ‘home page’ on this masculine noun entry; both senses are retained under the one headword. No plural is supplied by the source. Source: https://en.wiktionary.org/wiki/bedu.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "bedu",
+        "plural_forms": []
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: bedu (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/bedu",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "pp-mistgħi",
+      "headword": "mistgħi",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "s-t-għ",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: seta’",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": null,
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "able, capable",
+          "text_mt": "Li għandu l-ħila, il-kapaċità jew il-permess biex jagħmel xi ħaġa.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmɪs.tɛj/",
+          "notes": "System-generated Standard IPA candidate. The Wiktionary headword page was checked for Maltese pronunciation; it gives no word-specific Maltese IPA. Stress and vowel length remain system-derived and need source confirmation."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-seta",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Added the source-attested past participle of seta’. The source provides the form through the verb entry; no additional inflection pattern or example was asserted.",
+      "participle_morphology": {
+        "type": "passive",
+        "gender": "masculine",
+        "verbal_form": "I",
+        "is_inflectable": 1,
+        "form_masc_pattern": null,
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      }
+    },
+    {
+      "id": "ap-biedi",
+      "headword": "biedi",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "b-d-j",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: beda",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": null,
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "beginning, initiating",
+          "text_mt": "Li jibda azzjoni jew proċess.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈbɪː.dɪ/",
+          "notes": "System-generated Standard IPA candidate. The Wiktionary headword page was checked for Maltese pronunciation; it gives no word-specific Maltese IPA. Stress and vowel length remain system-derived and need source confirmation."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-beda",
+          "relationship_type": "active_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Added the Wiktionary-attested active participle of beda. No unverified feminine or plural pattern was added.",
+      "participle_morphology": {
+        "type": "active",
+        "gender": "masculine",
+        "verbal_form": "I",
+        "is_inflectable": 1,
+        "form_masc_pattern": null,
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      }
+    },
+    {
+      "id": "pp-mibdi",
+      "headword": "mibdi",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "b-d-j",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: beda",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": null,
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "begun, started",
+          "text_mt": "Li jkun ingħata bidu għalih.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Il-proġett kien mibdi mill-kunsill lokali s-sena l-oħra.",
+          "en": "The project was started by the local council last year.",
+          "text_mt": "Il-proġett kien mibdi mill-kunsill lokali s-sena l-oħra.",
+          "text_en": "The project was started by the local council last year."
+        }
+      ],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmɪb.dɪ/",
+          "notes": "System-generated Standard IPA candidate. The Wiktionary headword page was checked for Maltese pronunciation; it gives no word-specific Maltese IPA. Stress and vowel length remain system-derived and need source confirmation."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-beda",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Added the Wiktionary-attested past participle of beda. Feminine mibdija and plural mibdijin follow the cited Maltese participle paradigm in Aquilina. No frequency rank was assigned. The example is editorial.",
+      "participle_morphology": {
+        "type": "passive",
+        "gender": "masculine",
+        "verbal_form": "I",
+        "is_inflectable": 1,
+        "form_masc_pattern": "mi12i",
+        "form_fem_pattern": "mi12ija",
+        "form_plural_pattern": "mi12ijin"
+      }
+    },
+    {
+      "id": "pp-midhur",
+      "headword": "midhur",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "d-h-r",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: deher",
+      "source_title": "Wiktionary: deher",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/deher",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "appeared, become visible",
+          "text_mt": "Li sar viżibbli għal min josserva.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/mɪd.ˈʊːr/",
+          "notes": "System-generated Standard IPA candidate. The Wiktionary headword page was checked for Maltese pronunciation; it gives no word-specific Maltese IPA. Stress and vowel length remain system-derived and need source confirmation."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-deher",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Added the Wiktionary-attested past participle of deher. No unverified feminine or plural pattern was added.",
+      "participle_morphology": {
+        "type": "passive",
+        "gender": "masculine",
+        "verbal_form": "I",
+        "is_inflectable": 1,
+        "form_masc_pattern": null,
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      }
+    },
+    {
+      "id": "ap-dieher",
+      "headword": "dieher",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "d-h-r",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: deher",
+      "source_title": "Wiktionary: deher",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/deher",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "appearing, visible, something that appears",
+          "text_mt": "Li qed isir viżibbli jew li jagħti impressjoni partikolari lil min josserva.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈdɪː.jɛr/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-deher",
+          "relationship_type": "active_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Backfilled the local ID from adj-dieher to ap-dieher because this record is the source-attested active participle of deher. Turso still has adj-dieher as an adjective, so database reconciliation is required before sync. The circular gloss was replaced.",
+      "participle_morphology": {
+        "type": "active",
+        "gender": "masculine",
+        "verbal_form": "I",
+        "is_inflectable": 1,
+        "form_masc_pattern": null,
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: dieher (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/dieher",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "vn-bidi",
+      "headword": "bidi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "b-d-j",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: bidi; beda",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/bidi",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Derived from",
+          "language": "Maltese",
+          "term": "beda",
+          "definition": "to begin, start"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "beginning, start",
+          "text_mt": "Il-punt jew il-mument li fih tibda azzjoni, avveniment jew proċess.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈbɪ.dɪ/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-beda",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Backfilled the local ID from n-bidi to vn-bidi (Turso retains n-bidi; migration is required before sync). Wiktionary directly identifies bidi as the masculine verbal noun of beda, meaning ‘beginning, start’. No unsupported plural was added. Source: https://en.wiktionary.org/wiki/bidi.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "bidi",
+        "plural_forms": []
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: bidi (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/bidi",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "vn-dhur",
+      "headword": "dhur",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "d-h-r",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: dhur; deher",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/dhur",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Derived from",
+          "language": "Maltese",
+          "term": "deher",
+          "definition": "to appear, become visible"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "appearance, the act of becoming visible",
+          "text_mt": "Il-fatt li xi ħaġa ssir viżibbli jew tibda tingħaraf minn min josserva.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/dʊːr/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-deher",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Backfilled the local ID from n-dhur to vn-dhur. Turso still has n-dhur, so migration is required before sync. Replaced its malformed, circular gloss. Kept n-dhur-2 separate because it is the unrelated plural of dahar. Wiktionary identifies dhur as the verbal noun of deher and lists the instance nouns dhura and dehra.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "dhur",
+        "plural_forms": []
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: dhur (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/dhur",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "n-dehra",
+      "headword": "dehra",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "d-h-r",
+      "stem": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: dehra (root d-h-r, sense, plural dehriet, synonym dhura)",
+      "source_title": "Wiktionary: dehra",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/dehra",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Derived from",
+          "language": "Maltese",
+          "term": "dhur",
+          "definition": "verbal noun of deher"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "apparition, instance of becoming visible",
+          "text_mt": "Xbieha straordinarja li persuna temmen li rat, spiss marbuta ma' esperjenza sopranaturali.",
+          "register": "standard",
+          "nuance": "instance noun"
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Id-dehriet tal-Madonna ġewwa Fatima baqgħu magħrufa mad-dinja kollha.",
+          "en": "The apparitions of the Madonna at Fatima became known throughout the world.",
+          "text_mt": "Id-dehriet tal-Madonna ġewwa Fatima baqgħu magħrufa mad-dinja kollha.",
+          "text_en": "The apparitions of the Madonna at Fatima became known throughout the world."
+        }
+      ],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈdɛː.ra/",
+          "notes": null
+        }
+      ],
+      "noun_morphology": {
+        "gender": "feminine",
+        "noun_type": "instance",
+        "singular_form": "dehra",
+        "plural_forms": [
+          "dehriet"
+        ]
+      },
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-deher",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "vn-dhur",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "n-dhura",
+          "relationship_type": "related"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Added as a distinct feminine instance noun in the d-h-r family. Wiktionary gives the sense ‘apparition, instance of becoming visible’, plural dehriet, synonym dhura, and an example referring to the apparitions at Fatima."
+    },
+    {
+      "id": "n-dhura",
+      "headword": "dhura",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "d-h-r",
+      "stem": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: dhura (feminine noun, plural dhuriet, synonym dehra, root d-h-r)",
+      "source_title": "Wiktionary: dhura",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/dhura",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Derived from",
+          "language": "Maltese",
+          "term": "dhur",
+          "definition": "verbal noun of deher"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "apparition, instance of becoming visible",
+          "text_mt": "Xbieha straordinarja li persuna temmen li rat, spiss marbuta ma' esperjenza sopranaturali.",
+          "register": "standard",
+          "nuance": "instance noun"
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈduː.ra/",
+          "notes": null
+        }
+      ],
+      "noun_morphology": {
+        "gender": "feminine",
+        "noun_type": "instance",
+        "singular_form": "dhura",
+        "plural_forms": [
+          "dhuriet"
+        ]
+      },
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-deher",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "vn-dhur",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "n-dehra",
+          "relationship_type": "related"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Added as a distinct feminine instance noun in the d-h-r family. Wiktionary gives the sense ‘apparition’, plural dhuriet, and synonym dehra."
+    },
+    {
+      "id": "vn-twettiq",
+      "headword": "twettiq",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "w-t-q",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: twettaq",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/twettiq",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Derived from",
+          "language": "Maltese",
+          "term": "twettaq",
+          "definition": "to be confirmed, materialize, take place"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "fulfillment, carrying out, implementation",
+          "text_mt": "L-azzjoni li twassal pjan, obbligu jew proġett biex isir realtà.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "It-twettiq tal-pjan dam aktar milli stennejna.",
+          "en": "Carrying out the plan took longer than we expected.",
+          "text_mt": "It-twettiq tal-pjan dam aktar milli stennejna.",
+          "text_en": "Carrying out the plan took longer than we expected."
+        }
+      ],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/twɛt.ˈtɪːʔ/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-twettaq",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Backfilled the local ID from n-twettiq to vn-twettiq (Turso retains n-twettiq; migration is required before sync). Retained the attested verbal-noun relation and refined the definition to fit the fulfillment and materialization senses of twettaq. The example is editorial.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "twettiq",
+        "plural_forms": []
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: twettiq (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/twettiq",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "vn-tħallis",
+      "headword": "tħallis",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: tħallis; tħallas",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/t%C4%A7allis",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Derived from",
+          "language": "Maltese",
+          "term": "tħallas",
+          "definition": "to be paid, settled"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "payment, settling (of a bill or debt)",
+          "text_mt": "L-għoti tal-flus dovuti għal kont, dejn jew servizz.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "It-tħallis tal-kont sar permezz ta’ trasferiment bankarju.",
+          "en": "The bill was paid by bank transfer.",
+          "text_mt": "It-tħallis tal-kont sar permezz ta’ trasferiment bankarju.",
+          "text_en": "The bill was paid by bank transfer."
+        }
+      ],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/tħɐl.ˈlɪːs/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-tħallas",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Backfilled the local ID from n-tħallis to vn-tħallis (Turso retains n-tħallis; migration is required before sync). Retained masculine gender and verbal-noun status, and narrowed the gloss to the payment and settlement sense of tħallas. Wiktionary data identifies it as the verbal noun of tħallas; the page was corroborated through the Wiktionary data mirror. The example is editorial.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "tħallis",
+        "plural_forms": []
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: tħallis (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/t%C4%A7allis",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "gender": "masculine",
+      "stem": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": null,
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈbdɛj.jʊ/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "id": "n-bdejju",
+      "headword": "bdejju",
+      "pos": "noun",
+      "root_consonants": "b-d-j",
+      "source_citation": "Wiktionary: bdejju",
+      "definitions": [
+        {
+          "text_en": "a small beginning",
+          "text_mt": "L-ewwel sinjal jew stadju bikri ta’ xogħol, proċess jew avveniment.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-beda",
+          "relationship_type": "related"
+        }
+      ],
+      "audit_notes": "Added from the direct Wiktionary entry, which identifies bdejju as a masculine noun meaning “a small beginning.” No frequency rank assigned.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "abstract",
+        "singular_form": "bdejju",
+        "plural_forms": []
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: bdejju (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/bdejju",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "gender": null,
+      "stem": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/nbeda",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɪm.ˈbɛ.dɐ/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "id": "v-nbeda",
+      "headword": "nbeda",
+      "pos": "verb",
+      "root_consonants": "b-d-j",
+      "source_citation": "Wiktionary: nbeda (Form VII, final-weak)",
+      "definitions": [
+        {
+          "text_en": "to be commenced, to begin",
+          "text_mt": "Jitnieda jew jidħol fl-ewwel fażi tiegħu.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-beda",
+          "relationship_type": "related"
+        }
+      ],
+      "audit_notes": "Added from the direct Wiktionary entry: Form VII, final-weak, mediopassive of beda, “to be commenced,” with perfect nbeda, imperfect jinbeda, singular imperative nbeda, and plural imperative nbdew. No unattested verbal noun or participles added. No frequency rank assigned.",
+      "verb_morphology": {
+        "form": "VII",
+        "class": "weak",
+        "weak_class": "defective",
+        "transitivity": "intransitive",
+        "perfective_3sgm": "nbeda",
+        "imperfective_3sgm": "jinbeda",
+        "verbal_noun": null,
+        "active_participle": null,
+        "passive_participle": null,
+        "vowel_set_perf": "e-a",
+        "vowel_set_impf": "e-a",
+        "vowel_set_impv": "e-a",
+        "imperative_sg": "nbeda",
+        "imperative_pl": "nbdew"
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: nbeda (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/nbeda",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "gender": null,
+      "stem": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/setg%C4%A7an",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/sɛ.ˈtɐːn/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "id": "adj-setgħan",
+      "headword": "setgħan",
+      "pos": "adjective",
+      "root_consonants": "s-t-għ",
+      "source_citation": "Wiktionary: setgħan; setgħani",
+      "definitions": [
+        {
+          "text_en": "powerful, mighty",
+          "text_mt": "Li għandu qawwa, ħila jew awtorità kbira.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "alternative_forms": [
+        {
+          "headword": "setgħani",
+          "type": "variant",
+          "notes": "Wiktionary-listed alternative form of setgħan.",
+          "target_entry_id": "adj-setgħan"
+        }
+      ],
+      "related_entries": [
+        {
+          "target_entry_id": "v-seta",
+          "relationship_type": "related"
+        }
+      ],
+      "audit_notes": "Added from Wiktionary, which attests setgħan as an adjective meaning “powerful,” gives feminine setgħanija, plurals setgħanija or setgħanin, and lists setgħani as an alternative form. No frequency rank assigned.",
+      "adjective_morphology": {
+        "gender": null,
+        "masculine_form": "setgħan",
+        "feminine_form": "setgħanija",
+        "plural_form": [
+          {
+            "form": "setgħanija",
+            "pattern": "-ija"
+          },
+          {
+            "form": "setgħanin",
+            "pattern": "-in"
+          }
+        ],
+        "form_plural_pattern": null,
+        "elative_form": null,
+        "elative_pattern": null,
+        "has_elative": 0,
+        "is_inflectable": 1,
+        "vowel_set_sg": null,
+        "vowel_set_pl": null,
+        "pattern": null
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: setgħan (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/setg%C4%A7an",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "v-wettaq",
+      "headword": "wettaq",
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": "w-t-q",
+      "stem": null,
+      "cv_pattern": "1e22a3",
+      "morph_pattern": "C1eC2C2aC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: wettaq (Form II; “do, perform, accomplish, realise, put into practice”; imperfect jwettaq; past participle mwettaq); VerbMT: wettaq, Form II, weak assimilative, root w-t-q, full paradigm.",
+      "source_title": "Wiktionary and VerbMT",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/wettaq",
+      "source_publisher": "Wiktionary and VerbMT",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "وَثَّقَ",
+          "pronunciation": "waṫṫaqa",
+          "definition": "to confirm, document, strengthen"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "to do, perform, accomplish, realise, put into practice",
+          "text_mt": "Jagħmel xogħol, pjan jew dmir skont l-iskop jew l-istruzzjonijiet stabbiliti.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "In-nies iridu gvern iwettaq dak li jwiegħed.",
+          "en": "The people want a government that accomplishes what it promises.",
+          "text_mt": "In-nies iridu gvern iwettaq dak li jwiegħed.",
+          "text_en": "The people want a government that accomplishes what it promises."
+        }
+      ],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈwɛt.tɐʔ/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "pp-mwettaq",
+          "relationship_type": "passive_participle"
+        },
+        {
+          "target_entry_id": "v-twettaq",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "n-wetqa",
+          "relationship_type": "related"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "audit_notes": "Added after auditing the Wiktionary w-t-q family: the family page reports four terms, and the batch already had twettaq and twettiq but lacked wettaq and mwettaq. Wiktionary attests the Form II lemma, its imperfect jwettaq, and past participle mwettaq; VerbMT independently confirms Form II, weak assimilative class, root w-t-q, and the full paradigm. Arabic pronunciation waṫṫaqa was generated with the project helper. No frequency rank assigned. Turso ID reuse remains to be checked before any sync; no database write made.",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "verb_morphology": {
+        "form": "II",
+        "class": "weak",
+        "weak_class": "assimilative",
+        "transitivity": "transitive",
+        "perfective_3sgm": "wettaq",
+        "imperfective_3sgm": "jwettaq",
+        "verbal_noun": null,
+        "active_participle": null,
+        "passive_participle": "mwettaq",
+        "vowel_set_perf": "e-a",
+        "vowel_set_impf": "e-a",
+        "vowel_set_impv": "e-a",
+        "imperative_sg": "wettaq",
+        "imperative_pl": "wettqu"
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: wettaq (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/wettaq",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "pp-mwettaq",
+      "headword": "mwettaq",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "w-t-q",
+      "stem": null,
+      "cv_pattern": "m1e22a3",
+      "morph_pattern": "mC1eC2C2aC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/wettaq",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "done, performed, accomplished, implemented",
+          "text_mt": "Li jkun sar skont pjan, ordni jew skop stabbilit.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmwɛt.tɐʔ/",
+          "notes": "System-generated Standard IPA candidate. The Wiktionary headword page was checked for Maltese pronunciation; it gives no word-specific Maltese IPA. Stress and vowel length remain system-derived and need source confirmation."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-wettaq",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "audit_notes": "Added as the source-attested masculine past participle of wettaq. Wiktionary names mwettaq in the wettaq entry; VerbMT independently confirms the form in its paradigm. No inflection patterns beyond the attested masculine form were inferred. No frequency rank assigned. Turso ID reuse remains to be checked before any sync; no database write made.",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "participle_morphology": {
+        "type": "passive",
+        "gender": "masculine",
+        "verbal_form": "II",
+        "is_inflectable": 1,
+        "form_masc_pattern": null,
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      },
+      "source_citation": "Wiktionary: wettaq (past participle mwettaq); VerbMT: wettaq, Form II paradigm."
+    },
+    {
+      "id": "v-ħallas",
+      "headword": "ħallas",
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": "1a22a3",
+      "morph_pattern": "C1aC2C2aC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7allas",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "خَلَّصَ",
+          "pronunciation": "ḣallaṣa",
+          "definition": "to free, pay, recompense"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "to pay",
+          "text_mt": "Jagħti l-flus dovuti għal oġġett, servizz jew dejn.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "to recompense, reward",
+          "text_mt": "Ipattilu lil xi ħadd jew jagħtih kumpens għal għemilu.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "to comb",
+          "text_mt": "Jgħaddi moxt fix-xagħar biex jirranġah.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈħɐl.lɐs/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "source_citation": "Wiktionary: ħallas, Form II, imperfect jħallas, past participle mħallas, verbal nouns taħlis or ħlas.",
+      "related_entries": [
+        {
+          "target_entry_id": "vn-taħlis",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "vn-ħlas",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "pp-mħallas",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "verb_morphology": {
+        "form": "II",
+        "class": "derived",
+        "weak_class": null,
+        "transitivity": "transitive",
+        "perfective_3sgm": "ħallas",
+        "imperfective_3sgm": "jħallas",
+        "verbal_noun": "taħlis",
+        "active_participle": null,
+        "passive_participle": "mħallas",
+        "vowel_set_perf": "a-a",
+        "vowel_set_impf": "a-a",
+        "vowel_set_impv": "a-a",
+        "imperative_sg": "ħallas",
+        "imperative_pl": "ħallsu"
+      },
+      "audit_notes": "Inherited from Arabic خَلَّصَ. Both source-attested verbal nouns are linked; canonical verbal_noun field uses taħlis. No frequency rank assigned; no Turso write made.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ħallas (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7allas",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "pp-mħallas",
+      "headword": "mħallas",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7allas",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "paid, rewarded",
+          "text_mt": "Li jkun ingħata l-flus dovuti jew ikun irċieva kumpens.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmħɐl.lɐs/",
+          "notes": "System-generated Standard IPA candidate. The Wiktionary headword page was checked for Maltese pronunciation; it gives no word-specific Maltese IPA. Stress and vowel length remain system-derived and need source confirmation."
+        }
+      ],
+      "alternative_forms": [],
+      "source_citation": "Wiktionary: ħallas (past participle mħallas).",
+      "related_entries": [
+        {
+          "target_entry_id": "v-ħallas",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "participle_morphology": {
+        "type": "passive",
+        "gender": "masculine",
+        "verbal_form": "II",
+        "is_inflectable": 1,
+        "form_masc_pattern": null,
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      },
+      "audit_notes": "Wiktionary lists mħallas as the past participle of ħallas. No unverified inflection patterns or frequency rank added; no Turso write made."
+    },
+    {
+      "id": "vn-taħlis",
+      "headword": "taħlis",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/ta%C4%A7lis",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "payment, paying",
+          "text_mt": "L-għoti tal-flus dovuti għal oġġett, servizz jew dejn.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/tɐħ.ˈlɪːs/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "source_citation": "Wiktionary: taħlis; ħallas (verbal noun of ħallas).",
+      "related_entries": [
+        {
+          "target_entry_id": "v-ħallas",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "taħlis",
+        "plural_forms": [
+          {
+            "form": "N",
+            "pattern": null
+          },
+          {
+            "form": "o",
+            "pattern": null
+          },
+          {
+            "form": " ",
+            "pattern": null
+          },
+          {
+            "form": "p",
+            "pattern": null
+          },
+          {
+            "form": "l",
+            "pattern": null
+          },
+          {
+            "form": "u",
+            "pattern": null
+          },
+          {
+            "form": "r",
+            "pattern": null
+          },
+          {
+            "form": "a",
+            "pattern": null
+          },
+          {
+            "form": "l",
+            "pattern": null
+          },
+          {
+            "form": " ",
+            "pattern": null
+          },
+          {
+            "form": "i",
+            "pattern": null
+          },
+          {
+            "form": "s",
+            "pattern": null
+          },
+          {
+            "form": " ",
+            "pattern": null
+          },
+          {
+            "form": "a",
+            "pattern": null
+          },
+          {
+            "form": "s",
+            "pattern": null
+          },
+          {
+            "form": "s",
+            "pattern": null
+          },
+          {
+            "form": "e",
+            "pattern": null
+          },
+          {
+            "form": "r",
+            "pattern": null
+          },
+          {
+            "form": "t",
+            "pattern": null
+          },
+          {
+            "form": "e",
+            "pattern": null
+          },
+          {
+            "form": "d",
+            "pattern": null
+          },
+          {
+            "form": " ",
+            "pattern": null
+          },
+          {
+            "form": "b",
+            "pattern": null
+          },
+          {
+            "form": "y",
+            "pattern": null
+          },
+          {
+            "form": " ",
+            "pattern": null
+          },
+          {
+            "form": "t",
+            "pattern": null
+          },
+          {
+            "form": "h",
+            "pattern": null
+          },
+          {
+            "form": "e",
+            "pattern": null
+          },
+          {
+            "form": " ",
+            "pattern": null
+          },
+          {
+            "form": "c",
+            "pattern": null
+          },
+          {
+            "form": "i",
+            "pattern": null
+          },
+          {
+            "form": "t",
+            "pattern": null
+          },
+          {
+            "form": "e",
+            "pattern": null
+          },
+          {
+            "form": "d",
+            "pattern": null
+          },
+          {
+            "form": " ",
+            "pattern": null
+          },
+          {
+            "form": "s",
+            "pattern": null
+          },
+          {
+            "form": "o",
+            "pattern": null
+          },
+          {
+            "form": "u",
+            "pattern": null
+          },
+          {
+            "form": "r",
+            "pattern": null
+          },
+          {
+            "form": "c",
+            "pattern": null
+          },
+          {
+            "form": "e",
+            "pattern": null
+          },
+          {
+            "form": ".",
+            "pattern": null
+          },
+          {
+            "form": " ",
+            "pattern": null
+          },
+          {
+            "form": "N",
+            "pattern": null
+          },
+          {
+            "form": "o",
+            "pattern": null
+          },
+          {
+            "form": " ",
+            "pattern": null
+          },
+          {
+            "form": "f",
+            "pattern": null
+          },
+          {
+            "form": "r",
+            "pattern": null
+          },
+          {
+            "form": "e",
+            "pattern": null
+          },
+          {
+            "form": "q",
+            "pattern": null
+          },
+          {
+            "form": "u",
+            "pattern": null
+          },
+          {
+            "form": "e",
+            "pattern": null
+          },
+          {
+            "form": "n",
+            "pattern": null
+          },
+          {
+            "form": "c",
+            "pattern": null
+          },
+          {
+            "form": "y",
+            "pattern": null
+          },
+          {
+            "form": " ",
+            "pattern": null
+          },
+          {
+            "form": "r",
+            "pattern": null
+          },
+          {
+            "form": "a",
+            "pattern": null
+          },
+          {
+            "form": "n",
+            "pattern": null
+          },
+          {
+            "form": "k",
+            "pattern": null
+          },
+          {
+            "form": " ",
+            "pattern": null
+          },
+          {
+            "form": "a",
+            "pattern": null
+          },
+          {
+            "form": "s",
+            "pattern": null
+          },
+          {
+            "form": "s",
+            "pattern": null
+          },
+          {
+            "form": "i",
+            "pattern": null
+          },
+          {
+            "form": "g",
+            "pattern": null
+          },
+          {
+            "form": "n",
+            "pattern": null
+          },
+          {
+            "form": "e",
+            "pattern": null
+          },
+          {
+            "form": "d",
+            "pattern": null
+          },
+          {
+            "form": ";",
+            "pattern": null
+          },
+          {
+            "form": " ",
+            "pattern": null
+          },
+          {
+            "form": "n",
+            "pattern": null
+          },
+          {
+            "form": "o",
+            "pattern": null
+          },
+          {
+            "form": " ",
+            "pattern": null
+          },
+          {
+            "form": "T",
+            "pattern": null
+          },
+          {
+            "form": "u",
+            "pattern": null
+          },
+          {
+            "form": "r",
+            "pattern": null
+          },
+          {
+            "form": "s",
+            "pattern": null
+          },
+          {
+            "form": "o",
+            "pattern": null
+          },
+          {
+            "form": " ",
+            "pattern": null
+          },
+          {
+            "form": "w",
+            "pattern": null
+          },
+          {
+            "form": "r",
+            "pattern": null
+          },
+          {
+            "form": "i",
+            "pattern": null
+          },
+          {
+            "form": "t",
+            "pattern": null
+          },
+          {
+            "form": "e",
+            "pattern": null
+          },
+          {
+            "form": " ",
+            "pattern": null
+          },
+          {
+            "form": "m",
+            "pattern": null
+          },
+          {
+            "form": "a",
+            "pattern": null
+          },
+          {
+            "form": "d",
+            "pattern": null
+          },
+          {
+            "form": "e",
+            "pattern": null
+          },
+          {
+            "form": ".",
+            "pattern": null
+          }
+        ]
+      },
+      "audit_notes": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: taħlis (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/ta%C4%A7lis",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "v-ħeles",
+      "headword": "ħeles",
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": "1e2e3",
+      "morph_pattern": "C1eC2eC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7eles",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "خَلَصَ",
+          "pronunciation": "ḣalaṣa",
+          "definition": "to get rid, become free"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "to free, deliver",
+          "text_mt": "Ineħħi persuna jew ħaġa minn periklu, ħakma jew sitwazzjoni li xxekkilha.",
+          "register": "standard",
+          "nuance": "transitive"
+        },
+        {
+          "text_en": "to get rid of, free oneself from",
+          "text_mt": "Jinqata’ minn drawwa, piż jew sitwazzjoni li jrid itemm.",
+          "register": "standard",
+          "nuance": "intransitive"
+        },
+        {
+          "text_en": "to deliver, give birth",
+          "text_mt": "Tarbija toħroġ minn ġuf ommha u tiġi fid-dinja.",
+          "register": "standard",
+          "nuance": "childbirth"
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈħɛ.lɛs/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "source_citation": "Wiktionary: ħeles, Form I, sound, imperfect jeħles, past participle meħlus, active participle ħieles, verbal nouns ħlas or ħelsien.",
+      "related_entries": [
+        {
+          "target_entry_id": "vn-ħlas",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "vn-ħelsien",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "ap-ħieles",
+          "relationship_type": "active_participle"
+        },
+        {
+          "target_entry_id": "pp-meħlus",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "verb_morphology": {
+        "form": "I",
+        "class": "strong",
+        "weak_class": null,
+        "transitivity": "ambitransitive",
+        "perfective_3sgm": "ħeles",
+        "imperfective_3sgm": "jeħles",
+        "verbal_noun": "ħlas",
+        "active_participle": "ħieles",
+        "passive_participle": "meħlus",
+        "vowel_set_perf": "e-e",
+        "vowel_set_impf": "e-e",
+        "vowel_set_impv": "e-e",
+        "imperative_sg": "eħles",
+        "imperative_pl": "eħelsu"
+      },
+      "audit_notes": "Wiktionary identifies ħeles as both transitive and intransitive and lists the two verbal nouns and both participles. No frequency rank assigned; no Turso write made.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ħeles (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7eles",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "ap-ħieles",
+      "headword": "ħieles",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7eles",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "free",
+          "text_mt": "Li ma jkunx taħt ħakma jew restrizzjoni u jista’ jaġixxi jew jiċċaqlaq skont ir-rieda tiegħu.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈħɪː.lɛs/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "source_citation": "Wiktionary: ħeles (active participle ħieles; adjective sense “free”).",
+      "related_entries": [
+        {
+          "target_entry_id": "v-ħeles",
+          "relationship_type": "active_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "participle_morphology": {
+        "type": "active",
+        "gender": "masculine",
+        "verbal_form": "I",
+        "is_inflectable": 1,
+        "form_masc_pattern": null,
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      },
+      "audit_notes": "Specific active-participle ID follows Wiktionary, which directly identifies ħieles as the active participle of ħeles. No unverified patterns or frequency rank added; no Turso write made.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ħieles (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7ieles",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "pp-meħlus",
+      "headword": "meħlus",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7eles",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "freed, delivered",
+          "text_mt": "Li jkun inħareġ minn periklu, ħakma jew restrizzjoni li xxekklu.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmɛħ.lʊs/",
+          "notes": "System-generated Standard IPA candidate. The Wiktionary headword page was checked for Maltese pronunciation; it gives no word-specific Maltese IPA. Stress and vowel length remain system-derived and need source confirmation."
+        }
+      ],
+      "alternative_forms": [],
+      "source_citation": "Wiktionary: ħeles (past participle meħlus).",
+      "related_entries": [
+        {
+          "target_entry_id": "v-ħeles",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "participle_morphology": {
+        "type": "passive",
+        "gender": "masculine",
+        "verbal_form": "I",
+        "is_inflectable": 1,
+        "form_masc_pattern": null,
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      },
+      "audit_notes": "Added from Wiktionary as a source-attested participle. No unverified inflection patterns or frequency rank added; no Turso write made. Maltese gloss revised to avoid defining the participle with a form of its parent verb."
+    },
+    {
+      "id": "vn-ħlas",
+      "headword": "ħlas",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7las",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "delivery, childbirth",
+          "text_mt": "Il-proċess li fih tarbija toħroġ minn ġuf ommha u tiġi fid-dinja.",
+          "register": "standard",
+          "nuance": "verbal noun of ħeles"
+        },
+        {
+          "text_en": "payment, wage",
+          "text_mt": "Trasferiment ta’ flus jew forma oħra ta’ kumpens għal oġġett jew servizz, jew bħala paga lil ħaddiem.",
+          "register": "standard",
+          "nuance": "verbal noun of ħallas"
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ħlɐːs/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "source_citation": "Wiktionary: ħlas (payment, wage; verbal noun of ħeles meaning delivery); ħallas (verbal noun ħlas).",
+      "related_entries": [
+        {
+          "target_entry_id": "v-ħeles",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "v-ħallas",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "ħlas",
+        "plural_forms": [
+          {
+            "form": "ħlasijiet",
+            "pattern": null
+          }
+        ]
+      },
+      "audit_notes": "One ID covers ħlas, which Wiktionary links to ħeles and ħallas. Plural ħlasijiet is attested for the payment sense, not asserted for childbirth. No frequency rank assigned; no Turso write made.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ħlas (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7las",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "vn-ħelsien",
+      "headword": "ħelsien",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7elsien",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "freedom, liberty, liberation",
+          "text_mt": "Il-qagħda ta’ min ma jkunx taħt ħakma jew restrizzjoni, jew l-għoti ta’ dik il-qagħda.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ħɛl.ˈsɪːn/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "source_citation": "Wiktionary: ħeles; ħelsien (freedom, liberty, liberation).",
+      "related_entries": [
+        {
+          "target_entry_id": "v-ħeles",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "ħelsien",
+        "plural_forms": []
+      },
+      "audit_notes": "Added as source-attested verbal noun of ħeles. Wiktionary gives freedom, liberty, and liberation; no unsupported plural added. No frequency rank assigned; no Turso write made.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ħelsien (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7elsien",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "v-ħelles",
+      "headword": "ħelles",
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": "1e22e3",
+      "morph_pattern": "C1eC2C2eC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7elles",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "خَلَّصَ",
+          "pronunciation": "ḣallaṣa",
+          "definition": "to free, release"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "to set free",
+          "text_mt": "Ineħħi l-jasar, ir-restrizzjonijiet jew l-ostakli li jżommu lil xi ħadd milli jkun liberu.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "to assist in childbirth",
+          "text_mt": "Jgħin mara waqt it-twelid tat-tarbija.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈħɛl.lɛs/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "source_citation": "Wiktionary: ħelles, Form II, imperfect jħelles, past participle mħelles, verbal noun teħlis.",
+      "related_entries": [
+        {
+          "target_entry_id": "vn-teħlis",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "pp-mħelles",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "verb_morphology": {
+        "form": "II",
+        "class": "derived",
+        "weak_class": null,
+        "transitivity": "transitive",
+        "perfective_3sgm": "ħelles",
+        "imperfective_3sgm": "jħelles",
+        "verbal_noun": "teħlis",
+        "active_participle": null,
+        "passive_participle": "mħelles",
+        "vowel_set_perf": "e-e",
+        "vowel_set_impf": "e-e",
+        "vowel_set_impv": "e-e",
+        "imperative_sg": "ħelles",
+        "imperative_pl": "ħellsu"
+      },
+      "audit_notes": "Wiktionary identifies Form II, sound, and attests imperfect jħelles, passive participle mħelles, and verbal noun teħlis. No frequency rank assigned; no Turso write made.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ħelles (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7elles",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "pp-mħelles",
+      "headword": "mħelles",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7elles",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "freed, released",
+          "text_mt": "Li jkun inħareġ mill-jasar, minn xi restrizzjoni jew minn ostakli li kienu jżommuh.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmħɛl.lɛs/",
+          "notes": "System-generated Standard IPA candidate. The Wiktionary headword page was checked for Maltese pronunciation; it gives no word-specific Maltese IPA. Stress and vowel length remain system-derived and need source confirmation."
+        }
+      ],
+      "alternative_forms": [],
+      "source_citation": "Wiktionary: ħelles (past participle mħelles).",
+      "related_entries": [
+        {
+          "target_entry_id": "v-ħelles",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "participle_morphology": {
+        "type": "passive",
+        "gender": "masculine",
+        "verbal_form": "II",
+        "is_inflectable": 1,
+        "form_masc_pattern": null,
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      },
+      "audit_notes": "Added from Wiktionary as an attested participle. Inflected patterns not asserted by the source are left null. No frequency rank assigned; no Turso write made."
+    },
+    {
+      "id": "vn-teħlis",
+      "headword": "teħlis",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7elles",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "release, freeing, assistance in childbirth",
+          "text_mt": "L-għoti tal-ħelsien lil xi ħadd jew l-għajnuna mogħtija lil mara waqt it-twelid.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/tɛħ.ˈlɪːs/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "source_citation": "Wiktionary: ħelles (verbal noun teħlis).",
+      "related_entries": [
+        {
+          "target_entry_id": "v-ħelles",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "teħlis",
+        "plural_forms": []
+      },
+      "audit_notes": "Added as the source-attested verbal noun of ħelles. Meaning is composed from the lemma’s attested senses. No unsupported plural or frequency rank added; no Turso write made.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: teħlis (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/te%C4%A7lis",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "v-tħelles",
+      "headword": "tħelles",
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/t%C4%A7elles",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "to be set free",
+          "text_mt": "Jingħata l-ħelsien minn jasar, restrizzjoni jew ostaklu.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈtħɛl.lɛs/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "source_citation": "Wiktionary: tħelles, Form V mediopassive of ħelles, imperfect jitħelles, verbal noun tħellis.",
+      "related_entries": [
+        {
+          "target_entry_id": "v-ħelles",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "vn-tħellis",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "verb_morphology": {
+        "form": "V",
+        "class": "derived",
+        "weak_class": null,
+        "transitivity": "intransitive",
+        "perfective_3sgm": "tħelles",
+        "imperfective_3sgm": "jitħelles",
+        "verbal_noun": "tħellis",
+        "active_participle": null,
+        "passive_participle": null,
+        "vowel_set_perf": "e-e",
+        "vowel_set_impf": "e-e",
+        "vowel_set_impv": "e-e",
+        "imperative_sg": "tħelles",
+        "imperative_pl": "tħellsu"
+      },
+      "audit_notes": "Added as Wiktionary’s Form V mediopassive of ħelles. Imperfect, verbal noun, and imperative forms follow the cited paradigm. No frequency rank assigned; no Turso write made.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: tħelles (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/t%C4%A7elles",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "vn-tħellis",
+      "headword": "tħellis",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/t%C4%A7elles",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "being set free, release",
+          "text_mt": "Il-proċess li fih persuna tingħata l-ħelsien minn restrizzjoni, jasar jew periklu.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/tħɛl.ˈlɪːs/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "source_citation": "Wiktionary: tħelles (verbal noun tħellis).",
+      "related_entries": [
+        {
+          "target_entry_id": "v-tħelles",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "tħellis",
+        "plural_forms": []
+      },
+      "audit_notes": "Added as the source-attested verbal noun of tħelles. No unsupported plural or frequency rank added; no Turso write made.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: tħellis (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/t%C4%A7ellis",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "n-ħellies",
+      "headword": "ħellies",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7ellies",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "liberator, saviour",
+          "text_mt": "Persuna li tgħin lil oħrajn joħorġu minn ħakma, periklu jew jasar.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ħɛl.ˈlɪːs/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "source_citation": "Wiktionary: ħellies (liberator, saviour; plural ħellisin; feminine ħelliesa).",
+      "related_entries": [
+        {
+          "target_entry_id": "v-ħelles",
+          "relationship_type": "related"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "agent",
+        "singular_form": "ħellies",
+        "plural_forms": [
+          "ħellisin"
+        ]
+      },
+      "audit_notes": "Agent noun directly attested with masculine plural ħellisin and feminine equivalent ħelliesa. Feminine counterpart not added in this pass.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ħellies (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7ellies",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "adj-bla-ħlas",
+      "headword": "bla ħlas",
+      "pos": "adjective",
+      "gender": null,
+      "root_consonants": "ħ-l-s",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_title": "Wiktionary; Kaikki",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/bla_%C4%A7las",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "free of charge, without payment",
+          "text_mt": "Li jingħata mingħajr ma titħallas somma għalih.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/blɐ‿ħ.ˈlɐːs/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "source_citation": "Wiktionary: bla ħlas (free of charge, without payment; root category ħ-l-s); Kaikki’s Wiktionary data labels it adjective.",
+      "related_entries": [],
+      "tags": [],
+      "audit_status": "needs_review",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "adjective_morphology": {
+        "gender": null,
+        "masculine_form": null,
+        "feminine_form": null,
+        "plural_form": [],
+        "plural": null,
+        "form_masc_pattern": null,
+        "form_fem_pattern": null,
+        "form_plural_pattern": null,
+        "elative_form": null,
+        "has_elative": 0,
+        "is_inflectable": 0,
+        "vowel_set_sg": null,
+        "vowel_set_pl": null,
+        "pattern": null
+      },
+      "audit_notes": "Added to preserve the root-category member bla ħlas. Wiktionary’s Kiwix rendering calls it a prepositional phrase, while Kaikki’s Wiktionary data tags it as an adjective. Stored provisionally as an adjective and marked needs_review for POS confirmation. No frequency rank assigned; no Turso write made.",
+      "masculine_form": null,
+      "feminine_form": null,
+      "plural_forms": [],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: bla ħlas (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/bla%20%C4%A7las",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "n-mkien",
+      "headword": "mkien",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "k-w-n",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: mkien (masculine noun, plural mkejjen; place)",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/mkien",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "مَكَان",
+          "pronunciation": "makān",
+          "definition": "place"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "place",
+          "text_mt": "Post jew lokalità fejn xi ħaġa tinsab jew tista’ ssir.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɪm.ˈkɪːn/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-kien",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "adv-mkien",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "adv-flimkien",
+          "relationship_type": "related"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Wiktionary directly attests mkien as a masculine noun meaning ‘place’ and gives plural mkejjen. It assigns mkien to root k-w-n and derives it from Arabic مَكَان (makān). Added as a separate noun record from the homographic adverb. Il-Miklem searches returned no direct headword entry. No frequency rank assigned.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "place",
+        "singular_form": "mkien",
+        "plural_forms": [
+          {
+            "form": "mkejjen",
+            "pattern": "source-listed"
+          }
+        ]
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: mkien (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/mkien",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "adv-mkien",
+      "headword": "mkien",
+      "pos": "adverb",
+      "gender": null,
+      "root_consonants": "k-w-n",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: mkien (adverb, nowhere)",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/mkien",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "مَكَان",
+          "pronunciation": "makān",
+          "definition": "place"
+        }
+      ],
+      "etymology_notes": "Homographic adverb of n-mkien; Wiktionary gives the meaning ‘nowhere’.",
+      "definitions": [
+        {
+          "text_en": "nowhere",
+          "text_mt": "Fl-ebda post jew lokalità.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɪm.ˈkɪːn/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "n-mkien",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "adv-flimkien",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "v-kien",
+          "relationship_type": "related"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Wiktionary directly attests the homographic adverb mkien with the meaning ‘nowhere’ under root k-w-n. Kept it separate from the masculine noun n-mkien. Il-Miklem searches returned no direct headword entry. No frequency rank assigned.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: mkien (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/mkien",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "n-wetqa",
+      "headword": "wetqa",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "w-t-q",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: wetqa (feminine noun, plural wetqiet; an invigoration, confirmation)",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/wetqa",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "an invigoration, confirmation",
+          "text_mt": "Azzjoni jew riżultat li jsaħħaħ jew jikkonferma xi ħaġa.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈwɛt.ʔɐ/",
+          "notes": "Wiktionary gives Maltese IPA; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-wettaq",
+          "relationship_type": "related"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Existence, State & Modals",
+      "theme_id": "verbs_state_existence",
+      "audit_notes": "Wiktionary attests wetqa as a feminine noun under root w-t-q, with plural wetqiet and the senses “an invigoration” and “confirmation.” The source presents it as a noun and does not identify it as the verbal noun of wettaq, so it has a noun ID and is not merged with vn-twettiq. Il-Miklem searches did not surface a direct headword entry. No frequency rank assigned.",
+      "noun_morphology": {
+        "gender": "feminine",
+        "noun_type": "abstract",
+        "singular_form": "wetqa",
+        "plural_forms": [
+          {
+            "form": "wetqiet",
+            "pattern": "source-listed"
+          }
+        ]
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: wetqa (Maltese pronunciation)",
+          "url": "https://en.wiktionary.org/wiki/wetqa",
+          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ]
+    },
+    {
+      "id": "v-sar",
+      "headword": "sar",
+      "rank": 424,
+      "source_frequency_rank": 424,
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": "s-j-r",
+      "stem": null,
+      "cv_pattern": "1â3",
+      "morph_pattern": "C1âC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Arabic",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words, rank 424 (source form isir, normalized to sar); Aquilina, Teach Yourself Maltese, p. 88 (sar/isir paradigm); Basic Maltese Grammar, p. 17.",
+      "source_title": "1000 Most Common Maltese Words; Aquilina, Teach Yourself Maltese; Basic Maltese Grammar",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/; https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Afro-Asiatic/Semitic/Maltese%2C%20Teach%20Yourself%20%28Aquilina%29.pdf#page=88; https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Afro-Asiatic/Semitic/Maltese%20Grammar%2C%20Basic%20%28Falzon%29.pdf#page=17",
+      "source_publisher": "1000mostcommonwords.com; Aquilina; Falzon",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "صَارَ",
+          "pronunciation": "ṣāra",
+          "definition": "to become, turn into"
+        }
+      ],
+      "etymology_notes": "Maltese sar is the hollow Form I verb corresponding to Arabic ṣāra. Aquilina traces its Maltese form to a historical weak-root pattern.",
+      "definitions": [
+        {
+          "text_en": "to become, turn into, be done or cooked",
+          "text_mt": "Isir f’qagħda ġdida jew jinbidel f’xi ħaġa; b’użu ieħor, jissajjar u jkun lest.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/sɐr/",
+          "notes": "Generated by the project IPA system. The consulted grammar sources attest the spelling and paradigm but give no word-specific IPA; this is monosyllabic and has no marked vowel length."
+        }
+      ],
+      "verb_morphology": {
+        "form": "I",
+        "class": "weak",
+        "weak_class": "hollow",
+        "transitivity": "intransitive",
+        "perfective_3sgm": "sar",
+        "imperfective_3sgm": "isir",
+        "verbal_noun": "sajran",
+        "active_participle": null,
+        "passive_participle": "misjur",
+        "vowel_set_perf": "a--",
+        "vowel_set_impf": "i-i",
+        "vowel_set_impv": "i-i",
+        "imperative_sg": "sir",
+        "imperative_pl": "siru"
       },
       "alternative_forms": [],
       "related_entries": [],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "needs_review",
+      "audit_notes": "Reclassified rank 424 from noun to verb. The source form isir is the third-person masculine singular imperfective of sar. The original English gloss “done” is interpreted as “is done/cooked” or a resulting state. Aquilina attests sar/isir, hollow Form I morphology and the imperative; rank and source form are preserved. Further family entries for sajran and misjur remain for the root-expansion pass.",
       "theme": "Verbs: Existence, State & Modals",
-      "theme_id": "verbs_state_existence"
+      "theme_id": "verbs_state_existence",
+      "source_form": "isir",
+      "source_rank_mappings": [
+        {
+          "rank": 424,
+          "source_form": "isir",
+          "source_file": "nouns_abstract_cognition.json",
+          "source_pos": "noun",
+          "note": "Raw source form is the third-person masculine singular imperfective of sar."
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Aquilina, Teach Yourself Maltese, p. 88",
+          "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Afro-Asiatic/Semitic/Maltese%2C%20Teach%20Yourself%20%28Aquilina%29.pdf#page=88",
+          "note": "Lists sar/isir in the conjugation of hollow Form I verbs."
+        },
+        {
+          "title": "Basic Maltese Grammar (Falzon), p. 17",
+          "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Afro-Asiatic/Semitic/Maltese%20Grammar%2C%20Basic%20%28Falzon%29.pdf#page=17",
+          "note": "Glosses sar as “became, ripened, was cooked” and isir as “becomes”."
+        }
+      ]
     }
   ]
 }

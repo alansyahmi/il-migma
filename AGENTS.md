@@ -42,6 +42,7 @@ Available skills:
 - fal-ai-media — AI image/video/audio generation via fal.ai
 - dmux-workflows — Multi-agent orchestration with dmux
 - il-migma-lexicography — Authoring and refining Il-Migma dictionary entries to Oxford and Miklem standards
+- il-migma-json-entry-refinement — Refine category JSON entries into DONE files while preserving raw source files
 - il-migma-conjugation-engine — Maltese verb morphology and conjugation engine
 - verbmt-fixture-testing — External verb reference validation and fixture testing
 - il-migma-batch-expansion — Expand audited DONE batches with Wiktionary/verb.mt-attested root and stem derivatives

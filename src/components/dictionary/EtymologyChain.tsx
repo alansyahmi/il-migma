@@ -4,6 +4,7 @@ import { useLinguisticMode } from '@/contexts/LinguisticModeContext';
 import type { Etymology } from '@/types';
 import {
     formatEtymologyConnector,
+    formatEtymologyRelationship,
     isConjunctiveEtymologyRelationship,
     normalizeDictionaryEtymologyChain,
 } from './etymology';
@@ -44,7 +45,7 @@ export function EtymologyChain({ etymologies }: EtymologyChainProps) {
                                     <div className={`rounded-lg border px-3 py-2 min-w-[96px] ${colors.bg} border-current/10`}>
                                         {node.relationship && !isConjunctiveEtymologyRelationship(node.relationship) && (
                                             <div className="text-[10px] uppercase tracking-wider font-semibold mb-0.5 text-[#A07030]/75">
-                                                {node.relationship}
+                                                {formatEtymologyRelationship(node.relationship, (key) => term(key))}
                                             </div>
                                         )}
                                         <div className={`text-[10px] uppercase tracking-wider font-semibold mb-0.5 ${colors.text} opacity-70`}>
@@ -71,7 +72,7 @@ export function EtymologyChain({ etymologies }: EtymologyChainProps) {
                                     {i < nodes.length - 1 && (
                                         nextIsConjunctive ? (
                                             <span className="text-[10px] font-semibold uppercase tracking-wider text-[#A07030] shrink-0 px-1">
-                                                {formatEtymologyConnector(nextNode?.relationship)}
+                                                {formatEtymologyConnector(nextNode?.relationship, (key) => term(key))}
                                             </span>
                                         ) : (
                                             <ArrowRight size={14} className="text-[#A07030] shrink-0" />

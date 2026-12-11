@@ -1,7 +1,7 @@
 {
   "category_id": "verbs_irregular",
   "category_title": "Verbs: Core Irregular & Suppletive Verbs",
-  "total_entries": 8,
+  "total_entries": 27,
   "entries": [
     {
       "id": "v-ta",
@@ -19,7 +19,7 @@
       "source_citation": "Wiktionary: ta",
       "source_title": "Wiktionary",
       "source_year": null,
-      "source_page": null,
+      "source_page": "https://en.wiktionary.org/wiki/ta",
       "source_publisher": "Wiktionary",
       "etymology_chain": [
         {
@@ -48,13 +48,13 @@
         }
       ],
       "usage_notes": {
-        "mt": "Verb irregolari ewlieni (ta, tajt, jagħti, agħti) li tilef il-konsonanti tal-bidu fil-perfett.",
-        "en": "Core irregular verb (ta, tajt, jagħti, agħti) with loss of initial radical in the perfective."
+        "mt": "Il-verb huwa ditransittiv. Il-pronom tar-riċevitur jista' jingħaqad direttament mal-verb, bħal f'tajtha l-flus.",
+        "en": "The verb is ditransitive. The recipient pronoun can attach directly to the verb, as in tajtha l-flus (“I gave her the money”)."
       },
       "phonetics": [
         {
           "dialect": "Standard",
-          "ipa": "/ˈtɐ/",
+          "ipa": "/taː/",
           "notes": null
         }
       ],
@@ -65,27 +65,51 @@
         "transitivity": "ditransitive",
         "perfective_3sgm": "ta",
         "imperfective_3sgm": "jagħti",
-        "verbal_noun": "għotja",
+        "verbal_noun": "għoti",
         "passive_participle": "mogħti",
         "vowel_set_perf": "a--",
         "vowel_set_impf": "a-i",
-        "vowel_set_impv": "a-i"
+        "vowel_set_impv": "a-i",
+        "imperative_sg": "agħti",
+        "imperative_pl": "agħtu",
+        "active_participle": null
       },
       "alternative_forms": [],
-      "related_entries": [],
+      "related_entries": [
+        {
+          "target_entry_id": "vn-għoti",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "pp-mogħti",
+          "relationship_type": "passive_participle"
+        },
+        {
+          "target_entry_id": "vn-għati",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "v-ngħata",
+          "relationship_type": "related"
+        }
+      ],
       "tags": [
-        "!irregular"
+        "!irregular",
+        "!Historical Form IV"
       ],
       "audit_status": "verified",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
-      "theme_id": "verbs_irregular"
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Added the direct Wiktionary source page and attested imperative agħti. Corrected the verbal nouns from unsupported għotja to the two source-listed forms għoti and għati, keeping għoti in the primary morphology field and linking both specific IDs, and retained the attested past participle mogħti and ditransitive analysis. Added plural imperative agħtu, attested in the Wiktionary conjugation table. Source-list rank #123 jagħtu (“give”) maps to the plural imperfective of ta. The pending source row remains in verbs_action_creation.json and needs cross-file reconciliation before import. The stored IPA transcription was aligned with the cited Wiktionary entry. Two-pass root audit: Wiktionary’s għ-t-j (giving) category lists ta and ngħata, both represented. The parent has dedicated IDs for both attested verbal nouns (vn-għoti, vn-għati) and its passive participle (pp-mogħti); no active participle is attested, so that slot is explicitly null.",
+      "rank": 123,
+      "source_frequency_rank": 123
     },
     {
       "id": "v-ħa",
       "headword": "ħa",
       "pos": "verb",
       "gender": null,
-      "root_consonants": "ħ-d-w",
+      "root_consonants": "'-ħ-d",
       "stem": null,
       "cv_pattern": "1a",
       "morph_pattern": "C1a",
@@ -93,10 +117,10 @@
       "is_inflectable": 1,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
-      "source_citation": "Wiktionary: ħa",
+      "source_citation": "Wiktionary: ħa (root ’-ħ-d)",
       "source_title": "Wiktionary",
       "source_year": null,
-      "source_page": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7a",
       "source_publisher": "Wiktionary",
       "etymology_chain": [
         {
@@ -110,60 +134,81 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "to take, receive, obtain",
-          "text_mt": "Jaqbad xi ħaġa b'idejh, jirċievi jew iġorr miegħu.",
+          "text_en": "to take, receive",
+          "text_mt": "Jaqbad xi ħaġa jew jirċeviha, ġeneralment biex iżommha jew jużaha.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "to experience, feel",
+          "text_mt": "Jesperjenza jew iħoss xi ħaġa, bħal riħ jew tixriba qawwija.",
           "register": "standard",
           "nuance": ""
         }
       ],
       "usage_examples": [
         {
-          "mt": "Ħadt il-umbrella miegħi għax kien hemm sħab iswed.",
+          "mt": "Ħadt l-umbrella miegħi għax kien hemm sħab iswed.",
           "en": "I took the umbrella with me because there were dark clouds.",
-          "text_mt": "Ħadt il-umbrella miegħi għax kien hemm sħab iswed.",
+          "text_mt": "Ħadt l-umbrella miegħi għax kien hemm sħab iswed.",
           "text_en": "I took the umbrella with me because there were dark clouds."
         }
       ],
       "usage_notes": {
-        "mt": "Verb irregolari mill-Għarbi hamzat 'aḣađa' (ħa, ħadt, jieħu, ħu).",
-        "en": "Irregular verb from Arabic initial-hamza 'aḣađa' (ħa, ħadt, jieħu, impv. ħu)."
+        "mt": "Il-verb juri telf tal-konsonanti d f'ħafna forom fejn kienet fl-aħħar tal-kelma, iżda żammha fil-partiċipju meħud.",
+        "en": "The historical final d is absent in most word-final forms, but is retained in the past participle meħud."
       },
       "phonetics": [
         {
           "dialect": "Standard",
-          "ipa": "/ˈħɐ/",
+          "ipa": "/ħaː/",
           "notes": null
         }
       ],
       "verb_morphology": {
         "form": "I",
         "class": "weak",
-        "weak_class": "assimilative",
+        "weak_class": null,
         "transitivity": "transitive",
         "perfective_3sgm": "ħa",
         "imperfective_3sgm": "jieħu",
-        "verbal_noun": "ħud",
+        "verbal_noun": "teħid",
         "passive_participle": "meħud",
         "vowel_set_perf": "a--",
         "vowel_set_impf": "ie-u",
-        "vowel_set_impv": "u--"
+        "vowel_set_impv": "u--",
+        "imperative_sg": "ħu",
+        "imperative_pl": "ħudu",
+        "active_participle": null
       },
       "alternative_forms": [],
-      "related_entries": [],
+      "related_entries": [
+        {
+          "target_entry_id": "vn-teħid",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "pp-meħud",
+          "relationship_type": "passive_participle"
+        }
+      ],
       "tags": [
         "!irregular",
         "!Hamzated"
       ],
       "audit_status": "verified",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
-      "theme_id": "verbs_irregular"
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Added the direct Wiktionary source page and attested imperative ħu. Corrected the verbal noun from ħud to teħid, added the source-attested experience and feel sense, and retained meħud as the past participle. Added plural imperative ħudu, attested in the Wiktionary conjugation table. Source-list rank #105 tieħu (“take”) maps to the second-person singular and third-person feminine imperfective of ħa. Rank #253 ħa belongs to the separate interjection sense recorded as intj-ħa, so it is not mapped to this verb. That source record is still tagged as a noun in nouns_body_anatomy.json and needs cross-file POS reconciliation. The stored IPA transcription was aligned with the cited Wiktionary entry. Wiktionary labels the source root ’-ħ-d; normalized locally to the project apostrophe form '-ħ-d. Arabic pronunciation aḣađa matches generateForeignScriptPronunciation. Second audit: confirmed the direct entry’s root ’-ħ-d is normalized to the project spelling '-ħ-d, and the attested verbal noun and past participle use dedicated IDs vn-teħid and pp-meħud. No active participle is attested, so its slot is explicitly null.",
+      "rank": 105,
+      "source_frequency_rank": 105
     },
     {
       "id": "v-ra",
       "headword": "ra",
       "pos": "verb",
       "gender": null,
-      "root_consonants": "w-r-j",
+      "root_consonants": "'-r-j",
       "stem": null,
       "cv_pattern": "1a",
       "morph_pattern": "C1a",
@@ -171,11 +216,11 @@
       "is_inflectable": 1,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
-      "source_citation": "Wiktionary: ra",
-      "source_title": "Wiktionary",
+      "source_citation": "Wiktionary: ra (root w-r-j, lemma and paradigm); VerbMT: ra (root r-ʾ-j, Form I weak-final paradigm)",
+      "source_title": "Wiktionary: ra; VerbMT: ra",
       "source_year": null,
-      "source_page": null,
-      "source_publisher": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/ra; https://verb.mt/r/ra",
+      "source_publisher": "Wiktionary; VerbMT",
       "etymology_chain": [
         {
           "relationship": "Inherited from",
@@ -188,9 +233,15 @@
       "etymology_notes": null,
       "definitions": [
         {
-          "text_en": "to see, look at, perceive",
-          "text_mt": "Jipperċepixxi b'għajnejh, jilmaħ jew jifhem xi ħaġa.",
-          "register": "standard",
+          "text_en": "to see",
+          "text_mt": "Jipperċepixxi b'għajnejh jew jilmaħ persuna jew ħaġa.",
+          "register": "archaic",
+          "nuance": ""
+        },
+        {
+          "text_en": "look, behold (imperative)",
+          "text_mt": "Jintuża bħala sejħa biex tinġibed l-attenzjoni lejn persuna jew ħaġa li se tintwera.",
+          "register": "archaic",
           "nuance": ""
         }
       ],
@@ -203,13 +254,13 @@
         }
       ],
       "usage_notes": {
-        "mt": "Verb irregolari b'hamza tan-nofs storika (ra, rajt, jara, ara).",
-        "en": "Irregular medial-hamza verb (ra, rajt, jara, impv. ara)."
+        "mt": "Wiktionary jiddeskrivih bħala arkajiżmu li ntilef mill-biċċa l-kbira tad-djaletti kontemporanji. L-imperattiv ara spiss jingħaqad ma' pronom mehmuż li jirreferi għas-suġġett li jiġi wara.",
+        "en": "Wiktionary describes it as an archaism displaced in most contemporary dialects. The imperative ara often takes a pronominal suffix referring to the subject that follows."
       },
       "phonetics": [
         {
           "dialect": "Standard",
-          "ipa": "/ˈrɐ/",
+          "ipa": "/raː/",
           "notes": null
         }
       ],
@@ -220,20 +271,32 @@
         "transitivity": "transitive",
         "perfective_3sgm": "ra",
         "imperfective_3sgm": "jara",
-        "verbal_noun": "raj",
+        "verbal_noun": null,
         "vowel_set_perf": "a--",
         "vowel_set_impf": "a-a",
-        "vowel_set_impv": "a-a"
+        "vowel_set_impv": "a-a",
+        "passive_participle": "muri",
+        "imperative_sg": "ara",
+        "imperative_pl": "araw",
+        "active_participle": null
       },
       "alternative_forms": [],
-      "related_entries": [],
+      "related_entries": [
+        {
+          "target_entry_id": "pp-muri",
+          "relationship_type": "passive_participle"
+        }
+      ],
       "tags": [
         "!irregular",
         "!Hamzated"
       ],
       "audit_status": "verified",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
-      "theme_id": "verbs_irregular"
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Pass 1 root audit (user spelling '-r-j for hamzated w-r-j): Wiktionary and VerbMT attest ra as a weak-final Form I verb, with imperfect jara, imperatives ara/araw, and passive participle muri. The record uses the user's requested apostrophe spelling for the hamzated root. Wiktionary notes that ra is an archaism displaced in most contemporary dialects and separates the imperative sense ‘look, behold’ from ‘to see’; the meanings remain separate. It does not list a verbal noun or active participle, so those morphology fields remain null. The Wiktionary w-r-j category roster contains ten terms (lura, mera, ra, raj, wara, waranijiet, warrani, wera, werrej, wirja), represented across this project: ra here; wara in the preposition batch; the remaining forms in the action/creation batch. The attested past participle muri has the dedicated pp-muri ID shared with v-wera and linked to both parents. Wiktionary labels the source root w-r-j; VerbMT labels it r-ʾ-j. No additional source-supported family lemma was identified in this pass. Sources: https://en.wiktionary.org/wiki/ra; https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_w-r-j; https://verb.mt/r/ra.\n\nAudit round 2 of 2: checked the current Wiktionary w-r-j appendix and its complete ten-entry category roster against the project files. All ten lemmas are represented: lura, mera, ra, raj, wara, waranijiet, warrani, wera, werrej, and wirja. Project root spelling remains '-r-j per the user's rule for hamzated w-r-j, while the source's w-r-j and VerbMT's r-ʾ-j analyses remain visible in the metadata. The wider family also retains the directly attested verbal nouns wiri, wirja, and turija, the Form VII verb ntwera, and the shared passive participle muri. Il-Miklem independently supplies a usage attestation for wera in its cited article; no additional directly attested root-family lemma was identified in the Il-Miklem material checked. Werrej remains a noun and is not assigned as an active participle without source support. Sources: https://en.wiktionary.org/wiki/Appendix:Maltese_roots/w-r-j; https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_w-r-j; https://verb.mt/r/ra; Il-Miklem, “Kliem li m’għandniex nitilfu: Tagħrif fuq it-tifsira tal-ismijiet ta’ ċerti postijiet – X” (usage attestation cited on v-wera).",
+      "rank": 171,
+      "source_frequency_rank": 171
     },
     {
       "id": "v-jaf",
@@ -251,22 +314,22 @@
       "source_citation": "Wiktionary: jaf",
       "source_title": "Wiktionary",
       "source_year": null,
-      "source_page": null,
+      "source_page": "https://en.wiktionary.org/wiki/jaf",
       "source_publisher": "Wiktionary",
       "etymology_chain": [
         {
           "relationship": "Inherited from",
           "language": "Arabic",
-          "term": "عَرَفَ",
-          "pronunciation": "għarafa",
-          "definition": "to know, recognize"
+          "term": "يَعْرِفُ",
+          "pronunciation": "jagħrifu",
+          "definition": "imperfect of عَرَفَ, to know"
         }
       ],
-      "etymology_notes": "Contracted from Arabic يَعْرِفُ (jagħrifu, root għ-r-f, cognate with [[v-għaraf|għaraf]]) via loss of intervocalic għ and r (*jagħraf -> jaf). Lacks a synthetic perfective and imperative, using periphrastic '[[v-kien|kien]] jaf' or 'sar jaf' for the past.",
+      "etymology_notes": "Doublet of the uncontracted verb [[v-għaraf|għaraf]]. Defective in Maltese, with no synthetic perfect forms.",
       "definitions": [
         {
-          "text_en": "to know, be aware of, know how to",
-          "text_mt": "Ikollu għarfien jew ħila dwar xi ħaġa, jew jagħraf persuna jew fatt.",
+          "text_en": "to know, to be able to do something",
+          "text_mt": "Ikollu tagħrif dwar persuna, ħaġa jew fatt, jew ikollu l-ħila li jwettaq xi azzjoni.",
           "register": "standard",
           "nuance": ""
         }
@@ -277,16 +340,22 @@
           "en": "I know well where the new library is located.",
           "text_mt": "Naf sew fejn tinsab il-librerija l-ġdida.",
           "text_en": "I know well where the new library is located."
+        },
+        {
+          "mt": "Ma jafx isuq.",
+          "en": "He doesn't know how to drive.",
+          "text_mt": "Ma jafx isuq.",
+          "text_en": "He doesn't know how to drive."
         }
       ],
       "usage_notes": {
-        "mt": "Verb difettiv li għandu biss l-imperfett (naf, taf, jaf, nafu, tafu, jafu); għall-passat jintuża 'kien jaf' jew 'sar jaf'.",
-        "en": "Defective verb having only imperfective forms (naf, taf, jaf, nafu, tafu, jafu); past uses periphrastic 'kien jaf' or 'sar jaf'."
+        "mt": "Jintuża biss fl-imperfett. Il-perfett jissawwar b'forom ta' kien flimkien mal-imperfett, bħal kien jaf. L-imperattiv huwa l-espressjoni perifrastika kun af.",
+        "en": "Only imperfective forms are used. The perfect is expressed with forms of kien followed by the imperfective, as in kien jaf. The imperative is the periphrastic expression kun af."
       },
       "phonetics": [
         {
           "dialect": "Standard",
-          "ipa": "/ˈjɐːf/",
+          "ipa": "/jaːf/",
           "notes": null
         }
       ],
@@ -297,19 +366,31 @@
         "transitivity": "transitive",
         "perfective_3sgm": null,
         "imperfective_3sgm": "jaf",
-        "verbal_noun": "għarfien",
+        "verbal_noun": null,
         "vowel_set_perf": null,
         "vowel_set_impf": "a--",
-        "vowel_set_impv": "a--"
+        "vowel_set_impv": "a--",
+        "imperative_sg": "kun af",
+        "imperative_pl": "kunu afu",
+        "active_participle": null,
+        "passive_participle": null
       },
       "alternative_forms": [],
-      "related_entries": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-għaraf",
+          "relationship_type": "related"
+        }
+      ],
       "tags": [
         "!irregular"
       ],
       "audit_status": "verified",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
-      "theme_id": "verbs_irregular"
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Added the direct Wiktionary source page and its periphrastic imperative kun af. Corrected the Arabic etymon from عَرَفَ to the source-attested imperfect يَعْرِفُ and generated its pronunciation with the project helper. Removed għarfien from verbal_noun because the source identifies it as the noun of għaraf, not jaf. Added plural imperative kunu afu, attested in the Wiktionary conjugation table. Source-list rank #189 taf (“know”) maps to the second-person singular and third-person feminine imperfective of jaf. The normalized source row n-taf is currently tagged as a noun and needs cross-file reconciliation. The separate rank #344 phrase kien jaf is retained in DONE_verbs_cognition_senses.json for cross-file reconciliation. The stored IPA transcription was aligned with the cited Wiktionary entry. Second audit: Wiktionary confirms jaf is imperfect-only with no perfect forms, and treats it as the contracted doublet of għaraf under the same root. The 9 root-category terms are all represented across this family. No participle is listed for jaf, so both participle slots are explicitly null.",
+      "rank": 189,
+      "source_frequency_rank": 189
     },
     {
       "id": "v-ried",
@@ -327,7 +408,7 @@
       "source_citation": "Wiktionary: ried",
       "source_title": "Wiktionary",
       "source_year": null,
-      "source_page": null,
+      "source_page": "https://en.wiktionary.org/wiki/ried",
       "source_publisher": "Wiktionary",
       "etymology_chain": [
         {
@@ -347,8 +428,8 @@
           "nuance": ""
         },
         {
-          "text_en": "to have to, must (impersonal or modal)",
-          "text_mt": "Jeħtieġ jew għandu bżonn jagħmel xi ħaġa.",
+          "text_en": "to need",
+          "text_mt": "Jeħtieġ xi ħaġa jew li titwettaq ċerta azzjoni.",
           "register": "standard",
           "nuance": ""
         }
@@ -362,13 +443,13 @@
         }
       ],
       "usage_notes": {
-        "mt": "Verb vojt irregolari (ried, ridt, jrid, rrid); l-imperfett ma jiħux vokali twila 'ie'.",
-        "en": "Irregular hollow verb (ried, ridt, jrid, 1sg rrid) whose imperfective drops the long 'ie' grade."
+        "mt": "Verb vojt irregolari (ried, ridt, jrid, rrid). Meta jfisser li wieħed irid xi ħaġa bi prezz, jista' jingħaqad ma' ta', bħal Kemm trid tiegħu?",
+        "en": "Irregular hollow verb (ried, ridt, jrid, rrid). In the sense of wanting a price for something, it can be used with ta', as in Kemm trid tiegħu? (“How much do you want for it?”)."
       },
       "phonetics": [
         {
           "dialect": "Standard",
-          "ipa": "/ˈrɪːt/",
+          "ipa": "/rɪːt/",
           "notes": null
         }
       ],
@@ -382,16 +463,28 @@
         "verbal_noun": "rieda",
         "vowel_set_perf": "ie--",
         "vowel_set_impf": "i--",
-        "vowel_set_impv": "i--"
+        "vowel_set_impv": "i--",
+        "imperative_sg": "rid",
+        "imperative_pl": "ridu",
+        "active_participle": null,
+        "passive_participle": null
       },
       "alternative_forms": [],
-      "related_entries": [],
+      "related_entries": [
+        {
+          "target_entry_id": "vn-rieda",
+          "relationship_type": "verbal_noun"
+        }
+      ],
       "tags": [
         "!irregular"
       ],
       "audit_status": "verified",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
-      "theme_id": "verbs_irregular"
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Added the direct Wiktionary source page and attested imperative rid. Retained the attested verbal noun rieda and clarified the source-listed need sense and the ta’ construction meaning “want for”. Added plural imperative ridu, attested in the Wiktionary conjugation table. Source-list rank #54 trid (“want”) maps to the second-person singular and third-person feminine imperfective of ried. The normalized source row n-trid is currently tagged as a noun and needs cross-file reconciliation. Rank #567 tixtieq belongs to the distinct lemma xtaq and is not merged into ried. The stored IPA transcription was aligned with the cited Wiktionary entry. Second audit: the r-j-d root category’s two terms, ried and rieda, are both represented. Wiktionary identifies rieda as the verbal noun; no active or passive participle is attested, so both slots are explicitly null. Resolved rank 567: tixtieq maps to the distinct canonical verb xtaq, with xtieq as a legitimate variant; it is not merged into ried.",
+      "rank": 54,
+      "source_frequency_rank": 54
     },
     {
       "id": "v-nqal",
@@ -400,27 +493,34 @@
       "gender": null,
       "root_consonants": "q-w-l",
       "stem": null,
-      "cv_pattern": "n1â3",
-      "morph_pattern": "nC1âC3",
+      "cv_pattern": null,
+      "morph_pattern": null,
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
-      "source_citation": "Wiktionary: nqal",
-      "source_title": "Wiktionary",
+      "source_citation": "Wiktionary: nqal (mediopassive of qal, root q-w-l); VerbMT: għad (qal), ngħad (nqal) and ntgħad (ntqal)",
+      "source_title": "Wiktionary: nqal; VerbMT: għad (qal), ngħad (nqal), ntgħad (ntqal)",
       "source_year": null,
-      "source_page": null,
-      "source_publisher": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/nqal; https://verb.mt/gh/ghad-qal; https://verb.mt/gh",
+      "source_publisher": "Wiktionary; VerbMT",
       "etymology_chain": [
+        {
+          "relationship": "Derived from",
+          "language": "Maltese",
+          "term": "qal",
+          "pronunciation": "qal",
+          "definition": "to say, tell"
+        },
         {
           "relationship": "Inherited from",
           "language": "Arabic",
-          "term": "اِنْقَالَ",
-          "pronunciation": "inqâla",
-          "definition": "to be said"
+          "term": "قَالَ",
+          "pronunciation": "qâla",
+          "definition": "to say, speak, tell"
         }
       ],
-      "etymology_notes": "Perfective 3rd-person forms (nqal, nqalet, nqalu) descend from Arabic Form VII اِنْقَالَ (inqâla, root q-w-l). Inflected perfective (ingħadt, ingħadna, ingħadtu), imperfective (jingħad), and imperative (ingħad) use the suppletive Form VII stem of root għ-w-d (see [[v-għad|għad]]), mirroring active [[v-qal|qal]] -> jgħid.",
+      "etymology_notes": "Mediopassive of [[v-qal|qal]]. The perfective paradigm is split: nqal, nqalet, and nqalu occur in the third person, while ngħedt, ngħedna, and ngħedtu occur in the first and second persons.",
       "definitions": [
         {
           "text_en": "to be said, be spoken, be told",
@@ -438,27 +538,36 @@
         }
       ],
       "usage_notes": {
-        "mt": "Il-forma passiva ta' 'qal' bil-forom supplittivi 'ingħadt', 'jingħad' u 'ingħad'.",
-        "en": "Passive Form VII of 'qal' using the suppletive stem 'ngħad' across inflected forms (ingħadt, jingħad, ingħad)."
+        "mt": "Il-perfett huwa supplittiv: nqal, nqalet u nqalu fit-tielet persuna, iżda ngħedt, ngħedna u ngħedtu fl-ewwel u fit-tieni persuna. L-imperfett huwa jingħad u l-imperattiv singular huwa ngħad.",
+        "en": "The perfective is suppletive: nqal, nqalet, and nqalu occur in the third person, while ngħedt, ngħedna, and ngħedtu occur in the first and second persons. The imperfective is jingħad and the singular imperative is ngħad."
       },
       "phonetics": [
         {
           "dialect": "Standard",
-          "ipa": "/ˈnʔɐːl/",
+          "ipa": "/(ɪ)nˈʔaːl/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/(ɪ)nˈqaːl/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "verb_morphology": {
-        "form": "VII",
-        "class": "weak",
+        "form": "mediopassive",
+        "class": "irregular",
         "weak_class": "hollow",
         "transitivity": "intransitive",
         "perfective_3sgm": "nqal",
         "imperfective_3sgm": "jingħad",
         "verbal_noun": null,
-        "vowel_set_perf": "a--",
-        "vowel_set_impf": "a--",
-        "vowel_set_impv": "a--"
+        "vowel_set_perf": null,
+        "vowel_set_impf": null,
+        "vowel_set_impv": null,
+        "imperative_sg": "ngħad",
+        "imperative_pl": "ngħadu",
+        "active_participle": null,
+        "passive_participle": null
       },
       "alternative_forms": [],
       "related_entries": [
@@ -470,9 +579,10 @@
       "tags": [
         "!irregular"
       ],
-      "audit_status": "verified",
+      "audit_status": "needs_review",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
-      "theme_id": "verbs_irregular"
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Second audit (q-w-l family, shared with DONE_verbs_communication_speech.json): Wiktionary directly identifies nqal as the irregular mediopassive of qal under root q-w-l and gives the split perfective paradigm (nqal/nqalet/nqalu versus ngħedt/ngħedna/ngħedtu), imperfect jingħad, and imperatives ngħad/ngħadu. VerbMT presents ngħad (nqal) under its għ-j-d entry qal (għad), and ntgħad (ntqal) separately; it does not provide the same q-w-l lexeme analysis. This source disagreement supports retaining nqal as a separate, needs_review record linked to v-qal while preserving Wiktionary's q-w-l root and conjugation. Wiktionary's six-term q-w-l roster was covered in the first audit in the communication file; this record is the separate nqal member, with the other five terms represented there. No verbal noun, active participle, or passive participle is attested, so all three morphology fields are explicitly null and no dedicated derivative IDs are fabricated. No additional family form was identified in this second pass. Sources: https://en.wiktionary.org/wiki/nqal; https://verb.mt/gh/ghad-qal; https://verb.mt/gh."
     },
     {
       "id": "v-għad",
@@ -490,7 +600,7 @@
       "source_citation": "Wiktionary: għad",
       "source_title": "Wiktionary",
       "source_year": null,
-      "source_page": "https://en.wiktionary.org/wiki/għad",
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7ad",
       "source_publisher": "Wiktionary",
       "etymology_chain": [
         {
@@ -501,31 +611,24 @@
           "definition": "to repeat, say again"
         }
       ],
-      "etymology_notes": "Supplies the suppletive imperfective (jgħid), imperative (għid), and 1st and 2nd-person perfective (għidt) of [[v-qal|qal]], as well as the suppletive passive forms of [[v-nqal|nqal]].",
+      "etymology_notes": "Wiktionary derives this proposed verb sense from Arabic أَعَادَ and reports the imperfective jgħid, relating it to [[v-qal|qal]]. Wiktionary says it occurs only in għad li, but Čéplö (2025, §7.4.1, pp. 282–283) analyzes għad li as a separate multiword expression meaning 'although'. The proposed independent Maltese verb sense remains unverified.",
       "definitions": [
         {
-          "text_en": "to be said that (chiefly in the expression 'għad li')",
-          "text_mt": "Jintuża l-aktar fl-espressjoni 'għad li' fis-sens li jingħad jew li jkun irrakkontat.",
+          "text_en": "to repeat, say again",
+          "text_mt": "Jirrepeti kliem jew stqarrija.",
           "register": "restricted",
           "nuance": ""
         }
       ],
-      "usage_examples": [
-        {
-          "mt": "Għad li kien se jagħmel ix-xita, imma baqa' bnazzi.",
-          "en": "It was said that it was going to rain, yet it stayed fair.",
-          "text_mt": "Għad li kien se jagħmel ix-xita, imma baqa' bnazzi.",
-          "text_en": "It was said that it was going to rain, yet it stayed fair."
-        }
-      ],
+      "usage_examples": [],
       "usage_notes": {
-        "mt": "Verb vojt difettiv li jintuża biss fl-espressjoni 'għad li', filwaqt li l-forom inflettivi tiegħu jservu bħala s-supplittivi ta' 'qal'.",
-        "en": "Hollow verb restricted as a standalone lemma to 'għad li', while its inflected forms supply the suppletive paradigm of 'qal'."
+        "mt": "Wiktionary jirrapporta l-imperfett jgħid u jorbot dan l-użu ma' qal, iżda jsemmi biss l-espressjoni għad li. Čéplö (2025, §7.4.1, pp. 282–283) jiddistingwi għad li, b'tifsira ta' 'għalkemm', mill-kelma għad b'tifsira ta' 'għadu' jew 'għadu mhux'. Għalhekk it-tifsira verbali 'jerġa' jgħid' tibqa' proviżorja u teħtieġ attestazzjoni Maltija indipendenti.",
+        "en": "Wiktionary reports the imperfective jgħid and links this use to qal, but cites only the expression għad li. Čéplö (2025, §7.4.1, pp. 282–283) distinguishes għad li, meaning 'although', from the separate word għad meaning 'still' or 'not yet'. The proposed verb meaning 'to repeat, say again' therefore remains provisional and needs independent Maltese attestation."
       },
       "phonetics": [
         {
           "dialect": "Standard",
-          "ipa": "/ˈɐːt/",
+          "ipa": "/aːt/",
           "notes": null
         }
       ],
@@ -534,26 +637,38 @@
         "class": "weak",
         "weak_class": "hollow",
         "transitivity": "intransitive",
-        "perfective_3sgm": "għad",
+        "perfective_3sgm": null,
         "imperfective_3sgm": "jgħid",
-        "verbal_noun": null,
-        "vowel_set_perf": "a--",
+        "verbal_noun": "għajdut",
+        "vowel_set_perf": null,
         "vowel_set_impf": "i--",
-        "vowel_set_impv": "i--"
+        "vowel_set_impv": null,
+        "imperative_sg": null,
+        "active_participle": null,
+        "passive_participle": null
       },
       "alternative_forms": [],
       "related_entries": [
         {
           "target_entry_id": "v-qal",
           "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "vn-għajdut",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "vn-għajduna",
+          "relationship_type": "verbal_noun"
         }
       ],
       "tags": [
         "!irregular"
       ],
-      "audit_status": "verified",
+      "audit_status": "needs_review",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
-      "theme_id": "verbs_irregular"
+      "theme_id": "verbs_irregular",
+      "audit_notes": "The definition “to repeat, say again” follows the proposed Arabic etymon أَعَادَ but is not independently confirmed as a Maltese verb use. Wiktionary labels this a verb, gives the imperfective jgħid, and says it is used only in għad li. Čéplö (2025), “Maltese pseudo-verbs revisited,” §7.4.1, pp. 282–283 (DOI: 10.5281/zenodo.16951723), analyzes għad li as an independent multiword expression meaning “although, even though,” unrelated to the separate għad meaning “still, yet.” The study does not attest the proposed verb meaning “to repeat” or establish its paradigm. Retain needs_review and the provisional definition until an independent Maltese lexicographic attestation is found. Wiktionary root-category pages directly identify għajdut and għajduna as derived verbal nouns of għad; both specific entries are linked here. This establishes Wiktionary’s analysis but does not resolve the independent-attestation concern for the proposed verb sense."
     },
     {
       "id": "v-għaraf",
@@ -571,7 +686,7 @@
       "source_citation": "Wiktionary: għaraf",
       "source_title": "Wiktionary",
       "source_year": null,
-      "source_page": "https://en.wiktionary.org/wiki/għaraf",
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7araf",
       "source_publisher": "Wiktionary",
       "etymology_chain": [
         {
@@ -622,7 +737,920 @@
         "passive_participle": "magħruf",
         "vowel_set_perf": "a-a",
         "vowel_set_impf": "a-a",
-        "vowel_set_impv": "a-a"
+        "vowel_set_impv": "a-a",
+        "imperative_sg": "agħraf",
+        "imperative_pl": "agħrfu"
+      },
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-jaf",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "vn-għarfien",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "ap-għaref",
+          "relationship_type": "active_participle"
+        },
+        {
+          "target_entry_id": "pp-magħruf",
+          "relationship_type": "passive_participle"
+        },
+        {
+          "target_entry_id": "n-għerf",
+          "relationship_type": "related"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Added the attested imperative agħraf. Retained the source-attested verbal noun għarfien, active participle għaref, and past participle magħruf. The related abstract noun għerf is linked under n-għerf, not classified as a verbal noun. Added plural imperative agħrfu, attested in the Wiktionary conjugation table."
+    },
+    {
+      "id": "vn-għoti",
+      "headword": "għoti",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "għ-t-j",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: ta",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/ta",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "giving",
+          "text_mt": "L-għemil li bih xi ħaġa tgħaddi għand persuna oħra mingħand min jagħtiha.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɔː.tɪ/",
+          "notes": "System-generated IPA and syllable break. The cited Wiktionary source lists ta-related morphology but supplies no IPA for għoti; source-based vowel length and syllabification are not available."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-ta",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Wiktionary lists għoti as a verbal noun of ta and also lists għati as an alternative verbal noun. The definition is editorial. No frequency rank assigned.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "għoti",
+        "plural_forms": []
+      }
+    },
+    {
+      "id": "vn-għati",
+      "headword": "għati",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "għ-t-j",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: ta",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/ta",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "giving",
+          "text_mt": "L-għemil li bih xi ħaġa tgħaddi għand persuna oħra mingħand min jagħtiha.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɐː.tɪ/",
+          "notes": "System-generated IPA and syllable break. The cited Wiktionary source lists ta-related morphology but supplies no IPA for għati; source-based vowel length and syllabification are not available."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-ta",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Wiktionary lists għati as an alternative verbal noun of ta, alongside għoti. The definition is editorial. No frequency rank assigned.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "għati",
+        "plural_forms": []
+      }
+    },
+    {
+      "id": "pp-mogħti",
+      "headword": "mogħti",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "għ-t-j",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: ta",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/ta",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "given, granted",
+          "text_mt": "Li ngħata jew ġie pprovdut lil persuna.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmɔː.tɪ/",
+          "notes": "System-generated IPA and syllable break. The cited Wiktionary source concerns a related form and provides no direct IPA for mogħti."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-ta",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Wiktionary lists mogħti as the past participle of ta. Attested inflectional forms: feminine mogħtija; plural mogħtijin. Patterns are left unspecified.",
+      "participle_morphology": {
+        "type": "passive",
+        "gender": "masculine",
+        "verbal_form": "I",
+        "is_inflectable": 1,
+        "form_masc_pattern": null,
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      }
+    },
+    {
+      "id": "vn-teħid",
+      "headword": "teħid",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "'-ħ-d",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: ħa, verbal noun teħid (root ’-ħ-d)",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7a",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "taking, reception",
+          "text_mt": "L-att li fih persuna taqbad xi ħaġa biex iżżommha, tużaha jew teħodha magħha.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈtɛħ.ɪt/",
+          "notes": "System-generated IPA and syllable breaks. Wiktionary lists teħid as the verbal noun of ħa but gives no word-specific IPA or vowel-length marking."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-ħa",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Wiktionary lists teħid as a verbal noun of ħa. The definition is editorial. No frequency rank assigned. Root field normalized to '-ħ-d following Wiktionary’s ’-ħ-d label for ħa.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "teħid",
+        "plural_forms": []
+      }
+    },
+    {
+      "id": "pp-meħud",
+      "headword": "meħud",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "'-ħ-d",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: ħa, past participle meħud (root ’-ħ-d)",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/me%C4%A7ud",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "taken, received",
+          "text_mt": "Li nġarr jew inżamm minn persuna wara li qabditu.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/mɛ.ˈħʊːt/",
+          "notes": "Wiktionary gives /mɛˈħuːt/: it confirms final stress, two syllables, and long /uː/. Kept the project mapping /ʊː/; system candidate /ˈmɛħ.ʊt/ placed the stress and length differently."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-ħa",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Wiktionary labels meħud as the past participle of ħa. Attested inflectional forms: feminine meħuda; plural meħudin. Patterns are left unspecified. Root field normalized to '-ħ-d following Wiktionary’s ’-ħ-d label for ħa.",
+      "participle_morphology": {
+        "type": "passive",
+        "gender": "masculine",
+        "verbal_form": "I",
+        "is_inflectable": 1,
+        "form_masc_pattern": null,
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: meħud (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/me%C4%A7ud",
+          "note": "Provides the word-specific IPA used to check vowel length and syllable division; the stored transcription follows project vowel mappings."
+        }
+      ]
+    },
+    {
+      "id": "vn-rieda",
+      "headword": "rieda",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "r-j-d",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: ried",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/rieda",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "will, willingness",
+          "text_mt": "Il-ħila jew il-qawwa ta’ persuna li tagħżel u tiddeċiedi x’se tagħmel.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈrɪː.dɐ/",
+          "notes": "Wiktionary gives /ˈrɪː.da/: confirms initial stress, the two-syllable break, and long /ɪː/. Kept project mapping /ɐ/ for final a."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-ried",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Wiktionary lists rieda as the verbal noun of ried and gives the plural ridiet. The definition is editorial. No frequency rank assigned.",
+      "noun_morphology": {
+        "gender": "feminine",
+        "noun_type": "verbal_noun",
+        "singular_form": "rieda",
+        "plural_forms": [
+          {
+            "form": "ridiet",
+            "pattern": null
+          }
+        ]
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: rieda (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/rieda",
+          "note": "Provides the word-specific IPA used to check vowel length and syllable division; the stored transcription follows project vowel mappings."
+        }
+      ]
+    },
+    {
+      "id": "n-għerf",
+      "headword": "għerf",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "għ-r-f",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: għerf (knowledge, wisdom; derived from għaraf)",
+      "source_title": "Wiktionary: għerf",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7erf",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "knowledge, wisdom",
+          "text_mt": "Tagħrif mifrux u profond dwar suġġett, flimkien mal-ħila li wieħed jużah bil-għaqal.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɛːrf/",
+          "notes": "System-generated monosyllabic IPA. The cited Wiktionary page provides no word-specific pronunciation or vowel-length evidence."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-għaraf",
+          "relationship_type": "related"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Wiktionary defines għerf as “knowledge, wisdom” and identifies it as derived from għaraf, but does not label it as a verbal noun. It is stored under the dedicated abstract-noun ID n-għerf and linked to v-għaraf as a related word, not as a verbal noun. No frequency rank assigned.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "abstract",
+        "singular_form": "għerf",
+        "plural_forms": []
+      }
+    },
+    {
+      "id": "vn-għarfien",
+      "headword": "għarfien",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "għ-r-f",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: għaraf",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7arfien",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "knowledge, awareness, recognition",
+          "text_mt": "Tagħrif li persuna għandha dwar fatti, nies jew sitwazzjoni.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɐr.ˈfɪːn/",
+          "notes": "Wiktionary gives /arˈfɪːn/ and an archaic long initial variant. The Standard form has short initial /a/ and long /ɪː/ in the final syllable; project mappings give /ɐr.ˈfɪːn/. System candidate /ɐːr.ˈfɪːn/ overlengthened the first vowel."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-għaraf",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Wiktionary lists għarfien as a verbal noun of għaraf; its lemma page attests the senses knowledge, awareness and recognition. The definition is editorial. No frequency rank assigned.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "għarfien",
+        "plural_forms": []
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: għarfien (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/g%C4%A7arfien",
+          "note": "Provides the word-specific IPA used to check vowel length and syllable division; the stored transcription follows project vowel mappings."
+        }
+      ]
+    },
+    {
+      "id": "ap-għaref",
+      "headword": "għaref",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "għ-r-f",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: għaraf",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7araf",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "knowing, wise",
+          "text_mt": "Li għandu tagħrif jew għaqal dwar persuna jew ħaġa.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɐːr.ɛf/",
+          "notes": "System-generated IPA and syllable breaks. Wiktionary provides IPA for related verb għaraf, not for this active participle, so the derivative’s vowel length and syllable division lack a word-specific source check."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-għaraf",
+          "relationship_type": "active_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Wiktionary’s għaraf verb template lists għaref as its active participle. Its separate lemma page classifies għaref as an adjective meaning “wise”; this record represents its verbal paradigm function. No frequency rank assigned. Attested inflectional forms: feminine għarfa; plural għorrief. Patterns are left unspecified.",
+      "participle_morphology": {
+        "type": "active",
+        "gender": "masculine",
+        "verbal_form": "I",
+        "is_inflectable": 1,
+        "form_masc_pattern": null,
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      }
+    },
+    {
+      "id": "pp-magħruf",
+      "headword": "magħruf",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "għ-r-f",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: għaraf",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/mag%C4%A7ruf",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "known, recognized, acknowledged",
+          "text_mt": "Li l-identità, l-isem jew il-kwalitajiet tiegħu huma magħrufa lil ħafna.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/mɐ.ˈrʊːf/",
+          "notes": "Wiktionary gives /maˈruːf/: confirms final stress, two syllables, and long /uː/. Kept project mappings /ɐ/ and /ʊː/; system candidate /ˈmɐːr.ʊf/ had the wrong stress, length, and break."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-għaraf",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "verified",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Wiktionary labels magħruf as the past participle of għaraf. Attested inflectional forms: feminine magħrufa; plural magħrufin. Patterns are left unspecified.",
+      "participle_morphology": {
+        "type": "passive",
+        "gender": "masculine",
+        "verbal_form": "I",
+        "is_inflectable": 1,
+        "form_masc_pattern": null,
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: magħruf (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/mag%C4%A7ruf",
+          "note": "Provides the word-specific IPA used to check vowel length and syllable division; the stored transcription follows project vowel mappings."
+        }
+      ]
+    },
+    {
+      "id": "v-ngħata",
+      "headword": "ngħata",
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": "għ-t-j",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary via Kaikki: ngħata (Form VII); Wiktionary root category għ-t-j (giving); Mamdani, “Irregular Verbs in Maltese and Their Counterparts in the Tunisian and Moroccan Dialects”",
+      "source_title": "Wiktionary; Kaikki; Mamdani",
+      "source_year": null,
+      "source_page": "https://kaikki.org/dictionary/Maltese/meaning/n/ng/ng%C4%A7ata.html",
+      "source_publisher": "Wiktionary; Kaikki; University of Bucharest journal",
+      "etymology_chain": [],
+      "etymology_notes": "Mediopassive of ta. The source article identifies ngħata as the Form VII derivative of ta.",
+      "definitions": [
+        {
+          "text_en": "to be given",
+          "text_mt": "Jingħata lil xi ħadd bħala ħaġa mogħtija, dritt jew inkarigu.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈnɐː.tɐ/",
+          "notes": "System-generated IPA and syllable breaks. The cited source page attests ngħata but supplies no accessible word-specific IPA or vowel-length marking."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-ta",
+          "relationship_type": "related"
+        }
+      ],
+      "tags": [],
+      "audit_status": "needs_review",
+      "audit_notes": "Added because the Wiktionary root category for għ-t-j (giving) lists ngħata alongside ta, and Wiktionary-derived Kaikki data supplies its perfect ngħata, imperfect jingħata, singular imperative ngħata, and plural imperative ngħataw. A scholarly source independently identifies ngħata as the Form VII derivative of ta. Kept needs_review because a direct Wiktionary lemma page could not be retrieved in this pass. No verbal noun or participles added beyond the separately represented attested ta forms. No frequency rank assigned.",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "verb_morphology": {
+        "form": "VII",
+        "class": "derived",
+        "weak_class": "defective",
+        "transitivity": "intransitive",
+        "perfective_3sgm": "ngħata",
+        "imperfective_3sgm": "jingħata",
+        "verbal_noun": null,
+        "active_participle": null,
+        "passive_participle": null,
+        "vowel_set_perf": null,
+        "vowel_set_impf": null,
+        "vowel_set_impv": null,
+        "imperative_sg": "ngħata",
+        "imperative_pl": "ngħataw"
+      }
+    },
+    {
+      "id": "v-għarraf",
+      "headword": "għarraf",
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": "għ-r-f",
+      "stem": null,
+      "cv_pattern": "1v22v3",
+      "morph_pattern": "C1vC2C2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: għarraf (Form II, root għ-r-f); Il-Miklem, “Għarraf” entry in the Tagħrif theme, Root: Għ-R-F (https://www.ilmiklem.com/encyclopedia/tag/taghrif/)",
+      "source_title": "Wiktionary; Il-Miklem",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7arraf",
+      "source_publisher": "Wiktionary; Il-Miklem",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "عَرَّفَ",
+          "pronunciation": "għarrafa",
+          "definition": "to inform, make known"
+        }
+      ],
+      "etymology_notes": "Form II cognate within root għ-r-f; compare [[v-għaraf|għaraf]]. Wiktionary gives the imperfective jgħarraf and does not attest a verbal noun or participle for this entry.",
+      "definitions": [
+        {
+          "text_en": "to inform, tell, disclose, reveal",
+          "text_mt": "Iwassal tagħrif lil persuna, jew jikxfilha xi fatt jew tagħrif li ma kinitx taf.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈaːr.raf/",
+          "notes": null
+        }
+      ],
+      "verb_morphology": {
+        "form": "II",
+        "class": "strong",
+        "weak_class": null,
+        "transitivity": "transitive",
+        "perfective_3sgm": "għarraf",
+        "imperfective_3sgm": "jgħarraf",
+        "verbal_noun": null,
+        "active_participle": null,
+        "passive_participle": null,
+        "vowel_set_perf": "a-a",
+        "vowel_set_impf": "a-a",
+        "vowel_set_impv": "a-a",
+        "imperative_sg": "għarraf",
+        "imperative_pl": "għarrfu"
+      },
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-għaraf",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "n-tagħrif",
+          "relationship_type": "related"
+        }
+      ],
+      "tags": [],
+      "audit_status": "needs_review",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Added from Wiktionary's Form II entry and Il-Miklem's Għarraf entry, which independently gives the root Għ-R-F and senses inform, reveal, instruct. Stored as a specific Form II verb ID. Wiktionary's conjugation table attests the perfective, imperfective, and imperatives. No verbal noun or active or passive participle was added because the sources checked do not attest one. Maltese definition is an editorial rendering and remains needs_review for native lexicographic review."
+    },
+    {
+      "id": "n-tagħrif",
+      "headword": "tagħrif",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "għ-r-f",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: tagħrif (root għ-r-f, plural tagħrifiet)",
+      "source_title": "Wiktionary: tagħrif",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/tag%C4%A7rif",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "تَعْرِيف",
+          "pronunciation": "tagħrîf",
+          "definition": "information, instruction"
+        }
+      ],
+      "etymology_notes": "Wiktionary assigns the Maltese entry to root għ-r-f and traces it to Arabic تَعْرِيف. It is recorded as a noun, not as a verbal noun of v-għaraf or v-għarraf.",
+      "definitions": [
+        {
+          "text_en": "information, details",
+          "text_mt": "Fatti jew dettalji miġbura jew mogħtija dwar suġġett, persuna jew ġrajja.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/tɐ.ˈrɪːf/",
+          "notes": "Wiktionary gives /taˈriːf/: confirms second-syllable stress, the break after the initial vowel, and long /iː/. Kept the project mappings /ɐ/ and /ɪː/; system candidate /ˈtɐːr.ɪf/ had the wrong stress, length, and break."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-għaraf",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "v-għarraf",
+          "relationship_type": "related"
+        }
+      ],
+      "tags": [],
+      "audit_status": "needs_review",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Added as a noun attested in Wiktionary under root għ-r-f, with plural tagħrifiet. It is not labeled as a verbal noun of either Maltese verb in this family, so the entry uses n-tagħrif and root-related links rather than a verbal_noun relation. Maltese definition is an editorial rendering and remains needs_review.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "abstract",
+        "singular_form": "tagħrif",
+        "plural_forms": [
+          {
+            "form": "tagħrifiet",
+            "pattern": null
+          }
+        ]
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: tagħrif (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/tag%C4%A7rif",
+          "note": "Provides the word-specific IPA used to check vowel length and syllable division; the stored transcription follows project vowel mappings."
+        }
+      ]
+    },
+    {
+      "id": "v-ntaf",
+      "headword": "ntaf",
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": "għ-r-f",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: ntaf (irregular mediopassive of jaf, root għ-r-f)",
+      "source_title": "Wiktionary: ntaf",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/ntaf",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": "Wiktionary labels ntaf the irregular mediopassive of jaf. The source does not attest a verbal noun or participle.",
+      "definitions": [
+        {
+          "text_en": "to become known, be recognized",
+          "text_mt": "Jingħaraf minn ħaddieħor jew isir magħruf fost in-nies.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/(ɪ)nˈtaːf/",
+          "notes": null
+        }
+      ],
+      "verb_morphology": {
+        "form": "mediopassive",
+        "class": "irregular",
+        "weak_class": null,
+        "transitivity": "intransitive",
+        "perfective_3sgm": "ntaf",
+        "imperfective_3sgm": "jintaf",
+        "verbal_noun": null,
+        "active_participle": null,
+        "passive_participle": null,
+        "vowel_set_perf": null,
+        "vowel_set_impf": null,
+        "vowel_set_impv": null,
+        "imperative_sg": "ntaf",
+        "imperative_pl": "ntafu"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -631,10 +1659,372 @@
           "relationship_type": "related"
         }
       ],
-      "tags": [],
-      "audit_status": "verified",
+      "tags": [
+        "!irregular"
+      ],
+      "audit_status": "needs_review",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
-      "theme_id": "verbs_irregular"
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Added from the Wiktionary root category for għ-r-f. Wiktionary identifies ntaf as the irregular mediopassive of jaf and supplies its perfective, imperfective, and imperatives. The English sense “to become known, be recognized” and the Maltese definition render the mediopassive relation; kept needs_review pending independent lexicographic wording. No verbal noun or participle is listed."
+    },
+    {
+      "id": "vn-għajdut",
+      "headword": "għajdut",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "għ-j-d",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: għajdut (derived verbal noun of għad; root għ-j-d)",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7ajdut",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "rumor, hearsay, gossip",
+          "text_mt": "Aħbar li tinfirex bejn in-nies mingħajr ma jkun magħruf jekk hix vera.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "proverb, saying",
+          "text_mt": "Sentenza magħrufa li tesprimi tagħlima jew ħsieb popolari.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈɐːj.dʊːt/",
+          "notes": "Wiktionary gives /aːj.duːt/ and the shorter /aj.dut/. Kept the long-vowel pronunciation here, mapped as /ɐːj.dʊːt/; no syllable dots or stress are marked in the source, so stress follows the system candidate."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-għad",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "needs_review",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Wiktionary identifies għajdut as a derived verbal noun of għad and gives the senses “rumor, hearsay, gossip” and “proverb, saying.” The Maltese definitions are editorial paraphrases. No frequency rank assigned.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "għajdut",
+        "plural_forms": []
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: għajdut (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/g%C4%A7ajdut",
+          "note": "Provides the word-specific IPA used to check vowel length and syllable division; the stored transcription follows project vowel mappings."
+        }
+      ]
+    },
+    {
+      "id": "vn-għajduna",
+      "headword": "għajduna",
+      "pos": "noun",
+      "gender": "feminine",
+      "root_consonants": "għ-j-d",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: għajduna (alternative feminine form and derived verbal noun of għad; root għ-j-d)",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7ajduna",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "rumor, hearsay, gossip",
+          "text_mt": "Aħbar li tinfirex bejn in-nies mingħajr ma jkun magħruf jekk hix vera.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "proverb, saying",
+          "text_mt": "Sentenza magħrufa li tesprimi tagħlima jew ħsieb popolari.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ɐːj.ˈdʊː.nɐ/",
+          "notes": "Wiktionary gives /aːj.duː.na/ and the shorter /aj.du.na/. Kept the long-vowel pronunciation, mapped as /ɐːj.dʊː.nɐ/; no stress is marked in the source, so the system penultimate stress is retained."
+        }
+      ],
+      "alternative_forms": [
+        {
+          "headword": "għajdut",
+          "type": "alternative_form",
+          "notes": "Wiktionary identifies għajduna as an alternative form of għajdut.",
+          "target_entry_id": "vn-għajdut"
+        }
+      ],
+      "related_entries": [
+        {
+          "target_entry_id": "v-għad",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "needs_review",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Wiktionary identifies għajduna as a feminine alternative form of għajdut, derived as a verbal noun from għad. It gives plural għajduniet and the same rumor/hearsay/gossip and proverb/saying senses. No frequency rank assigned. Second audit: the four Wiktionary għ-j-d (saying) root forms are represented, including għajdut and għajduna as separate verbal-noun IDs. Its alternative-form relation is retained; the plural is normalized to the project object schema.",
+      "noun_morphology": {
+        "gender": "feminine",
+        "noun_type": "verbal_noun",
+        "singular_form": "għajduna",
+        "plural_forms": [
+          {
+            "form": "għajduniet",
+            "pattern": null
+          }
+        ]
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: għajduna (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/g%C4%A7ajduna",
+          "note": "Provides the word-specific IPA used to check vowel length and syllable division; the stored transcription follows project vowel mappings."
+        }
+      ]
+    },
+    {
+      "id": "v-għawwed",
+      "headword": "għawwed",
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": "għ-j-d",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: għawwed (Form II of għad, root għ-j-d); Il-Miklem: “Għawwed” (Repetizzjoni, root Għ-W-D, https://www.ilmiklem.com/encyclopedia/category/repetizzjoni/)",
+      "source_title": "Wiktionary; Il-Miklem",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7awwed",
+      "source_publisher": "Wiktionary; Il-Miklem",
+      "etymology_chain": [
+        {
+          "relationship": "Cognate of",
+          "language": "Arabic",
+          "term": "عَوَّدَ",
+          "pronunciation": "għawwada",
+          "definition": "to accustom"
+        }
+      ],
+      "etymology_notes": "Wiktionary analyzes għawwed as Form II of għad under root għ-j-d and cites the Arabic cognate عَوَّدَ. Il-Miklem directly attests the sense “to say repeatedly” but assigns root Għ-W-D; the root disagreement remains unresolved.",
+      "definitions": [
+        {
+          "text_en": "to say repeatedly, reiterate",
+          "text_mt": "Jerġa’ jgħid l-istess ħaġa għal darb’oħra.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "to repeat, do again",
+          "text_mt": "Jerġa’ jagħmel l-istess ħaġa.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "to return to a former habit",
+          "text_mt": "Jerġa’ jaqa’ f’drawwa li jkun ħalla, spiss drawwa ħażina.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈaːr.raf/",
+          "notes": null
+        }
+      ],
+      "verb_morphology": {
+        "form": "II",
+        "class": "derived",
+        "weak_class": null,
+        "transitivity": "transitive",
+        "perfective_3sgm": "għawwed",
+        "imperfective_3sgm": "jgħawwed",
+        "verbal_noun": "tagħwid",
+        "active_participle": null,
+        "passive_participle": "mgħawwed",
+        "vowel_set_perf": null,
+        "vowel_set_impf": null,
+        "vowel_set_impv": null,
+        "imperative_sg": "għawwed",
+        "imperative_pl": "għawdu"
+      },
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-għad",
+          "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "vn-tagħwid",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "pp-mgħawwed",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "needs_review",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Wiktionary directly attests the verb, Form II paradigm, senses, imperfect jgħawwed, verbal noun tagħwid, past participle mgħawwed, and imperatives għawwed and għawdu. Il-Miklem independently attests “to say repeatedly” and “to return to a former habit,” but assigns root Għ-W-D (https://www.ilmiklem.com/encyclopedia/category/repetizzjoni/). Wiktionary assigns root għ-j-d and derives the form from għad. Kept the source disagreement visible and needs_review. Maltese definitions are concise editorial paraphrases. No active participle is attested. No frequency rank assigned."
+    },
+    {
+      "id": "vn-tagħwid",
+      "headword": "tagħwid",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "għ-j-d",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: għawwed (verbal noun tagħwid; Form II, root għ-j-d)",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7awwed",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "repeating, reiteration",
+          "text_mt": "L-għemil li bih l-istess kliem jew azzjoni terġa’ ssir għal darb’oħra.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈtɐːw.ɪt/",
+          "notes": "System-generated IPA and syllable breaks. The cited Wiktionary source is for related għawwed, not this verbal noun, and does not provide direct IPA for tagħwid."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-għawwed",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "needs_review",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Wiktionary lists tagħwid as the verbal noun of għawwed. The Maltese definition is an editorial paraphrase; no independent noun headword page was found. No frequency rank assigned. Second audit: root għ-j-d remains provisional for this derivative because Wiktionary assigns għ-j-d while Il-Miklem assigns għ-w-d to għawwed; the record stays needs_review pending human resolution.",
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "tagħwid",
+        "plural_forms": []
+      }
+    },
+    {
+      "id": "pp-mgħawwed",
+      "headword": "mgħawwed",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "għ-j-d",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: għawwed (past participle mgħawwed; Form II, root għ-j-d)",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/g%C4%A7awwed",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "repeated, reiterated",
+          "text_mt": "Li ntqal jew sar għal darb’oħra.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈmɐːw.wɛt/",
+          "notes": "System-generated IPA and syllable breaks. Wiktionary gives pronunciation for the related verb għawwed, not for this passive participle; its specific syllabification and vowel length remain unconfirmed."
+        }
+      ],
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-għawwed",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [],
+      "audit_status": "needs_review",
+      "theme": "Verbs: Core Irregular & Suppletive Verbs",
+      "theme_id": "verbs_irregular",
+      "audit_notes": "Wiktionary explicitly lists mgħawwed as the past participle of għawwed. No inflected participle forms are listed on the source page; patterns remain unspecified. The root follows Wiktionary’s għ-j-d analysis, while Il-Miklem gives Għ-W-D for the verb. No frequency rank assigned. Second audit: root għ-j-d remains provisional for this derivative because Wiktionary assigns għ-j-d while Il-Miklem assigns għ-w-d to għawwed; the record stays needs_review pending human resolution.",
+      "participle_morphology": {
+        "type": "passive",
+        "gender": "masculine",
+        "verbal_form": "II",
+        "is_inflectable": 1,
+        "form_masc_pattern": null,
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      }
     }
   ]
 }

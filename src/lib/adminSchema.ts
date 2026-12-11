@@ -125,7 +125,7 @@ export const ENTRY_HANDLED_FIELDS = [
     'source_language',
     'source_display', 'source_tooltip',
     'definitions', 'usage_examples', 'etymology_chain', 'etymology_notes', 'usage_notes',
-    'phonetics', 'tags', 'cv_pattern',
+    'morphological_form_metadata', 'phonetics', 'tags', 'cv_pattern',
     'synonyms', 'antonyms', 'related_entries', 'alternative_forms', 'created_at', 'updated_at',
     'root_consonants', 'source_id',
     'source_citation', 'source_title', 'source_year', 'source_page', 'source_publisher',
@@ -145,7 +145,7 @@ export const ENTRY_PRIVATE_FIELDS = [
 
 export const COMMON_FIELDS = [
     'id', 'headword', 'pos', 'is_loanword', 'source_language',
-    'definitions', 'usage_examples', 'etymology_chain', 'etymology_notes', 'usage_notes', 'phonetics', 'tags', 'cv_pattern',
+    'definitions', 'usage_examples', 'etymology_chain', 'etymology_notes', 'usage_notes', 'morphological_form_metadata', 'phonetics', 'tags', 'cv_pattern',
     'synonyms', 'antonyms', 'related_entries', 'alternative_forms',
     'root_consonants', 'source_id',
     'source_citation', 'source_title', 'source_year', 'source_page', 'source_publisher'
@@ -528,6 +528,7 @@ export function buildEntryPayload(form: Record<string, unknown> & { extraFields?
         'tags',
         'inflections_pl',
         'usage_examples',
+        'morphological_form_metadata',
     ]);
 
     const parseArrayField = (key: string, val: unknown) => {
@@ -591,6 +592,16 @@ export function buildEntryPayload(form: Record<string, unknown> & { extraFields?
                     : [{ text_en: '', text_mt: null, register: '', nuance: '' }];
             } else if (key === 'usage_examples') {
                 result[key] = parseArrayField(key, val);
+            } else if (key === 'morphological_form_metadata') {
+                result[key] = parseArrayField(key, val).flatMap((item: any) => {
+                    const field = String(item?.field || '').trim();
+                    const form = String(item?.form || '').trim();
+                    if (!field || !form) return [];
+                    const tags = Array.isArray(item?.tags)
+                        ? item.tags.map((tag: unknown) => String(tag || '').trim()).filter(Boolean)
+                        : [];
+                    return [{ field, form, tags: Array.from(new Set(tags)), nuance: String(item?.nuance || '').trim() }];
+                });
             } else if (key === 'tags') {
                 result[key] = sanitizeTags(val);
             } else {
@@ -629,7 +640,12 @@ export function buildEntryPayload(form: Record<string, unknown> & { extraFields?
 
     // Sync source_language from etymology_chain for precision
     const finalEty = result.etymology_chain;
-    if (Array.isArray(finalEty) && finalEty.length > 0 && finalEty[0].language) {
+    const firstEtymologyRelationship = Array.isArray(finalEty)
+        ? String(finalEty[0]?.relationship || '').trim().toLowerCase()
+        : '';
+    if (firstEtymologyRelationship === 'possibly from') {
+        result.source_language = null;
+    } else if (Array.isArray(finalEty) && finalEty.length > 0 && finalEty[0].language) {
         result.source_language = String(finalEty[0].language).trim();
     }
 

@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { execSync } from 'node:child_process';
 import { createClient } from '@libsql/client';
 
 /**
@@ -7,9 +8,11 @@ import { createClient } from '@libsql/client';
  * High-efficiency, minimal-read CLI push script for Il-Miġma's completed categories.
  *
  * Usage:
- *   node scripts/push-done-entries.mjs --dry-run      (Default: inspect changes without writing)
- *   node scripts/push-done-entries.mjs --execute      (Apply upserts directly to Turso)
- *   node scripts/push-done-entries.mjs --category=prepositions
+ *   node scripts/push-done-entries.mjs --dry-run                  (Default: inspect changes without writing)
+ *   node scripts/push-done-entries.mjs --execute                  (Apply upserts directly to Turso)
+ *   node scripts/push-done-entries.mjs --category=prepositions    (Filter to one category)
+ *   node scripts/push-done-entries.mjs --ids=v-ta,n-sett          (Filter to specific entry IDs)
+ *   node scripts/push-done-entries.mjs --changed                  (Filter to entries added/modified vs git HEAD)
  */
 
 // ── 1. Load Credentials ───────────────────────────────────────────────────────
@@ -49,6 +52,13 @@ const args = process.argv.slice(2);
 const isExecute = args.includes('--execute') || args.includes('--apply');
 const isDryRun = !isExecute || args.includes('--dry-run');
 const categoryArg = args.find(a => a.startsWith('--category='))?.split('=')[1]?.toLowerCase();
+const idsArgValues = args
+    .filter(a => a.startsWith('--ids=') || a.startsWith('--id='))
+    .flatMap(a => a.slice(a.indexOf('=') + 1).split(','))
+    .map(s => s.trim())
+    .filter(Boolean);
+const filterIdsSet = idsArgValues.length > 0 ? new Set(idsArgValues) : null;
+const isChangedOnly = args.includes('--changed');
 const isVerbose = args.includes('--verbose') || args.includes('-v');
 
 // ── 3. Load Target Category JSON Files ────────────────────────────────────────
@@ -68,6 +78,7 @@ const CATEGORY_FILES = [
     { id: 'verbs_irregular', path: 'docs/1000-words-categories/DONE_verbs_irregular.json' },
     { id: 'verbs_cognition_senses', path: 'docs/1000-words-categories/DONE_verbs_cognition_senses.json' },
     { id: 'verbs_motion_travel', path: 'docs/1000-words-categories/DONE_verbs_motion_travel.json' },
+    { id: 'verbs_action_creation', path: 'docs/1000-words-categories/DONE_verbs_action_creation.json' },
 ];
 
 const selectedFiles = categoryArg
@@ -87,11 +98,46 @@ for (const fileCfg of selectedFiles) {
         continue;
     }
     const raw = JSON.parse(fs.readFileSync(fullPath, 'utf8'));
-    const entries = Array.isArray(raw) ? raw : (raw.entries || []);
+    let entries = Array.isArray(raw) ? raw : (raw.entries || []);
+
+    if (isChangedOnly) {
+        let headById = null;
+        try {
+            const headJson = execSync(`git show HEAD:${fileCfg.path}`, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+            const headRaw = JSON.parse(headJson);
+            const headEntries = Array.isArray(headRaw) ? headRaw : (headRaw.entries || []);
+            headById = new Map(headEntries.map(e => [e.id, JSON.stringify(e)]));
+        } catch {
+            // File does not exist in HEAD (new file) -> keep all entries
+        }
+        if (headById) {
+            entries = entries.filter(e => !headById.has(e.id) || headById.get(e.id) !== JSON.stringify(e));
+        }
+    }
+
+    if (filterIdsSet) {
+        entries = entries.filter(e => filterIdsSet.has(e.id));
+    }
+
+    if (entries.length === 0) continue;
+
     for (const e of entries) {
         allEntries.push({ ...e, _sourceCategory: fileCfg.id });
     }
     console.log(`📁 Loaded ${entries.length} entries from ${fileCfg.path}`);
+}
+
+if (filterIdsSet) {
+    const loadedIds = new Set(allEntries.map(e => e.id));
+    const missing = [...filterIdsSet].filter(id => !loadedIds.has(id));
+    if (missing.length > 0) {
+        console.warn(`⚠️ Warning: Requested ID(s) not found in loaded files: ${missing.join(', ')}`);
+    }
+}
+
+if (allEntries.length === 0) {
+    console.log('\n✅ No matching entries to sync.');
+    process.exit(0);
 }
 
 console.log(`\n📊 Total entries queued for sync: ${allEntries.length}`);
@@ -118,6 +164,10 @@ async function run() {
     totalRowsRead += schemaRes.rows.length;
     const tableSql = String(schemaRes.rows[0]?.sql || '');
     const allowsCommonGender = tableSql.includes('common');
+    const relationshipSchemaRes = await client.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name='entry_relationships'");
+    totalReadQueries++;
+    totalRowsRead += relationshipSchemaRes.rows.length;
+    const relationshipTableSql = String(relationshipSchemaRes.rows[0]?.sql || '');
 
     async function getTableColumns(tableName) {
         const res = await client.execute(`PRAGMA table_info(${tableName})`);
@@ -125,6 +175,14 @@ async function run() {
         totalRowsRead += res.rows.length;
         return new Set(res.rows.map(r => String(r.name || r[1])));
     }
+
+    const relationshipTableExists = relationshipSchemaRes.rows.length > 0;
+    const relationshipCols = await getTableColumns('entry_relationships');
+    const hasLegacyRelationshipTypeCheck = /CHECK\s*\(\s*relationship_type\s+IN\s*\(/i.test(relationshipTableSql)
+        && !['verbal_noun', 'active_participle', 'passive_participle'].every(type => relationshipTableSql.toLowerCase().includes(type));
+    const requiresMorphologyRelationshipMigration = !relationshipTableExists
+        || hasLegacyRelationshipTypeCheck
+        || !['id', 'entry_id', 'target_entry_id', 'relationship_type', 'sort_order', 'created_at'].every(column => relationshipCols.has(column));
 
     const entryCols = await getTableColumns('entries');
     const verbCols = await getTableColumns('verb_morphology');
@@ -150,6 +208,7 @@ async function run() {
     }
 
     console.log(`   ✓ entries (${entryCols.size} cols), verb_morphology (${verbCols.size} cols), adj_morphology (${adjCols.size} cols), participle_morphology (${ptcpCols.size} cols), phonetics (${phoneticsCols.size} cols), stems (${stemsCols.size} cols). Common gender: ${allowsCommonGender ? 'YES' : 'NO (auto-mapping to neutral)'}`);
+    console.log(`   ✓ entry_relationships: ${requiresMorphologyRelationshipMigration ? 'create or migrate required to preserve morphology relationship types' : 'morphology relationship types supported'}`);
 
     // Verify existing lexical sources in 1 query
     const sourcesRes = await client.execute("SELECT id FROM lexical_sources");
@@ -211,6 +270,31 @@ async function run() {
     console.log(`   ✓ Prefetched lookups in ${Math.ceil(allLookupIds.length / CHUNK_SIZE)} queries.`);
     console.log(`   ✓ Matched ${existingById.size} existing entry/target records.`);
 
+    const unresolvedRelationshipTargets = [];
+    for (const entry of allEntries) {
+        for (const relation of Array.isArray(entry.related_entries) ? entry.related_entries : []) {
+            const targetId = typeof relation === 'string'
+                ? relation
+                : (relation?.target_entry_id || relation?.id || relation?.target_id);
+            if (targetId && !existingById.has(targetId) && !allEntryIds.has(targetId)) {
+                unresolvedRelationshipTargets.push({
+                    entryId: entry.id,
+                    targetId,
+                    relationshipType: typeof relation === 'object' ? (relation.relationship_type || relation.type || 'related') : 'related',
+                });
+            }
+        }
+    }
+    if (unresolvedRelationshipTargets.length > 0) {
+        console.error(`   ⚠️ ${unresolvedRelationshipTargets.length} relationship target(s) are absent from Turso and the selected JSON batch:`);
+        for (const relation of unresolvedRelationshipTargets.slice(0, 20)) {
+            console.error(`      ${relation.entryId} -> ${relation.targetId} (${relation.relationshipType})`);
+        }
+        if (unresolvedRelationshipTargets.length > 20) {
+            console.error(`      ... and ${unresolvedRelationshipTargets.length - 20} more`);
+        }
+    }
+
     // ── STEP 3: Plan Changes ──────────────────────────────────────────────────
     let insertCount = 0;
     let updateCount = 0;
@@ -252,6 +336,50 @@ async function run() {
         console.log('\n✨ To apply these updates to your live Turso database, run:');
         console.log('   node scripts/push-done-entries.mjs --execute\n');
         return;
+    }
+
+    if (unresolvedRelationshipTargets.length > 0) {
+        throw new Error('Refusing to push entries while relationship targets are unresolved. Add the target entries or correct the IDs first.');
+    }
+
+    if (requiresMorphologyRelationshipMigration) {
+        const idExpr = relationshipCols.has('id')
+            ? "COALESCE(id, 'rel_' || entry_id || '_' || target_entry_id || '_' || relationship_type)"
+            : "('rel_' || entry_id || '_' || target_entry_id || '_' || relationship_type)";
+        const orderExpr = relationshipCols.has('sort_order') ? 'COALESCE(sort_order, 0)' : '0';
+        const createdExpr = relationshipCols.has('created_at')
+            ? "COALESCE(created_at, strftime('%Y-%m-%dT%H:%M:%SZ', 'now'))"
+            : "strftime('%Y-%m-%dT%H:%M:%SZ', 'now')";
+        const migrationTx = await client.transaction('write');
+        try {
+            await migrationTx.execute(`
+                CREATE TABLE entry_relationships_morphology_migration (
+                    id TEXT PRIMARY KEY,
+                    entry_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+                    target_entry_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+                    relationship_type TEXT NOT NULL,
+                    sort_order INTEGER NOT NULL DEFAULT 0,
+                    created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now')),
+                    UNIQUE(entry_id, target_entry_id, relationship_type)
+                )
+            `);
+            if (relationshipTableExists) {
+                await migrationTx.execute(`
+                    INSERT OR IGNORE INTO entry_relationships_morphology_migration
+                        (id, entry_id, target_entry_id, relationship_type, sort_order, created_at)
+                    SELECT ${idExpr}, entry_id, target_entry_id, relationship_type, ${orderExpr}, ${createdExpr}
+                    FROM entry_relationships
+                `);
+                await migrationTx.execute('DROP TABLE entry_relationships');
+            }
+            await migrationTx.execute('ALTER TABLE entry_relationships_morphology_migration RENAME TO entry_relationships');
+            await migrationTx.commit();
+            totalWriteQueries += relationshipTableExists ? 4 : 2;
+            console.log('   ✓ Migrated entry_relationships to preserve morphology relationship types.');
+        } catch (err) {
+            await migrationTx.rollback();
+            throw err;
+        }
     }
 
     // ── STEP 4: Apply Writes in Efficient Transactions ────────────────────────
@@ -298,6 +426,9 @@ async function run() {
                 const etymJson = e.etymology_chain ? JSON.stringify(e.etymology_chain) : null;
                 const exJson = JSON.stringify(e.usage_examples || []);
                 const usageNotesJson = e.usage_notes ? (typeof e.usage_notes === 'object' ? JSON.stringify(e.usage_notes) : String(e.usage_notes)) : null;
+                const morphologicalFormMetadataJson = e.morphological_form_metadata?.length
+                    ? JSON.stringify(e.morphological_form_metadata)
+                    : null;
                 const zokkMorphJson = e.zokk_morphology ? (typeof e.zokk_morphology === 'object' ? JSON.stringify(e.zokk_morphology) : String(e.zokk_morphology)) : null;
                 const zokkClass = e.zokk_class || e.zokk_morphology?.class_type || e.zokk_morphology?.zokk_class || null;
                 const rawZokkHybrid = e.zokk_is_hybrid !== undefined ? e.zokk_is_hybrid : e.zokk_morphology?.is_hybrid;
@@ -362,6 +493,7 @@ async function run() {
                     etymology_chain: etymJson,
                     etymology_notes: e.etymology_notes || null,
                     usage_notes: usageNotesJson,
+                    morphological_form_metadata: morphologicalFormMetadataJson,
                     definitions: defsJson,
                     usage_examples: exJson,
                 }, entryCols, true);
@@ -660,7 +792,7 @@ async function run() {
                 for (const rel of related_entries) {
                     const targetId = typeof rel === 'string' ? rel : (rel?.target_entry_id || rel?.id || rel?.target_id);
                     const relTypeRaw = typeof rel === 'object' ? (rel?.relationship_type || rel?.type || 'related') : 'related';
-                    const relType = ['synonym', 'antonym', 'related'].includes(relTypeRaw) ? relTypeRaw : 'related';
+                    const relType = ['synonym', 'antonym', 'related', 'verbal_noun', 'active_participle', 'passive_participle'].includes(relTypeRaw) ? relTypeRaw : 'related';
                     if (targetId && (existingById.has(targetId) || allEntryIds.has(targetId))) {
                         const relId = `rel_${entryId}_${targetId}_${relType}`;
                         await relTx.execute({

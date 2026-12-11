@@ -21,6 +21,7 @@ const FUNCTION_WORD_ENTRY_POS = new Set([
     'article',
     'conjunction',
     'interrogative',
+    'prefix',
     'suffix',
 ]);
 

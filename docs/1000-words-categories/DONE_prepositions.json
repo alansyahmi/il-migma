@@ -1,7 +1,7 @@
 {
   "category_id": "prepositions",
   "category_title": "Prepositions & Spatial Relators",
-  "total_entries": 55,
+  "total_entries": 58,
   "entries": [
     {
       "id": "prep-ta",
@@ -48,7 +48,7 @@
       "definitions": [
         {
           "text_en": "of, belonging to",
-          "text_mt": "Juri relazzjoni ta' pussess, appartenenza, proprjetà jew oriġini",
+          "text_mt": "Juri min għandu xi ħaġa, lil min hi marbuta jew minn fejn toriġina.",
           "nuance": "genitive possession",
           "register": {
             "key": "standard",
@@ -130,7 +130,7 @@
         {
           "dialect": "Standard",
           "ipa": "/tɐ/",
-          "notes": "Proclitic before nouns; /tɐʔ/ in citation or pause"
+          "notes": "Proclitic before nouns, pronounced [tɐʔ] in citation or pause"
         }
       ],
       "source_display": null,
@@ -570,7 +570,7 @@
       "definitions": [
         {
           "text_en": "on, upon, on top of",
-          "text_mt": "F'post jew f'pożizzjoni ogħla minn, b'kuntatt ma' wiċċ jew f'livell superjuri",
+          "text_mt": "F'post jew f'pożizzjoni ogħla minn wiċċ jew oġġett; jittratta jew jikkonċerna suġġett partikolari; f’direzzjoni vertikali minn qiegħ għal quċċata.",
           "nuance": "spatial locative or contact",
           "register": {
             "key": "standard",
@@ -592,7 +592,7 @@
         },
         {
           "text_en": "up, upwards, above, upstairs",
-          "text_mt": "F'direzzjoni lejn l-għoli, lejn sular ogħla jew f'post elevat",
+          "text_mt": "F’direzzjoni vertikali minn qiegħ għal quċċata.",
           "nuance": "spatial adverb of elevation",
           "register": {
             "key": "standard",
@@ -643,6 +643,11 @@
           "dialect": "Standard",
           "ipa": "/ˈfʊːʔ/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈfʊːq/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "source_display": null,
@@ -752,7 +757,7 @@
         },
         {
           "text_en": "at the same time as, upon, at",
-          "text_mt": "F'daqqa u f'waqt wieħed ma' ġrajja jew mument partikolari ta' żmien",
+          "text_mt": "Fl-istess waqt ta’ ġrajja jew mument partikolari.",
           "nuance": "temporal co-occurrence",
           "register": {
             "key": "standard",
@@ -763,7 +768,7 @@
         },
         {
           "text_en": "with me, with you, with him, with her, with us, with you, with them",
-          "text_mt": "Juri kumpanija jew rabta diretta mal-persuna grammatikali meta jingħaqad ma' pronomi mehmuża",
+          "text_mt": "Juri l-kumpanija jew ir-rabta skont il-persuna grammatikali meta forma prepożizzjonali tingħaqad ma’ pronom mehmuż.",
           "nuance": "pronominal inflected base",
           "register": {
             "key": "standard",
@@ -815,7 +820,7 @@
         {
           "dialect": "Standard",
           "ipa": "/mɐ/",
-          "notes": "Proclitic before nouns; /mɐʔ/ in citation or pause"
+          "notes": "Proclitic before nouns, pronounced [mɐʔ] in citation or pause"
         }
       ],
       "source_display": null,
@@ -897,11 +902,11 @@
       "is_imala_blocked": 0,
       "source_language": "Arabic",
       "source_id": "src-crowd",
-      "source_citation": "Wiktionary: fi",
-      "source_title": "Wiktionary",
+      "source_citation": "Wiktionary: fi; 1000 Most Common Maltese Words, rank 428 (source form fihom, a pronominal form of fi)",
+      "source_title": "Wiktionary; 1000 Most Common Maltese Words",
       "source_year": null,
-      "source_page": "https://en.wiktionary.org/wiki/fi",
-      "source_publisher": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/fi; https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "Wiktionary; 1000mostcommonwords.com",
       "etymology_chain": [
         {
           "relationship": "Inherited from",
@@ -1038,7 +1043,7 @@
       "rank": 13,
       "source_frequency_rank": 13,
       "audit_status": "approved",
-      "audit_notes": "Refined lemma entry for core locative, temporal, and state preposition fi with complete pronominal clitic paradigm and related contracted variants.",
+      "audit_notes": "Refined lemma entry for core locative, temporal, and state preposition fi with complete pronominal clitic paradigm and related contracted variants. Added source rank #428 (fihom) from the noun-labelled raw row; this form is already included in the attested pronominal paradigm.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": {
@@ -1053,7 +1058,16 @@
       "usage_notes": {
         "en": "Primary inessive locative and temporal preposition. Shortens to proclitic f' before vowel-initial words or silent għ. Fuses with the definite article as fil-, fit-, fid-, fis-, etc. Takes pronominal suffix clitics: fija, fik, fih, fiha, fina, fikom, fihom.",
         "mt": "Prepożizzjoni inessiva ewlenija ta' post, żmien jew kundizzjoni. Titqassar fi f' quddiem vokali jew konsonanti muti. Tingħaqad mal-artiklu bħala fil-, fit-, fid-, fis-, eċċ. Tisref bil-pronomi mehmuża: fija, fik, fih, fiha, fina, fikom, fihom."
-      }
+      },
+      "source_rank_mappings": [
+        {
+          "rank": 428,
+          "source_form": "fihom",
+          "source_file": "nouns_abstract_cognition.json",
+          "source_pos": "noun",
+          "note": "Raw source form is the third-person plural pronominal form of preposition fi; the English gloss “contain” describes its contextual meaning."
+        }
+      ]
     },
     {
       "id": "prep-minn",
@@ -1109,7 +1123,7 @@
         },
         {
           "text_en": "out of, of, from among",
-          "text_mt": "Juri l-materjal kostitwenti ta' oġġett, jew membru meħud minn fost grupp",
+          "text_mt": "Juri l-materjal kostitwenti ta’ oġġett jew membru ta’ grupp.",
           "nuance": "partitive or substance",
           "register": {
             "key": "standard",
@@ -1602,18 +1616,8 @@
       "paucal_form": null,
       "feminine_form": null,
       "masculine_form": null,
-      "plural_forms": [
-        {
-          "form": "fjiel",
-          "pattern": "12â3"
-        }
-      ],
-      "plural_form": [
-        {
-          "form": "fjiel",
-          "pattern": "12â3"
-        }
-      ],
+      "plural_forms": [],
+      "plural_form": null,
       "vowel_set_sg": null,
       "vowel_set_pl": null,
       "vowel_set_dual": null,
@@ -1644,7 +1648,7 @@
       "rank": 34,
       "source_frequency_rank": 34,
       "audit_status": "approved",
-      "audit_notes": "Corrected from erroneous crowd entry 'elephant' to the articulated preposition fil- ('in the').",
+      "audit_notes": "Corrected from erroneous crowd entry 'elephant' to the articulated preposition fil- ('in the'). Removed noun plural metadata from this indeclinable preposition; the listed plural belongs to a homographic noun, not the preposition.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "sources": null,
@@ -1848,7 +1852,7 @@
       "definitions": [
         {
           "text_en": "near, close to, nearby",
-          "text_mt": "F'distanza qasira jew mhux 'il bogħod minn post; viċin",
+          "text_mt": "F'distanza qasira jew mhux 'il bogħod minn post, viċin",
           "nuance": "spatial proximity",
           "register": {
             "key": "standard",
@@ -1859,7 +1863,7 @@
         },
         {
           "text_en": "close to, near",
-          "text_mt": "F'distanza qasira ta' żmien minn ġrajja li waslet biex isseħħ; fil-qrib",
+          "text_mt": "F’distanza qasira ta’ żmien minn ġrajja li tkun waslet biex isseħħ.",
           "nuance": "temporal proximity",
           "register": {
             "key": "standard",
@@ -1870,7 +1874,7 @@
         },
         {
           "text_en": "close, intimate",
-          "text_mt": "Marbut b'affezzjoni, fiduċja jew intimità kbira ma' persuna; tal-qalb",
+          "text_mt": "Marbut b'affezzjoni, fiduċja jew intimità kbira ma' persuna, tal-qalb",
           "nuance": "relational proximity",
           "register": {
             "key": "standard",
@@ -1921,6 +1925,11 @@
           "dialect": "Standard",
           "ipa": "/ˈʔrɪːp/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈqrɪːp/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "source_display": null,
@@ -1984,7 +1993,7 @@
       "headword": "wara",
       "pos": "preposition",
       "gender": null,
-      "root_consonants": "w-r-j",
+      "root_consonants": "'-r-j",
       "stem": null,
       "cv_pattern": "1v2a",
       "morph_pattern": "C1vC2a",
@@ -2007,11 +2016,11 @@
           "pronunciation": "warâ'"
         }
       ],
-      "etymology_notes": "Inherited from Arabic preposition and adverb وَرَاء (warāʾ, 'behind, beyond, after'). In Maltese, wara behaves morphophonologically as a weak glide stem with final radical -j (root w-r-j), inserting an intervocalic glide -j- before pronominal suffix clitics: 1sg warajja, 2sg warajk, 3sg.m warajh, 3sg.f warajha, 1pl warajna, 2pl warajkom, 3pl warajhom.",
+      "etymology_notes": "Inherited from Arabic preposition and adverb وَرَاء (warāʾ, 'behind, beyond, after'). In Maltese, wara behaves morphophonologically as a weak glide stem with final radical -j (root '-r-j), inserting an intervocalic glide -j- before pronominal suffix clitics: 1sg warajja, 2sg warajk, 3sg.m warajh, 3sg.f warajha, 1pl warajna, 2pl warajkom, 3pl warajhom.",
       "definitions": [
         {
           "text_en": "behind, at the back of",
-          "text_mt": "Fuq in-naħa ta' wara ta' persuna jew oġġett, f'pożizzjoni posterjuri",
+          "text_mt": "Fuq in-naħa posterjuri ta’ persuna jew oġġett, f’pożizzjoni anterjuri għal dik ta’ quddiem.",
           "nuance": "spatial rear position",
           "register": {
             "key": "standard",
@@ -2033,7 +2042,7 @@
         },
         {
           "text_en": "after, in pursuit of",
-          "text_mt": "F'insegwiment, bi tfittxija jew wara l-passi ta' ħaddieħor",
+          "text_mt": "Fit-tfittxija ta’ persuna jew ħaġa, jew fuq il-passi ta’ ħaddieħor.",
           "nuance": "pursuit or seeking",
           "register": {
             "key": "standard",
@@ -2138,8 +2147,8 @@
         "3pl": "warajhom"
       },
       "usage_notes": {
-        "en": "Spatial and temporal preposition indicating location behind or time after. Does not fuse with the definite article. Inflects irregularly with the weak glide root w-r-j: 1sg warajja, 2sg warajk, 3sg.m warajh, 3sg.f warajha, 1pl warajna, 2pl warajkom, 3pl warajhom. Also forms directional phrase minn wara.",
-        "mt": "Prepożizzjoni spazjali u temporali li tindika pożizzjoni wara oġġett jew wara ġrajja. Ma tingħaqadx mal-artiklu ddeterminat. Tisref bl-għerq dgħajjef w-r-j: warajja, warajk, warajh, warajha, warajna, warajkom, warajhom. Tifforma wkoll il-frażi spazjali minn wara."
+        "en": "Spatial and temporal preposition indicating location behind or time after. Does not fuse with the definite article. Inflects irregularly with the weak glide root '-r-j: 1sg warajja, 2sg warajk, 3sg.m warajh, 3sg.f warajha, 1pl warajna, 2pl warajkom, 3pl warajhom. Also forms directional phrase minn wara.",
+        "mt": "Prepożizzjoni spazjali u temporali li tindika pożizzjoni wara oġġett jew wara ġrajja. Ma tingħaqadx mal-artiklu ddeterminat. Tisref bl-għerq dgħajjef '-r-j: warajja, warajk, warajh, warajha, warajna, warajkom, warajhom. Tifforma wkoll il-frażi spazjali minn wara."
       }
     },
     {
@@ -2343,7 +2352,7 @@
       "definitions": [
         {
           "text_en": "means, medium, channel, instrument",
-          "text_mt": "Strument, intermedjarju jew mod li bih tintlaħaq mira jew titwettaq azzjoni; mezz",
+          "text_mt": "Strument, intermedjarju jew mod li bih tintlaħaq mira jew titwettaq azzjoni, mezz",
           "nuance": "instrument or agency",
           "register": {
             "key": "standard",
@@ -2425,7 +2434,7 @@
       "definitions": [
         {
           "text_en": "before, prior to, earlier than",
-          "text_mt": "Fi żmien preċedenti jew f'mument li jiġi qabel ġrajja jew data stabbilita",
+          "text_mt": "Fi żmien preċedenti għal ġrajja jew data stabbilita.",
           "nuance": "temporal anteriority",
           "register": {
             "key": "standard",
@@ -2489,6 +2498,11 @@
           "dialect": "Standard",
           "ipa": "/ˈʔɐ.bɛl/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈqɐ.bɛl/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "source_display": null,
@@ -3008,8 +3022,8 @@
       "gender": null,
       "root_consonants": "q-d-m",
       "stem": null,
-      "cv_pattern": "1v22â3",
-      "morph_pattern": "C1vC2C2âC3",
+      "cv_pattern": "1u22ie3",
+      "morph_pattern": "C1uC2C2ieC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -3033,7 +3047,7 @@
       "definitions": [
         {
           "text_en": "in front of, before, facing",
-          "text_mt": "Faċċata ta' persuna jew oġġett, fuq in-naħa ta' barra li tħares 'il quddiem",
+          "text_mt": "Faċċata ta’ persuna jew oġġett, fuq in-naħa anterjuri.",
           "nuance": "spatial front location",
           "register": {
             "key": "standard",
@@ -3044,7 +3058,7 @@
         },
         {
           "text_en": "before, in the presence of",
-          "text_mt": "Fil-preżenza diretta, fid-dawl jew quddiem xhieda ta' nies jew awtorità",
+          "text_mt": "Fil-preżenza diretta ta’ nies jew awtorità.",
           "nuance": "presence or witness",
           "register": {
             "key": "standard",
@@ -3055,7 +3069,7 @@
         },
         {
           "text_en": "ahead, forward, before",
-          "text_mt": "F'direzzjoni lejn il-quddiem jew lejn żmien fil-futur",
+          "text_mt": "F’direzzjoni anterjuri jew f’żmien li għad irid jasal.",
           "nuance": "forward or prospective direction",
           "register": {
             "key": "standard",
@@ -3106,6 +3120,11 @@
           "dialect": "Standard",
           "ipa": "/ʔʊdˈdɪːm/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/qʊdˈdɪːm/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "source_display": null,
@@ -3155,7 +3174,7 @@
       "rank": 429,
       "source_frequency_rank": 429,
       "audit_status": "pending",
-      "audit_notes": "🔄 *(Duplicate: also at #922)*",
+      "audit_notes": "🔄 *(Duplicate: also at #922)* Pattern notation now records the vowels in the written form explicitly.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": {
@@ -3204,7 +3223,7 @@
       "definitions": [
         {
           "text_en": "towards, toward, in the direction of",
-          "text_mt": "B'orjentazzjoni, direzzjoni jew moviment lejn mira jew post partikolari",
+          "text_mt": "B’orjentazzjoni, direzzjoni jew moviment li jimmira għal post partikolari.",
           "nuance": "spatial direction or heading",
           "register": {
             "key": "standard",
@@ -3215,7 +3234,7 @@
         },
         {
           "text_en": "towards, toward",
-          "text_mt": "B'attitudni morali, rispett jew sentiment lejn persuna jew entità",
+          "text_mt": "B’attitudni morali, rispett jew sentiment indirizzat lil persuna jew entità.",
           "nuance": "attitude or disposition",
           "register": {
             "key": "standard",
@@ -3226,7 +3245,7 @@
         },
         {
           "text_en": "towards, around, close to",
-          "text_mt": "F'ħin jew perijodu approssimattiv li jqarreb lejn mument stabbilit",
+          "text_mt": "F’ħin jew perjodu approssimattiv qrib mument stabbilit.",
           "nuance": "temporal approximation",
           "register": {
             "key": "standard",
@@ -3522,7 +3541,7 @@
       "definitions": [
         {
           "text_en": "along, following the length of",
-          "text_mt": "Wara l-linja kontinwa jew il-medda spazjali sħiħa ta' triq jew xmara",
+          "text_mt": "F’linja li ssegwi l-assi ta’ triq jew xmara.",
           "nuance": "spatial path along",
           "register": {
             "key": "standard",
@@ -3533,7 +3552,7 @@
         },
         {
           "text_en": "throughout, during, all through",
-          "text_mt": "Matul il-kors kollu jew il-perijodu sħiħ li fih isseħħ ġrajja",
+          "text_mt": "Mill-bidu sat-tmiem ta’ ġrajja jew perjodu.",
           "nuance": "temporal duration throughout",
           "register": {
             "key": "standard",
@@ -3588,18 +3607,8 @@
       "paucal_form": null,
       "feminine_form": null,
       "masculine_form": null,
-      "plural_forms": [
-        {
-          "form": "tulijiet",
-          "pattern": "-ijiet"
-        }
-      ],
-      "plural_form": [
-        {
-          "form": "tulijiet",
-          "pattern": "-ijiet"
-        }
-      ],
+      "plural_forms": [],
+      "plural_form": null,
       "vowel_set_sg": "--u",
       "vowel_set_pl": "--u",
       "vowel_set_dual": null,
@@ -3630,7 +3639,7 @@
       "rank": 516,
       "source_frequency_rank": 516,
       "audit_status": "approved",
-      "audit_notes": "Corrected from nominal definition ('length, height') to prepositional usage ('along, throughout, during').",
+      "audit_notes": "Corrected from nominal definition ('length, height') to prepositional usage ('along, throughout, during'). Removed noun plural metadata from this indeclinable preposition; the listed plural belongs to a homographic noun, not the preposition.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "sources": null,
@@ -4619,7 +4628,7 @@
       "definitions": [
         {
           "text_en": "why, wherefore",
-          "text_mt": "Għal liema raġuni, motiv jew skop; għalfejn",
+          "text_mt": "Għal liema raġuni, motiv jew skop, għalfejn",
           "nuance": "interrogative and variant form",
           "register": {
             "key": "formal",
@@ -5148,7 +5157,7 @@
         },
         {
           "text_en": "around, approximately, roughly",
-          "text_mt": "B'kalkolu approssimattiv jew qrib ta' numru, kwantità jew ħin; bejn wieħed u ieħor",
+          "text_mt": "B'kalkolu approssimattiv jew qrib ta' numru, kwantità jew ħin, bejn wieħed u ieħor",
           "nuance": "approximative quantifier",
           "register": {
             "key": "standard",
@@ -5278,7 +5287,7 @@
       "definitions": [
         {
           "text_en": "during, throughout, for the entire course of",
-          "text_mt": "Tul il-perijodu kollu jew il-kors sħiħ ta' żmien li fih issir ħaġa",
+          "text_mt": "Waqt il-perijodu kollu jew parti sostanzjali minnu.",
           "nuance": "temporal duration",
           "register": {
             "key": "standard",
@@ -5289,7 +5298,7 @@
         },
         {
           "text_en": "along, following the length of",
-          "text_mt": "Tul il-medda fiżika jew il-linja spazjali sħiħa ta' post",
+          "text_mt": "F’linja li ssegwi t-tul kollu ta’ post jew oġġett.",
           "nuance": "spatial path",
           "register": {
             "key": "standard",
@@ -5377,14 +5386,20 @@
       "rank": 529,
       "source_frequency_rank": 529,
       "audit_status": "pending",
-      "audit_notes": null,
+      "audit_notes": "Merged the duplicate preposition from the dimensions batch. The temporal and spatial senses are consolidated here and source rank 456 is preserved; the ranked entry at 529 remains canonical. The two source IPA records differed in syllable notation, so the ranked entry transcription remains canonical pending pronunciation review.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Compound temporal and path preposition formed from comitative ma' + noun tul. Does not fuse with the definite article.",
         "mt": "Prepożizzjoni komposta temporali u spazjali mibnija minn ma' u tul. Ma tingħaqadx mal-artiklu ddeterminat."
-      }
+      },
+      "source_rank_mappings": [
+        {
+          "source_form": "matul",
+          "rank": 456
+        }
+      ]
     },
     {
       "id": "prep-permezz-ta",
@@ -5600,6 +5615,11 @@
           "dialect": "Standard",
           "ipa": "/l‿ˈfʊːʔ/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/l‿ˈfʊːq/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "source_display": null,
@@ -5697,7 +5717,7 @@
       "definitions": [
         {
           "text_en": "on what? about what?",
-          "text_mt": "Fuq liema ħaġa, suġġett jew materja; mistoqsija dwar il-bażi ta' diskussjoni jew azzjoni",
+          "text_mt": "Fuq liema ħaġa, suġġett jew materja, mistoqsija dwar il-bażi ta' diskussjoni jew azzjoni",
           "nuance": "interrogative enclitic form",
           "register": {
             "key": "colloquial",
@@ -5731,6 +5751,11 @@
           "dialect": "Standard",
           "ipa": "/fʊˈʔɪːʃ/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/fʊˈqɪːʃ/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "source_display": null,
@@ -5969,7 +5994,7 @@
       "definitions": [
         {
           "text_en": "under what? beneath what?",
-          "text_mt": "Taħt liema oġġett, livell jew kundizzjoni; mistoqsija dwar il-post inferjuri jew il-qiegħ",
+          "text_mt": "Taħt liema oġġett, livell jew kundizzjoni, mistoqsija dwar il-post inferjuri jew il-qiegħ",
           "nuance": "interrogative enclitic form",
           "register": {
             "key": "colloquial",
@@ -6105,7 +6130,7 @@
         },
         {
           "text_en": "in the future, ahead, later on",
-          "text_mt": "Fi żmien li għad irid jiġi; fil-futur jew fil-ġejjieni",
+          "text_mt": "Fi żmien li għad irid jiġi, fil-futur jew fil-ġejjieni",
           "nuance": "temporal prospective",
           "register": {
             "key": "standard",
@@ -6145,6 +6170,11 @@
           "dialect": "Standard",
           "ipa": "/l‿ʔʊdˈdɪːm/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/l‿qʊdˈdɪːm/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "source_display": null,
@@ -6236,7 +6266,7 @@
       "definitions": [
         {
           "text_en": "from the front, in front, past the front",
-          "text_mt": "Minn quddiem il-faċċata jew min-naħa anterjuri ta' persuna jew bini",
+          "text_mt": "Min-naħa anterjuri ta’ persuna jew bini.",
           "nuance": "locative path",
           "register": {
             "key": "standard",
@@ -6271,6 +6301,11 @@
           "dialect": "Standard",
           "ipa": "/mɪn‿ʔʊdˈdɪːm/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/mɪn‿qʊdˈdɪːm/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "source_display": null,
@@ -6334,7 +6369,7 @@
       "headword": "minn wara",
       "pos": "adverb",
       "gender": null,
-      "root_consonants": "w-r-j",
+      "root_consonants": "'-r-j",
       "stem": null,
       "cv_pattern": null,
       "morph_pattern": null,
@@ -6362,7 +6397,7 @@
       "definitions": [
         {
           "text_en": "from behind, in the rear, from the back",
-          "text_mt": "Min-naħa posterjuri jew minn wara d-dahar ta' persuna jew oġġett",
+          "text_mt": "Min-naħa posterjuri ta’ persuna jew oġġett.",
           "nuance": "spatial locative",
           "register": {
             "key": "standard",
@@ -6373,7 +6408,7 @@
         },
         {
           "text_en": "behind someone's back, in secret, deceitfully",
-          "text_mt": "Mingħajr ma jkun jaf xi ħadd, b'għemil moħbi jew b'tradiment; minn wara dahar",
+          "text_mt": "B’għemil moħbi jew bi tradiment, mingħajr ma tkun taf il-persuna milquta.",
           "nuance": "deceitfully, behind one's back",
           "register": {
             "key": "figurative",
@@ -6646,7 +6681,7 @@
         },
         {
           "mt": "Qasmu l-frott bejniethom b'mod ġust.",
-          "en": "They shared the fruit among/between themselves fairly."
+          "en": "They shared the fruit among or between themselves fairly."
         }
       ],
       "related_entries": [
@@ -6730,136 +6765,6 @@
       }
     },
     {
-      "id": "conj-qabel-ma",
-      "headword": "qabel ma",
-      "pos": "conjunction",
-      "gender": null,
-      "root_consonants": "q-b-l",
-      "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
-      "is_loanword": 0,
-      "is_inflectable": 0,
-      "is_imala_blocked": 0,
-      "source_language": "Arabic",
-      "source_id": "src-crowd",
-      "source_citation": "Wiktionary: qabel ma",
-      "source_title": "Wiktionary",
-      "source_year": null,
-      "source_page": "https://en.wiktionary.org/wiki/qabel ma",
-      "source_publisher": "Wiktionary",
-      "sources": null,
-      "etymology_chain": [
-        {
-          "relationship": "Inherited from",
-          "language": "Arabic",
-          "term": "قَبْلَ مَا",
-          "definition": "before that",
-          "pronunciation": "qabla mâ"
-        }
-      ],
-      "etymology_notes": "Subordinating temporal phrase formed from qabel ('before') and relative particle ma.",
-      "definitions": [
-        {
-          "text_en": "before",
-          "text_mt": "Jintroduċi klawżola subordinata li turi azzjoni li sseħħ aktar tard minn oħra",
-          "nuance": "subordinating temporal conjunction",
-          "register": {
-            "key": "standard",
-            "en": "Standard",
-            "mt": "Standard",
-            "arabised": "Miqjiesi"
-          }
-        }
-      ],
-      "usage_examples": [
-        {
-          "mt": "Aħseb sewwa qabel ma titkellem.",
-          "en": "Think carefully before you speak."
-        },
-        {
-          "mt": "Wasal id-dar qabel ma bdiet ix-xita.",
-          "en": "He arrived home before the rain started."
-        }
-      ],
-      "related_entries": [
-        "prep-qabel",
-        "prep-ma"
-      ],
-      "alternative_forms": [
-        {
-          "headword": "qabel",
-          "type": "orthographic",
-          "has_lemma_entry": true,
-          "target_entry_id": "prep-qabel",
-          "target_id": "prep-qabel",
-          "notes": "Core preposition or adverb."
-        }
-      ],
-      "phonetics": [
-        {
-          "dialect": "Standard",
-          "ipa": "/ˈʔɐ.bɛl mɐ/",
-          "notes": null
-        }
-      ],
-      "source_display": null,
-      "source_tooltip": null,
-      "sound_suffix": null,
-      "zokk_morphology": null,
-      "zokk_class": null,
-      "zokk_is_hybrid": null,
-      "zokk_agentive_suffix": null,
-      "is_collective": 0,
-      "is_singulative": 0,
-      "collective_form": null,
-      "singulative_form": null,
-      "dual_form": null,
-      "paucal_form": null,
-      "feminine_form": null,
-      "masculine_form": null,
-      "plural_forms": null,
-      "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
-      "vowel_set_dual": null,
-      "vowel_set_opp": null,
-      "verb_form": null,
-      "verb_type": null,
-      "verb_class": null,
-      "verb_weak_class": null,
-      "verb_transitivity": null,
-      "verb_perfective_3sgm": null,
-      "verb_imperfective_3sgm": null,
-      "verb_verbal_noun": null,
-      "verb_active_ptcp": null,
-      "verb_passive_ptcp": null,
-      "verb_vowel_perf": null,
-      "verb_vowel_impf": null,
-      "verb_vowel_impv": null,
-      "elative_form": null,
-      "participle_type": null,
-      "numeral_type": null,
-      "form_attributive_short": null,
-      "form_attributive_long": null,
-      "numeral_ordinal": null,
-      "numeral_adverbial": null,
-      "numeral_fractional": null,
-      "numeral_multiplier": null,
-      "numeral_distributive": null,
-      "rank": 540,
-      "source_frequency_rank": 540,
-      "audit_status": "pending",
-      "audit_notes": null,
-      "theme": "Prepositions & Spatial Relators",
-      "theme_id": "prepositions",
-      "pronominal_forms": null,
-      "usage_notes": {
-        "en": "Subordinating temporal conjunction phrase composed of preposition qabel and subordinating particle ma. Typically governs finite verb clauses.",
-        "mt": "Frażi konġuntiva subordinata temporali mibnija mill-prepożizzjoni qabel u l-partiċella ma. Tintroduċi klawżoli verbali finiti."
-      }
-    },
-    {
       "id": "adv-fil-qrib",
       "headword": "fil-qrib",
       "pos": "adverb",
@@ -6892,7 +6797,7 @@
       "definitions": [
         {
           "text_en": "nearby, in the vicinity, close by",
-          "text_mt": "F'distanza qasira, fil-viċinanzi jew fl-inħawi tal-madwar; mhux 'il bogħod",
+          "text_mt": "F'distanza qasira, fil-viċinanzi jew fl-inħawi tal-madwar, mhux 'il bogħod",
           "nuance": "locative adverbial phrase",
           "register": {
             "key": "standard",
@@ -6931,6 +6836,11 @@
           "dialect": "Standard",
           "ipa": "/fɪl‿ˈʔrɪːp/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/fɪl‿ˈqrɪːp/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "source_display": null,
@@ -7057,6 +6967,11 @@
           "dialect": "Standard",
           "ipa": "/mɪll‿ˈʔrɪːp/",
           "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/mɪll‿ˈqrɪːp/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
       "source_display": null,
@@ -7826,6 +7741,430 @@
         "en": "Assimilated variant of articulated preposition fil- occurring before coronal consonant s (e.g. fis-sajf, fis-sodda, fis-sema).",
         "mt": "Għamla assimilata tal-prepożizzjoni artikolata 'fil-' quddiem il-konsonanti xemxija s (eż. fis-sajf, fis-sodda, fis-sema)."
       }
+    },
+    {
+      "id": "prep-maġenb",
+      "headword": "maġenb",
+      "pos": "preposition",
+      "gender": null,
+      "root_consonants": "ġ-n-b",
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: maġenb (citing Nadia Mifsud, “meta tinfetaq il-folla,” Ede Books, 2022); National Literacy Agency, Glossarju bilingwi ta’ termini tal-matematika: is-snin bikrin u tal-primarja (p. 19); Kunsill Nazzjonali tal-Ilsien Malti, Deċiżjonijiet 1 (p. 7).",
+      "source_title": "Wiktionary: maġenb; Glossarju bilingwi ta’ termini tal-matematika; Deċiżjonijiet 1",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/ma%C4%A1enb; https://nla.gov.mt/wp-content/uploads/2023/12/Glossarju_bilingwi_ta_termini_tal-matematika_is-snin_bikrin_u_tal-primarja_2022.pdf#page=21; https://kunsilltalmalti.gov.mt/wp-content/uploads/2023/01/Lista-Alfabetika.pdf#page=7",
+      "source_publisher": "Wiktionary; National Literacy Agency; Kunsill Nazzjonali tal-Ilsien Malti",
+      "etymology_chain": [
+        {
+          "relationship": "Formed from",
+          "language": "Maltese",
+          "term": "ma' + ġenb",
+          "definition": "with/near + side",
+          "pronunciation": "ma' + ġenb"
+        }
+      ],
+      "etymology_notes": "A fused Maltese preposition formed from ma' (“with, near, by”) + ġenb (“side”). Deċiżjonijiet 1 records the standard fused spelling maġenb and glosses it as “fuq naħa waħda ta’”. Wiktionary compares Moroccan Arabic mʕa janb (“next to, close to”).",
+      "definitions": [
+        {
+          "text_en": "next to, beside",
+          "text_mt": "Jindika post li jinsab fuq naħa waħda u qrib ta’ xi ħadd jew xi ħaġa.",
+          "nuance": "preposition of proximity",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          }
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Fuq iċ-ċart tan-numri, it-tnax qiegħed maġenb il-ħdax.",
+          "en": "On the number chart, twelve is next to eleven."
+        }
+      ],
+      "related_entries": [
+        "prep-ma",
+        "n-ġenb"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/maˈd͡ʒɛmp/",
+          "notes": "Wiktionary transcription."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": null,
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": null,
+      "source_frequency_rank": null,
+      "audit_status": "approved",
+      "audit_notes": "Human reviewer approved the refined unranked maġenb entry, its fused spelling, Maltese ma' + ġenb etymology, prepositional classification, pronominal forms, and cited sources. Added to DONE_prepositions; no raw source entry was present.",
+      "theme": "Prepositions & Spatial Relators",
+      "theme_id": "prepositions",
+      "sources": null,
+      "pronominal_forms": {
+        "1sg": "maġenbi",
+        "2sg": "maġenbek",
+        "3sg_m": "maġenbu",
+        "3sg_f": "maġenbha",
+        "1pl": "maġenbna",
+        "2pl": "maġenbkom",
+        "3pl": "maġenbhom"
+      },
+      "usage_notes": {
+        "en": "Preposition meaning “next to” or “beside”; formed from ma' + ġenb. It takes pronominal suffixes: maġenbi, maġenbek, maġenbu, maġenbha, maġenbna, maġenbkom, maġenbhom.",
+        "mt": "Prepożizzjoni li tfisser “fuq naħa waħda ta’” jew “qrib”. Magħmula minn ma' + ġenb. Tieħu pronomi mehmuża: maġenbi, maġenbek, maġenbu, maġenbha, maġenbna, maġenbkom, maġenbhom."
+      }
+    },
+    {
+      "id": "prep-minflok",
+      "headword": "minflok",
+      "pos": "preposition",
+      "gender": null,
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words, rank 376 (source form minfloku, normalized to the preposition minflok); Wiktionary: minflok (preposition and pronominal forms); Aquilina, Teach Yourself Maltese, p. 54 (minflok with pronominal suffixes).",
+      "source_title": "1000 Most Common Maltese Words; Wiktionary: minflok; Aquilina, Teach Yourself Maltese",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/; https://en.wiktionary.org/wiki/minflok; https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Afro-Asiatic/Semitic/Maltese%2C%20Teach%20Yourself%20%28Aquilina%29.pdf#page=54",
+      "source_publisher": "1000mostcommonwords.com; Wiktionary; Aquilina",
+      "etymology_chain": [],
+      "etymology_notes": "Wiktionary analyzes minflok as a univerbation of minn + flok. It functions as a preposition meaning “instead of” and takes pronominal suffixes.",
+      "definitions": [
+        {
+          "text_en": "instead of, in place of",
+          "text_mt": "Tindika li persuna jew ħaġa tieħu post oħra, jew li azzjoni ssir flok oħra.",
+          "nuance": "substitution",
+          "register": {
+            "key": "standard",
+            "en": "Standard",
+            "mt": "Standard",
+            "arabised": "Miqjiesi"
+          }
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [
+        "prep-minn"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/mɪn.ˈflɔːk/",
+          "notes": "System IPA adjusted to the Wiktionary stress and long-vowel transcription; the source pronunciation places stress on flok. Syllable division follows the min + flok structure and onset /fl/."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": null,
+      "is_singulative": null,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [],
+      "plural_form": null,
+      "vowel_set_sg": null,
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "rank": 376,
+      "source_frequency_rank": 376,
+      "audit_status": "needs_review",
+      "audit_notes": "Reclassified from noun to preposition: minfloku is the third-person masculine singular pronominal form of minflok, not a noun. The raw source form and rank 376 are preserved. Wiktionary lists the full pronominal paradigm, and Aquilina describes minflok/flok with pronominal suffixes. The present DONE record consolidates the ranked form under the canonical lemma; the complete suffix set is recorded in pronominal_forms.",
+      "theme": "Prepositions & Spatial Relators",
+      "theme_id": "prepositions",
+      "pronominal_forms": {
+        "1sg": "minfloki",
+        "2sg": "minflokok",
+        "3sg_m": "minfloku",
+        "3sg_f": "minflokha",
+        "1pl": "minflokna",
+        "2pl": "minflokkom",
+        "3pl": "minflokhom"
+      },
+      "usage_notes": {
+        "en": "Takes personal pronoun suffixes. The ranked source form minfloku is the third-person masculine singular form.",
+        "mt": "Tisref bil-pronomi mehmuża. Il-forma kklassifikata bis-sors minfloku hi l-forma tat-tielet persuna singular maskil."
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: minflok",
+          "url": "https://en.wiktionary.org/wiki/minflok",
+          "note": "Lists minflok as a preposition meaning “instead of” and gives the pronominal paradigm including minfloku."
+        },
+        {
+          "title": "Aquilina, Teach Yourself Maltese, p. 54",
+          "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Afro-Asiatic/Semitic/Maltese%2C%20Teach%20Yourself%20%28Aquilina%29.pdf#page=54",
+          "note": "Identifies minflok/flok as a preposition that combines with pronominal suffixes."
+        }
+      ],
+      "source_form": "minfloku",
+      "source_rank_mappings": [
+        {
+          "rank": 376,
+          "source_form": "minfloku",
+          "source_file": "nouns_abstract_cognition.json",
+          "source_pos": "noun",
+          "note": "Raw source POS was noun; source form is the third-person masculine singular pronominal form of minflok."
+        }
+      ]
+    },
+    {
+      "rank": 613,
+      "source_frequency_rank": 613,
+      "id": "prep-ħlief",
+      "headword": "ħlief",
+      "pos": "preposition",
+      "gender": null,
+      "root_consonants": null,
+      "stem": null,
+      "cv_pattern": null,
+      "morph_pattern": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-1000mcw",
+      "source_citation": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words",
+      "source_year": null,
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_publisher": "1000mostcommonwords.com",
+      "etymology_chain": [],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "except, apart from",
+          "text_mt": "Teskludi jew tħalli barra persuna jew ħaġa minn grupp jew sett.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ħlɪːf/",
+          "notes": "Wiktionary gives /ħlɪːf/. Stored IPA uses project vowel mappings and source-supported syllable division, vowel length, and stress. System candidate: /ħlɪːf/."
+        }
+      ],
+      "audit_status": "verified",
+      "audit_notes": "Reclassified from noun to preposition. Aquilina lists ħlief under Maltese prepositions with the meaning “except; save that”. Rank 613 and source form are preserved.",
+      "theme": "Prepositions",
+      "theme_id": "prepositions",
+      "source_form": "ħlief",
+      "plural_forms": [],
+      "plural_form": null,
+      "attestation_sources": [
+        {
+          "title": "Aquilina, Maltese: Teach Yourself, “Maltese — Prepositions”",
+          "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Afro-Asiatic/Semitic/Maltese%2C%20Teach%20Yourself%20%28Aquilina%29.pdf#page=58",
+          "note": "Lists għajr or ħlief as prepositions meaning “except” and “save that”."
+        }
+      ]
+    },
+    {
+      "id": "prep-naqqas",
+      "headword": "naqqas",
+      "pos": "preposition",
+      "gender": null,
+      "root_consonants": "n-q-s",
+      "stem": null,
+      "cv_pattern": "1v22v3",
+      "morph_pattern": "C1vC2C2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 1,
+      "source_language": "Arabic",
+      "source_id": "src-crowd",
+      "source_citation": "Wiktionary: naqqas (preposition “minus”)",
+      "source_title": "Wiktionary",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/naqqas",
+      "source_publisher": "Wiktionary",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "نَقَّصَ",
+          "definition": "deduct, detract, diminish",
+          "pronunciation": "naqqaṣa"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "minus",
+          "text_mt": "Prepożizzjoni użata fil-matematika li tfisser tnaqqis.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [
+        {
+          "mt": "Għaxra naqqas tlieta jagħmlu sebgħa.",
+          "en": "Ten minus three equals seven."
+        }
+      ],
+      "related_entries": [
+        {
+          "target_entry_id": "v-naqqas",
+          "relationship_type": "related"
+        }
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ˈnɐʔ.ʔɐs/",
+          "notes": null
+        },
+        {
+          "dialect": "Vassalli",
+          "ipa": "/ˈnɐq.qɐs/",
+          "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
+        }
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "sound_suffix": null,
+      "zokk_morphology": null,
+      "zokk_class": null,
+      "zokk_is_hybrid": null,
+      "zokk_agentive_suffix": null,
+      "is_collective": 0,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": null,
+      "dual_form": null,
+      "paucal_form": null,
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [],
+      "plural_form": null,
+      "vowel_set_sg": "a-a",
+      "vowel_set_pl": null,
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_form": null,
+      "verb_type": "triliteral",
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "elative_form": null,
+      "participle_type": null,
+      "numeral_type": null,
+      "form_attributive_short": null,
+      "form_attributive_long": null,
+      "numeral_ordinal": null,
+      "numeral_adverbial": null,
+      "numeral_fractional": null,
+      "numeral_multiplier": null,
+      "numeral_distributive": null,
+      "audit_status": "verified",
+      "audit_notes": "Wiktionary lists a distinct prepositional sense “minus”. The ranked source gloss “subtract” is assigned to the verb v-naqqas; this preposition is retained as a separate, unranked entry. The mathematical usage example illustrates this prepositional sense. Sources: https://en.wiktionary.org/wiki/naqqas.",
+      "theme": "Prepositions & Spatial Relators",
+      "theme_id": "prepositions"
     }
   ]
 }

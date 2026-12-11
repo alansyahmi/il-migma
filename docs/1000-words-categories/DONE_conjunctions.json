@@ -43,7 +43,7 @@
     "definitions": [
       {
         "text_en": "if, whether",
-        "text_mt": "Forma mqassra proklitika mitkellma ta' 'jekk'; konġunzjoni subordinattiva kondizzjonali.",
+        "text_mt": "Forma mqassra proklitika mitkellma ta' 'jekk', konġunzjoni subordinattiva kondizzjonali.",
         "register": {
           "key": "colloquial",
           "en": "Colloquial",
@@ -474,7 +474,7 @@
     "definitions": [
       {
         "text_en": "even though, although",
-        "text_mt": "Varjant ortografiku ta' 'avolja'; konġunzjoni subordinattiva konċessiva.",
+        "text_mt": "Varjant ortografiku ta' 'avolja', konġunzjoni subordinattiva konċessiva.",
         "register": {
           "key": "standard",
           "en": "Standard",
@@ -782,7 +782,7 @@
     "definitions": [
       {
         "text_en": "since, because",
-        "text_mt": "Varjant fonetiku u djalettali ta' 'billi'; konġunzjoni subordinattiva kawżali.",
+        "text_mt": "Varjant fonetiku u djalettali ta' 'billi', konġunzjoni subordinattiva kawżali.",
         "register": {
           "key": "dialectal",
           "en": "Dialectal",
@@ -1101,7 +1101,7 @@
       },
       {
         "text_en": "to",
-        "text_mt": "Tintroduċi klawżola subordinata wara verbi ta' rieda, kmand, ħtieġa jew bżonn.",
+        "text_mt": "Tintroduċi klawżola subordinata wara verbi li jesprimu rieda, kmand jew ħtieġa.",
         "register": {
           "key": "standard",
           "en": "Standard",
@@ -1603,6 +1603,11 @@
         "dialect": "Standard",
         "ipa": "/fɪlˈwɐʔt lɪ/",
         "notes": null
+      },
+      {
+        "dialect": "Vassalli",
+        "ipa": "/fɪlˈwɐqt lɪ/",
+        "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
       }
     ],
     "rank": 243,
@@ -2325,7 +2330,7 @@
     "definitions": [
       {
         "text_en": "but, however, yet",
-        "text_mt": "Konġunzjoni avversattiva formali u letterarja użata biex tintroduċi kuntrast jew oġġezzjoni għal dak li ntqal qabel; varjant aktar mirqum ta' 'imma'.",
+        "text_mt": "Konġunzjoni avversattiva formali u letterarja użata biex tintroduċi kuntrast jew oġġezzjoni għal dak li ntqal qabel, varjant aktar mirqum ta' 'imma'.",
         "register": {
           "key": "formal",
           "en": "Formal",
@@ -2657,7 +2662,7 @@
     "definitions": [
       {
         "text_en": "or",
-        "text_mt": "Konġunzjoni diżġuntiva użata biex tgħaqqad żewġ possibbiltajiet jew alternattivi fejn waħda teskludi l-oħra jew toffri għażla bejniethom.",
+        "text_mt": "Konġunzjoni disġuntiva li tgħaqqad żewġ possibbiltajiet alternattivi. L-għażla tista’ teskludi waħda minnhom.",
         "register": {
           "key": "standard",
           "en": "Standard",
@@ -2769,7 +2774,7 @@
     "definitions": [
       {
         "text_en": "both... and...",
-        "text_mt": "Konġunzjoni koordinattiva korrelattiva użata f’pari (kemm... u..., kemm... kif ukoll...) biex tgħaqqad żewġ elementi b’mod inklużiv u enfatiku.",
+        "text_mt": "Konġunzjoni korrelattiva li tgħaqqad żewġ elementi b’mod inklużiv u tagħti enfasi lit-tnejn.",
         "register": {
           "key": "standard",
           "en": "Standard",
@@ -3077,7 +3082,7 @@
         "language": "Maltese",
         "term": "kif + ukoll",
         "pronunciation": "kif + ukoll",
-        "definition": "as/how + also"
+        "definition": "as or how, plus 'also'"
       },
       {
         "relationship": "Inherited from",
@@ -3226,109 +3231,6 @@
     }
   },
   {
-    "id": "conj-la-2",
-    "headword": "la",
-    "pos": "conjunction",
-    "gender": null,
-    "root_consonants": null,
-    "stem": null,
-    "cv_pattern": null,
-    "morph_pattern": null,
-    "is_loanword": 0,
-    "is_inflectable": 0,
-    "is_imala_blocked": 0,
-    "source_language": "Arabic",
-    "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 100.",
-    "source_title": "Maltese Etymological Glossary",
-    "source_year": 1973,
-    "source_page": "100",
-    "source_publisher": "Journal of Maltese Studies (University of Malta)",
-    "sources": [
-      {
-        "source_id": "src-aquilina-1973",
-        "citation": "Aquilina, J. (1973). Maltese Etymological Glossary. Journal of Maltese Studies, 8.",
-        "title": "Maltese Etymological Glossary",
-        "author": "Joseph Aquilina",
-        "year": 1973,
-        "page": null,
-        "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
-      },
-      {
-        "source_id": "src-serracino-1975",
-        "citation": "Serracino-Inglott, E. (1975–1983). Il-Miklem Malti (Vols 1–9). Klabb Kotba Maltin.",
-        "title": "Il-Miklem Malti",
-        "author": "Erin Serracino-Inglott",
-        "year": 1975,
-        "page": null,
-        "publisher": "Klabb Kotba Maltin",
-        "role": "monolingual Maltese definition baseline"
-      }
-    ],
-    "etymology_chain": [
-      {
-        "relationship": "Inherited from",
-        "language": "Arabic",
-        "term": "لَمَّا",
-        "pronunciation": "lammâ",
-        "definition": "when, since, seeing that"
-      },
-      {
-        "relationship": "From",
-        "language": "Classical Arabic",
-        "term": "لَمَّا",
-        "pronunciation": "lammâ",
-        "definition": "temporal-causal subordinator: when, since"
-      }
-    ],
-    "etymology_notes": "Inherited from Arabic temporal and causal particle لَمَّا (lammā, 'when, since'), reduced to la (also surviving in the compound ladarba). In spoken and standard Maltese clausal syntax, la functions as a subordinating causal and conditional connective introducing a settled premise or fact ('since, seeing that, given that').",
-    "definitions": [
-      {
-        "text_en": "since, given that, seeing that, once",
-        "text_mt": "Konġunzjoni subordinattiva kawżali li tintroduċi fatt aċċettat jew premessa stabbilita li minnha toħroġ il-konsegwenza tal-klawżola prinċipali.",
-        "register": {
-          "key": "standard",
-          "en": "Standard",
-          "mt": "Standard",
-          "arabised": "Miqjiesi"
-        },
-        "nuance": "causal premise subordinator"
-      }
-    ],
-    "usage_examples": [
-      {
-        "mt": "La int qiegħed hawnhekk, tista’ tgħinna nlestu x-xogħol.",
-        "en": "Since you are here, you can help us finish the work."
-      },
-      {
-        "mt": "La qbilna lkoll, m’hemmx għalfejn noqogħdu nillatikaw aktar.",
-        "en": "Seeing that we all agreed, there is no need to keep arguing any further."
-      }
-    ],
-    "related_entries": [
-      "conj-la",
-      "conj-ladarba",
-      "conj-billi"
-    ],
-    "alternative_forms": [],
-    "phonetics": [
-      {
-        "dialect": "Standard",
-        "ipa": "/lɐ/",
-        "notes": null
-      }
-    ],
-    "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; causal premise function disambiguated from negative correlative la.",
-    "theme": "Conjunctions & Connectives",
-    "theme_id": "conjunctions",
-    "usage_notes": {
-      "en": "Causal and conditional subordinator introducing a settled factual premise or accepted ground. Typically precedes the main clause (e.g. la int hawn, għinna). Etymologically distinct from negative la.",
-      "mt": "Konġunzjoni subordinattiva kawżali li tintroduċi premessa fattwali jew bażi aċċettata. Tipikament tippreċedi l-klawżola prinċipali (eż. la int hawn, għinna). Etimoloġikament distinta minn la negattiva."
-    }
-  },
-  {
     "id": "conj-la",
     "headword": "la",
     "pos": "conjunction",
@@ -3399,7 +3301,7 @@
     "definitions": [
       {
         "text_en": "neither... nor...",
-        "text_mt": "Konġunzjoni koordinattiva negattiva użata f’pari korrelattivi (la... u la..., la... u anqas...) biex tiċħad żewġ elementi jew azzjonijiet fl-istess ħin.",
+        "text_mt": "Konġunzjoni negattiva użata f’pari korrelattivi biex tiċħad żewġ elementi jew azzjonijiet fl-istess ħin.",
         "register": {
           "key": "standard",
           "en": "Standard",
@@ -3407,6 +3309,17 @@
           "arabised": "Miqjiesi"
         },
         "nuance": "negative correlative coordinator"
+      },
+      {
+        "text_en": "since, given that, seeing that, once",
+        "text_mt": "Konġunzjoni subordinattiva kawżali li tintroduċi fatt aċċettat jew premessa stabbilita li minnha toħroġ il-konsegwenza tal-klawżola prinċipali.",
+        "register": {
+          "key": "standard",
+          "en": "Standard",
+          "mt": "Standard",
+          "arabised": "Miqjiesi"
+        },
+        "nuance": "causal premise subordinator"
       }
     ],
     "usage_examples": [
@@ -3420,7 +3333,8 @@
       }
     ],
     "related_entries": [
-      "conj-la-2"
+      "conj-billi",
+      "conj-ladarba"
     ],
     "alternative_forms": [],
     "phonetics": [
@@ -3431,7 +3345,7 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; distinguished negative correlative la from causal la.",
+    "audit_notes": "Merged the causal-premise and negative-correlative senses of la into one conjunction entry; both source-supported definitions are retained.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
@@ -3483,7 +3397,7 @@
     "definitions": [
       {
         "text_en": "since, once, seeing that",
-        "text_mt": "Varjant ortografiku b'żewġ kelmiet ta' 'ladarba'; konġunzjoni subordinattiva kawżali.",
+        "text_mt": "Varjant ortografiku b'żewġ kelmiet ta' 'ladarba', konġunzjoni subordinattiva kawżali.",
         "register": {
           "key": "standard",
           "en": "Standard",
@@ -3623,10 +3537,11 @@
         "notes": null
       }
     ],
-    "rank": 976,
-    "source_frequency_rank": 976,
+    "rank": 263,
+    "source_frequency_rank": 263,
     "audit_status": "approved",
-    "audit_notes": "Transferred from nouns_abstract_cognition (where it was misfiled as a noun); authored full causal definition.",
+    "audit_notes": "Transferred from nouns_abstract_cognition (where it was misfiled as a noun); authored full causal definition. Rank corrected to 263, matching the raw ladarba row (“since, seeing that”); rank 976 is trakk.",
+    "source_form": "ladarba",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
@@ -3925,7 +3840,7 @@
     "definitions": [
       {
         "text_en": "as soon as, the moment that, directly when",
-        "text_mt": "Konġunzjoni subordinattiva temporali li tindika suċċessjoni immedjata ħafna bejn żewġ azzjonijiet; fil-mument stess li jseħħ xi ħaġa.",
+        "text_mt": "Konġunzjoni subordinattiva temporali li tindika suċċessjoni immedjata ħafna bejn żewġ azzjonijiet, fil-mument stess li jseħħ xi ħaġa.",
         "register": {
           "key": "standard",
           "en": "Standard",
@@ -4991,11 +4906,11 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 126.",
-    "source_title": "Maltese Etymological Glossary",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 126.; Wiktionary: qabel ma (source-list rank 540).",
+    "source_title": "Maltese Etymological Glossary; Wiktionary: qabel ma",
     "source_year": 1973,
-    "source_page": "126",
-    "source_publisher": "Journal of Maltese Studies (University of Malta)",
+    "source_page": "126; https://en.wiktionary.org/wiki/qabel%20ma",
+    "source_publisher": "Journal of Maltese Studies (University of Malta); Wiktionary",
     "sources": [
       {
         "source_id": "src-aquilina-1973",
@@ -5057,24 +4972,48 @@
     "related_entries": [
       "prep-qabel",
       "conj-meta",
-      "conj-sakemm"
+      "conj-sakemm",
+      "prep-ma"
     ],
-    "alternative_forms": [],
+    "alternative_forms": [
+      {
+        "headword": "qabel",
+        "type": "orthographic",
+        "has_lemma_entry": true,
+        "target_entry_id": "prep-qabel",
+        "target_id": "prep-qabel",
+        "notes": "Core preposition or adverb."
+      }
+    ],
     "phonetics": [
       {
         "dialect": "Standard",
         "ipa": "/ˈʔɐ.bɛl mɐ/",
         "notes": null
+      },
+      {
+        "dialect": "Vassalli",
+        "ipa": "/ˈqɐ.bɛl mɐ/",
+        "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; anteriority temporal subordinator defined.",
+    "audit_notes": "The duplicate entry from the prepositions batch was consolidated here. Its rank 540, Wiktionary citation, and relation to prep-ma are preserved; the approved conjunction definition remains canonical.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Subordinating temporal conjunction expressing anteriority. Requires an imperfective verb in the subordinate clause regardless of the temporal tense of the governing proposition.",
       "mt": "Konġunzjoni subordinattiva temporali li tesprimi preċedenza. Tirrikjedi verb fl-imperfett fil-klawżola subordinata irrispettivament miż-żmien tal-klawżola prinċipali."
-    }
+    },
+    "rank": 540,
+    "source_frequency_rank": 540,
+    "source_form": "qabel ma",
+    "source_rank_mappings": [
+      {
+        "source_form": "qabel ma",
+        "rank": 540
+      }
+    ]
   },
   {
     "id": "conj-sabiex",
@@ -5140,7 +5079,7 @@
     "definitions": [
       {
         "text_en": "in order that, so that, to",
-        "text_mt": "Konġunzjoni finali formali u letterarja użata biex tintroduċi l-għan jew l-iskop intenzjonat; varjant aktar mirqum ta' 'biex'.",
+        "text_mt": "Konġunzjoni finali formali u letterarja użata biex tintroduċi l-għan jew l-iskop intenzjonat, varjant aktar mirqum ta' 'biex'.",
         "register": {
           "key": "formal",
           "en": "Formal",
@@ -5568,7 +5507,7 @@
     "definitions": [
       {
         "text_en": "and",
-        "text_mt": "Forma ortografika tradizzjonali jew storika ta' 'u'; konġunzjoni koordinattiva kopulattiva.",
+        "text_mt": "Forma ortografika tradizzjonali jew storika ta' 'u', konġunzjoni koordinattiva kopulattiva.",
         "register": {
           "key": "archaic",
           "en": "Archaic",

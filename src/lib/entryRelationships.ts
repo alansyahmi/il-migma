@@ -1,10 +1,24 @@
 /**
  * src/lib/entryRelationships.ts
- * Logic for managing normalized entry relationships (synonyms, antonyms, related).
+ * Logic for managing normalized entry relationships, including verb morphology links.
  */
 
-export const RELATIONSHIP_TYPES = ['synonym', 'antonym', 'related'] as const;
+export const RELATIONSHIP_TYPES = [
+    'synonym',
+    'antonym',
+    'related',
+    'verbal_noun',
+    'active_participle',
+    'passive_participle',
+] as const;
 export type RelationshipType = typeof RELATIONSHIP_TYPES[number];
+
+export function normalizeRelationshipType(value: unknown): RelationshipType {
+    const candidate = String(value || '').trim().toLowerCase();
+    return RELATIONSHIP_TYPES.includes(candidate as RelationshipType)
+        ? candidate as RelationshipType
+        : 'related';
+}
 
 export interface RelationshipInput {
     id?: string; // target entry id or relationship id? Usually target entry id in the UI.
@@ -14,30 +28,70 @@ export interface RelationshipInput {
 }
 
 export async function ensureRelationshipsTable(client: any) {
-    try {
-        await client.execute(`
-            CREATE TABLE IF NOT EXISTS entry_relationships (
-                id TEXT PRIMARY KEY,
-                entry_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
-                target_entry_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
-                relationship_type TEXT NOT NULL CHECK(relationship_type IN ('synonym', 'antonym', 'related')),
-                sort_order INTEGER NOT NULL DEFAULT 0,
-                created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now')),
-                UNIQUE(entry_id, target_entry_id, relationship_type)
-            )
-        `);
-        const tableInfo = await client.execute("PRAGMA table_info(entry_relationships)");
-        const existing = new Set((tableInfo.rows || []).map((r: any) => r.name));
-        if (!existing.has('id')) {
-            try { await client.execute("ALTER TABLE entry_relationships ADD COLUMN id TEXT"); } catch {}
+    await client.execute(`
+        CREATE TABLE IF NOT EXISTS entry_relationships (
+            id TEXT PRIMARY KEY,
+            entry_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+            target_entry_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+            relationship_type TEXT NOT NULL,
+            sort_order INTEGER NOT NULL DEFAULT 0,
+            created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now')),
+            UNIQUE(entry_id, target_entry_id, relationship_type)
+        )
+    `);
+    const schemaRes = await client.execute("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'entry_relationships'");
+    const existingSql = String(schemaRes.rows?.[0]?.sql || '');
+    const hasLegacyTypeCheck = /CHECK\s*\(\s*relationship_type\s+IN\s*\(/i.test(existingSql)
+        && !['verbal_noun', 'active_participle', 'passive_participle'].every((type) => existingSql.includes(type));
+
+    const tableInfo = await client.execute("PRAGMA table_info(entry_relationships)");
+    let existing = new Set((tableInfo.rows || []).map((r: any) => r.name));
+    if (hasLegacyTypeCheck) {
+        const idExpr = existing.has('id')
+            ? "COALESCE(id, 'rel_' || entry_id || '_' || target_entry_id || '_' || relationship_type)"
+            : "('rel_' || entry_id || '_' || target_entry_id || '_' || relationship_type)";
+        const orderExpr = existing.has('sort_order') ? 'COALESCE(sort_order, 0)' : '0';
+        const createdExpr = existing.has('created_at')
+            ? "COALESCE(created_at, strftime('%Y-%m-%dT%H:%M:%SZ', 'now'))"
+            : "strftime('%Y-%m-%dT%H:%M:%SZ', 'now')";
+        const tx = await client.transaction('write');
+        try {
+            await tx.execute(`
+                CREATE TABLE entry_relationships_morphology_migration (
+                    id TEXT PRIMARY KEY,
+                    entry_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+                    target_entry_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+                    relationship_type TEXT NOT NULL,
+                    sort_order INTEGER NOT NULL DEFAULT 0,
+                    created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now')),
+                    UNIQUE(entry_id, target_entry_id, relationship_type)
+                )
+            `);
+            await tx.execute(`
+                INSERT OR IGNORE INTO entry_relationships_morphology_migration
+                    (id, entry_id, target_entry_id, relationship_type, sort_order, created_at)
+                SELECT ${idExpr}, entry_id, target_entry_id, relationship_type, ${orderExpr}, ${createdExpr}
+                FROM entry_relationships
+            `);
+            await tx.execute('DROP TABLE entry_relationships');
+            await tx.execute('ALTER TABLE entry_relationships_morphology_migration RENAME TO entry_relationships');
+            await tx.commit();
+        } catch (error) {
+            await tx.rollback();
+            throw error;
         }
-        if (!existing.has('sort_order')) {
-            try { await client.execute("ALTER TABLE entry_relationships ADD COLUMN sort_order INTEGER NOT NULL DEFAULT 0"); } catch {}
-        }
-        if (!existing.has('created_at')) {
-            try { await client.execute("ALTER TABLE entry_relationships ADD COLUMN created_at TEXT"); } catch {}
-        }
-    } catch {}
+        const migratedInfo = await client.execute("PRAGMA table_info(entry_relationships)");
+        existing = new Set((migratedInfo.rows || []).map((r: any) => r.name));
+    }
+    if (!existing.has('id')) {
+        await client.execute("ALTER TABLE entry_relationships ADD COLUMN id TEXT");
+    }
+    if (!existing.has('sort_order')) {
+        await client.execute("ALTER TABLE entry_relationships ADD COLUMN sort_order INTEGER NOT NULL DEFAULT 0");
+    }
+    if (!existing.has('created_at')) {
+        await client.execute("ALTER TABLE entry_relationships ADD COLUMN created_at TEXT");
+    }
 }
 
 /**
@@ -50,20 +104,23 @@ export async function syncEntryRelationships(client: any, entryId: string, paylo
     // Extract from possible payload structures
     if (Array.isArray(payload.synonyms)) {
         payload.synonyms.forEach((s: any) => {
-            const targetId = typeof s === 'string' ? s : (s.id || s.target_id);
+            const targetId = typeof s === 'string' ? s : (s.target_entry_id || s.id || s.target_id);
             if (targetId) relationships.push({ target_id: targetId, type: 'synonym' });
         });
     }
     if (Array.isArray(payload.antonyms)) {
         payload.antonyms.forEach((a: any) => {
-            const targetId = typeof a === 'string' ? a : (a.id || a.target_id);
+            const targetId = typeof a === 'string' ? a : (a.target_entry_id || a.id || a.target_id);
             if (targetId) relationships.push({ target_id: targetId, type: 'antonym' });
         });
     }
     if (Array.isArray(payload.related_entries)) {
         payload.related_entries.forEach((r: any) => {
-            const targetId = typeof r === 'string' ? r : (r.id || r.target_id);
-            if (targetId) relationships.push({ target_id: targetId, type: 'related' });
+            const targetId = typeof r === 'string' ? r : (r.target_entry_id || r.id || r.target_id);
+            if (targetId) relationships.push({
+                target_id: targetId,
+                type: typeof r === 'string' ? 'related' : normalizeRelationshipType(r.relationship_type || r.type),
+            });
         });
     }
 

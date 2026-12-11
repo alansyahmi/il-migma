@@ -40,6 +40,17 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - `🔄 Duplicate / Cross-ref` — Merged or cross-referenced to earlier occurrence.
 - `✏️ Revised Gloss` — English gloss corrected or expanded for lexicographic accuracy.
 
+## Current Review Progress
+
+- Checklist status: **211/1,000** ranked rows checked.
+- Latest completed reviewer decision: **#62 `domiċilju`**, masculine approved; the human reviewer preferred the gloss order “residence, domicile.” The plural `domiċilji` and possible Italian/Sicilian routes to Latin are recorded.
+- Synced **91** checklist rows whose DONE entries were already explicitly marked `approved`; rows with mixed or unresolved audit states remain open.
+- The original eight-entry review set is complete; #994 is approved with the stem affix analysis still explicitly marked `human_review`.
+- POS/gender corrections completed: **#652 `inkella`** is an adverb, **#865 `oriġinali`** is an adjective, **#957 `naqqas`** is a verb (“subtract”), and **#963 `oppost`** is a masculine noun with plural `opposti`. **#968 `tirranġa`** maps to human-approved `v-rranġa` and `pp-rranġat`; **#972 `Mwieled`** is now the approved passive participle `pp-mwieled` of `v-wieled` (root w-l-d; wazan `1â2v3`). Raw source JSON remains unchanged.
+- Other unresolved decisions: none from the original eight-row set.
+- Source-page rank labels corrected by list sequence: **#821 `dollaru`** (printed as 921), **#824 `vista`** (printed as 284), and **#849 `tela`** (printed as 840). Together these corrections restore one checklist row for each rank from 1 to 1,000.
+- The project documents reference a 161-item human-review queue, but I found no saved queue membership or current ordinal in the project files. A separate snapshot of the 27 `DONE_*.json` files contains 877 ranked entry records: 321 `needs_review`, 37 `pending`, 18 `audited`, 111 `approved`, and 390 `verified`. These file-status totals are broader than, and are not interchangeable with, the 161-item queue. Track the human review by source rank and checklist count until its membership is available.
+
 ---
 
 ## Table of Contents
@@ -66,102 +77,102 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 
 - [x] **#001** · **bħala** — *as*
 - [x] **#002** · **I** — *I* — ⚠️ **[English Artifact]** Untranslated English pronoun. Maltese: *jien* / *jiena*
-- [ ] **#003** · **tiegħu** — *his*
-- [ ] **#004** · **li** — *that* — 🔄 *(Duplicate: also at #31, #40, #194, #468, #776)*
-- [ ] **#005** · **hu** — *he*
+- [x] **#003** · **tiegħu** — *his*
+- [x] **#004** · **li** — *that* — 🔄 *(Duplicate: also at #31, #40, #194, #468, #776)*
+- [x] **#005** · **hu** — *he*
 - [ ] **#006** · **kien** — *was* — 🔄 *(Duplicate: also at #198, #427)*
 - [ ] **#007** · **għal** — *for*
 - [ ] **#008** · **fuq** — *on* — 🔄 *(Duplicate: also at #188)*
-- [ ] **#009** · **huma** — *are* — 🔄 *(Duplicate: also at #11)*
-- [ ] **#010** · **ma** — *with* — 🔄 *(Duplicate: also at #51, #242)*
+- [x] **#009** · **huma** — *are* — 🔄 *(Duplicate: also at #11)*
+- [x] **#010** · **ma** — *with* — 🔄 *(Duplicate: also at #51, #242)*
 - [ ] **#011** · **huma** — *they* — 🔄 *(Duplicate: also at #9)*
 - [ ] **#012** · **jkun** — *be*
-- [ ] **#013** · **fi** — *at*
+- [x] **#013** · **fi** — *at*
 - [ ] **#014** · **wieħed** — *one* — 🔄 *(Duplicate: also at #692)*
 - [ ] **#015** · **jkollhom** — *have*
-- [ ] **#016** · **dan** — *this* — 🔄 *(Duplicate: also at #25)*
-- [ ] **#017** · **minn** — *from* — 🔄 *(Duplicate: also at #18, #191)*
+- [x] **#016** · **dan** — *this* — 🔄 *(Duplicate: also at #25)*
+- [x] **#017** · **minn** — *from* — 🔄 *(Duplicate: also at #18, #191)*
 - [ ] **#018** · **minn** — *by* — 🔄 *(Duplicate: also at #17, #191)*
 - [ ] **#019** · **sħun** — *hot* — 🔄 *(Duplicate: also at #387, #439)*
 - [ ] **#020** · **kelma** — *word*
-- [ ] **#021** · **imma** — *but*
-- [ ] **#022** · **liema** — *what*
-- [ ] **#023** · **xi** — *some*
-- [ ] **#024** · **huwa** — *is*
+- [x] **#021** · **imma** — *but*
+- [x] **#022** · **liema** — *what*
+- [x] **#023** · **xi** — *some*
+- [x] **#024** · **huwa** — *is*
 - [ ] **#025** · **dan** — *it* — 🔄 *(Duplicate: also at #16)*
-- [ ] **#026** · **inti** — *you*
-- [ ] **#027** · **jew** — *or* — 🔄 *(Duplicate: also at #721)*
+- [x] **#026** · **inti** — *you*
+- [x] **#027** · **jew** — *or* — 🔄 *(Duplicate: also at #721)*
 - [ ] **#028** · **kellhom** — *had*
 - [ ] **#029** · **l-** — *the* — ℹ️ Definite article prefix 'l-' listed as standalone headword
-- [ ] **#030** · **tal** — *of* — 🔄 *(Duplicate: also at #369)*
+- [x] **#030** · **tal** — *of* — 🔄 *(Duplicate: also at #369)*
 - [ ] **#031** · **li** — *to* — 🔄 *(Duplicate: also at #4, #40, #194, #468, #776)*
-- [ ] **#032** · **u** — *and*
+- [x] **#032** · **u** — *and*
 - [ ] **#033** · **a** — *a* — ⚠️ **[English Artifact]** Untranslated English indefinite article. Maltese has no indefinite article (use indefinite noun or *wieħed* / *xi*)
-- [ ] **#034** · **fil** — *in*
-- [ ] **#035** · **aħna** — *we*
+- [x] **#034** · **fil** — *in*
+- [x] **#035** · **aħna** — *we*
 - [ ] **#036** · **jista** — *can* — 🔄 *(Duplicate: also at #195, #233)*
 - [ ] **#037** · **out** — *out* — ⚠️ **[English Artifact]** Untranslated English. Maltese: *barra*
-- [ ] **#038** · **oħra** — *other*
+- [x] **#038** · **oħra** — *other*
 - [ ] **#039** · **kienu** — *were*
 - [ ] **#040** · **li** — *which* — 🔄 *(Duplicate: also at #4, #31, #194, #468, #776)*
 - [ ] **#041** · **do** — *do* — ⚠️ **[English Artifact]** Untranslated English verb. Maltese: *għamel* / *agħmel*
 - [ ] **#042** · **tagħhom** — *their*
 - [ ] **#043** · **ħin** — *time*
-- [ ] **#044** · **jekk** — *if* — 🔄 *(Duplicate: also at #710)*
+- [x] **#044** · **jekk** — *if* — 🔄 *(Duplicate: also at #710)*
 - [ ] **#045** · **se** — *will*
 - [ ] **#046** · **kif** — *how*
 - [ ] **#047** · **qal** — *said*
 - [ ] **#048** · **l** — *an* — ℹ️ Indefinite 'an' mapped to single letter 'l' (consonantal prefix of Maltese definite article)
-- [ ] **#049** · **kull** — *each* — 🔄 *(Duplicate: also at #120)*
+- [x] **#049** · **kull** — *each* — 🔄 *(Duplicate: also at #120)*
 - [ ] **#050** · **tell** — *tell* — ⚠️ **[English Artifact]** Untranslated English verb. Maltese: *qal* / *għid* / *irrakkonta*
 - [ ] **#051** · **ma** — *does* — 🔄 *(Duplicate: also at #10, #242)*
 - [ ] **#052** · **sett** — *set*
 - [ ] **#053** · **tlieta** — *three*
 - [ ] **#054** · **trid** — *want*
-- [ ] **#055** · **arja** — *air*
+- [x] **#055** · **arja** — *air* — Human reviewer approved feminine gender and both listed plural forms, *arjiet* and *arijiet*; suffix analysis remains `human_review`.
 - [ ] **#056** · **ukoll** — *well*
 - [ ] **#057** · **wkoll** — *also*
-- [ ] **#058** · **play** — *play* — ⚠️ **[English Artifact]** Untranslated English verb. Maltese: *lagħab* (verb) or *dramm* / *logħob* (noun)
+- [x] **#058** · **play → lagħab** — *play* — Human reviewer approved adding all VerbMT senses. Physical unsteadiness, striking, and tampering are separately nuanced; no source examples were invented.
 - [ ] **#059** · **żgħir** — *small*
 - [ ] **#060** · **aħħar** — *end* — 🔄 *(Duplicate: also at #224)*
 - [ ] **#061** · **tpoġġi** — *put*
-- [ ] **#062** · **domiċilju** — *home*
+- [x] **#062** · **domiċilju** — *residence, domicile* — Masculine gender approved by the human reviewer; plural *domiċilji* attested in Maltese legal use. Possible Italian *domicilio* or Sicilian *domiciliu* donor, both traced to Latin *domicilium*. The `-u` suffix remains `human_review`.
 - [ ] **#063** · **aqra** — *read*
 - [ ] **#064** · **idejn** — *hand*
 - [ ] **#065** · **port** — *port* — ℹ️ **[Loanword]** Valid Maltese loanword (*port* = harbour/seaport; pl. *portijiet*)
 - [ ] **#066** · **kbir** — *large*
 - [ ] **#067** · **jespliċitaw** — *spell*
 - [ ] **#068** · **żid** — *add*
-- [ ] **#069** · **anke** — *even*
+- [x] **#069** · **anke** — *even*
 - [ ] **#070** · **art** — *land* — 🔄 *(Duplicate: also at #464, #720)*
 - [ ] **#071** · **hawn** — *here*
 - [ ] **#072** · **għandhom** — *must* — 🔄 *(Duplicate: also at #205, #715)*
 - [ ] **#073** · **big** — *big* — ⚠️ **[English Artifact]** Untranslated English adjective. Maltese: *kbir* (f. *kbira*, pl. *kbar*)
 - [ ] **#074** · **għolja** — *high*
-- [ ] **#075** · **bħal** — *such* — 🔄 *(Duplicate: also at #164)*
+- [x] **#075** · **bħal** — *such* — 🔄 *(Duplicate: also at #164)*
 - [ ] **#076** · **isegwu** — *follow*
-- [ ] **#077** · **att** — *act*
-- [ ] **#078** · **għaliex** — *why*
+- [x] **#077** · **att** — *act*
+- [x] **#078** · **għaliex** — *why*
 - [ ] **#079** · **staqsi** — *ask*
 - [ ] **#080** · **irġiel** — *men*
 - [ ] **#081** · **bidla** — *change*
 - [ ] **#082** · **marru** — *went*
 - [ ] **#083** · **dawl** — *light*
-- [ ] **#084** · **tip** — *kind* — 🔄 *(Duplicate: also at #729)*
+- [x] **#084** · **tip** — *kind* — 🔄 *(Duplicate: also at #729)*
 - [ ] **#085** · **barra** — *off*
-- [ ] **#086** · **bżonn** — *need*
+- [x] **#086** · **bżonn** — *need*
 - [ ] **#087** · **house** — *house* — ⚠️ **[English Artifact]** Untranslated English noun. Maltese: *dar* (pl. *djar*)
 - [ ] **#088** · **stampa** — *picture*
 - [ ] **#089** · **jippruvaw** — *try*
 - [ ] **#090** · **us** — *us* — ⚠️ **[English Artifact]** Untranslated English pronoun. Maltese: *lilna* / object clitic *-na*
 - [ ] **#091** · **darb’oħra** — *again*
 - [ ] **#092** · **annimali** — *animal*
-- [ ] **#093** · **punt** — *point*
+- [x] **#093** · **punt** — *point*
 - [ ] **#094** · **omm** — *mother*
 - [ ] **#095** · **dinja** — *world*
-- [ ] **#096** · **qrib** — *near* — 🔄 *(Duplicate: also at #245)*
+- [x] **#096** · **qrib** — *near* — 🔄 *(Duplicate: also at #245)*
 - [ ] **#097** · **jibnu** — *build*
-- [ ] **#098** · **awto** — *self*
+- [x] **#098** · **awto** — *self*
 - [ ] **#099** · **earth** — *earth* — ⚠️ **[English Artifact]** Untranslated English noun. Maltese: *art* / *dinja*
 - [ ] **#100** · **missier** — *father*
 
@@ -169,16 +180,16 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 
 > *Ranks #101 to #200 · Audit Batch 2 of 10*
 
-- [ ] **#101** · **kwalunkwe** — *any*
+- [x] **#101** · **kwalunkwe** — *any*
 - [ ] **#102** · **ġdida** — *new*
 - [ ] **#103** · **xogħol** — *work* — 🔄 *(Duplicate: also at #580)*
-- [ ] **#104** · **parti** — *part* — 🔄 *(Duplicate: also at #774)*
+- [x] **#104** · **parti** — *part* — 🔄 *(Duplicate: also at #774)*
 - [ ] **#105** · **tieħu** — *take*
 - [ ] **#106** · **jiksbu** — *get*
 - [ ] **#107** · **post** — *place* — 🔄 *(Duplicate: also at #844)*
 - [ ] **#108** · **magħmula** — *made*
 - [ ] **#109** · **jgħixu** — *live*
-- [ ] **#110** · **fejn** — *where*
+- [x] **#110** · **fejn** — *where*
 - [ ] **#111** · **wara** — *after* — 🔄 *(Duplicate: also at #445, #860)*
 - [ ] **#112** · **back** — *back* — ⚠️ **[English Artifact]** Untranslated English. Maltese: *dahar* (anatomy) or *lura* (direction)
 - [ ] **#113** · **ftit** — *little* — 🔄 *(Duplicate: also at #249)*
@@ -194,12 +205,12 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#123** · **jagħtu** — *give*
 - [ ] **#124** · **tagħna** — *our*
 - [ ] **#125** · **taħt** — *under*
-- [ ] **#126** · **isem** — *name*
+- [x] **#126** · **isem** — *name*
 - [ ] **#127** · **ħafna** — *very* — 🔄 *(Duplicate: also at #141, #159)*
 - [ ] **#128** · **permezz** — *through*
 - [ ] **#129** · **biss** — *just* — 🔄 *(Duplicate: also at #114)*
 - [ ] **#130** · **forma** — *form* — 🔄 *(Duplicate: also at #385)*
-- [ ] **#131** · **sentenza** — *sentence*
+- [x] **#131** · **sentenza** — *sentence*
 - [ ] **#132** · **kbira** — *great*
 - [ ] **#133** · **jaħsbu** — *think*
 - [ ] **#134** · **jgħidu** — *say*
@@ -208,42 +219,42 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#137** · **line** — *line* — ⚠️ **[English Artifact]** Untranslated English noun. Maltese: *linja* (pl. *linji*)
 - [ ] **#138** · **differenti** — *differ*
 - [ ] **#139** · **dawran** — *turn*
-- [ ] **#140** · **kawża** — *cause*
+- [x] **#140** · **kawża** — *cause*
 - [ ] **#141** · **ħafna** — *much* — 🔄 *(Duplicate: also at #127, #159)*
 - [ ] **#142** · **jfissru** — *mean*
-- [ ] **#143** · **qabel** — *before*
-- [ ] **#144** · **mossa** — *move*
+- [x] **#143** · **qabel** — *before*
+- [x] **#144** · **mossa** — *move*
 - [ ] **#145** · **dritt** — *right*
 - [ ] **#146** · **tifel** — *boy*
 - [ ] **#147** · **qodma** — *old*
 - [ ] **#148** · **wisq** — *too*
-- [ ] **#149** · **istess** — *same*
-- [ ] **#150** · **hi** — *she*
-- [ ] **#151** · **kollha** — *all*
+- [x] **#149** · **istess** — *same*
+- [x] **#150** · **hi** — *she*
+- [x] **#151** · **kollha** — *all*
 - [ ] **#152** · **hemm** — *there*
 - [ ] **#153** · **meta** — *when*
 - [ ] **#154** · **up** — *up* — ⚠️ **[English Artifact]** Untranslated English preposition/adverb. Maltese: *fuq*
-- [ ] **#155** · **użu** — *use*
+- [x] **#155** · **użu** — *use*
 - [ ] **#156** · **tiegħek** — *your*
 - [ ] **#157** · **mod** — *way*
 - [ ] **#158** · **dwar** — *about*
 - [ ] **#159** · **ħafna** — *many* — 🔄 *(Duplicate: also at #127, #141)*
-- [ ] **#160** · **imbagħad** — *then*
+- [x] **#160** · **imbagħad** — *then*
 - [ ] **#161** · **minnhom** — *them*
 - [ ] **#162** · **jiktbu** — *write*
 - [ ] **#163** · **kieku** — *would*
 - [ ] **#164** · **bħal** — *like* — 🔄 *(Duplicate: also at #75)*
 - [ ] **#165** · **hekk** — *so*
-- [ ] **#166** · **dawn** — *these*
+- [x] **#166** · **dawn** — *these*
 - [ ] **#167** · **tagħha** — *her*
 - [ ] **#168** · **twil** — *long*
 - [ ] **#169** · **jagħmlu** — *make*
-- [ ] **#170** · **ħaġa** — *thing*
+- [x] **#170** · **ħaġa** — *thing*
 - [ ] **#171** · **tara** — *see*
 - [ ] **#172** · **lilu** — *him*
 - [ ] **#173** · **tnejn** — *two*
 - [ ] **#174** · **għandha** — *has*
-- [ ] **#175** · **ħarsa** — *look*
+- [x] **#175** · **ħarsa** — *look*
 - [ ] **#176** · **aktar** — *more* — 🔄 *(Duplicate: also at #185)*
 - [ ] **#177** · **jum** — *day*
 - [ ] **#178** · **jistgħu** — *could*
@@ -252,7 +263,7 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#181** · **għamlet** — *did*
 - [ ] **#182** · **numru** — *number*
 - [ ] **#183** · **ħoss** — *sound*
-- [ ] **#184** · **ebda** — *no*
+- [x] **#184** · **ebda** — *no*
 - [ ] **#185** · **aktar** — *most* — 🔄 *(Duplicate: also at #176)*
 - [ ] **#186** · **nies** — *people*
 - [ ] **#187** · **tiegħi** — *my*
@@ -265,7 +276,7 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#194** · **li** — *who* — 🔄 *(Duplicate: also at #4, #31, #40, #468, #776)*
 - [ ] **#195** · **jista** — *may* — 🔄 *(Duplicate: also at #36, #233)*
 - [ ] **#196** · **isfel** — *down*
-- [ ] **#197** · **ġenb** — *side*
+- [x] **#197** · **ġenb** — *side*
 - [ ] **#198** · **kien** — *been* — 🔄 *(Duplicate: also at #6, #427)*
 - [ ] **#199** · **issa** — *now*
 - [ ] **#200** · **isibu** — *find*
@@ -276,24 +287,24 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 
 - [ ] **#201** · **ras** — *head*
 - [ ] **#202** · **toqgħod** — *stand*
-- [ ] **#203** · **stess** — *own*
+- [x] **#203** · **stess** — *own*
 - [ ] **#204** · **paġna** — *page*
 - [ ] **#205** · **għandhom** — *should* — 🔄 *(Duplicate: also at #72, #715)*
 - [ ] **#206** · **pajjiż** — *country*
 - [ ] **#207** · **misjuba** — *found*
-- [ ] **#208** · **tweġiba** — *answer*
+- [x] **#208** · **tweġiba** — *answer*
 - [ ] **#209** · **iskola** — *school*
 - [ ] **#210** · **jikbru** — *grow*
-- [ ] **#211** · **studju** — *study*
-- [ ] **#212** · **xorta** — *still*
+- [x] **#211** · **studju** — *study*
+- [x] **#212** · **xorta** — *still*
 - [ ] **#213** · **jitgħallmu** — *learn*
 - [ ] **#214** · **impjant** — *plant*
-- [ ] **#215** · **kopertura** — *cover*
+- [x] **#215** · **kopertura** — *cover*
 - [ ] **#216** · **ikel** — *food*
 - [ ] **#217** · **xemx** — *sun*
 - [ ] **#218** · **erbgħa** — *four*
-- [ ] **#219** · **bejn** — *between*
-- [ ] **#220** · **istat** — *state*
+- [x] **#219** · **bejn** — *between*
+- [x] **#220** · **istat** — *state*
 - [ ] **#221** · **iżommu** — *keep*
 - [ ] **#222** · **għajn** — *eye*
 - [ ] **#223** · **qatt** — *never* — 🔄 *(Duplicate: also at #308)*
@@ -307,8 +318,8 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#231** · **diffiċli** — *hard* — 🔄 *(Duplicate: also at #763)*
 - [ ] **#232** · **bidu** — *start*
 - [ ] **#233** · **jista** — *might* — 🔄 *(Duplicate: also at #36, #195)*
-- [ ] **#234** · **istorja** — *story* — 🔄 *(Duplicate: also at #788)*
-- [ ] **#235** · **serrieq** — *saw*
+- [x] **#234** · **istorja** — *story* — 🔄 *(Duplicate: also at #788)*
+- [x] **#235** · **serrieq** — *saw*
 - [ ] **#236** · **ferm** — *far*
 - [ ] **#237** · **baħar** — *sea*
 - [ ] **#238** · **jiġbed** — *draw*
@@ -316,37 +327,37 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#240** · **tard** — *late*
 - [ ] **#241** · **medda** — *run*
 - [ ] **#242** · **ma** — *don’t* — 🔄 *(Duplicate: also at #10, #51)*
-- [ ] **#243** · **filwaqt li** — *while* — ℹ️ *(Multi-word expression)*
+- [x] **#243** · **filwaqt li** — *while* — ℹ️ *(Multi-word expression)*
 - [ ] **#244** · **istampa** — *press*
 - [ ] **#245** · **qrib** — *close* — 🔄 *(Duplicate: also at #96)*
 - [ ] **#246** · **lejl** — *night*
-- [ ] **#247** · **reali** — *real*
+- [x] **#247** · **reali** — *real*
 - [ ] **#248** · **ħajja** — *life*
 - [ ] **#249** · **ftit** — *few* — 🔄 *(Duplicate: also at #113)*
-- [ ] **#250** · **tramuntana** — *north*
+- [x] **#250** · **tramuntana** — *north*
 - [ ] **#251** · **ktieb** — *book*
 - [ ] **#252** · **twettaq** — *carry*
 - [ ] **#253** · **ħa** — *took*
-- [ ] **#254** · **xjenza** — *science*
+- [x] **#254** · **xjenza** — *science*
 - [ ] **#255** · **jieklu** — *eat*
 - [ ] **#256** · **kamra** — *room*
 - [ ] **#257** · **ħabib** — *friend*
 - [ ] **#258** · **beda** — *began*
-- [ ] **#259** · **idea** — *idea* — ℹ️ **[Loanword]** Valid Maltese loanword (*idea* = thought/concept; pl. *ideat*)
+- [x] **#259** · **idea** — *idea* — ℹ️ **[Loanword]** Valid Maltese loanword (*idea* = thought/concept; pl. *ideat*)
 - [ ] **#260** · **ħut** — *fish*
 - [ ] **#261** · **muntanji** — *mountain*
 - [ ] **#262** · **tieqaf** — *stop*
-- [ ] **#263** · **ladarba** — *once*
-- [ ] **#264** · **bażi** — *base*
+- [x] **#263** · **ladarba** — *since, seeing that* — Mapped from the raw noun row to approved conjunction `conj-ladarba` at rank 263; rank 976 belongs to `trakk`.
+- [x] **#264** · **bażi** — *base*
 - [ ] **#265** · **tisma** — *hear*
 - [ ] **#266** · **żiemel** — *horse*
-- [ ] **#267** · **qatgħa** — *cut*
+- [x] **#267** · **qatgħa** — *cut*
 - [ ] **#268** · **żgur** — *sure*
 - [ ] **#269** · **watch** — *watch* — ⚠️ **[English Artifact]** Untranslated English. Maltese: *arloġġ* (noun) or *ħares* / *għassa* (verb)
-- [ ] **#270** · **kulur** — *color*
+- [x] **#270** · **kulur** — *color*
 - [ ] **#271** · **wiċċ** — *face* — 🔄 *(Duplicate: also at #362)*
 - [ ] **#272** · **injam** — *wood*
-- [ ] **#273** · **prinċipali** — *main*
+- [x] **#273** · **prinċipali** — *main*
 - [ ] **#274** · **miftuħa** — *open*
 - [ ] **#275** · **jidhru** — *seem* — 🔄 *(Duplicate: also at #491)*
 - [ ] **#276** · **flimkien** — *together*
@@ -356,18 +367,18 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#280** · **tibda** — *begin*
 - [ ] **#281** · **ltqajna** — *got*
 - [ ] **#282** · **jimxu** — *walk*
-- [ ] **#283** · **eżempju** — *example*
-- [ ] **#284** · **faċilità** — *ease*
+- [x] **#283** · **eżempju** — *example*
+- [x] **#284** · **faċilità** — *ease*
 - [ ] **#285** · **karta** — *paper* — 🔄 *(Duplicate: also at #933)*
-- [ ] **#286** · **grupp** — *group*
+- [x] **#286** · **grupp** — *group*
 - [ ] **#287** · **dejjem** — *always*
 - [ ] **#288** · **mużika** — *music*
-- [ ] **#289** · **dawk** — *those*
+- [x] **#289** · **dawk** — *those*
 - [ ] **#290** · **kemm** — *both*
 - [ ] **#291** · **marka** — *mark*
 - [ ] **#292** · **spiss** — *often*
 - [ ] **#293** · **ittra** — *letter*
-- [ ] **#294** · **sakemm** — *until*
+- [x] **#294** · **sakemm** — *until*
 - [ ] **#295** · **mile** — *mile* — ⚠️ **[English Artifact]** Untranslated English noun. Maltese: *mil* (pl. *mili*)
 - [ ] **#296** · **xmara** — *river*
 - [ ] **#297** · **karozza** — *car*
@@ -388,8 +399,8 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#307** · **hawn fuq** — *above* — ℹ️ *(Multi-word expression)*
 - [ ] **#308** · **qatt** — *ever* — 🔄 *(Duplicate: also at #223)*
 - [ ] **#309** · **aħmar** — *red*
-- [ ] **#310** · **lista** — *list*
-- [ ] **#311** · **għalkemm** — *though*
+- [x] **#310** · **lista** — *list*
+- [x] **#311** · **għalkemm** — *though*
 - [ ] **#312** · **jħossu** — *feel*
 - [ ] **#313** · **talk** — *talk* — ⚠️ **[English Artifact]** Untranslated English verb. Maltese: *tkellem* (Form V)
 - [ ] **#314** · **għasfur** — *bird*
@@ -400,43 +411,43 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#319** · **dirett** — *direct*
 - [ ] **#320** · **joħolqu** — *pose* — 🔄 *(Duplicate: also at #805)*
 - [ ] **#321** · **tħalli** — *leave*
-- [ ] **#322** · **kanzunetta** — *song*
-- [ ] **#323** · **ikejlu** — *measure*
+- [x] **#322** · **kanzunetta** — *song*
+- [x] **#323** · **ikejlu** — *measure*
 - [ ] **#324** · **bieb** — *door*
 - [ ] **#325** · **prodott** — *product*
 - [ ] **#326** · **iswed** — *black*
 - [ ] **#327** · **qasir** — *short*
-- [ ] **#328** · **numerali** — *numeral*
-- [ ] **#329** · **klassi** — *class*
+- [x] **#328** · **numerali** — *numeral*
+- [x] **#329** · **klassi** — *class*
 - [ ] **#330** · **riħ** — *wind*
-- [ ] **#331** · **kwistjoni** — *question* — 🔄 *(Duplicate: also at #528)*
+- [x] **#331** · **kwistjoni** — *question* — 🔄 *(Duplicate: also at #528)*
 - [ ] **#332** · **jiġri** — *happen*
-- [ ] **#333** · **kompluta** — *complete*
-- [ ] **#334** · **vapur** — *ship*
-- [ ] **#335** · **żona** — *area*
+- [x] **#333** · **kompluta** — *complete*
+- [x] **#334** · **vapur** — *ship*
+- [x] **#335** · **żona** — *area*
 - [ ] **#336** · **nofs** — *half* — 🔄 *(Duplicate: also at #656)*
 - [ ] **#337** · **blat** — *rock*
-- [ ] **#338** · **ordni** — *order*
+- [x] **#338** · **ordni** — *order*
 - [ ] **#339** · **nar** — *fire*
 - [ ] **#340** · **nofsinhar** — *south* — 🔄 *(Duplicate: also at #767)*
-- [ ] **#341** · **problema** — *problem*
+- [x] **#341** · **problema** — *problem*
 - [ ] **#342** · **biċċa** — *piece*
 - [ ] **#343** · **told** — *told* — ⚠️ **[English Artifact]** Untranslated English past tense. Maltese: *qal* (perf. 3sg.m)
 - [ ] **#344** · **kien jaf** — *knew* — ℹ️ *(Multi-word expression)*
 - [ ] **#345** · **jgħaddu** — *pass*
-- [ ] **#346** · **peress** — *since*
+- [x] **#346** · **peress** — *since*
 - [ ] **#347** · **top** — *top* — ⚠️ **[English Artifact]** Untranslated English. Maltese: *quċċata* (summit) or *fuq* (top part)
 - [ ] **#348** · **kollu** — *whole*
 - [ ] **#349** · **king** — *king* — ⚠️ **[English Artifact]** Untranslated English noun. Maltese: *re* (pl. *rejiet*) or *sultan*
 - [ ] **#350** · **toroq** — *street*
 - [ ] **#351** · **pulzier** — *inch*
-- [ ] **#352** · **immoltiplika** — *multiply*
-- [ ] **#353** · **xejn** — *nothing*
-- [ ] **#354** · **kors** — *course*
-- [ ] **#355** · **waqfa** — *stay* — 🔄 *(Duplicate: also at #620)*
-- [ ] **#356** · **rota** — *wheel*
-- [ ] **#357** · **sħiħa** — *full*
-- [ ] **#358** · **forza** — *force*
+- [x] **#352** · **immoltiplika** — *multiply* — Canonical headword: *mmultiplika*; *mmoltiplika* approved as an orthographic variant
+- [x] **#353** · **xejn** — *nothing* — Approved with related Form II family: *xejjen*, VN *tixjin*, PP *mxejjen*
+- [x] **#354** · **kors** — *course* — Masculine; plural *korsijiet*; Italian *corso* ultimately from Latin *cursus*
+- [x] **#355** · **waqfa** — *stay* — Approved under canonical *n-waqfa* as a temporary stop or pause; consolidated with #620
+- [x] **#356** · **rota** — *wheel* — Approved with bicycle sense; feminine, plural *roti*; Sicilian *rota* < Latin *rota*; removed unattested generic example
+- [x] **#357** · **sħiħa** — *full* — Approved as feminine of *sħiħ*; plural *sħaħ*; comparative *isħaħ/isħeħ* (obsolete *asaħħ*); superlative *l-isħaħ/l-isħeħ*
+- [x] **#358** · **forza** — *force* — Approved as feminine, plural *forzi*; stem *-forz-* + *-a*; Sicilian or Italian possible source, traced to Latin; system IPA
 - [ ] **#359** · **blu** — *blue*
 - [ ] **#360** · **oġġett** — *object*
 - [ ] **#361** · **tiddeċiedi** — *decide*
@@ -457,7 +468,7 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#376** · **minfloku** — *stead*
 - [ ] **#377** · **xott** — *dry*
 - [ ] **#378** · **wonder** — *wonder* — ⚠️ **[English Artifact]** Untranslated English. Maltese: *stagħġeb* (verb) or *għaġeb* (noun)
-- [ ] **#379** · **tidħaq** — *laugh*
+- [x] **#379** · **tidħaq → daħak** — *laugh* — Per human review, use Wiktionary headword *daħak*; preserve the source form and rank on `v-daħak`.
 - [ ] **#380** · **elf** — *thousand*
 - [ ] **#381** · **ilu** — *ago*
 - [ ] **#382** · **dam** — *ran*
@@ -478,7 +489,7 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#397** · **lvant** — *east*
 - [ ] **#398** · **żebgħa** — *paint*
 - [ ] **#399** · **lingwa** — *language*
-- [ ] **#400** · **fost** — *among*
+- [x] **#400** · **fost** — *among*
 
 ## Words 401 – 500
 
@@ -488,7 +499,7 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#402** · **qawwa** — *power*
 - [ ] **#403** · **belt** — *town* — 🔄 *(Duplicate: also at #227)*
 - [ ] **#404** · **multa** — *fine*
-- [ ] **#405** · **ċerti** — *certain*
+- [x] **#405** · **ċerti → ċertu** — *a particular, some* — Per human review, classify as adjective and use `adj-ċertu`; Wiktionary forms include feminine *ċerta* and plural *ċerti*.
 - [ ] **#406** · **fly** — *fly* — ⚠️ **[English Artifact]** Untranslated English. Maltese: *tar* (verb, impf. *jtir*) or *dubbiena* (noun: insect)
 - [ ] **#407** · **jaqgħu** — *fall*
 - [ ] **#408** · **ċomb** — *lead*
@@ -511,11 +522,11 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#425** · **sbuħija** — *beauty*
 - [ ] **#426** · **drive** — *drive* — ⚠️ **[English Artifact]** Untranslated English verb. Maltese: *saq* (impf. *jsuq*)
 - [ ] **#427** · **kien** — *stood* — 🔄 *(Duplicate: also at #6, #198)*
-- [ ] **#428** · **fihom** — *contain*
+- [x] **#428** · **fihom** — *contain*
 - [ ] **#429** · **quddiem** — *front* — 🔄 *(Duplicate: also at #922)*
 - [ ] **#430** · **jgħallmu** — *teach*
 - [ ] **#431** · **ġimgħa** — *week*
-- [ ] **#432** · **finali** — *final*
+- [x] **#432** · **finali** — *final* — Per human review, classify as adjective and retain `adj-finali`; agreement or invariability remains unverified, so no gender or derived forms are asserted.
 - [ ] **#433** · **taw** — *gave*
 - [ ] **#434** · **aħdar** — *green*
 - [ ] **#435** · **oh** — *oh* — ⚠️ **[English Artifact]** Untranslated English interjection. Maltese: *jaħasra* or *oħ*
@@ -563,10 +574,10 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#477** · **sempliċi** — *simple*
 - [ ] **#478** · **diversi** — *several*
 - [ ] **#479** · **vokali** — *vowel*
-- [ ] **#480** · **lejn** — *toward*
+- [x] **#480** · **lejn** — *toward*
 - [ ] **#481** · **gwerra** — *war*
 - [ ] **#482** · **jistabbilixxu** — *lay*
-- [ ] **#483** · **kontra** — *against*
+- [x] **#483** · **kontra** — *against*
 - [ ] **#484** · **mudell** — *pattern*
 - [ ] **#485** · **bil-mod** — *slow*
 - [ ] **#486** · **ċentru** — *center*
@@ -600,11 +611,11 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#509** · **jemmnu** — *believe*
 - [ ] **#510** · **forsi** — *perhaps*
 - [ ] **#511** · **pick** — *pick* — ⚠️ **[English Artifact]** Untranslated English verb. Maltese: *għażel* (choose) or *qata'* (harvest/pluck)
-- [ ] **#512** · **f’daqqa** — *sudden*
+- [x] **#512** · **f’daqqa** — *sudden* — Mapped to `adv-f-daqqa`; corrected its rank from 263 to 512 and preserved the source spelling.
 - [ ] **#513** · **għadd** — *count*
 - [ ] **#514** · **kwadru** — *square*
 - [ ] **#515** · **raġuni** — *reason*
-- [ ] **#516** · **tul** — *length* — 🔄 *(Duplicate: also at #962)*
+- [x] **#516** · **tul** — *length* — 🔄 *(Duplicate: also at #962)*
 - [ ] **#517** · **jirrappreżentaw** — *represent*
 - [ ] **#518** · **arti** — *art*
 - [ ] **#519** · **suġġett** — *subject*
@@ -636,7 +647,7 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#545** · **magna** — *engine* — 🔄 *(Duplicate: also at #411)*
 - [ ] **#546** · **pożizzjoni** — *position*
 - [ ] **#547** · **driegħ** — *arm*
-- [ ] **#548** · **wiesgħa** — *wide* — 🔄 *(Duplicate: also at #993)*
+- [x] **#548** · **wiesgħa → wiesa’** — *wide* — Mapped with rank #993 to *adj-wiesa’*; feminine form *wiesgħa*, with both wide/broad senses retained.
 - [ ] **#549** · **qlugħ** — *sail*
 - [ ] **#550** · **materjal** — *material*
 - [ ] **#551** · **frazzjoni** — *fraction*
@@ -685,7 +696,7 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#594** · **kuntenti** — *happy*
 - [ ] **#595** · **tama** — *hope*
 - [ ] **#596** · **fjura** — *flower*
-- [ ] **#597** · **b’saqaf** — *clothe* — ⚠️ **[Severe Error]** 'b’saqaf' glossed as 'clothe' (literally means 'roofed/with a roof'; Maltese to clothe is *libbes* / *lbis*)
+- [x] **#597** · **b’saqaf** — *clothe* — Dropped as a spurious source translation per human review; the raw row remains unchanged.
 - [ ] **#598** · **stramba** — *strange*
 - [ ] **#599** · **marret** — *gone*
 - [ ] **#600** · **kummerċ** — *trade*
@@ -713,7 +724,7 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#617** · **jissieħbu** — *join*
 - [ ] **#618** · **jissuġġerixxu** — *suggest*
 - [ ] **#619** · **nadif** — *clean*
-- [ ] **#620** · **waqfa** — *break* — 🔄 *(Duplicate: also at #355)*
+- [x] **#620** · **waqfa** — *break* — Approved under canonical *n-waqfa*, consolidated with #355
 - [ ] **#621** · **mara** — *lady* — 🔄 *(Duplicate: also at #799, #964)*
 - [ ] **#622** · **tarzna** — *yard*
 - [ ] **#623** · **lok** — *rise*
@@ -740,12 +751,12 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#644** · **fluss** — *flow*
 - [ ] **#645** · **ġust** — *fair*
 - [ ] **#646** · **bank** — *bank* — ℹ️ **[Loanword]** Valid Maltese loanword (*bank* = financial institution or bench; pl. *banek*)
-- [ ] **#647** · **jiġbru** — *collect* — 🔄 *(Duplicate: also at #980)*
-- [ ] **#648** · **jiffranka** — *save*
+- [x] **#647** · **jiġbru** — *collect* — Canonicalized as the 3pl imperfect of *ġabar*; the duplicate checklist row #980 is covered by the same entry.
+- [ ] **#648** · **jiffranka → ffranka** — *save (money)* — Corrected from a noun placeholder to a verb candidate. Kaikki/Wiktionary identifies *jiffranka* as the third-person masculine singular imperfective of *ffranka*. University of Malta’s *L-Ortografija* gives *Ġanni ffranka għaxar liri* and permits context-conditioned *ffranka/franka* spellings; the Government of Malta campaign *Naqqas u Ffranka* means “Reduce and Save.” Possible Italian *affrancare* or Sicilian *fari francu* routes are recorded, but the exact donor is unresolved. No VN or participles are asserted; *-frank-* + *-a* remains `human_review`. No direct Il-Miklem entry found. Sources: https://kaikki.org/dictionary/All%20languages%20combined/meaning/j/ji/jiffranka.html ; https://www.um.edu.mt/library/oar/bitstream/123456789/63822/1/L-ortografija.pdf#page=8 ; https://www.gov.mt/en/Government/Government%20of%20Malta/Ministries%20and%20Entities/Annual%20Government%20Reports/Documents/Annual%20Report%20of%20Government%20Departments%20-%202011.pdf#page=256 ; https://www.treccani.it/vocabolario/affrancare/ ; https://it.wikisource.org/wiki/Nuovo_vocabolario_siciliano-italiano/FR
 - [ ] **#649** · **kontroll** — *control*
 - [ ] **#650** · **informazzjoni** — *decimal*
 - [ ] **#651** · **widna** — *ear*
-- [ ] **#652** · **inkella** — *else*
+- [x] **#652** · **inkella** — *else* — Verified as an adverb (“else, otherwise”) from Wiktionary and moved to `DONE_adverbs_particles.json`; the raw source row and rank are preserved.
 - [ ] **#653** · **pjuttost** — *quite* — 🔄 *(Duplicate: also at #809)*
 - [ ] **#654** · **kissru** — *broke*
 - [ ] **#655** · **każ** — *case*
@@ -775,11 +786,11 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#679** · **sorpriża** — *surprise*
 - [ ] **#680** · **kwieta** — *quiet*
 - [ ] **#681** · **ġebel** — *stone*
-- [ ] **#682** · **ċkejkna** — *tiny*
+- [x] **#682** · **ċkejkna** — *tiny*
 - [ ] **#683** · **tluq** — *climb*
 - [ ] **#684** · **jibred** — *cool*
 - [ ] **#685** · **disinn** — *design*
-- [ ] **#686** · **foqra** — *poor*
+- [x] **#686** · **foqra** — *poor*
 - [ ] **#687** · **lott** — *lot*
 - [ ] **#688** · **esperiment** — *experiment*
 - [ ] **#689** · **qiegħ** — *bottom*
@@ -791,7 +802,7 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#695** · **għoxrin** — *twenty*
 - [ ] **#696** · **ġilda** — *skin*
 - [ ] **#697** · **daħka** — *smile*
-- [ ] **#698** · **titkemmex** — *crease*
+- [x] **#698** · **titkemmex** — *crease*
 - [ ] **#699** · **toqba** — *hole*
 - [ ] **#700** · **jaqbżu** — *jump*
 
@@ -806,10 +817,10 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#705** · **għerq** — *root*
 - [ ] **#706** · **jixtru** — *buy*
 - [ ] **#707** · **jgħollu** — *raise*
-- [ ] **#708** · **isolvu** — *solve*
+- [x] **#708** · **isolvu** — *solve*
 - [ ] **#709** · **metall** — *metal*
 - [ ] **#710** · **jekk** — *whether* — 🔄 *(Duplicate: also at #44)*
-- [ ] **#711** · **timbotta** — *push*
+- [x] **#711** · **timbotta** — *push*
 - [ ] **#712** · **seba** — *seven*
 - [ ] **#713** · **paragrafu** — *paragraph*
 - [ ] **#714** · **tielet** — *third*
@@ -823,17 +834,17 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#722** · **riżultat** — *result*
 - [ ] **#723** · **burn** — *burn* — ⚠️ **[English Artifact]** Untranslated English. Maltese: *ħaraq* (verb, impf. *jaħraq*)
 - [ ] **#724** · **hill** — *hill* — ⚠️ **[English Artifact]** Untranslated English noun. Maltese: *għolja* (pl. *għoljiet*)
-- [ ] **#725** · **sikur** — *safe*
+- [x] **#725** · **sikur** — *safe*
 - [ ] **#726** · **qattus** — *cat*
 - [ ] **#727** · **seklu** — *century*
 - [ ] **#728** · **jikkunsidraw** — *consider*
-- [ ] **#729** · **tip** — *type* — 🔄 *(Duplicate: also at #84)*
+- [x] **#729** · **tip** — *type* — 🔄 *(Duplicate: also at #84)*
 - [ ] **#730** · **liġi** — *law*
-- [ ] **#731** · **daqsxejn** — *bit*
+- [x] **#731** · **daqsxejn** — *bit*
 - [ ] **#732** · **kosta** — *coast*
 - [ ] **#733** · **kopja** — *copy*
 - [ ] **#734** · **frażi** — *phrase*
-- [ ] **#735** · **siekta** — *silent*
+- [x] **#735** · **siekta** — *silent*
 - [ ] **#736** · **tall** — *tall* — ⚠️ **[English Artifact]** Untranslated English adjective. Maltese: *twil* (f. *twila*, pl. *twal*)
 - [ ] **#737** · **ramel** — *sand*
 - [ ] **#738** · **ħamrija** — *soil*
@@ -845,41 +856,41 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#744** · **ġlieda** — *fight*
 - [ ] **#745** · **jimteddu** — *lie*
 - [ ] **#746** · **taħbit** — *beat*
-- [ ] **#747** · **eċitati** — *excite*
+- [x] **#747** · **eċitati** — *excite*
 - [ ] **#748** · **naturali** — *natural*
 - [ ] **#749** · **fehma** — *view*
 - [ ] **#750** · **sens** — *sense*
 - [ ] **#751** · **kapital** — *capital*
 - [ ] **#752** · **mhux se** — *won’t* — ℹ️ *(Multi-word expression)*
-- [ ] **#753** · **president** — *chair*
+- [x] **#753** · **president** — *chair*
 - [ ] **#754** · **periklu** — *danger*
 - [ ] **#755** · **frott** — *fruit*
-- [ ] **#756** · **sinjuri** — *rich*
-- [ ] **#757** · **ħoxna** — *thick*
+- [x] **#756** · **sinjuri** — *rich*
+- [x] **#757** · **ħoxna** — *thick*
 - [ ] **#758** · **suldat** — *soldier*
 - [ ] **#759** · **proċess** — *process*
 - [ ] **#760** · **joperaw** — *operate*
 - [ ] **#761** · **prattika** — *practice*
-- [ ] **#762** · **separata** — *separate*
+- [x] **#762** · **separata** — *separate*
 - [ ] **#763** · **diffiċli** — *difficult* — 🔄 *(Duplicate: also at #231)*
 - [ ] **#764** · **tabib** — *doctor*
 - [ ] **#765** · **jekk jogħġbok** — *please* — ℹ️ *(Multi-word expression)*
 - [ ] **#766** · **jipproteġu** — *protect*
 - [ ] **#767** · **nofsinhar** — *noon* — 🔄 *(Duplicate: also at #340)*
 - [ ] **#768** · **uċuħ tar-raba** — *crop* — ℹ️ *(Multi-word expression)*
-- [ ] **#769** · **modern** — *modern* — ℹ️ **[Loanword]** Valid Maltese loanword (*modern*, f. *moderna*, pl. *moderni*)
+- [x] **#769** · **modern** — *modern* — ℹ️ **[Loanword]** Valid Maltese loanword (*modern*, f. *moderna*, pl. *moderni*)
 - [ ] **#770** · **element** — *element* — ℹ️ **[Loanword]** Valid Maltese loanword (*element*; pl. *elementi*)
 - [ ] **#771** · **hit** — *hit* — ⚠️ **[English Artifact]** Untranslated English verb. Maltese: *laqat* or *ħabbat*
-- [ ] **#772** · **istudent** — *student*
+- [x] **#772** · **istudent** — *student*
 - [ ] **#773** · **kantuniera** — *corner*
 - [ ] **#774** · **parti** — *party* — 🔄 *(Duplicate: also at #104)*
-- [ ] **#775** · **provvista** — *supply*
+- [x] **#775** · **provvista** — *supply*
 - [ ] **#776** · **li** — *whose* — 🔄 *(Duplicate: also at #4, #31, #40, #194, #468)*
-- [ ] **#777** · **lokalizzar** — *locate*
+- [x] **#777** · **lokalizzar** — *locate*
 - [ ] **#778** · **ring** — *ring* — ⚠️ **[English Artifact]** Untranslated English. Maltese: *ċurkett* (finger ring) or *ċempel* (call)
 - [ ] **#779** · **karattru** — *character*
-- [ ] **#780** · **insetti** — *insect*
-- [ ] **#781** · **maqbuda** — *caught*
+- [x] **#780** · **insetti** — *insect*
+- [x] **#781** · **maqbuda** — *caught*
 - [ ] **#782** · **perjodu** — *period*
 - [ ] **#783** · **jindikaw** — *indicate*
 - [ ] **#784** · **radju** — *radio*
@@ -892,11 +903,11 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#791** · **jistennew** — *expect*
 - [ ] **#792** · **għadam** — *bone*
 - [ ] **#793** · **ferrovija** — *rail* — 🔄 *(Duplicate: also at #558)*
-- [ ] **#794** · **jimmaġina** — *imagine*
+- [x] **#794** · **jimmaġina** — *imagine*
 - [ ] **#795** · **jipprovdu** — *provide*
 - [ ] **#796** · **jaqblu** — *agree*
-- [ ] **#797** · **b’hekk** — *thus*
-- [ ] **#798** · **ġentili** — *gentle*
+- [x] **#797** · **b’hekk** — *thus*
+- [x] **#798** · **ġentili** — *gentle*
 - [ ] **#799** · **mara** — *woman* — 🔄 *(Duplicate: also at #621, #964)*
 - [ ] **#800** · **kaptan** — *captain* — 🔄 *(Duplicate: also at #851)*
 
@@ -907,11 +918,11 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#801** · **raden** — *guess*
 - [ ] **#802** · **meħtieġ** — *necessary*
 - [ ] **#803** · **sharp** — *sharp* — ⚠️ **[English Artifact]** Untranslated English adjective. Maltese: *jaqta'* or *qawwi*
-- [ ] **#804** · **ġwienaħ** — *wing*
+- [x] **#804** · **ġwienaħ** — *wing*
 - [ ] **#805** · **joħolqu** — *create* — 🔄 *(Duplicate: also at #320)*
-- [ ] **#806** · **proxxmu** — *neighbor*
-- [ ] **#807** · **aħsel** — *wash*
-- [ ] **#808** · **maġina** — *bat*
+- [x] **#806** · **proxxmu** — *neighbor*
+- [x] **#807** · **aħsel** — *wash*
+- [x] **#808** · **maġina** — *bat*
 - [ ] **#809** · **pjuttost** — *rather* — 🔄 *(Duplicate: also at #653)*
 - [ ] **#810** · **folla** — *crowd*
 - [ ] **#811** · **qamħ** — *corn*
@@ -921,18 +932,18 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#815** · **qanpiena** — *bell*
 - [ ] **#816** · **jiddependu** — *depend*
 - [ ] **#817** · **laħam** — *meat*
-- [ ] **#818** · **Togħrokx** — *rub*
+- [x] **#818** · **Togħrokx** — *rub*
 - [ ] **#819** · **tubu** — *tube*
-- [ ] **#820** · **famuż** — *famous*
-- [ ] **#921** · **dollaru** — *dollar*
+- [x] **#820** · **famuż** — *famous*
+- [x] **#821** · **dollaru** — *dollar*
 - [ ] **#822** · **nixxiegħa** — *stream*
 - [ ] **#823** · **biża** — *fear*
-- [ ] **#284** · **vista** — *sight*
-- [ ] **#825** · **irqiq** — *thin*
+- [x] **#824** · **vista** — *sight*
+- [x] **#825** · **irqiq** — *thin*
 - [ ] **#826** · **trijanglu** — *triangle*
 - [ ] **#827** · **pjaneta** — *planet*
 - [ ] **#828** · **hurry** — *hurry* — ⚠️ **[English Artifact]** Untranslated English. Maltese: *għaġġel* (verb) or *għaġla* (noun)
-- [ ] **#829** · **kap** — *chief*
+- [x] **#829** · **kap** — *chief*
 - [ ] **#830** · **kolonja** — *colony*
 - [ ] **#831** · **arloġġ** — *clock*
 - [ ] **#832** · **minjiera** — *mine*
@@ -942,40 +953,40 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#836** · **frisk** — *fresh*
 - [ ] **#837** · **tfittxija** — *search*
 - [ ] **#838** · **tibgħat** — *send*
-- [ ] **#839** · **isfar** — *yellow*
+- [x] **#839** · **isfar** — *yellow*
 - [ ] **#840** · **gun** — *gun* — ⚠️ **[English Artifact]** Untranslated English noun. Maltese: *xkubetta* or *pistola*
 - [ ] **#841** · **jippermettu** — *allow*
-- [ ] **#842** · **istampar** — *print*
+- [x] **#842** · **istampar** — *print*
 - [ ] **#843** · **mejta** — *dead*
 - [ ] **#844** · **post** — *spot* — 🔄 *(Duplicate: also at #107)*
 - [ ] **#845** · **deżert** — *desert*
 - [ ] **#846** · **libsa** — *suit* — 🔄 *(Duplicate: also at #677)*
 - [ ] **#847** · **attwali** — *current*
 - [ ] **#848** · **lift** — *lift* — ⚠️ **[English Artifact]** Untranslated English. Maltese: *refa'* (verb) or *lift* (noun: elevator loanword)
-- [ ] **#840** · **tela** — *rose*
+- [x] **#849** · **tela** — *rose*
 - [ ] **#850** · **jaslu** — *arrive*
 - [ ] **#851** · **kaptan** — *master* — 🔄 *(Duplicate: also at #800)*
-- [ ] **#852** · **binarju** — *track*
-- [ ] **#853** · **ġenitur** — *parent*
+- [x] **#852** · **binarju** — *track*
+- [x] **#853** · **ġenitur** — *parent*
 - [ ] **#854** · **shore** — *shore* — ⚠️ **[English Artifact]** Untranslated English noun. Maltese: *xatt* (pl. *xtut*)
-- [ ] **#855** · **diviżjoni** — *division*
+- [x] **#855** · **diviżjoni** — *division*
 - [ ] **#856** · **folja** — *sheet*
-- [ ] **#857** · **sustanza** — *substance*
-- [ ] **#858** · **favur** — *favor*
+- [x] **#857** · **sustanza** — *substance*
+- [x] **#858** · **favur** — *favor*
 - [ ] **#859** · **jgħaqqdu** — *connect*
 - [ ] **#860** · **wara** — *post* — 🔄 *(Duplicate: also at #111, #445)*
 - [ ] **#861** · **jonfqu** — *spend*
-- [ ] **#862** · **korda** — *chord*
+- [x] **#862** · **korda** — *chord*
 - [ ] **#863** · **xaħam** — *fat*
 - [ ] **#864** · **ferħan** — *glad*
-- [ ] **#865** · **oriġinali** — *original*
+- [x] **#865** · **oriġinali** — *original* — Mifsud identifies oriġinali as an Italian-origin adjective in -i and distinguishes the related noun oriġinal (“original copy”); rank moved to `DONE_adj_quality_evaluation.json`.
 - [ ] **#866** · **sehem** — *share*
 - [ ] **#867** · **istazzjon** — *station*
 - [ ] **#868** · **dad** — *dad* — ⚠️ **[English Artifact]** Untranslated English noun. Maltese: *missier* or *pa*
 - [ ] **#869** · **ħobż** — *bread*
-- [ ] **#870** · **ħlas** — *charge*
+- [x] **#870** · **ħlas** — *charge* — Masculine; Wiktionary gives plural *ħlasijiet*
 - [ ] **#871** · **xierqa** — *proper*
-- [ ] **#872** · **bar** — *bar* — ℹ️ **[Loanword]** Valid Maltese loanword (*bar*; pl. *bars* / *barijiet*)
+- [x] **#872** · **bar** — *bar* — ℹ️ **[Loanword]** Valid Maltese loanword (*bar*; pl. *bars* / *barijiet*) — Masculine; Council source records plural *bars* or *barijiet*
 - [ ] **#873** · **offerta** — *offer*
 - [ ] **#874** · **segment** — *segment* — ℹ️ **[Loanword]** Valid Maltese loanword (*segment*; pl. *segmenti*)
 - [ ] **#875** · **slave** — *slave* — ⚠️ **[English Artifact]** Untranslated English noun. Maltese: *ilsir* (pl. *ilsiera*) or *skjav*
@@ -984,24 +995,24 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#878** · **suq** — *market*
 - [ ] **#879** · **grad** — *degree*
 - [ ] **#880** · **timla** — *populate*
-- [ ] **#881** · **flieles** — *chick*
+- [x] **#881** · **flieles** — *chick*
 - [ ] **#882** · **għażiż** — *dear*
-- [ ] **#883** · **ghadu** — *enemy*
+- [x] **#883** · **ghadu** — *enemy*
 - [ ] **#884** · **risposta** — *reply*
 - [ ] **#885** · **xarba** — *drink*
 - [ ] **#886** · **jseħħu** — *occur*
-- [ ] **#887** · **appoġġ** — *support*
-- [ ] **#888** · **diskors** — *speech*
+- [x] **#887** · **appoġġ** — *support*
+- [x] **#888** · **diskors** — *speech*
 - [ ] **#889** · **natura** — *nature*
-- [ ] **#890** · **firxa** — *range*
+- [x] **#890** · **firxa** — *range*
 - [ ] **#891** · **fwar** — *steam*
-- [ ] **#892** · **mozzjoni** — *motion*
+- [x] **#892** · **mozzjoni** — *motion*
 - [ ] **#893** · **triq** — *path* — 🔄 *(Duplicate: also at #492)*
 - [ ] **#894** · **likwidu** — *liquid*
 - [ ] **#895** · **log** — *log* — ⚠️ **[English Artifact]** Untranslated English noun. Maltese: *zokk* (wood) or *reġistru* (record)
 - [ ] **#896** · **fisser** — *meant*
-- [ ] **#897** · **kwozjent** — *quotient*
-- [ ] **#898** · **snien** — *teeth*
+- [x] **#897** · **kwozjent** — *quotient*
+- [x] **#898** · **snien** — *teeth*
 - [ ] **#899** · **qoxra** — *shell*
 - [ ] **#900** · **għonq** — *neck*
 
@@ -1013,16 +1024,16 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#902** · **zokkor** — *sugar*
 - [ ] **#903** · **mewt** — *death*
 - [ ] **#904** · **pretty** — *pretty* — ⚠️ **[English Artifact]** Untranslated English adjective. Maltese: *sabiħ* / *ħelu*
-- [ ] **#905** · **ħiliet** — *skill*
+- [x] **#905** · **ħiliet** — *skill*
 - [ ] **#906** · **nisa** — *women*
-- [ ] **#907** · **istaġun** — *season*
+- [x] **#907** · **istaġun** — *season*
 - [ ] **#908** · **soluzzjoni** — *solution*
 - [ ] **#909** · **kalamita** — *magnet*
 - [ ] **#910** · **fidda** — *silver*
-- [ ] **#911** · **nirringrazzja** — *thank*
+- [x] **#911** · **nirringrazzja** — *thank*
 - [ ] **#912** · **fergħa** — *branch*
 - [ ] **#913** · **logħba** — *match* — 🔄 *(Duplicate: also at #384)*
-- [ ] **#914** · **suffiss** — *suffix*
+- [x] **#914** · **suffiss** — *suffix* — Masculine; Falzon labels *suffiss* m.
 - [ ] **#915** · **speċjalment** — *especially*
 - [ ] **#916** · **fig** — *fig* — ⚠️ **[English Artifact]** Untranslated English noun. Maltese: *tina* (pl. *tin*)
 - [ ] **#917** · **jibżgħu** — *afraid*
@@ -1031,22 +1042,22 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#920** · **azzar** — *steel*
 - [ ] **#921** · **jiddiskutu** — *discuss*
 - [ ] **#922** · **quddiem** — *forward* — 🔄 *(Duplicate: also at #429)*
-- [ ] **#923** · **simili** — *similar*
-- [ ] **#924** · **gwida** — *guide*
+- [x] **#923** · **simili** — *similar*
+- [x] **#924** · **gwida** — *guide*
 - [ ] **#925** · **esperjenza** — *experience*
-- [ ] **#926** · **F’ħin** — *score* — ⚠️ **[Translation Error]** 'F’ħin' glossed as 'score' (Maltese *f'ħin* = in time; score is *skor* or *riżultat*)
+- [x] **#926** · **F’ħin** — *score* — Human reviewer approved dropping this ranked row as a source translation error: *f’ħin* is a prepositional phrase about time, not “score”; the source translation does not support a Maltese dictionary entry.
 - [ ] **#927** · **tuffieħ** — *apple*
 - [ ] **#928** · **mixtrija** — *bought*
 - [ ] **#929** · **wassal** — *led*
 - [ ] **#930** · **żift** — *pitch*
 - [ ] **#931** · **kowt** — *coat*
-- [ ] **#932** · **massa** — *mass*
+- [x] **#932** · **massa** — *mass*
 - [ ] **#933** · **karta** — *card* — 🔄 *(Duplicate: also at #285)*
 - [ ] **#934** · **band** — *band* — ⚠️ **[English Artifact]** Untranslated English noun. Maltese: *banda* (musical band) or *faxxa*
 - [ ] **#935** · **ħabel** — *rope*
 - [ ] **#936** · **slip** — *slip* — ⚠️ **[English Artifact]** Untranslated English. Maltese: *żelaq* (verb) or *żelqa* (noun)
 - [ ] **#937** · **win** — *win* — ⚠️ **[English Artifact]** Untranslated English verb. Maltese: *rebaħ* (impf. *jirbaħ*)
-- [ ] **#938** · **ħolma** — *dream*
+- [x] **#938** · **ħolma** — *dream*
 - [ ] **#939** · **filgħaxija** — *evening*
 - [ ] **#940** · **kundizzjoni** — *condition*
 - [ ] **#941** · **għalf** — *feed*
@@ -1055,60 +1066,60 @@ This document is the master audit checklist for the widely circulated **1000 Mos
 - [ ] **#944** · **bażiku** — *basic*
 - [ ] **#945** · **riħa** — *smell*
 - [ ] **#946** · **wied** — *valley*
-- [ ] **#947** · **lanqas** — *nor*
+- [x] **#947** · **lanqas** — *nor*
 - [ ] **#948** · **double** — *double* — ⚠️ **[English Artifact]** Untranslated English. Maltese: *doppju*
 - [ ] **#949** · **sedil** — *seat*
 - [ ] **#950** · **tkompli** — *continue*
 - [ ] **#951** · **blokk** — *block*
-- [ ] **#952** · **grafika** — *chart*
-- [ ] **#953** · **kpiepel** — *hat*
+- [x] **#952** · **grafika** — *chart*
+- [x] **#953** · **kpiepel** — *hat* — Canonical masculine singular: *kappell*; plural *kpiepel*
 - [ ] **#954** · **jbiegħu** — *sell*
 - [ ] **#955** · **suċċess** — *success*
 - [ ] **#956** · **kumpanija** — *company*
-- [ ] **#957** · **naqqas** — *subtract*
+- [x] **#957** · **naqqas** — *subtract* — Mapped to Form II verb `v-naqqas` (root n-q-s; wazan 1v22v3). VerbMT and the National Literacy Agency support the verb sense; Wiktionary’s distinct preposition sense “minus” is retained as unranked `prep-naqqas`, with attested passive participle `pp-mnaqqas`.
 - [ ] **#958** · **avveniment** — *event*
-- [ ] **#959** · **partikolari** — *particular*
+- [x] **#959** · **partikolari** — *particular* — Approved as adjective only; mapped to *adj-partikolari*
 - [ ] **#960** · **jittrattaw** — *deal*
-- [ ] **#961** · **jgħum** — *swim*
+- [x] **#961** · **jgħum** — *swim*
 - [ ] **#962** · **tul** — *term* — 🔄 *(Duplicate: also at #516)*
-- [ ] **#963** · **oppost** — *opposite*
+- [x] **#963** · **oppost** — *opposite* — Kept as a masculine noun: Glosbe directly attests the noun phrase `l-oppost`; Wiktionary gives the masculine/feminine/plural forms `oppost/opposta/opposti`. Recorded plural `opposti`.
 - [ ] **#964** · **mara** — *wife* — 🔄 *(Duplicate: also at #621, #799)*
 - [ ] **#965** · **żarbun** — *shoe*
 - [ ] **#966** · **ispalla** — *shoulder*
-- [ ] **#967** · **tixrid** — *spread*
-- [ ] **#968** · **tirranġa** — *arrange*
-- [ ] **#969** · **camp** — *camp* — ℹ️ **[Loanword]** Valid Maltese loanword (*kamp* is standard, but *camp* occurs in loan contexts)
+- [x] **#967** · **tixrid** — *spread*
+- [x] **#968** · **tirranġa → rranġa** — *arrange* — Human reviewer approved `rranġa` as the canonical verb and `rranġat` as its passive participle (`pp-rranġat`). Source spellings `irranġa` and `irranġat` are retained; the verb stem `-rranġ-`, suffix `-a`, and participle suffix `-at` are recorded.
+- [x] **#969** · **camp** — *camp* — ℹ️ **[Loanword]** Valid Maltese loanword (*kamp* is standard, but *camp* occurs in loan contexts)
 - [ ] **#970** · **nivvintaw** — *invent*
 - [ ] **#971** · **qoton** — *cotton*
-- [ ] **#972** · **Mwieled** — *born*
+- [x] **#972** · **Mwieled → mwieled** — *born* — Human reviewer approved `pp-mwieled`, the masculine passive participle of Form III `v-wieled` (root w-l-d; wazan `1â2v3`). Feminine `mwielda` and plural agreement `mwielda` are recorded with form metadata; no plural `-in` variant is asserted.
 - [ ] **#973** · **jiddeterminaw** — *determine*
-- [ ] **#974** · **quart** — *quart* — ⚠️ **[English Artifact]** Untranslated English noun. Maltese: *kwart*
-- [ ] **#975** · **disa** — *nine*
-- [ ] **#976** · **trakk** — *truck*
-- [ ] **#977** · **istorbju** — *noise*
-- [ ] **#978** · **livell** — *level*
-- [ ] **#979** · **ċans** — *chance*
-- [ ] **#980** · **jiġbru** — *gather* — 🔄 *(Duplicate: also at #647)*
-- [ ] **#981** · **shop** — *shop* — ⚠️ **[English Artifact]** Untranslated English noun. Maltese: *ħanut* (pl. *ħwienet*)
-- [ ] **#982** · **stretch** — *stretch* — ⚠️ **[English Artifact]** Untranslated English. Maltese: *matted* / *ġibed*
-- [ ] **#983** · **tarmi** — *throw*
-- [ ] **#984** · **shine** — *shine* — ⚠️ **[English Artifact]** Untranslated English verb. Maltese: *idda* / *leqq*
-- [ ] **#985** · **proprjetà** — *property*
-- [ ] **#986** · **kolonna** — *column*
-- [ ] **#987** · **molekula** — *molecule*
-- [ ] **#988** · **tagħżel** — *select*
-- [ ] **#989** · **ħażin** — *wrong*
-- [ ] **#990** · **griż** — *gray*
-- [ ] **#991** · **irrepeti** — *repeat*
-- [ ] **#992** · **jeħtieġu** — *require*
-- [ ] **#993** · **wiesgħa** — *broad* — 🔄 *(Duplicate: also at #548)*
-- [ ] **#994** · **jippreparaw** — *prepare*
-- [ ] **#995** · **melħ** — *salt*
-- [ ] **#996** · **imnieħer** — *nose*
-- [ ] **#997** · **plurali** — *plural*
-- [ ] **#998** · **rabja** — *anger*
-- [ ] **#999** · **pretensjoni** — *claim*
-- [ ] **#1000** · **kontinent** — *continent*
+- [x] **#974** · **quart** — *quart* — Human reviewer approved dropping this row as an untranslated English artifact/source error. Maltese `kwart` means “quarter” and one quarter of a litre (250 ml), not an English quart; existing `num-kwart` is retained. Sources: https://en.wiktionary.org/wiki/kwart ; https://nla.gov.mt/wp-content/uploads/2023/12/Glossarju_bilingwi_ta_termini_tal-matematika_is-snin_bikrin_u_tal-primarja_2022.pdf#page=66 ; https://www.treccani.it/vocabolario/quart/
+- [x] **#975** · **disa** — *nine* — Mapped from the raw noun row to existing numeral `num-disa` (short attributive form of `disgħa`); preserved raw spelling `disa` in `source_form` and assigned the rank to the exact short-form entry.
+- [x] **#976** · **trakk** — *truck* — Confirmed masculine, plural *trakkijiet* (`-ijiet`); corrected the Maltese definition and documented the system IPA against Wiktionary.
+- [x] **#977** · **istorbju** — *noise*
+- [x] **#978** · **livell** — *level* — Confirmed masculine; plural *livelli* (`-i`); corrected stress and vowel length in the system IPA; etymology traced through Italian to Latin.
+- [x] **#979** · **ċans** — *chance* — Verified masculine noun; recorded official plural *ċansijiet* (`-ijiet`), English-to-Latin etymology, and project-system IPA note.
+- [x] **#980** · **jiġbru** — *gather* — Mapped to the same *v-ġabar* entry as #647; the raw master has no separate #980 row, so no duplicate entry or rank was created.
+- [x] **#981** · **shop** — *shop* — Mapped to existing *n-ħanut*; corrected its rank from 963 to 981 and recorded source form *shop*, masculine gender, plural *ħwienet* (`1wie2e3`), and its Semitic cognates. Human reviewer approved retaining Geoffrey Hull’s possible Punic-origin proposal as an attributed possibility, not an established or equally supported derivation; the sourced trail remains Arabic *ḥānūt* < Syriac *ḥānūṯā*. Sources: https://journals.pan.pl/Content/137684/PDF/ROrient%2078%20z.%202-25%202-Hatke.pdf#page=75 ; https://en.wiktionary.org/wiki/%C4%A7anut ; https://en.wiktionary.org/wiki/%DC%9A%DC%A2%DC%98%DC%AC%DC%90 ; https://edinburghuniversitypress.com/pub/media/ebooks/9781399536837.pdf#page=333 ; https://langsci-press.org/catalog/view/235/1815/1840-1#page=2
+- [x] **#982** · **stretch** — *stretch* — The raw row is `n-stretch` with an English-only gloss; human reviewer approved mapping it to existing noun *n-medda* for “length, stretch” (space or time). Removed its prior association with *v-ġibed*; raw source JSON remains unchanged. Sources: https://en.wiktionary.org/wiki/medda ; https://www.um.edu.mt/library/oar/bitstream/123456789/139145/1/No_priming_for_Maltese_word_patterns_in_spoken_word_recognition%282025%29.pdf#page=19
+- [x] **#983** · **tarmi → rema** — *throw away, discard* — Corrected the raw noun classification to verb; verified as 2sg/3sgf imperfect of Form I final-weak *rema* (root *r-m-y*, pattern `1v2a`).
+- [x] **#984** · **shine** — *shine* — The raw source identifies a verb (`v-shine`). Human reviewer assigned rank 984 to existing `v-leqq`, judging it more common than `v-idda`; both verbs are retained. Added `v-idda` as “to shine, give light” with wazan `1v22a`, plus directly attested `vn-dija` (wazan `2î3a`) and `pp-middi` (wazan `m1v22i`, feminine `middija`, plural `middijin`). Wiktionary labels the current `idda` pattern Form II final-weak; Hammett preserves the historical Form VIII origin from Arabic d-w-ʔ. Sources: https://en.wiktionary.org/wiki/leqq ; https://en.wiktionary.org/wiki/idda ; https://en.wiktionary.org/wiki/dija ; https://en.wiktionary.org/wiki/middi ; https://journals.unibuc.ro/index.php/roar/en/article/download/1968/2085#page=12
+- [x] **#985** · **proprjetà** — *property* — Verified feminine noun, plural *proprjetajiet* (`-iet`), Italian etymon, IPA, and real-estate use.
+- [x] **#986** · **kolonna** — *column*
+- [x] **#987** · **molekula** — *molecule*
+- [x] **#988** · **tagħżel** — *select* — Mapped from a misclassified noun row to *v-għażel*; the form is shared by the second-person singular and third-person feminine imperfective
+- [x] **#989** · **ħażin** — *wrong* — Mapped to *adj-ħażin* with feminine source form *ħażina* at rank 624; Wiktionary attests its feminine and plural forms
+- [x] **#990** · **griż** — *gray* — The ranked gloss specifies the adjective; Wiktionary attests feminine *griża* and plural *griżi*
+- [x] **#991** · **irrepeti → rrepeta** — *repeat* — Corrected the source row’s noun classification to verb. By the project citation-form rule, normalize to the third-person masculine perfect *rrepeta*: VerbMT’s paradigm gives this as the perfective 3sgm headword and lists *rripeta* as a variant. Preserve raw *irrepeti* as `source_form`; no claim is made that it is a separate lemma. No verbal noun or participle is added without direct attestation. Sources: https://verb.mt/r2/rrepeta ; https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Afro-Asiatic/Semitic/Maltese%20Grammar%2C%20Basic%20%28Falzon%29.pdf#page=153
+- [x] **#992** · **jeħtieġu → ħtieġ** — *require* — Recorded the source form; Form VIII hollow, canonical root *ħ-w-ġ* supported by Arabic اِحْتَاجَ (root ح-و-ج). VerbMT’s alternate root *ħ-j-ġ* remains documented.
+- [x] **#993** · **wiesgħa → wiesa’** — *broad* — Same feminine form and lemma as #548; broad sense retained in the existing entry. No separate #993 row exists in the raw master JSON.
+- [x] **#994** · **jippreparaw → pprepara** — *prepare* — Human-approved canonical verb; raw source ID `n-jippreparaw`, source form, and rank are mapped explicitly. Stem *-prepar-* and suffix *-a* retained as `human_review`; no VN or participles are added without direct attestation.
+- [x] **#995** · **melħ** — *salt*
+- [x] **#996** · **imnieħer** — *nose*
+- [x] **#997** · **plurali** — *plural* — Human reviewer classifies it as an adjective; source form and rank are preserved. No agreement forms are asserted without direct support.
+- [x] **#998** · **rabja** — *anger*
+- [x] **#999** · **pretensjoni** — *claim*
+- [x] **#1000** · **kontinent** — *continent*
 
 ---
 
@@ -1123,7 +1134,7 @@ The following 79 entries in the source list were left completely untranslated or
 | #037 | **out** | *out* | ❌ English Artifact | Untranslated English. Maltese: *barra* |
 | #041 | **do** | *do* | ❌ English Artifact | Untranslated English verb. Maltese: *għamel* / *agħmel* |
 | #050 | **tell** | *tell* | ❌ English Artifact | Untranslated English verb. Maltese: *qal* / *għid* / *irrakkonta* |
-| #058 | **play** | *play* | ❌ English Artifact | Untranslated English verb. Maltese: *lagħab* (verb) or *dramm* / *logħob* (noun) |
+| #058 | **play** | *play* | ✅ Human review approved | Mapped to `v-lagħab`; core senses are supported by Busuttil (1900), with VerbMT senses for unsteadiness, striking, and tampering included and distinguished by nuance. |
 | #065 | **port** | *port* | ✅ Valid Loanword | Valid Maltese loanword (*port* = harbour/seaport; pl. *portijiet*) |
 | #073 | **big** | *big* | ❌ English Artifact | Untranslated English adjective. Maltese: *kbir* (f. *kbira*, pl. *kbar*) |
 | #087 | **house** | *house* | ❌ English Artifact | Untranslated English noun. Maltese: *dar* (pl. *djar*) |
@@ -1193,10 +1204,10 @@ The following 79 entries in the source list were left completely untranslated or
 | #943 | **total** | *total* | ✅ Valid Loanword | Valid Maltese loanword (*total*; pl. *totali*) |
 | #948 | **double** | *double* | ❌ English Artifact | Untranslated English. Maltese: *doppju* |
 | #969 | **camp** | *camp* | ✅ Valid Loanword | Valid Maltese loanword (*kamp* is standard, but *camp* occurs in loan contexts) |
-| #974 | **quart** | *quart* | ❌ English Artifact | Untranslated English noun. Maltese: *kwart* |
-| #981 | **shop** | *shop* | ❌ English Artifact | Untranslated English noun. Maltese: *ħanut* (pl. *ħwienet*) |
-| #982 | **stretch** | *stretch* | ❌ English Artifact | Untranslated English. Maltese: *matted* / *ġibed* |
-| #984 | **shine** | *shine* | ❌ English Artifact | Untranslated English verb. Maltese: *idda* / *leqq* |
+| #974 | **quart** | *quart* | Dropped | Human reviewer approved dropping this English artifact/source error; `num-kwart` remains the fractional numeral. |
+| #981 | **shop** | *shop* | ✅ Human review approved | Retain Geoffrey Hull’s Punic-origin proposal as an attributed possibility, not as an established etymology; the sourced derivation is Arabic *ḥānūt* < Syriac *ḥānūṯā*. |
+| #982 | **stretch** | *stretch* | ✅ Human review approved | Mapped to noun `n-medda` based on the source ID `n-stretch` and the attested noun sense “length, stretch”; removed the prior association with `v-ġibed`. |
+| #984 | **shine** | *shine* | ✅ Human review approved | Rank assigned to `v-leqq` by human preference for its greater commonness; `v-idda` is also retained for “shine, give light,” with attested verbal noun `dija` and past participle `middi`. |
 
 ---
 
@@ -1249,7 +1260,7 @@ The source list maps multiple English synonyms to the same Maltese word without 
 | **kwistjoni** | 2 | #331 (*question*), #528 (*matter*) | Verify semantic distinctions or cross-reference to primary entry |
 | **nofs** | 2 | #336 (*half*), #656 (*middle*) | Verify semantic distinctions or cross-reference to primary entry |
 | **nofsinhar** | 2 | #340 (*south*), #767 (*noon*) | Verify semantic distinctions or cross-reference to primary entry |
-| **waqfa** | 2 | #355 (*stay*), #620 (*break*) | Verify semantic distinctions or cross-reference to primary entry |
+| **waqfa** | 2 | #355 (*stay*), #620 (*break*) | Approved: both ranks map to canonical *n-waqfa* (“stop, pause, break”) |
 | **pjan** | 2 | #375 (*plane*), #414 (*plan*) | Verify semantic distinctions or cross-reference to primary entry |
 | **logħba** | 2 | #384 (*game*), #913 (*match*) | Verify semantic distinctions or cross-reference to primary entry |
 | **magna** | 2 | #411 (*machine*), #545 (*engine*) | Verify semantic distinctions or cross-reference to primary entry |
@@ -1258,7 +1269,7 @@ The source list maps multiple English synonyms to the same Maltese word without 
 | **inqas** | 2 | #474 (*less*), #610 (*least*) | Verify semantic distinctions or cross-reference to primary entry |
 | **triq** | 2 | #492 (*road*), #893 (*path*) | Verify semantic distinctions or cross-reference to primary entry |
 | **tul** | 2 | #516 (*length*), #962 (*term*) | Verify semantic distinctions or cross-reference to primary entry |
-| **wiesgħa** | 2 | #548 (*wide*), #993 (*broad*) | Verify semantic distinctions or cross-reference to primary entry |
+| **wiesgħa** | 2 | #548 (*wide*), #993 (*broad*) | Both ranks map to *adj-wiesa’*; feminine form *wiesgħa*, with both senses recorded. Raw master JSON omits a separate #993 row. |
 | **ferrovija** | 2 | #558 (*train*), #793 (*rail*) | Verify semantic distinctions or cross-reference to primary entry |
 | **miżmuma** | 2 | #576 (*kept*), #716 (*held*) | Verify semantic distinctions or cross-reference to primary entry |
 | **jiġbru** | 2 | #647 (*collect*), #980 (*gather*) | Verify semantic distinctions or cross-reference to primary entry |
@@ -1286,5 +1297,5 @@ The source list maps multiple English synonyms to the same Maltese word without 
 | #765 | **jekk jogħġbok** | please | Courtesy Formula / Idiom | Valid idiomatic formula; index as set phrase |
 | #768 | **uċuħ tar-raba** | crop | Plural Noun Compound | Construct state compound; base singular: *wiċċ ir-raba* |
 | #797 | **b’hekk** | thus | Conjunctive Adverb | Valid conjunctive adverb (*b'hekk* = thus / in this way) |
-| #926 | **F’ħin** | score | Prepositional Phrase | Error in gloss; means 'in time'. Score = *skor* / *riżultat* |
+| #926 | **F’ħin** | score | Dropped | Human reviewer approved excluding the ranked row as a source translation error. |
 
