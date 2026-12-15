@@ -10,8 +10,8 @@
       "gender": "masculine",
       "root_consonants": "s-ħ-n",
       "stem": null,
-      "cv_pattern": "12u3",
-      "morph_pattern": "C1C2uC3",
+      "cv_pattern": "12û3",
+      "morph_pattern": "C1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -74,8 +74,8 @@
         }
       ],
       "elative_form": "isħan",
-      "vowel_set_sg": "u",
-      "vowel_set_pl": "a",
+      "vowel_set_sg": "--u",
+      "vowel_set_pl": "--a",
       "adjective_morphology": {
         "gender": "masculine",
         "masculine_form": "sħun",
@@ -87,23 +87,40 @@
           }
         ],
         "plural": "sħan",
-        "form_masc_pattern": "C1C2uC3",
+        "form_masc_pattern": "C1C2ûC3",
         "form_fem_pattern": "12u3a",
         "form_plural_pattern": "12a3",
         "elative_form": "isħan",
         "elative_pattern": "i12a3",
         "has_elative": 1,
         "is_inflectable": 1,
-        "vowel_set_sg": "u",
-        "vowel_set_pl": "a",
-        "pattern": "C1C2uC3"
+        "vowel_set_sg": "--u",
+        "vowel_set_pl": "--a",
+        "pattern": "C1C2uC3",
+        "vowel_set_opp": "--u"
       },
       "rank": 19,
       "source_frequency_rank": 19,
       "audit_status": "verified",
       "audit_notes": "Refined to Il-Miġma lexicographical standard: fixed etymology relationship and missing definition, added feminine, elative, adjective_morphology, controlled register, and corrected example typo (Xorob).",
       "theme": "Adjectives: Sensory, Texture & Colour",
-      "theme_id": "adj_sensory_colours"
+      "theme_id": "adj_sensory_colours",
+      "source_rank_mappings": [
+        {
+          "rank": 387,
+          "source_form": "sħun",
+          "source_gloss": "hot",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        },
+        {
+          "rank": 439,
+          "source_form": "sħun",
+          "source_gloss": "warm",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "adj-abjad",
@@ -196,7 +213,8 @@
         "is_inflectable": 1,
         "vowel_set_sg": "a-a",
         "vowel_set_pl": "o-o",
-        "pattern": "aC1C2aC3"
+        "pattern": "aC1C2aC3",
+        "vowel_set_opp": "a--"
       },
       "rank": 278,
       "source_frequency_rank": 278,
@@ -296,7 +314,8 @@
         "is_inflectable": 1,
         "vowel_set_sg": "a-a",
         "vowel_set_pl": "o-o",
-        "pattern": "aC1C2aC3"
+        "pattern": "aC1C2aC3",
+        "vowel_set_opp": "a--"
       },
       "rank": 309,
       "source_frequency_rank": 309,
@@ -396,7 +415,8 @@
         "is_inflectable": 1,
         "vowel_set_sg": "i-e",
         "vowel_set_pl": "u-e",
-        "pattern": "iC1C2eC3"
+        "pattern": "iC1C2eC3",
+        "vowel_set_opp": "e--"
       },
       "rank": 326,
       "source_frequency_rank": 326,
@@ -476,7 +496,7 @@
       "masculine_form": "blu",
       "plural_forms": [],
       "elative_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "--u",
       "vowel_set_pl": null,
       "adjective_morphology": {
         "gender": "masculine",
@@ -498,7 +518,7 @@
       "rank": 359,
       "source_frequency_rank": 359,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard: applied adjective formula, marked invariable (is_inflectable: 0, has_elative: 0), and added Old French pronunciation and etymology glosses.",
+      "audit_notes": "Refined to Il-Miġma standard: applied adjective formula, marked invariable (is_inflectable: 0, has_elative: 0), and added Old French pronunciation and etymology glosses.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=--u. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Sensory, Texture & Colour",
       "theme_id": "adj_sensory_colours"
     },
@@ -578,8 +598,8 @@
         }
       ],
       "elative_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o--",
+      "vowel_set_pl": "o-i",
       "adjective_morphology": {
         "gender": "masculine",
         "masculine_form": "xott",
@@ -605,9 +625,10 @@
       "rank": 377,
       "source_frequency_rank": 377,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard: added feminine form xotta, completed Sicilian, Latin etymology fields, added adjective_morphology, and removed dangling non-existent related_entries.",
+      "audit_notes": "Refined to Il-Miġma standard: added feminine form xotta, completed Sicilian, Latin etymology fields, added adjective_morphology, and removed dangling non-existent related_entries.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o--, vowel_set_pl=o-i, vowel_set_opp=o-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Sensory, Texture & Colour",
-      "theme_id": "adj_sensory_colours"
+      "theme_id": "adj_sensory_colours",
+      "vowel_set_opp": "o-a"
     },
     {
       "id": "n-sħana",
@@ -616,8 +637,8 @@
       "gender": "feminine",
       "root_consonants": "s-ħ-n",
       "stem": null,
-      "cv_pattern": "12a3a",
-      "morph_pattern": "C1C2aC3a",
+      "cv_pattern": "12â3a",
+      "morph_pattern": "C1C2âC3a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -682,7 +703,7 @@
         "vowel_set_sg": "a-a",
         "vowel_set_pl": null,
         "form_plural_pattern": null,
-        "morph_pattern": "C1C2aC3a"
+        "morph_pattern": "C1C2âC3a"
       },
       "rank": 390,
       "source_frequency_rank": 390,
@@ -698,8 +719,8 @@
       "gender": "masculine",
       "root_consonants": "d-l-m",
       "stem": null,
-      "cv_pattern": "12a3",
-      "morph_pattern": "C1C2aC3",
+      "cv_pattern": "12â3",
+      "morph_pattern": "C1C2âC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -779,10 +800,10 @@
         "feminine_form": null,
         "masculine_form": null,
         "is_singulative": 0,
-        "vowel_set_sg": "a",
+        "vowel_set_sg": "--a",
         "vowel_set_pl": "a-i-ie",
         "form_plural_pattern": "-ijiet",
-        "morph_pattern": "C1C2aC3"
+        "morph_pattern": "C1C2âC3"
       },
       "rank": 410,
       "source_frequency_rank": 410,
@@ -882,7 +903,8 @@
         "is_inflectable": 1,
         "vowel_set_sg": "a-a",
         "vowel_set_pl": "o-o",
-        "pattern": "aC1C2aC3"
+        "pattern": "aC1C2aC3",
+        "vowel_set_opp": "a--"
       },
       "rank": 434,
       "source_frequency_rank": 434,
@@ -1011,7 +1033,8 @@
         "is_inflectable": 1,
         "vowel_set_sg": "ie-a",
         "vowel_set_pl": "e-i",
-        "pattern": "C1ieC2aC3"
+        "pattern": "C1ieC2aC3",
+        "vowel_set_opp": "ie--"
       },
       "rank": 498,
       "source_frequency_rank": 498,
@@ -1027,8 +1050,8 @@
       "gender": "masculine",
       "root_consonants": "n-d-f",
       "stem": null,
-      "cv_pattern": "1a2i3",
-      "morph_pattern": "C1aC2iC3",
+      "cv_pattern": "1a2î3",
+      "morph_pattern": "C1aC2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -1110,7 +1133,7 @@
           }
         ],
         "plural": "ndaf, nodfa",
-        "form_masc_pattern": "C1aC2iC3",
+        "form_masc_pattern": "C1aC2îC3",
         "form_fem_pattern": "1a2i3a",
         "form_plural_pattern": "12a3",
         "elative_form": "indaf",
@@ -1119,14 +1142,45 @@
         "is_inflectable": 1,
         "vowel_set_sg": "a-i",
         "vowel_set_pl": "a",
-        "pattern": "C1aC2iC3"
+        "pattern": "C1aC2iC3",
+        "vowel_set_opp": "a-i"
       },
       "rank": 619,
       "source_frequency_rank": 619,
-      "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard: applied adjective formula, added feminine nadifa, elative indaf, corrected IPA stress on long second syllable, and normalized plural patterns.",
+      "audit_status": "audited",
+      "audit_notes": "Refined to Il-Miġma standard: applied adjective formula, added feminine nadifa, elative indaf, corrected IPA stress on long second syllable, and normalized plural patterns.\n\nVowel-set pass. Review plural variants ndaf: --a, nodfa: o--.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: Recorded plural forms checked against https://en.wiktionary.org/wiki/nadif. Per-form vowel sets remain morphological inferences.",
       "theme": "Adjectives: Sensory, Texture & Colour",
-      "theme_id": "adj_sensory_colours"
+      "theme_id": "adj_sensory_colours",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "ndaf",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12a3",
+          "vowel_set": "--a",
+          "sources": [
+            {
+              "title": "Wiktionary: nadif",
+              "url": "https://en.wiktionary.org/wiki/nadif"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "nodfa",
+          "tags": [],
+          "nuance": "",
+          "pattern": "1o23a",
+          "vowel_set": "o--",
+          "sources": [
+            {
+              "title": "Wiktionary: nadif",
+              "url": "https://en.wiktionary.org/wiki/nadif"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "adj-biered",
@@ -1231,14 +1285,20 @@
         "is_inflectable": 1,
         "vowel_set_sg": "ie-e",
         "vowel_set_pl": "e-i",
-        "pattern": "C1ieC2eC3"
+        "pattern": "C1ieC2eC3",
+        "vowel_set_opp": "ie--"
       },
-      "rank": 684,
-      "source_frequency_rank": 684,
       "audit_status": "verified",
-      "audit_notes": "Resolved inflected verb placeholder n-jibred (\"cool\") to canonical Maltese adjective lemma adj-biered (b-r-d), with full definitions, examples, phonetics, etymology, and adjective_morphology.",
+      "audit_notes": "Resolved inflected verb placeholder n-jibred (\"cool\") to canonical Maltese adjective lemma adj-biered (b-r-d), with full definitions, examples, phonetics, etymology, and adjective_morphology.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adjectives: Sensory, Texture & Colour",
-      "theme_id": "adj_sensory_colours"
+      "theme_id": "adj_sensory_colours",
+      "source_rank_review": [
+        {
+          "previous_rank": 684,
+          "previous_source_form": "biered",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adj-frisk",
@@ -1309,8 +1369,8 @@
         }
       ],
       "elative_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "--i",
+      "vowel_set_pl": "i-i",
       "adjective_morphology": {
         "gender": "masculine",
         "masculine_form": "frisk",
@@ -1336,9 +1396,10 @@
       "rank": 836,
       "source_frequency_rank": 836,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard: applied adjective formula, added feminine friska and adjective_morphology, added Sicilian etymology gloss, and fixed example typo (Xorob).",
+      "audit_notes": "Refined to Il-Miġma standard: applied adjective formula, added feminine friska and adjective_morphology, added Sicilian etymology gloss, and fixed example typo (Xorob).\n\nVowel-set pass. Written-form analysis added vowel_set_sg=--i, vowel_set_pl=i-i, vowel_set_opp=i-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Sensory, Texture & Colour",
-      "theme_id": "adj_sensory_colours"
+      "theme_id": "adj_sensory_colours",
+      "vowel_set_opp": "i-a"
     }
   ]
 }

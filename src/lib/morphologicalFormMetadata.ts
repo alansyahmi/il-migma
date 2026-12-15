@@ -1,4 +1,4 @@
-import { normalizePluralFormRows } from './pluralForms';
+import { normalizePluralFormRows } from './pluralForms.ts';
 import type { MorphologicalFormMetadata } from '../types/index';
 
 export type { MorphologicalFormMetadata } from '../types/index';
@@ -84,7 +84,20 @@ export function normalizeMorphologicalFormMetadata(value: unknown): Morphologica
             : typeof item?.tags === 'string'
                 ? item.tags.split(',').map((tag: string) => tag.trim()).filter(Boolean)
                 : [];
-        return [{ field, form, tags: Array.from(new Set(tags)), nuance: String(item?.nuance || '').trim() }];
+        const result: MorphologicalFormMetadata = { field, form, tags: Array.from(new Set(tags)), nuance: String(item?.nuance || '').trim() };
+        for (const key of ['pattern', 'vowel_set', 'linked_entry_id'] as const) {
+            if (typeof item?.[key] === 'string' && item[key].trim()) result[key] = item[key].trim();
+        }
+        if (Array.isArray(item?.sources)) {
+            const sources = item.sources.flatMap((source: any) => {
+                const title = typeof source?.title === 'string' ? source.title.trim() : '';
+                const url = typeof source?.url === 'string' ? source.url.trim() : '';
+                const note = typeof source?.note === 'string' ? source.note.trim() : '';
+                return title || url || note ? [{ title, url, ...(note ? { note } : {}) }] : [];
+            });
+            if (sources.length) result.sources = sources;
+        }
+        return [result];
     });
 }
 
@@ -100,9 +113,12 @@ export function collectMorphologicalFormCandidates(form: Record<string, any>): M
 
     const pluralInput = form.plural_forms
         ?? form.inflections_pl
+        ?? form.plural_form
         ?? form.noun_morphology?.plural_forms
         ?? form.adjective_morphology?.plural_forms
+        ?? form.adjective_morphology?.plural_form
         ?? form.adj_morphology?.plural_forms
+        ?? form.adj_morphology?.plural_form
         ?? form.participle_morphology?.plural_forms
         ?? form.numeral_morphology?.plural_forms;
     normalizePluralFormRows(pluralInput, form.form_plural_pattern).forEach(row => add('plural_forms', row.form));

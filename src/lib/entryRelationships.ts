@@ -3,6 +3,8 @@
  * Logic for managing normalized entry relationships, including verb morphology links.
  */
 
+import { executeBatch, executeSqlScript } from './dbBatch.ts';
+
 export const RELATIONSHIP_TYPES = [
     'synonym',
     'antonym',
@@ -56,7 +58,8 @@ export async function ensureRelationshipsTable(client: any) {
             : "strftime('%Y-%m-%dT%H:%M:%SZ', 'now')";
         const tx = await client.transaction('write');
         try {
-            await tx.execute(`
+            await executeBatch(tx, [{
+                sql: `
                 CREATE TABLE entry_relationships_morphology_migration (
                     id TEXT PRIMARY KEY,
                     entry_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
@@ -66,15 +69,17 @@ export async function ensureRelationshipsTable(client: any) {
                     created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now')),
                     UNIQUE(entry_id, target_entry_id, relationship_type)
                 )
-            `);
-            await tx.execute(`
+            `,
+            }, {
+                sql: `
                 INSERT OR IGNORE INTO entry_relationships_morphology_migration
                     (id, entry_id, target_entry_id, relationship_type, sort_order, created_at)
                 SELECT ${idExpr}, entry_id, target_entry_id, relationship_type, ${orderExpr}, ${createdExpr}
                 FROM entry_relationships
-            `);
-            await tx.execute('DROP TABLE entry_relationships');
-            await tx.execute('ALTER TABLE entry_relationships_morphology_migration RENAME TO entry_relationships');
+            `,
+            },
+            { sql: 'DROP TABLE entry_relationships' },
+            { sql: 'ALTER TABLE entry_relationships_morphology_migration RENAME TO entry_relationships' }]);
             await tx.commit();
         } catch (error) {
             await tx.rollback();
@@ -83,15 +88,11 @@ export async function ensureRelationshipsTable(client: any) {
         const migratedInfo = await client.execute("PRAGMA table_info(entry_relationships)");
         existing = new Set((migratedInfo.rows || []).map((r: any) => r.name));
     }
-    if (!existing.has('id')) {
-        await client.execute("ALTER TABLE entry_relationships ADD COLUMN id TEXT");
-    }
-    if (!existing.has('sort_order')) {
-        await client.execute("ALTER TABLE entry_relationships ADD COLUMN sort_order INTEGER NOT NULL DEFAULT 0");
-    }
-    if (!existing.has('created_at')) {
-        await client.execute("ALTER TABLE entry_relationships ADD COLUMN created_at TEXT");
-    }
+    const missingColumns: string[] = [];
+    if (!existing.has('id')) missingColumns.push('ALTER TABLE entry_relationships ADD COLUMN id TEXT');
+    if (!existing.has('sort_order')) missingColumns.push('ALTER TABLE entry_relationships ADD COLUMN sort_order INTEGER NOT NULL DEFAULT 0');
+    if (!existing.has('created_at')) missingColumns.push('ALTER TABLE entry_relationships ADD COLUMN created_at TEXT');
+    await executeSqlScript(client, missingColumns);
 }
 
 /**
@@ -130,46 +131,52 @@ export async function syncEntryRelationships(client: any, entryId: string, paylo
         if (!hasExplicitKeys) return;
     }
 
-    // Delete existing
-    await client.execute({
-        sql: "DELETE FROM entry_relationships WHERE entry_id = ?",
-        args: [entryId]
+    const targetIds = Array.from(new Set(relationships.map((relationship) => relationship.target_id)));
+    const targetChunks: string[][] = [];
+    for (let i = 0; i < targetIds.length; i += 500) {
+        targetChunks.push(targetIds.slice(i, i + 500));
+    }
+    const targetLookupStatements = targetChunks.map((chunk) => ({
+        sql: `SELECT id FROM entries WHERE id IN (${chunk.map(() => '?').join(', ')})`,
+        args: chunk,
+    }));
+    const lookupResults = await executeBatch(client, [
+        {
+            sql: 'DELETE FROM entry_relationships WHERE entry_id = ?',
+            args: [entryId],
+        },
+        ...targetLookupStatements,
+    ]);
+
+    const existingTargets = new Set<string>();
+    lookupResults.slice(1).forEach((result: any) => {
+        (result.rows || []).forEach((row: any) => {
+            const id = row.id ?? row[0];
+            if (id) existingTargets.add(String(id));
+        });
     });
 
-    // Insert new
-    if (relationships.length > 0) {
-        const targetIds = Array.from(new Set(relationships.map(r => r.target_id)));
-        const existingTargets = new Set<string>();
-        if (targetIds.length > 0) {
-            const placeholders = targetIds.map(() => '?').join(', ');
-            const res = await client.execute({
-                sql: `SELECT id FROM entries WHERE id IN (${placeholders})`,
-                args: targetIds
-            });
-            if (res.rows) {
-                res.rows.forEach((row: any) => {
-                    const idVal = row.id ?? row[0];
-                    if (idVal) existingTargets.add(String(idVal));
-                });
-            }
+    const insertStatements: Array<{ sql: string; args: unknown[] }> = [];
+    let insertedCount = 0;
+    for (const relationship of relationships) {
+        if (!existingTargets.has(relationship.target_id)) {
+            // Skip target IDs that do not exist to prevent FOREIGN KEY failures.
+            continue;
         }
-
-        let insertedCount = 0;
-        for (let i = 0; i < relationships.length; i++) {
-            const rel = relationships[i];
-            if (!existingTargets.has(rel.target_id)) {
-                // Skip target IDs that do not exist to prevent SQLITE_CONSTRAINT foreign key failures
-                continue;
-            }
-            const id = `rel_${entryId}_${rel.target_id}_${rel.type}`;
-            await client.execute({
-                sql: `INSERT OR REPLACE INTO entry_relationships 
-                      (id, entry_id, target_entry_id, relationship_type, sort_order) 
-                      VALUES (?, ?, ?, ?, ?)`,
-                args: [id, entryId, rel.target_id, rel.type, insertedCount++]
-            });
-        }
+        insertStatements.push({
+            sql: `INSERT OR REPLACE INTO entry_relationships
+                  (id, entry_id, target_entry_id, relationship_type, sort_order)
+                  VALUES (?, ?, ?, ?, ?)`,
+            args: [
+                `rel_${entryId}_${relationship.target_id}_${relationship.type}`,
+                entryId,
+                relationship.target_id,
+                relationship.type,
+                insertedCount++,
+            ],
+        });
     }
+    await executeBatch(client, insertStatements);
 }
 
 function normalizeRelatedTargetIds(payload: any): string[] {
@@ -211,34 +218,33 @@ export async function syncReciprocalNumeralRelatedRelationships(client: any, ent
     }
 
     const keepIds = [...validTargetIds];
-    if (keepIds.length > 0) {
-        await client.execute({
+    const reciprocalStatements: Array<{ sql: string; args: unknown[] }> = keepIds.length > 0
+        ? [{
             sql: `DELETE FROM entry_relationships
                   WHERE target_entry_id = ?
                     AND relationship_type = 'related'
                     AND entry_id IN (SELECT id FROM entries WHERE LOWER(TRIM(pos)) = 'numeral')
                     AND entry_id NOT IN (${keepIds.map(() => '?').join(', ')})`,
             args: [entryId, ...keepIds],
-        });
-    } else {
-        await client.execute({
+        }]
+        : [{
             sql: `DELETE FROM entry_relationships
                   WHERE target_entry_id = ?
                     AND relationship_type = 'related'
                     AND entry_id IN (SELECT id FROM entries WHERE LOWER(TRIM(pos)) = 'numeral')`,
             args: [entryId],
-        });
-    }
+        }];
 
     for (let i = 0; i < keepIds.length; i++) {
         const targetId = keepIds[i];
-        await client.execute({
+        reciprocalStatements.push({
             sql: `INSERT OR REPLACE INTO entry_relationships
                   (id, entry_id, target_entry_id, relationship_type, sort_order)
                   VALUES (?, ?, ?, 'related', ?)`,
             args: [`rel_${targetId}_${entryId}_related`, targetId, entryId, i],
         });
     }
+    await executeBatch(client, reciprocalStatements);
 }
 
 /**

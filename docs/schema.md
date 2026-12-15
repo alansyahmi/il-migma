@@ -58,7 +58,7 @@ erDiagram
 | `related_entries` | TEXT (JSON) | Same structure — cross-references to entries derived from this root. |
 
 > [!IMPORTANT]
-> **Vowel sets are per-tense, not per-root.** A root can have `vowel_set_perf = "i-e"` and `vowel_set_impf = "o-o"`. The conjugation engine reads all three separately.
+> **Vowel sets are per-tense, not per-root.** A root can have `vowel_set_perf = "i-e"` and `vowel_set_impf = "o-o"`. The conjugation engine reads all three separately. Each set describes the singular citation form: third-person masculine singular for perfect and imperfect, second-person singular for imperative. Plural endings are excluded.
 
 ### `patterns` — The CV Templates
 
@@ -93,7 +93,8 @@ The central table. Every word in the dictionary is an entry.
 |---|---|
 | `headword` | The display word, e.g. `"kiteb"` |
 | `pos` | Part of speech (constrained enum: noun, verb, adjective, etc.) |
-| `root_consonants` | Denormalized copy of the root consonants for query convenience |
+| `root_consonants` | Root consonants used for display, morphology, and legacy lookup |
+| `root_id` | Optional FK to a specific root. Leave null for the default consonant match. Use a suffixed ID to select a homographic root. |
 | `cv_pattern` | The CV pattern used for this specific entry |
 | `root_pattern_form_id` | FK to the junction table (may be NULL for loanwords) |
 | `is_loanword` | `0` = Semitic / `1` = Romance/borrowed |
@@ -102,6 +103,13 @@ The central table. Every word in the dictionary is an entry.
 | `noun_plural_forms` | JSON array — a noun can have **multiple broken plurals** (e.g. *ktieb* → *kotba, ktejjeb*) |
 | `noun_sound_plural` | Regular sound plural suffix form (e.g. *-iet*, *-jiet*) |
 | `noun_dual` | Dual form (archaic/limited use in Maltese) |
+
+For plural forms of the same entry and sense, list sound plurals ending in
+`-in` before alternatives ending in `-a`. Keep sense restrictions and paucal
+forms documented separately. Per-form patterns and vowel sets can be stored
+in `morphological_form_metadata`.
+
+Apply [the entry root ID migration](../db/migrations/20261212_add_entry_root_id.sql) to existing databases before deploying the corresponding API. Existing entries retain their default consonant match until an editor selects a root ID.
 
 > [!NOTE]
 > Verb-specific morphology now lives in the `verb_morphology` table, keyed 1:1 by `entry_id`. It stores the verb form, class, weak class, transitivity, citation forms, verbal noun, participles, vowel sets, and verb type. Older databases may still have legacy flat verb columns on `entries` during migration, but those are no longer the preferred schema.

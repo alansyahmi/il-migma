@@ -2,6 +2,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
 import { createClient } from '@libsql/client';
+import { resolvePushAdjectiveMorphology } from './push-adjective-morphology.mjs';
+import { REQUIRED_REFINEMENT_COLUMNS, REFINED_ROOTS } from './push-refinement-metadata.mjs';
+import { buildPushEntryRecord } from './push-entry-record.mjs';
+import { mergePhonetic, mergeAlternative, mergeRelationship } from './push-merge-collections.mjs';
+import { findEntryReferences, migrateReviewedEntryIds, validateEntryIdMigration } from './migrate-reviewed-entry-ids.mjs';
 
 /**
  * scripts/push-done-entries.mjs
@@ -60,9 +65,17 @@ const idsArgValues = args
 const filterIdsSet = idsArgValues.length > 0 ? new Set(idsArgValues) : null;
 const isChangedOnly = args.includes('--changed');
 const isVerbose = args.includes('--verbose') || args.includes('-v');
+const idMigrations = JSON.parse(fs.readFileSync(new URL('./entry-id-migrations.json', import.meta.url), 'utf8'));
+const relationshipRemovals = JSON.parse(fs.readFileSync(new URL('./reviewed-relationship-removals.json', import.meta.url), 'utf8'));
 
 // ── 3. Load Target Category JSON Files ────────────────────────────────────────
 const CATEGORY_FILES = [
+    ...[
+        'adj_dimensions_physical', 'adj_quality_evaluation',
+        'nouns_abstract_cognition', 'nouns_body_anatomy', 'nouns_built_environment',
+        'nouns_fauna_flora', 'nouns_food_agriculture', 'nouns_nature_geography',
+        'nouns_objects_materials', 'nouns_people_society', 'nouns_time_calendar'
+    ].map(id => ({ id, path: `docs/1000-words-categories/DONE_${id}.json` })),
     { id: 'pronouns_determiners', path: 'docs/1000-words-categories/DONE_pronouns_determiners.json' },
     { id: 'prepositions', path: 'docs/1000-words-categories/DONE_prepositions.json' },
     { id: 'conjunctions', path: 'docs/1000-words-categories/DONE_conjunctions.json' },
@@ -91,6 +104,7 @@ if (selectedFiles.length === 0) {
 }
 
 const allEntries = [];
+const heldEntries = [];
 for (const fileCfg of selectedFiles) {
     const fullPath = path.resolve(process.cwd(), fileCfg.path);
     if (!fs.existsSync(fullPath)) {
@@ -122,6 +136,10 @@ for (const fileCfg of selectedFiles) {
     if (entries.length === 0) continue;
 
     for (const e of entries) {
+        if (e.import_hold) {
+            heldEntries.push({ id: e.id, reason: e.import_hold_reason || 'Pending review' });
+            continue;
+        }
         allEntries.push({ ...e, _sourceCategory: fileCfg.id });
     }
     console.log(`📁 Loaded ${entries.length} entries from ${fileCfg.path}`);
@@ -141,6 +159,9 @@ if (allEntries.length === 0) {
 }
 
 console.log(`\n📊 Total entries queued for sync: ${allEntries.length}`);
+if (heldEntries.length) {
+    console.log(`   • Held for review: ${heldEntries.map(e => `${e.id} (${e.reason})`).join('; ')}`);
+}
 
 // ── 4. Main Minimal-Read Push Execution ───────────────────────────────────────
 async function run() {
@@ -156,6 +177,7 @@ async function run() {
     console.log(`\n🔌 Connected to Turso endpoint: ${TURSO_URL.replace(/:[^:]*@/, ':***@').slice(0, 35)}...`);
 
     const allEntryIds = new Set(allEntries.map(e => e.id));
+    const selectedRelationshipRemovals = relationshipRemovals.filter(r => allEntryIds.has(r.entry_id));
 
     // ── STEP 1: Verify live schema & column sets ─────────────────────────────
     console.log('\n🔎 Step 1: Introspecting live table constraints & columns...');
@@ -163,7 +185,7 @@ async function run() {
     totalReadQueries++;
     totalRowsRead += schemaRes.rows.length;
     const tableSql = String(schemaRes.rows[0]?.sql || '');
-    const allowsCommonGender = tableSql.includes('common');
+    const allowsCommonGender = !/CHECK\s*\([^)]*gender\s+IN\s*\(/i.test(tableSql) || tableSql.includes("'common'");
     const relationshipSchemaRes = await client.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name='entry_relationships'");
     totalReadQueries++;
     totalRowsRead += relationshipSchemaRes.rows.length;
@@ -184,7 +206,7 @@ async function run() {
         || hasLegacyRelationshipTypeCheck
         || !['id', 'entry_id', 'target_entry_id', 'relationship_type', 'sort_order', 'created_at'].every(column => relationshipCols.has(column));
 
-    const entryCols = await getTableColumns('entries');
+    let entryCols = await getTableColumns('entries');
     const verbCols = await getTableColumns('verb_morphology');
     const nounCols = await getTableColumns('noun_morphology');
     const adjCols = await getTableColumns('adj_morphology');
@@ -244,7 +266,6 @@ async function run() {
 
     const allLookupIds = Array.from(new Set([...candidateIds, ...allTargetIds]));
     const existingById = new Map();
-    const existingByHeadwordPos = new Map();
 
     // Chunk lookups into chunks of 100 to stay well under SQLite parameter limits
     const CHUNK_SIZE = 90;
@@ -260,15 +281,36 @@ async function run() {
 
         for (const row of prefetchRes.rows) {
             existingById.set(row.id, row.id);
-            if (row.headword && row.pos) {
-                const key = `${String(row.headword).toLowerCase().trim()}::${String(row.pos).toLowerCase().trim()}`;
-                existingByHeadwordPos.set(key, row.id);
-            }
         }
     }
 
     console.log(`   ✓ Prefetched lookups in ${Math.ceil(allLookupIds.length / CHUNK_SIZE)} queries.`);
     console.log(`   ✓ Matched ${existingById.size} existing entry/target records.`);
+
+    const selectedMigrations = idMigrations.filter(m => allEntryIds.has(m.new_id));
+    const plannedMigrations = [];
+    const migrationConflicts = [];
+    for (let i = 0; i < selectedMigrations.length; i += 80) {
+        const chunk = selectedMigrations.slice(i, i + 80);
+        const ids = chunk.flatMap(m => [m.old_id, m.new_id]);
+        const result = await client.execute({
+            sql: `SELECT id, headword, pos, definitions FROM entries WHERE id IN (${ids.map(() => '?').join(',')})`,
+            args: ids,
+        });
+        totalReadQueries++;
+        totalRowsRead += result.rows.length;
+        const rows = new Map(result.rows.map(row => [row.id, row]));
+        for (const m of chunk) {
+            if (!rows.has(m.old_id) && rows.has(m.new_id)) continue;
+            try {
+                validateEntryIdMigration(m, rows.get(m.old_id), rows.get(m.new_id));
+                plannedMigrations.push(m);
+                existingById.set(m.new_id, m.new_id);
+            } catch {
+                migrationConflicts.push(m);
+            }
+        }
+    }
 
     const unresolvedRelationshipTargets = [];
     for (const entry of allEntries) {
@@ -302,8 +344,8 @@ async function run() {
 
     for (const entry of allEntries) {
         const normPos = String(entry.pos || '').toLowerCase().trim();
-        const headwordKey = `${String(entry.headword).toLowerCase().trim()}::${normPos}`;
-        const existingId = existingById.get(entry.id) || existingByHeadwordPos.get(headwordKey) || null;
+        // IDs distinguish homographs and dedicated participle and verbal-noun entries.
+        const existingId = existingById.get(entry.id) || null;
         const action = existingId ? 'UPDATE' : 'INSERT';
         if (action === 'INSERT') insertCount++;
         else updateCount++;
@@ -322,7 +364,35 @@ async function run() {
     console.log(`   • Total Entries: ${allEntries.length}`);
     console.log(`   • Existing to UPDATE: ${updateCount}`);
     console.log(`   • New to INSERT: ${insertCount}`);
+    console.log(`   • Legacy IDs to migrate with aliases: ${plannedMigrations.length}`);
+    console.log(`   • Legacy ID conflicts: ${migrationConflicts.length}`);
+    const missingColumns = REQUIRED_REFINEMENT_COLUMNS.filter(column => !entryCols.has(column));
+    const rootRows = await client.execute('SELECT id FROM roots');
+    totalReadQueries++;
+    totalRowsRead += rootRows.rows.length;
+    const existingRoots = new Set(rootRows.rows.map(row => String(row.id)));
+    const requiredRoots = new Set(allEntries.map(entry => entry.root_id).filter(Boolean));
+    const missingRoots = [...requiredRoots].filter(id => !existingRoots.has(id));
+    const unseededRoots = missingRoots.filter(id => !REFINED_ROOTS[id]);
+    console.log(`   • Missing refinement columns: ${missingColumns.join(', ') || 'none'}`);
+    console.log(`   • Missing explicit roots: ${missingRoots.join(', ') || 'none'}`);
     console.log(`   • Total Read Queries Used: ${totalReadQueries} (${totalRowsRead} rows read total!)`);
+    for (const removal of selectedRelationshipRemovals) {
+        if (!relationshipTableExists) continue;
+        if (!['id', 'entry_id', 'target_entry_id', 'relationship_type'].every(column => relationshipCols.has(column))) {
+            throw new Error('The relationship schema needs review before applying a recorded removal.');
+        }
+        const result = await client.execute({
+            sql: 'SELECT id, entry_id, target_entry_id, relationship_type FROM entry_relationships WHERE id = ? OR (entry_id = ? AND target_entry_id = ? AND relationship_type = ?)',
+            args: [removal.id, removal.entry_id, removal.target_entry_id, removal.relationship_type],
+        });
+        if (result.rows.some(row => row.id !== removal.id || row.entry_id !== removal.entry_id ||
+            row.target_entry_id !== removal.target_entry_id || row.relationship_type !== removal.relationship_type)) {
+            throw new Error(`Reviewed relationship changed: ${removal.id}`);
+        }
+        removal.present = result.rows.length > 0;
+    }
+    console.log(`   • Reviewed relationships to remove: ${selectedRelationshipRemovals.filter(r => r.present).length}`);
 
     if (isDryRun) {
         console.log('\n🟡 DRY RUN MODE (No changes written to database)');
@@ -340,6 +410,38 @@ async function run() {
 
     if (unresolvedRelationshipTargets.length > 0) {
         throw new Error('Refusing to push entries while relationship targets are unresolved. Add the target entries or correct the IDs first.');
+    }
+    if (migrationConflicts.length) {
+        throw new Error(`Legacy ID migrations need review: ${migrationConflicts.map(m => m.old_id).join(', ')}`);
+    }
+    if (unseededRoots.length > 0) {
+        throw new Error(`Missing root records without reviewed seeds: ${unseededRoots.join(', ')}`);
+    }
+
+    // Additive schema changes retain existing data and are only made during an explicit execute.
+    if (missingColumns.length || missingRoots.length) {
+        const schemaTx = await client.transaction('write');
+        try {
+            for (const column of missingColumns) {
+                const type = column === 'root_id' ? 'TEXT REFERENCES roots(id) ON UPDATE CASCADE ON DELETE RESTRICT' : 'TEXT';
+                await schemaTx.execute(`ALTER TABLE entries ADD COLUMN ${column} ${type}`);
+            }
+            if (missingColumns.includes('root_id')) {
+                await schemaTx.execute('CREATE INDEX IF NOT EXISTS idx_entries_root_id ON entries(root_id)');
+            }
+            for (const id of missingRoots) {
+                const root = REFINED_ROOTS[id];
+                await schemaTx.execute({
+                    sql: 'INSERT INTO roots (id, consonants, consonant_array, strength, weak_class, gloss, source, notes) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+                    args: [id, root.consonants, JSON.stringify(root.radicals), root.strength, root.weakClass, JSON.stringify(root.gloss), root.source, root.notes],
+                });
+            }
+            await schemaTx.commit();
+            entryCols = await getTableColumns('entries');
+        } catch (error) {
+            await schemaTx.rollback();
+            throw error;
+        }
     }
 
     if (requiresMorphologyRelationshipMigration) {
@@ -365,7 +467,7 @@ async function run() {
             `);
             if (relationshipTableExists) {
                 await migrationTx.execute(`
-                    INSERT OR IGNORE INTO entry_relationships_morphology_migration
+                INSERT INTO entry_relationships_morphology_migration
                         (id, entry_id, target_entry_id, relationship_type, sort_order, created_at)
                     SELECT ${idExpr}, entry_id, target_entry_id, relationship_type, ${orderExpr}, ${createdExpr}
                     FROM entry_relationships
@@ -373,6 +475,8 @@ async function run() {
                 await migrationTx.execute('DROP TABLE entry_relationships');
             }
             await migrationTx.execute('ALTER TABLE entry_relationships_morphology_migration RENAME TO entry_relationships');
+            await migrationTx.execute('CREATE INDEX IF NOT EXISTS idx_relationships_entry ON entry_relationships(entry_id)');
+            await migrationTx.execute('CREATE INDEX IF NOT EXISTS idx_relationships_target ON entry_relationships(target_entry_id)');
             await migrationTx.commit();
             totalWriteQueries += relationshipTableExists ? 4 : 2;
             console.log('   ✓ Migrated entry_relationships to preserve morphology relationship types.');
@@ -383,6 +487,18 @@ async function run() {
     }
 
     // ── STEP 4: Apply Writes in Efficient Transactions ────────────────────────
+    if (plannedMigrations.length) {
+        const references = await findEntryReferences(client);
+        const migrationTx = await client.transaction('write');
+        try {
+            await migrateReviewedEntryIds(migrationTx, plannedMigrations, references);
+            await migrationTx.commit();
+        } catch (error) {
+            await migrationTx.rollback();
+            throw error;
+        }
+    }
+
     console.log('\n🚀 Step 4: Applying writes to Turso database in batches of 50...');
     const startTime = Date.now();
     let appliedCount = 0;
@@ -421,19 +537,10 @@ async function run() {
                     existingSourceIds.add(sourceId);
                 }
 
-                // Serialize JSON fields
-                const defsJson = JSON.stringify(e.definitions || []);
-                const etymJson = e.etymology_chain ? JSON.stringify(e.etymology_chain) : null;
-                const exJson = JSON.stringify(e.usage_examples || []);
-                const usageNotesJson = e.usage_notes ? (typeof e.usage_notes === 'object' ? JSON.stringify(e.usage_notes) : String(e.usage_notes)) : null;
-                const morphologicalFormMetadataJson = e.morphological_form_metadata?.length
-                    ? JSON.stringify(e.morphological_form_metadata)
-                    : null;
-                const zokkMorphJson = e.zokk_morphology ? (typeof e.zokk_morphology === 'object' ? JSON.stringify(e.zokk_morphology) : String(e.zokk_morphology)) : null;
-                const zokkClass = e.zokk_class || e.zokk_morphology?.class_type || e.zokk_morphology?.zokk_class || null;
-                const rawZokkHybrid = e.zokk_is_hybrid !== undefined ? e.zokk_is_hybrid : e.zokk_morphology?.is_hybrid;
-                const zokkIsHybrid = rawZokkHybrid === null || rawZokkHybrid === undefined ? null : (rawZokkHybrid ? 1 : 0);
-                const zokkAgentiveSuffix = e.zokk_agentive_suffix || e.zokk_morphology?.agentive_suffix || e.zokk_morphology?.zokk_agentive_suffix || null;
+                const pushRecord = buildPushEntryRecord(e, { entryId, pos: item.pos, gender, sourceId });
+                const zokkClass = pushRecord.zokk_class;
+                const zokkIsHybrid = pushRecord.zokk_is_hybrid;
+                const zokkAgentiveSuffix = pushRecord.zokk_agentive_suffix;
 
                 const filterByCols = (record, tableCols) => {
                     if (!tableCols || tableCols.size === 0) return record;
@@ -467,50 +574,18 @@ async function run() {
                     totalWriteQueries++;
                 };
 
+                if (e.root_id && !entryCols.has('root_id')) {
+                    throw new Error('Apply the entry root ID migration before importing explicit root assignments.');
+                }
+
                 // 1. Upsert entries table
-                await runUpsert('entries', 'id', {
-                    id: entryId,
-                    headword: e.headword,
-                    pos: item.pos,
-                    gender,
-                    root_consonants: e.root_consonants || null,
-                    stem: e.stem || null,
-                    cv_pattern: e.cv_pattern || null,
-                    morph_pattern: e.morph_pattern || null,
-                    zokk_morphology: zokkMorphJson,
-                    zokk_class: zokkClass,
-                    zokk_is_hybrid: zokkIsHybrid,
-                    zokk_agentive_suffix: zokkAgentiveSuffix,
-                    is_loanword: e.is_loanword ? 1 : 0,
-                    is_inflectable: e.is_inflectable !== undefined ? (e.is_inflectable ? 1 : 0) : (['verb', 'participle'].includes(e.pos) ? 1 : 0),
-                    source_language: e.source_language || null,
-                    source_id: sourceId,
-                    source_citation: e.source_citation || null,
-                    source_title: e.source_title || null,
-                    source_year: e.source_year ? String(e.source_year) : null,
-                    source_page: e.source_page || null,
-                    source_publisher: e.source_publisher || null,
-                    etymology_chain: etymJson,
-                    etymology_notes: e.etymology_notes || null,
-                    usage_notes: usageNotesJson,
-                    morphological_form_metadata: morphologicalFormMetadataJson,
-                    definitions: defsJson,
-                    usage_examples: exJson,
-                }, entryCols, true);
+                await runUpsert('entries', 'id', pushRecord, entryCols, true);
 
                 // 1b. Sync Phonetics (if present)
                 if (phoneticsCols.size > 0 && Array.isArray(e.phonetics)) {
-                    await tx.execute({ sql: "DELETE FROM phonetics WHERE entry_id = ?", args: [entryId] });
-                    totalWriteQueries++;
-
-                    for (let idx = 0; idx < e.phonetics.length; idx++) {
-                        const ph = e.phonetics[idx];
+                    for (const ph of e.phonetics) {
                         if (!ph?.ipa) continue;
-                        const phId = `ph_${entryId}::${idx}`;
-                        await tx.execute({
-                            sql: `INSERT INTO phonetics (id, entry_id, ipa, dialect, notes) VALUES (?, ?, ?, ?, ?)`,
-                            args: [phId, entryId, ph.ipa, ph.dialect || 'Standard', ph.notes || null]
-                        });
+                        await mergePhonetic(tx, entryId, ph);
                         totalWriteQueries++;
                     }
                 }
@@ -527,11 +602,8 @@ async function run() {
                     }, stemsCols, true);
                 }
 
-                // 2. Sync Alternative Forms (if present, or full replace for time_calendar)
-                if (Array.isArray(e.alternative_forms) && (e.alternative_forms.length > 0 || e._sourceCategory === 'time_calendar')) {
-                    await tx.execute({ sql: "DELETE FROM alternative_forms WHERE entry_id = ?", args: [entryId] });
-                    totalWriteQueries++;
-
+                // 2. Merge alternative forms, preserving other recorded attestations.
+                if (Array.isArray(e.alternative_forms)) {
                     for (let idx = 0; idx < e.alternative_forms.length; idx++) {
                         const alt = e.alternative_forms[idx];
                         const altHeadword = typeof alt === 'object' ? alt.headword : String(alt);
@@ -543,22 +615,13 @@ async function run() {
                             targetEntryId = null;
                         }
 
-                        const altId = `alt_${entryId}::${targetEntryId || idx}`;
-                        await tx.execute({
-                            sql: `INSERT INTO alternative_forms (id, entry_id, headword, type, notes, target_entry_id, sort_order)
-                                  VALUES (?, ?, ?, ?, ?, ?, ?)
-                                  ON CONFLICT(id) DO UPDATE SET headword = excluded.headword, type = excluded.type, notes = excluded.notes, target_entry_id = excluded.target_entry_id, sort_order = excluded.sort_order`,
-                            args: [altId, entryId, altHeadword, altType, altNotes, targetEntryId, idx]
-                        });
-                        totalWriteQueries++;
+                        await mergeAlternative(tx, entryId, { headword: altHeadword, type: altType, notes: altNotes, targetEntryId, sortOrder: idx });
+                        totalWriteQueries += 2;
                     }
                 }
 
                 // 2b. Sync Tags (tags + entry_tags)
                 if (Array.isArray(e.tags)) {
-                    await tx.execute({ sql: "DELETE FROM entry_tags WHERE entry_id = ?", args: [entryId] });
-                    totalWriteQueries++;
-
                     for (const rawTag of e.tags) {
                         const tagName = String(rawTag || '').trim();
                         if (!tagName) continue;
@@ -680,37 +743,50 @@ async function run() {
                     }, verbCols, true);
                 }
 
-                // 6. Sync Noun Morphology (if pos is noun and noun_morphology exists)
-                if ((item.pos === 'noun' || e.pos === 'noun') && e.noun_morphology) {
-                    const nm = e.noun_morphology;
-                    const pluralFormsJson = nm.plural_forms ? (typeof nm.plural_forms === 'object' ? JSON.stringify(nm.plural_forms) : String(nm.plural_forms)) : null;
+                // 6. Sync Noun Morphology. Older DONE files store plural_forms
+                // at the entry level; copy those fields into noun_morphology so
+                // search filters can index them consistently.
+                const isNounEntry = item.pos === 'noun' || e.pos === 'noun';
+                const nm = e.noun_morphology || {};
+                const topLevelNounMorphologyExists = [
+                    'plural_forms', 'sound_plural', 'dual_form', 'diminutive_form',
+                    'collective_form', 'singulative_form', 'paucal_form',
+                ].some(key => e[key] !== undefined && e[key] !== null);
+                if (isNounEntry && (e.noun_morphology || topLevelNounMorphologyExists)) {
+                    const pluralForms = nm.plural_forms ?? e.plural_forms ?? null;
+                    const pluralFormsJson = pluralForms ? (typeof pluralForms === 'object' ? JSON.stringify(pluralForms) : String(pluralForms)) : null;
                     await runUpsert('noun_morphology', 'entry_id', {
                         entry_id: entryId,
-                        gender: nm.gender || gender,
+                        gender: nm.gender || e.gender || gender,
                         noun_type: nm.noun_type || null,
                         singular_form: nm.singular_form || e.headword,
-                        dual_form: nm.dual_form || null,
+                        dual_form: nm.dual_form ?? e.dual_form ?? null,
                         plural_forms: pluralFormsJson,
-                        feminine_form: nm.feminine_form || null,
-                        masculine_form: nm.masculine_form || null,
-                        is_collective: nm.is_collective ? 1 : 0,
-                        is_singulative: nm.is_singulative ? 1 : 0,
-                        vowel_set_sg: nm.vowel_set_sg || null,
-                        vowel_set_pl: nm.vowel_set_pl || null,
-                        form_plural_pattern: nm.form_plural_pattern || null,
-                        morph_pattern: nm.morph_pattern || null,
+                        sound_plural: nm.sound_plural ?? e.sound_plural ?? null,
+                        feminine_form: nm.feminine_form ?? e.feminine_form ?? null,
+                        masculine_form: nm.masculine_form ?? e.masculine_form ?? null,
+                        collective_form: nm.collective_form ?? e.collective_form ?? null,
+                        singulative_form: nm.singulative_form ?? e.singulative_form ?? null,
+                        paucal_form: nm.paucal_form ?? e.paucal_form ?? null,
+                        is_collective: nm.is_collective ? 1 : (e.is_collective ? 1 : 0),
+                        is_singulative: nm.is_singulative ? 1 : (e.is_singulative ? 1 : 0),
+                        vowel_set_sg: nm.vowel_set_sg ?? e.vowel_set_sg ?? null,
+                        vowel_set_pl: nm.vowel_set_pl ?? e.vowel_set_pl ?? null,
+                        vowel_set_opp: nm.vowel_set_opp ?? e.vowel_set_opp ?? null,
+                        form_plural_pattern: nm.form_plural_pattern ?? e.form_plural_pattern ?? null,
+                        morph_pattern: nm.morph_pattern ?? e.morph_pattern ?? null,
                     }, nounCols, true);
                 }
 
-                // 7. Sync Adjective Morphology (if pos is adjective and adjective_morphology exists)
-                if ((item.pos === 'adjective' || e.pos === 'adjective') && e.adjective_morphology) {
-                    const am = e.adjective_morphology;
+                // 7. Sync nested and top-level adjective morphology.
+                if (item.pos === 'adjective' || e.pos === 'adjective') {
+                    const am = resolvePushAdjectiveMorphology(e);
                     const rawPlural = am.plural_form ?? e.plural_forms ?? am.plural ?? null;
                     let pluralFormStr = null;
                     if (Array.isArray(rawPlural)) {
                         const normalizedRows = rawPlural.map(row =>
                             typeof row === 'object' && row !== null
-                                ? { form: row.form, pattern: row.pattern ?? am.form_plural_pattern ?? null }
+                                ? { ...row, form: row.form, pattern: row.pattern ?? am.form_plural_pattern ?? null }
                                 : { form: String(row), pattern: am.form_plural_pattern ?? null }
                         );
                         pluralFormStr = JSON.stringify(normalizedRows);
@@ -740,8 +816,9 @@ async function run() {
                         elative_pattern: am.elative_pattern || null,
                         has_elative: hasElativeVal,
                         is_inflectable: isInflectableVal,
-                        vowel_set_sg: am.vowel_set_sg || null,
-                        vowel_set_pl: am.vowel_set_pl || null,
+                        vowel_set_sg: am.vowel_set_sg ?? null,
+                        vowel_set_pl: am.vowel_set_pl ?? null,
+                        vowel_set_opp: am.vowel_set_opp ?? null,
                         pattern: am.pattern || am.morph_pattern || null,
                     }, adjCols, true);
                 }
@@ -781,24 +858,24 @@ async function run() {
     }
 
     // Sync all queued relationships after all entries across all batches exist
-    if (allRelationships.length > 0) {
+    if (allRelationships.length > 0 || selectedRelationshipRemovals.length > 0) {
         const relTx = await client.transaction('write');
         try {
-            for (const { entryId, related_entries } of allRelationships) {
-                await relTx.execute({ sql: "DELETE FROM entry_relationships WHERE entry_id = ?", args: [entryId] });
+            for (const removal of selectedRelationshipRemovals.filter(r => r.present)) {
+                await relTx.execute({
+                    sql: 'DELETE FROM entry_relationships WHERE id = ? AND entry_id = ? AND target_entry_id = ? AND relationship_type = ?',
+                    args: [removal.id, removal.entry_id, removal.target_entry_id, removal.relationship_type],
+                });
                 totalWriteQueries++;
-
+            }
+            for (const { entryId, related_entries } of allRelationships) {
                 let relOrder = 0;
                 for (const rel of related_entries) {
                     const targetId = typeof rel === 'string' ? rel : (rel?.target_entry_id || rel?.id || rel?.target_id);
                     const relTypeRaw = typeof rel === 'object' ? (rel?.relationship_type || rel?.type || 'related') : 'related';
                     const relType = ['synonym', 'antonym', 'related', 'verbal_noun', 'active_participle', 'passive_participle'].includes(relTypeRaw) ? relTypeRaw : 'related';
                     if (targetId && (existingById.has(targetId) || allEntryIds.has(targetId))) {
-                        const relId = `rel_${entryId}_${targetId}_${relType}`;
-                        await relTx.execute({
-                            sql: `INSERT OR REPLACE INTO entry_relationships (id, entry_id, target_entry_id, relationship_type, sort_order) VALUES (?, ?, ?, ?, ?)`,
-                            args: [relId, entryId, targetId, relType, relOrder++]
-                        });
+                        await mergeRelationship(relTx, entryId, targetId, relType, relOrder++);
                         totalWriteQueries++;
                     }
                 }

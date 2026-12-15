@@ -1,3 +1,4 @@
+import { ENTRY_ROOT_JOIN } from '../../lib/entryRoot.js';
 /**
  * GET /api/entry/:id
  * Fetch a single full entry with all related data.
@@ -98,6 +99,7 @@ function buildRelationshipEntry(row, relationshipSource) {
         pos: hydrated.pos || row.pos || '',
         numeral_type: hydrated.numeral_type || hydrated.numeral_morphology?.numeral_type || null,
         root_consonants: hydrated.root_consonants || row.resolved_root_consonants || null,
+        root_id: row.resolved_root_id || hydrated.root_id || null,
         cv_pattern: hydrated.cv_pattern || row.cv_notation || null,
         lemma_pattern: hydrated.lemma_pattern || null,
         form_masc_pattern: hydrated.form_masc_pattern || null,
@@ -119,7 +121,8 @@ function normalizeNumeralRootKey(value) {
 
 function getNumeralFamilyRootKey(entry) {
     return normalizeNumeralRootKey(
-        entry?.root_consonants
+        entry?.root_id
+        || entry?.root_consonants
         || entry?.resolved_root_consonants
         || entry?.root_pattern_form?.root?.consonants
         || '',
@@ -128,28 +131,28 @@ function getNumeralFamilyRootKey(entry) {
 
 async function fetchNumeralRelationshipRows(db, currentEntryId, direction, relationshipSource) {
     if (!currentEntryId) return [];
-    const joinColumn = direction === 'forward' ? 'r.target_entry_id' : 'r.entry_id';
-    const whereColumn = direction === 'forward' ? 'r.entry_id' : 'r.target_entry_id';
+    const joinColumn = direction === 'forward' ? 'rel.target_entry_id' : 'rel.entry_id';
+    const whereColumn = direction === 'forward' ? 'rel.entry_id' : 'rel.target_entry_id';
 
     const relRes = await db.execute({
         sql: `SELECT e.*,
                 ${ENTRY_MORPHOLOGY_SELECT},
-                COALESCE(e.root_consonants, root.consonants) AS resolved_root_consonants,
+                COALESCE(r.consonants, e.root_consonants) AS resolved_root_consonants,
+                r.id AS resolved_root_id,
                 COALESCE(pat.cv_notation, pat2.cv_notation, e.cv_pattern) AS cv_notation,
                 COALESCE(pat.wizen_notation, pat2.wizen_notation) AS wizen_notation,
                 COALESCE(pat.id, pat2.id) AS pattern_id,
                 json_extract(e.definitions, '$[0].text_en') AS gloss_en,
                 json_extract(e.definitions, '$[0].text_mt') AS gloss_mt
-              FROM entry_relationships r
+              FROM entry_relationships rel
               JOIN entries e ON ${joinColumn} = e.id
               ${ENTRY_MORPHOLOGY_JOINS}
               LEFT JOIN root_pattern_forms rpf ON rpf.id = e.id
-              LEFT JOIN roots root_rpf ON root_rpf.id = rpf.root_id
-              LEFT JOIN roots root ON root.consonants = e.root_consonants
+              ${ENTRY_ROOT_JOIN}
               LEFT JOIN patterns pat ON pat.id = rpf.pattern_id
               LEFT JOIN patterns pat2 ON pat2.cv_notation = COALESCE(num.form_attributive_short_pattern, e.cv_pattern) AND pat.id IS NULL
               WHERE ${whereColumn} = ?
-                AND r.relationship_type = 'related'
+                AND rel.relationship_type = 'related'
                 AND LOWER(TRIM(e.pos)) = 'numeral'
                 AND e.id != ?
               LIMIT 30`,
@@ -166,7 +169,8 @@ async function fetchSameRootNumeralRows(db, rootKey, currentEntryId) {
     const relRes = await db.execute({
         sql: `SELECT e.*,
                 ${ENTRY_MORPHOLOGY_SELECT},
-                COALESCE(e.root_consonants, root.consonants) AS resolved_root_consonants,
+                COALESCE(r.consonants, e.root_consonants) AS resolved_root_consonants,
+                r.id AS resolved_root_id,
                 COALESCE(pat.cv_notation, pat2.cv_notation, e.cv_pattern) AS cv_notation,
                 COALESCE(pat.wizen_notation, pat2.wizen_notation) AS wizen_notation,
                 COALESCE(pat.id, pat2.id) AS pattern_id,
@@ -175,12 +179,11 @@ async function fetchSameRootNumeralRows(db, rootKey, currentEntryId) {
               FROM entries e
               ${ENTRY_MORPHOLOGY_JOINS}
               LEFT JOIN root_pattern_forms rpf ON rpf.id = e.id
-              LEFT JOIN roots root_rpf ON root_rpf.id = rpf.root_id
-              LEFT JOIN roots root ON root.consonants = e.root_consonants
+              ${ENTRY_ROOT_JOIN}
               LEFT JOIN patterns pat ON pat.id = rpf.pattern_id
               LEFT JOIN patterns pat2 ON pat2.cv_notation = COALESCE(num.form_attributive_short_pattern, e.cv_pattern) AND pat.id IS NULL
               WHERE LOWER(TRIM(e.pos)) = 'numeral'
-                AND LOWER(TRIM(e.root_consonants)) = ?
+                AND LOWER(TRIM(COALESCE(r.id, e.root_consonants))) = ?
                 AND e.id != ?
               LIMIT 30`,
         args: [normalizedRoot, currentEntryId],
@@ -191,6 +194,7 @@ async function fetchSameRootNumeralRows(db, rootKey, currentEntryId) {
 
 export async function resolveNumeralFamilyEntries(db, {
     currentEntryId,
+    currentRootId = '',
     currentRootConsonants = '',
     explicitRelatedEntries = [],
 } = {}) {
@@ -211,7 +215,7 @@ export async function resolveNumeralFamilyEntries(db, {
 
     const rootKeys = new Set(
         [
-            currentRootConsonants,
+            currentRootId || currentRootConsonants,
             ...familyEntries.map(getNumeralFamilyRootKey),
         ]
             .map(normalizeNumeralRootKey)
@@ -261,8 +265,8 @@ export async function onRequestGet({ params, request, env }) {
             SELECT e.*,
                ${ENTRY_MORPHOLOGY_SELECT},
                rpf.derived_form,
-               COALESCE(e.root_consonants, r.consonants, r_rpf.consonants) AS resolved_root_consonants,
-               COALESCE(r.id, r_rpf.id)                      AS root_id,
+               COALESCE(r.consonants, e.root_consonants, r_rpf.consonants) AS resolved_root_consonants,
+               COALESCE(r.id, r_rpf.id)                      AS resolved_root_id,
                COALESCE(r.strength, r_rpf.strength)          AS root_strength,
                COALESCE(r.weak_class, r_rpf.weak_class)      AS root_weak_class,
                COALESCE(r.vowel_set_perf, r_rpf.vowel_set_perf) AS root_vowel_set_perf,
@@ -276,14 +280,9 @@ export async function onRequestGet({ params, request, env }) {
                COALESCE(pat.id, pat2.id)                     AS pattern_id
             FROM entries e
             ${ENTRY_MORPHOLOGY_JOINS}
-            LEFT JOIN root_pattern_forms rpf ON (rpf.id = e.id OR (rpf.derived_form = e.headword))
+            LEFT JOIN root_pattern_forms rpf ON ((rpf.id = e.id OR rpf.derived_form = e.headword) AND (e.root_id IS NULL OR rpf.root_id = e.root_id))
             LEFT JOIN roots r_rpf ON r_rpf.id = rpf.root_id
-            LEFT JOIN roots r ON (
-                r.consonants = e.root_consonants
-                OR r.id = e.root_consonants
-                OR r.id = 'root-' || e.root_consonants
-                OR LOWER(REPLACE(r.consonants, ' ', '')) = LOWER(REPLACE(COALESCE(e.root_consonants, ''), ' ', ''))
-            )
+            ${ENTRY_ROOT_JOIN}
             LEFT JOIN patterns pat ON pat.id = rpf.pattern_id
             LEFT JOIN patterns pat2 ON pat2.cv_notation = COALESCE(nm.morph_pattern, e.cv_pattern) AND pat.id IS NULL
             WHERE ${whereClause}
@@ -296,8 +295,13 @@ export async function onRequestGet({ params, request, env }) {
                           OR LOWER(TRIM(COALESCE(nm.noun_type, ''))) IN ('proper', 'proper noun', 'proper_noun')
                           OR (e.headword GLOB '[A-ZÀĊĠĦŻ]*' AND LOWER(TRIM(COALESCE(e.pos, 'noun'))) IN ('noun', 'n'))
                      THEN 1 ELSE 0 END ASC,
-                CASE WHEN e.audit_status = 'approved' THEN 0 WHEN e.audit_status = 'reviewed' THEN 1 ELSE 2 END ASC,
-                COALESCE(e.source_frequency_rank, e.rank, 999999) ASC,
+                CASE WHEN json_extract(CASE WHEN json_valid(e.refinement_metadata) THEN e.refinement_metadata ELSE '{}' END, '$.audit_status') = 'approved' THEN 0
+                     WHEN json_extract(CASE WHEN json_valid(e.refinement_metadata) THEN e.refinement_metadata ELSE '{}' END, '$.audit_status') IN ('reviewed', 'audited', 'verified') THEN 1 ELSE 2 END ASC,
+                COALESCE(
+                    json_extract(CASE WHEN json_valid(e.refinement_metadata) THEN e.refinement_metadata ELSE '{}' END, '$.source_frequency_rank'),
+                    json_extract(CASE WHEN json_valid(e.refinement_metadata) THEN e.refinement_metadata ELSE '{}' END, '$.rank'),
+                    999999
+                ) ASC,
                 e.id ASC
         `;
 
@@ -306,6 +310,25 @@ export async function onRequestGet({ params, request, env }) {
             sql: buildEntrySelectSql('e.id = ?'),
             args: [normalizedId || id],
         });
+
+        // Preserve links to entries whose reviewed IDs were migrated.
+        if (!entryRes.rows.length) {
+            const aliasTable = await db.execute(
+                "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'entry_id_aliases'"
+            );
+            if (aliasTable.rows.length) {
+                const alias = await db.execute({
+                    sql: 'SELECT entry_id FROM entry_id_aliases WHERE old_id = ?',
+                    args: [id],
+                });
+                if (alias.rows.length) {
+                    entryRes = await db.execute({
+                        sql: buildEntrySelectSql('e.id = ?'),
+                        args: [alias.rows[0].entry_id],
+                    });
+                }
+            }
+        }
 
         // 2. If not found, try family pattern fallback
         if (!entryRes.rows.length && (family.exact.length > 0 || family.likePatterns.length > 0)) {
@@ -460,7 +483,7 @@ export async function onRequestGet({ params, request, env }) {
             dialect_variants: dialRes.rows,
             root_pattern_form: (entry.resolved_root_consonants) ? {
                 root: {
-                    id: entry.root_id || entry.resolved_root_consonants || null,
+                    id: entry.resolved_root_id || entry.resolved_root_consonants || null,
                     consonants: entry.resolved_root_consonants,
                     strength: String(entry.root_strength || 'strong').toLowerCase(),
                     weak_class: entry.root_weak_class ? String(entry.root_weak_class).toLowerCase() : null,
@@ -611,18 +634,19 @@ export async function onRequestGet({ params, request, env }) {
         if (normalizedPos === 'numeral') {
             related_entries = await resolveNumeralFamilyEntries(db, {
                 currentEntryId: resolvedEntryId,
+                currentRootId: entry.resolved_root_id,
                 currentRootConsonants: rc,
                 explicitRelatedEntries: payload.related_entries,
             });
         } else if (rc) {
-            // Fast indexed lookup on entries(root_consonants)
             const relRes = await db.execute({
                 sql: `SELECT e.id, e.headword,
                         json_extract(e.definitions, '$[0].text_en') AS gloss_en,
                         json_extract(e.definitions, '$[0].text_mt') AS gloss_mt
                       FROM entries e
-                      WHERE e.root_consonants = ? AND e.id != ? LIMIT 10`,
-                args: [rc, entry.id],
+                      ${ENTRY_ROOT_JOIN}
+                      WHERE COALESCE(r.id, e.root_consonants) = ? AND e.id != ? LIMIT 10`,
+                args: [entry.resolved_root_id || rc, entry.id],
             });
             related_entries = relRes.rows.map(row => ({
                 ...row,

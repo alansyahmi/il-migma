@@ -1,7 +1,7 @@
 {
   "category_id": "nouns_built_environment",
   "category_title": "Nouns: Home, Places & Buildings",
-  "total_entries": 20,
+  "total_entries": 21,
   "entries": [
     {
       "rank": 62,
@@ -67,7 +67,7 @@
         }
       ],
       "audit_status": "approved",
-      "audit_notes": "Human reviewer approved masculine gender and preferred the gloss order “residence, domicile.” The noun is defined to cover habitual residence and the principal legal seat of a person's affairs and interests. Official Maltese court material attests masculine agreement and the plural domiċilji. Italian domicilio and Sicilian domiciliu are recorded as possible immediate donors, both traced to Latin domicilium; the immediate Maltese route remains uncertain. The -u suffix analysis and system-generated IPA remain explicitly flagged for human/source review.",
+      "audit_notes": "Human reviewer approved masculine gender and preferred the gloss order “residence, domicile.” The noun is defined to cover habitual residence and the principal legal seat of a person's affairs and interests. Official Maltese court material attests masculine agreement and the plural domiċilji. Italian domicilio and Sicilian domiciliu are recorded as possible immediate donors, both traced to Latin domicilium; the immediate Maltese route remains uncertain. The -u suffix analysis and system-generated IPA remain explicitly flagged for human/source review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-i-i-u, vowel_set_pl=o-i-i-i. Sets are inferred from the recorded forms.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
       "source_form": "domiċilju",
@@ -108,7 +108,9 @@
           "url": "https://www.treccani.it/vocabolario/domicilio/",
           "note": "Defines Italian domicilio as a person's principal seat of affairs and interests and, more generally, a home or residence; traces it to Latin domicilium, from domus and the stem of colere."
         }
-      ]
+      ],
+      "vowel_set_sg": "o-i-i-u",
+      "vowel_set_pl": "o-i-i-i"
     },
     {
       "id": "n-port",
@@ -190,8 +192,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o--",
+      "vowel_set_pl": "o-i-ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -219,11 +221,18 @@
       "numeral_distributive": null,
       "rank": 65,
       "source_frequency_rank": 65,
-      "audit_status": "needs_review",
-      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.",
+      "audit_status": "audited",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o--, vowel_set_pl=o-i-ie. Sets are inferred from the recorded forms.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
-      "source_form": "port"
+      "source_form": "port",
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/port",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
       "rank": 107,
@@ -266,19 +275,29 @@
           "notes": "System-generated monosyllabic IPA. The cited lexical source confirms the lemma and sense but provides no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync. Gender review: masculine by the regular Maltese rule for nouns ending in a consonant. J. Aquilina, Teach Yourself Maltese (1965), p. 52.",
+      "audit_status": "audited",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync. Gender review: masculine by the regular Maltese rule for nouns ending in a consonant. J. Aquilina, Teach Yourself Maltese (1965), p. 52.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o--. Sets are inferred from the recorded forms.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
       "source_form": "post",
       "plural_form": null,
-      "plural_forms": null
+      "plural_forms": null,
+      "vowel_set_sg": "o--",
+      "source_rank_mappings": [
+        {
+          "rank": 844,
+          "source_form": "post",
+          "source_gloss": "spot",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "rank": 209,
       "source_frequency_rank": 209,
-      "id": "n-iskola",
-      "headword": "iskola",
+      "id": "n-skola",
+      "headword": "skola",
       "pos": "noun",
       "gender": "feminine",
       "root_consonants": null,
@@ -307,7 +326,13 @@
       ],
       "usage_examples": [],
       "related_entries": [],
-      "alternative_forms": [],
+      "alternative_forms": [
+        {
+          "headword": "iskola",
+          "type": "contextual",
+          "notes": "Form with the supporting initial vowel."
+        }
+      ],
       "phonetics": [
         {
           "dialect": "Standard",
@@ -315,28 +340,36 @@
           "notes": "System-generated IPA and syllable breaks. The cited lexical source confirms the lemma and sense but provides no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync. Gender review: feminine by the regular Maltese noun rule for non-person nouns ending in -a; this is not one of the listed masculine exceptions. J. Aquilina, Teach Yourself Maltese (1965), p. 53.",
+      "audit_status": "audited",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync. Gender review: feminine by the regular Maltese noun rule for non-person nouns ending in -a; this is not one of the listed masculine exceptions. J. Aquilina, Teach Yourself Maltese (1965), p. 53.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-o-a. Sets are inferred from the recorded forms.\nFinal spelling review. Canonicalized the form without the supporting initial vowel, retaining the source spelling as an alternative.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
       "source_form": "iskola",
       "plural_form": null,
-      "plural_forms": null,
-      "stem_affixes": [
+      "plural_forms": [
         {
-          "affix": "i-",
-          "position": "prefix",
-          "source_form": "iskola",
-          "analysis_status": "human_review"
-        },
+          "form": "skejjel",
+          "pattern": null
+        }
+      ],
+      "stem_affixes": [
         {
           "affix": "-a",
           "position": "suffix",
-          "source_form": "iskola",
+          "source_form": "skola",
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "i-o-a",
+      "legacy_local_id": "n-iskola",
+      "attestation_sources": [
+        {
+          "source": "University of Malta singular–plural mappings",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/119074/1/2419LLTLIN500105080285_3.pdf#page=139",
+          "note": "Source for the recorded Maltese form or usage."
+        }
+      ]
     },
     {
       "id": "n-belt",
@@ -345,8 +378,8 @@
       "gender": "feminine",
       "root_consonants": "b-l-d",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -378,8 +411,7 @@
       "usage_examples": [],
       "related_entries": [
         "n-belt-kapitali",
-        "adj-belti",
-        "n-il-belt"
+        "adj-belti"
       ],
       "alternative_forms": [],
       "phonetics": [
@@ -411,8 +443,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "e--",
+      "vowel_set_pl": "--ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -440,11 +472,35 @@
       "numeral_distributive": null,
       "rank": 227,
       "source_frequency_rank": 227,
-      "audit_status": "needs_review",
-      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.",
+      "audit_status": "audited",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-il-belt. These are excluded from the push until their entries are established.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
-      "source_form": "belt"
+      "source_form": "belt",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-il-belt",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 403,
+          "source_form": "belt",
+          "source_gloss": "town",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/belt",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
       "id": "n-kamra",
@@ -539,8 +595,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-a",
+      "vowel_set_pl": "a-a",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -569,7 +625,7 @@
       "rank": 256,
       "source_frequency_rank": 256,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests feminine noun kamra, plural kmamar, room and chamber senses, and Sicilian etymology.",
+      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests feminine noun kamra, plural kmamar, room and chamber senses, and Sicilian etymology.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-a, vowel_set_pl=a-a. Sets are inferred from the recorded forms.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
       "source_form": "kamra",
@@ -703,8 +759,8 @@
       "numeral_distributive": null,
       "rank": 324,
       "source_frequency_rank": 324,
-      "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests masculine noun bieb, dual bibejn, plurals bibien or bwieb, and Arabic etymology. Pattern notation now records the vowels in the written form explicitly.",
+      "audit_status": "audited",
+      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests masculine noun bieb, dual bibejn, plurals bibien or bwieb, and Arabic etymology. Pattern notation now records the vowels in the written form explicitly.\n\nVowel-set pass. Review plural variants bibien: i-ie, bwieb: --ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review bwieb needs pattern or mapping check.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
       "source_form": "bieb",
@@ -713,6 +769,23 @@
           "title": "Wiktionary: bieb",
           "url": "https://en.wiktionary.org/wiki/bieb",
           "note": "Attests masculine noun bieb, dual bibejn, plurals bibien or bwieb, and Arabic etymology."
+        }
+      ],
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "bibien",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-ie",
+          "pattern": "-ien"
+        },
+        {
+          "field": "plural_forms",
+          "form": "bwieb",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "--ie"
         }
       ]
     },
@@ -835,8 +908,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "i--",
+      "vowel_set_pl": "e-e",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -864,8 +937,8 @@
       "numeral_distributive": null,
       "rank": 342,
       "source_frequency_rank": 342,
-      "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests feminine noun biċċa, dual biċċtejn, plurals bċejjeċ, biċċiet, or bċieċ, and the listed senses.",
+      "audit_status": "audited",
+      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests feminine noun biċċa, dual biċċtejn, plurals bċejjeċ, biċċiet, or bċieċ, and the listed senses.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i--, vowel_set_pl=e-e. Review plural variants bċejjeċ: e-e, biċċiet: i-ie, bċieċ: --ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review bċejjeċ needs pattern or mapping check, bċieċ needs pattern or mapping check.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
       "source_form": "biċċa",
@@ -883,6 +956,30 @@
           "title": "Wiktionary: biċċa",
           "url": "https://en.wiktionary.org/wiki/bi%C4%8B%C4%8Ba",
           "note": "Attests feminine noun biċċa, dual biċċtejn, plurals bċejjeċ, biċċiet, or bċieċ, and the listed senses."
+        }
+      ],
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "bċejjeċ",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "e-e"
+        },
+        {
+          "field": "plural_forms",
+          "form": "biċċiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-ie",
+          "pattern": "-iet"
+        },
+        {
+          "field": "plural_forms",
+          "form": "bċieċ",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "--ie"
         }
       ]
     },
@@ -977,8 +1074,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o-i-o-i",
+      "vowel_set_pl": "o-i-o-i-ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1007,7 +1104,7 @@
       "rank": 546,
       "source_frequency_rank": 546,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests masculine noun pożizzjoni and plural pożizzjonijiet, with position, rank, and occupation senses.",
+      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests masculine noun pożizzjoni and plural pożizzjonijiet, with position, rank, and occupation senses.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-i-o-i, vowel_set_pl=o-i-o-i-ie. Sets are inferred from the recorded forms.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
       "source_form": "pożizzjoni",
@@ -1109,8 +1206,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-a",
+      "vowel_set_pl": "a-e",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1139,7 +1236,7 @@
       "rank": 554,
       "source_frequency_rank": 554,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests feminine noun razza, plural razez, race/breed/ethnicity sense, and Italian/Sicilian borrowing.",
+      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests feminine noun razza, plural razez, race/breed/ethnicity sense, and Italian/Sicilian borrowing.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-a, vowel_set_pl=a-e. Sets are inferred from the recorded forms.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
       "source_form": "razza",
@@ -1263,11 +1360,18 @@
       "numeral_distributive": null,
       "rank": 556,
       "source_frequency_rank": 556,
-      "audit_status": "needs_review",
-      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.",
+      "audit_status": "audited",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
-      "source_form": "maħżen"
+      "source_form": "maħżen",
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/ma%C4%A7%C5%BCen",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "id": "n-ħajt",
@@ -1279,16 +1383,10 @@
           "text_mt": "Struttura wieqfa li tifred jew tagħlaq spazju f’bini.",
           "register": "standard",
           "nuance": ""
-        },
-        {
-          "text_en": "thread",
-          "text_mt": "Fergħa rqiqa u twila li tifforma xibka jew massa ta’ ħjut, bħax-xagħar jew drapp.",
-          "register": "standard",
-          "nuance": ""
         }
       ],
       "gender": "masculine",
-      "root_consonants": null,
+      "root_consonants": "ħ-w-t",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_title": "Wiktionary",
@@ -1296,32 +1394,28 @@
       "source_citation": "Wiktionary: ħajt",
       "source_publisher": "Wiktionary",
       "tags": null,
-      "etymology_notes": null,
+      "etymology_notes": "Inherited from Arabic حَائِط (ḥāʔiṭ), wall. Distinct from the homonymous collective noun ħajt “thread”.",
       "etymology_chain": [
         {
           "relationship": "Inherited from",
           "language": "Arabic",
           "term": "حَائِط",
-          "definition": "wall, wall, paries",
-          "pronunciation": "ħâ'iṭ"
+          "definition": "wall",
+          "pronunciation": "ḥāʔiṭ"
         }
       ],
-      "is_collective": 1,
+      "is_collective": 0,
       "is_singulative": 0,
       "collective_form": null,
-      "singulative_form": "ħajta",
+      "singulative_form": null,
       "dual_form": null,
-      "paucal_form": "ħajtiet",
+      "paucal_form": null,
       "feminine_form": null,
       "masculine_form": null,
       "plural_forms": [
         {
           "form": "ħitan",
           "pattern": null
-        },
-        {
-          "form": "ħjut",
-          "pattern": "12u3"
         }
       ],
       "plural_form": null,
@@ -1345,8 +1439,8 @@
       "related_entries": [],
       "rank": 564,
       "source_frequency_rank": 564,
-      "audit_status": "needs_review",
-      "audit_notes": "Wiktionary distinguishes wall ħajt from collective thread ħajt, with different etymologies and number forms. Both senses are preserved, but the single-entry root remains unset pending a split or explicit homonym policy.",
+      "audit_status": "audited",
+      "audit_notes": "Human root/stem review 54/55 (2026-12-14), approved. Split wall sense from thread homonym; retained rank 564 and wall plural ħitan.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
       "source_form": "ħajt",
@@ -1355,7 +1449,7 @@
         {
           "title": "Wiktionary: ħajt",
           "url": "https://en.wiktionary.org/wiki/%C4%A7ajt",
-          "note": "Distinguishes wall ħajt with plural ħitan from collective thread ħajt with singulative ħajta and plural ħjut."
+          "note": "Separates the inherited wall noun from the thread collective: حَائِط (ḥāʔiṭ) with plural ħitan; خَيْط (ḵayṭ) with singulative ħajta, plural ħjut and paucal ħajtiet."
         }
       ],
       "phonetics": [
@@ -1363,6 +1457,17 @@
           "dialect": "Standard",
           "ipa": "/ħɐjt/",
           "notes": "Wiktionary gives /ħajt/: this confirms a single syllable and no long-vowel mark. Kept the project diphthong mapping /ɐj/."
+        }
+      ],
+      "cv_pattern": "1vj3",
+      "morph_pattern": "C1vjC3",
+      "source_language": "Arabic",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "ħitan",
+          "tags": [],
+          "nuance": "plural of the wall sense"
         }
       ]
     },
@@ -1441,8 +1546,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "a-e",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1470,11 +1575,18 @@
       "numeral_distributive": null,
       "rank": 646,
       "source_frequency_rank": 646,
-      "audit_status": "needs_review",
-      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.",
+      "audit_status": "audited",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a--, vowel_set_pl=a-e. Sets are inferred from the recorded forms.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
-      "source_form": "bank"
+      "source_form": "bank",
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/bank",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "id": "n-veloċità",
@@ -1550,8 +1662,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "e-o-i-a",
+      "vowel_set_pl": "e-o-i-a-ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1579,8 +1691,8 @@
       "numeral_distributive": null,
       "rank": 671,
       "source_frequency_rank": 671,
-      "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests feminine noun veloċità, plural veloċitajiet, and Italian borrowing.",
+      "audit_status": "audited",
+      "audit_notes": "Reviewed against the cited Wiktionary entry. Attests feminine noun veloċità, plural veloċitajiet, and Italian borrowing.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=e-o-i-a-ie. Accented final à retained as a vowel; singular set inferred from the written lemma.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
       "source_form": "veloċità",
@@ -1723,8 +1835,8 @@
       ]
     },
     {
-      "id": "n-istazzjon",
-      "headword": "istazzjon",
+      "id": "n-stazzjon",
+      "headword": "stazzjon",
       "pos": "noun",
       "gender": "masculine",
       "root_consonants": null,
@@ -1776,8 +1888,9 @@
       ],
       "alternative_forms": [
         {
-          "headword": "stazzjon",
-          "type": "orthographic"
+          "headword": "istazzjon",
+          "type": "contextual",
+          "notes": "Form with the supporting initial vowel."
         }
       ],
       "phonetics": [
@@ -1809,8 +1922,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "i-a-o",
+      "vowel_set_pl": "a-o-i-ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1838,11 +1951,20 @@
       "numeral_distributive": null,
       "rank": 867,
       "source_frequency_rank": 867,
-      "audit_status": "needs_review",
-      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.",
+      "audit_status": "audited",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-a-o, vowel_set_pl=a-o-i-ie. Sets are inferred from the recorded forms.\nFinal spelling review. Canonicalized the form without the supporting initial vowel, retaining the source spelling as an alternative.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
-      "source_form": "istazzjon"
+      "source_form": "istazzjon",
+      "legacy_local_id": "n-istazzjon",
+      "stem_affixes": [],
+      "attestation_sources": [
+        {
+          "source": "Malti.mt, stazzjon",
+          "url": "https://malti.mt/glossarji/stazzjon-tal-via-sagra/",
+          "note": "Source for the recorded Maltese form or usage."
+        }
+      ]
     },
     {
       "id": "n-suq",
@@ -1851,8 +1973,8 @@
       "gender": "masculine",
       "root_consonants": "s-w-q",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1û3",
+      "morph_pattern": "C1ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -1923,8 +2045,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "u--",
+      "vowel_set_pl": "--ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1952,8 +2074,8 @@
       "numeral_distributive": null,
       "rank": 878,
       "source_frequency_rank": 878,
-      "audit_status": "needs_review",
-      "audit_notes": "Source entry cited for suq; verify the plural pattern before database sync.",
+      "audit_status": "audited",
+      "audit_notes": "Source entry cited for suq; verify the plural pattern before database sync.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
       "source_form": "suq",
@@ -1973,21 +2095,40 @@
       "pos": "noun",
       "gender": "masculine",
       "root_consonants": null,
-      "stem": null,
+      "stem": "-appoġġ-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
-      "is_inflectable": 0,
+      "is_loanword": 1,
+      "is_inflectable": 1,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Italian",
       "source_id": "src-1000mcw",
-      "source_citation": "Wiktionary: appoġġ; 1000 Most Common Maltese Words",
-      "source_title": "Wiktionary: appoġġ",
+      "source_citation": "1000 Most Common Maltese Words; Wiktionary: appoġġja; Treccani: appoggio and appoggiare; Government of Malta procurement clarification",
+      "source_title": "1000 Most Common Maltese Words; Wiktionary; Treccani; Government of Malta",
       "source_year": null,
-      "source_page": "https://en.wiktionary.org/wiki/appo%C4%A1%C4%A1; https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/; https://en.wiktionary.org/wiki/appo%C4%A1%C4%A1ja; https://www.treccani.it/vocabolario/appoggio/; https://www.treccani.it/vocabolario/appoggiare/; https://gozo.gov.mt/wp-content/uploads/2025/10/Clarification-Note-1-SPD3.2025.062.pdf#page=5",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Possibly from",
+          "language": "Italian",
+          "term": "appoggio",
+          "definition": "support, prop"
+        },
+        {
+          "relationship": "Derived from",
+          "language": "Italian",
+          "term": "appoggiare",
+          "definition": "to support, prop up"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "appodiare",
+          "definition": "to support; derived from podium “pedestal”"
+        }
+      ],
+      "etymology_notes": "Wiktionary directly derives the related Maltese verb appoġġja from Italian appoggiare. Italian appoggio matches the noun form and support sense; Treccani traces appoggiare to Latin appodiare, from podium. The searchable full stem is -appoġġ-.",
       "definitions": [
         {
           "text_en": "support",
@@ -2006,8 +2147,8 @@
           "notes": "System-generated IPA and syllable breaks. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Masculine consonant-final abstract noun; plural appoġġi follows the -i pattern. Keep pending until direct plural attestation is added.",
+      "audit_status": "audited",
+      "audit_notes": "Masculine consonant-final abstract noun; plural appoġġi follows the -i pattern. Keep pending until direct plural attestation is added.\n\nRoot/stem pass, batch 21 (2026-12-14): assigned full searchable stem -appoġġ- and recorded the likely Italian family. Appoġġi is attested in an official construction procurement document for physical supports.\n\nHuman root/stem review 53/55 (2026-12-14), approved. Human-approved stem -appoġġ-; plural appoġġi limited to attested physical-support sense.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-o, vowel_set_pl=a-o-i. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
       "source_form": "appoġġ",
@@ -2015,9 +2156,49 @@
       "plural_forms": [
         {
           "form": "appoġġi",
-          "pattern": "-i"
+          "pattern": "-i",
+          "tags": [
+            "physical-support-sense"
+          ],
+          "nuance": "plural in the sense of physical supports; abstract support plural unverified"
         }
-      ]
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: appoġġja",
+          "url": "https://en.wiktionary.org/wiki/appo%C4%A1%C4%A1ja",
+          "note": "Attests the related Maltese verb appoġġja, derived from Italian appoggiare, and lists appoġġ as a related term."
+        },
+        {
+          "title": "Treccani, Vocabolario: appoggio",
+          "url": "https://www.treccani.it/vocabolario/appoggio/",
+          "note": "Attests Italian appoggio with the matching support sense."
+        },
+        {
+          "title": "Treccani, Vocabolario: appoggiare",
+          "url": "https://www.treccani.it/vocabolario/appoggiare/",
+          "note": "Derives Italian appoggiare from Latin appodiare, from podium; the verb also has the support sense."
+        },
+        {
+          "title": "Government of Malta, Department of Contracts: Clarification Note 1",
+          "url": "https://gozo.gov.mt/wp-content/uploads/2025/10/Clarification-Note-1-SPD3.2025.062.pdf#page=5",
+          "note": "Uses Maltese plural appoġġi for physical supports in a construction context; abstract-noun plural use remains to be confirmed."
+        }
+      ],
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "appoġġi",
+          "tags": [
+            "physical-support-sense"
+          ],
+          "nuance": "attested for physical supports"
+        }
+      ],
+      "vowel_set_sg": "a-o",
+      "vowel_set_pl": "a-o-i"
     },
     {
       "id": "n-blokk",
@@ -2113,8 +2294,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "--o",
+      "vowel_set_pl": "o-o",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -2142,11 +2323,54 @@
       "numeral_distributive": null,
       "rank": 951,
       "source_frequency_rank": 951,
-      "audit_status": "needs_review",
-      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.",
+      "audit_status": "audited",
+      "audit_notes": "Raw source form and rank retained. Lemma, source, or full morphology needs direct dictionary verification before database sync.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=--o, vowel_set_pl=o-o. Review plural variants blokok: o-o, blokki: o-i, blokkijiet: o-i-ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review blokok needs pattern or mapping check.\n\nPlural mapping audit: Recorded plural forms checked against https://en.wiktionary.org/wiki/blokk. Per-form vowel sets remain morphological inferences.\n\nPlural mapping audit: Both recorded plural spellings are listed at https://en.wiktionary.org/wiki/blokk.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
-      "source_form": "blokk"
+      "source_form": "blokk",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "blokok",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "o-o",
+          "sources": [
+            {
+              "title": "Wiktionary: blokk",
+              "url": "https://en.wiktionary.org/wiki/blokk"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "blokki",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "o-i",
+          "pattern": "-i",
+          "sources": [
+            {
+              "title": "Wiktionary: blokk",
+              "url": "https://en.wiktionary.org/wiki/blokk"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "blokkijiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "o-i-ie",
+          "pattern": "-ijiet",
+          "sources": [
+            {
+              "title": "Wiktionary: blokk",
+              "url": "https://en.wiktionary.org/wiki/blokk"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "n-ċans",
@@ -2240,8 +2464,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "a-i-ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -2270,7 +2494,7 @@
       "rank": 979,
       "source_frequency_rank": 979,
       "audit_status": "verified",
-      "audit_notes": "Verified as a masculine noun meaning ‘chance; opportunity’ in the Glosbe entry, which credits en.wiktionary.2016. The National Council for the Maltese Language’s Deċiżjonijiet 2 explicitly gives the integrated plural ċansijiet (-ijiet). A University of Malta study identifies ċans as an English loan adapted in spelling and sometimes pronunciation. Etymology traced from English chance through Old French cheance and Vulgar Latin *cadentia to Latin cadere (‘to fall’). The house IPA /ˈt͡ʃɐns/ is a system candidate; the checked sources confirm one syllable but do not directly specify Maltese vowel length. Rank and source form retained. No Turso write made.",
+      "audit_notes": "Verified as a masculine noun meaning ‘chance; opportunity’ in the Glosbe entry, which credits en.wiktionary.2016. The National Council for the Maltese Language’s Deċiżjonijiet 2 explicitly gives the integrated plural ċansijiet (-ijiet). A University of Malta study identifies ċans as an English loan adapted in spelling and sometimes pronunciation. Etymology traced from English chance through Old French cheance and Vulgar Latin *cadentia to Latin cadere (‘to fall’). The house IPA /ˈt͡ʃɐns/ is a system candidate; the checked sources confirm one syllable but do not directly specify Maltese vowel length. Rank and source form retained. No Turso write made.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a--, vowel_set_pl=a-i-ie. Sets are inferred from the recorded forms.",
       "theme": "Nouns: Home, Places & Buildings",
       "theme_id": "nouns_built_environment",
       "source_form": "ċans",
@@ -2299,6 +2523,128 @@
           "title": "Etymonline: chance",
           "url": "https://www.etymonline.com/word/chance",
           "note": "Traces English chance through Old French cheance and Vulgar Latin *cadentia to Latin cadere."
+        }
+      ]
+    },
+    {
+      "id": "n-ħajt-2",
+      "headword": "ħajt",
+      "pos": "noun",
+      "definitions": [
+        {
+          "text_en": "thread",
+          "text_mt": "Fergħa rqiqa u twila li tifforma xibka jew massa ta’ ħjut, bħax-xagħar jew drapp.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "gender": "masculine",
+      "root_consonants": "ħ-j-t",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_title": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7ajt",
+      "source_citation": "Wiktionary: ħajt",
+      "source_publisher": "Wiktionary",
+      "tags": null,
+      "etymology_notes": "Collective noun for thread, distinct from the homonymous wall noun. Inherited from Arabic خَيْط (ḵayṭ). The related singulative is ħajta, with plural ħjut and paucal ħajtiet.",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "خَيْط",
+          "definition": "thread",
+          "pronunciation": "ḵayṭ"
+        }
+      ],
+      "is_collective": 1,
+      "is_singulative": 0,
+      "collective_form": null,
+      "singulative_form": "ħajta",
+      "dual_form": null,
+      "paucal_form": "ħajtiet",
+      "feminine_form": null,
+      "masculine_form": null,
+      "plural_forms": [
+        {
+          "form": "ħjut",
+          "pattern": "12u3",
+          "tags": [
+            "collective"
+          ],
+          "nuance": "plural of the collective thread sense"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "i-a",
+      "vowel_set_dual": null,
+      "vowel_set_opp": null,
+      "verb_vowel_perf": null,
+      "verb_vowel_impf": null,
+      "verb_vowel_impv": null,
+      "verb_form": null,
+      "verb_class": null,
+      "verb_weak_class": null,
+      "verb_transitivity": null,
+      "verb_perfective_3sgm": null,
+      "verb_imperfective_3sgm": null,
+      "verb_verbal_noun": null,
+      "verb_active_ptcp": null,
+      "verb_passive_ptcp": null,
+      "alternative_forms": [],
+      "related_entries": [
+        "n-ħajt"
+      ],
+      "rank": null,
+      "source_frequency_rank": null,
+      "audit_status": "audited",
+      "audit_notes": "Human root/stem review 54/55 (2026-12-14), approved. Split from wall homonym with separate Arabic etymology and number forms.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
+      "theme": "Nouns: Home, Places & Buildings",
+      "theme_id": "nouns_built_environment",
+      "source_form": "ħajt",
+      "stem": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ħajt",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7ajt",
+          "note": "Separates the inherited wall noun from the thread collective: حَائِط (ḥāʔiṭ) with plural ħitan; خَيْط (ḵayṭ) with singulative ħajta, plural ħjut and paucal ħajtiet."
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ħɐjt/",
+          "notes": "Wiktionary gives /ħajt/: this confirms a single syllable and no long-vowel mark. Kept the project diphthong mapping /ɐj/."
+        }
+      ],
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
+      "source_language": "Arabic",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "ħjut",
+          "tags": [
+            "collective"
+          ],
+          "nuance": "plural form of the collective thread sense"
+        },
+        {
+          "field": "singulative_form",
+          "form": "ħajta",
+          "tags": [
+            "singulative"
+          ],
+          "nuance": "singulative of the thread collective"
+        },
+        {
+          "field": "paucal_form",
+          "form": "ħajtiet",
+          "tags": [
+            "paucal"
+          ],
+          "nuance": "paucal form of the thread collective"
         }
       ]
     }

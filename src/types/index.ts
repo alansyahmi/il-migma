@@ -54,6 +54,10 @@ export interface MorphologicalFormMetadata {
     form: string;
     tags: string[];
     nuance: string;
+    pattern?: string;
+    vowel_set?: string;
+    linked_entry_id?: string;
+    sources?: { title: string; url: string; note?: string }[];
 }
 
 export interface Definition {
@@ -133,6 +137,9 @@ export interface Entry {
     etymology_notes?: string | null;
     usage_notes?: { en?: string | null; mt?: string | null } | string | null;
     morphological_form_metadata?: MorphologicalFormMetadata[];
+    stem_affixes?: Array<{ affix: string; position: 'prefix' | 'suffix'; source_form?: string; analysis_status?: string }>;
+    stem_affix_review?: string | null;
+    refinement_metadata?: Record<string, unknown>;
     phonetics?: Phonetic[];
     audio_files?: AudioFile[];
     tags?: string[];
@@ -165,6 +172,7 @@ export interface Entry {
     numeral_type?: string | null;
     form_attributive_short?: string | null;
     root_consonants?: string | null;
+    root_id?: string | null;
     source_id?: string | null;
     source_citation?: string | null;
     source_title?: string | null;
@@ -191,6 +199,7 @@ export interface Entry {
 
 
 export interface Root {
+    is_virtual?: boolean;
     id: string;
     consonants: string;
     consonant_array: string[];

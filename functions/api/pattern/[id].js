@@ -1,3 +1,4 @@
+import { ENTRY_ROOT_JOIN } from '../../lib/entryRoot.js';
 /**
  * GET /api/pattern/:id
  * Fetch a single pattern with its metadata and a sample of entries using it.
@@ -267,11 +268,13 @@ export async function onRequestGet({ params, env }) {
                          nm.augmentative_pattern AS nm_augmentative_pattern,
                          nm.pattern AS nm_pattern,
                          am.pattern AS am_pattern,
-                         COALESCE(r.consonants, e.root_consonants) AS root_consonants, r.id AS root_id,
+                         COALESCE(r.consonants, e.root_consonants, legacy_root.consonants) AS root_consonants,
+                         COALESCE(r.id, legacy_root.id) AS root_id,
                          json_extract(e.definitions, '$[0].text_en') as definition
                   FROM entries e
-                  LEFT JOIN root_pattern_forms rpf ON rpf.id = e.id
-                  LEFT JOIN roots r ON r.id = rpf.root_id OR r.consonants = e.root_consonants
+                  ${ENTRY_ROOT_JOIN}
+                  LEFT JOIN root_pattern_forms rpf ON rpf.id = e.id AND (e.root_id IS NULL OR rpf.root_id = e.root_id)
+                  LEFT JOIN roots legacy_root ON legacy_root.id = rpf.root_id
                   LEFT JOIN noun_morphology nm ON nm.entry_id = e.id
                   LEFT JOIN adj_morphology am ON am.entry_id = e.id
                   WHERE rpf.pattern_id = ?

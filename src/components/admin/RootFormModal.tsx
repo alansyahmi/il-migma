@@ -98,9 +98,12 @@ export function RootFormModal({ data, onClose, onSaved, isNew = false, getToken 
                 (payload as any)._oldId = initialState.id;
             }
 
+            let savedId = form.id;
             if (isNew) {
+                delete payload.id;
                 try {
-                    await adminCreateRoot(token, payload);
+                    const created = await adminCreateRoot(token, payload);
+                    savedId = created.id;
                 } catch (err: any) {
                     if (err.message.includes('DUPLICATE_CONSONANTS')) {
                         const confirm = window.confirm(t(
@@ -108,7 +111,8 @@ export function RootFormModal({ data, onClose, onSaved, isNew = false, getToken 
                             `Għerq bil-konsonanti '${form.consonants}' diġà jeżisti. Trid toħloq wieħed doppju?`
                         ));
                         if (confirm) {
-                            await adminCreateRoot(token, { ...payload, force: true });
+                            const created = await adminCreateRoot(token, { ...payload, force: true });
+                            savedId = created.id;
                         } else {
                             setSaving(false);
                             return;
@@ -121,7 +125,7 @@ export function RootFormModal({ data, onClose, onSaved, isNew = false, getToken 
                 await adminUpdateRoot(token, initialState.id || initialState.consonants, payload);
             }
 
-            onSaved(form);
+            onSaved({ ...form, id: savedId });
         } catch (err: any) {
             setError(err.message || 'Failed to save');
             console.error("Save root error:", err);

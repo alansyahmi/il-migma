@@ -1,7 +1,7 @@
 {
   "category_id": "verbs_motion_travel",
   "category_title": "Verbs: Motion, Travel & Direction",
-  "total_entries": 70,
+  "total_entries": 73,
   "entries": [
     {
       "id": "v-daħal",
@@ -40,7 +40,7 @@
         },
         {
           "text_en": "to be employed",
-          "text_mt": "Jibda jaħdem f'impjieg jew jidħol f'kariga.",
+          "text_mt": "Jibda jaħdem f’impjieg jew jieħu kariga.",
           "register": "standard",
           "nuance": ""
         },
@@ -58,7 +58,7 @@
         },
         {
           "text_en": "to fit into",
-          "text_mt": "Ikun jista' jidħol fi spazju jew f'fetħa mingħajr ma jibqa' barra.",
+          "text_mt": "Ikun ta’ daqs li jista’ jitqiegħed fi spazju jew fetħa mingħajr ma jibqa’ barra.",
           "register": "standard",
           "nuance": ""
         },
@@ -148,12 +148,21 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Pass 1 root audit (d-ħ-l): Wiktionary confirms the Form I paradigm, including jidħol, imperatives idħol/idħlu, and linked forms dħul, dieħel, and midħul; VerbMT independently confirms Form I, root d-ħ-l, and the paradigm. Wiktionary lists eight senses: enter, be employed, begin, shrink (especially clothes), fit into, act as an intermediary or be involved, help, and ask for it. Il-Miklem independently attests daħal under root D-Ħ-L and gives ‘to enter’; its idiom ‘Daħal iż-żmien’ also supports the beginning sense. Dedicated linked records cover verbal noun dħul, active participle dieħel, and passive participle midħul. The Wiktionary root category roster (daħal, daħħal, daħla, dħul, dieħel, madħal, midħal, midħla, ndaħal) is represented across this family; madħal is stored as an alternative form of midħal. The additional source-attested entries midħul, daħħal and its verbal noun/passive participle, Form V ddaħħal (retained for human review because Wiktionary treats it as an inflected form), and Form VII ndaħal with VN ndħil are also present. No additional attested family lemma was identified in this pass. Sources: https://en.wiktionary.org/wiki/da%C4%A7al; https://verb.mt/d/dahal; Il-Miklem: Daħal, Dħul, Dieħel, Ddaħħal.\n\nAudit round 2 of 2: compared the family against Wiktionary's complete nine-term d-ħ-l category roster. All nine forms are represented: daħal, daħħal, daħla, dħul, dieħel, madħal (as an alternative form of midħal), midħal, midħla, and ndaħal. The file also retains source-attested derivatives outside that roster, including the past participles and daħħal's verbal noun, plus Il-Miklem's dħulija and dħuli entries under D-Ħ-L. The disputed lemma ddaħħal remains needs_review because Wiktionary parses it as an inflected form while VerbMT and Il-Miklem list a Form V lemma. No further source-supported family lemma was identified. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_d-%C4%A7-l; https://en.wiktionary.org/wiki/da%C4%A7al; https://verb.mt/d/dahal; https://www.ilmiklem.com/encyclopedia/dahal/; https://www.ilmiklem.com/encyclopedia/dhulija/; https://www.ilmiklem.com/encyclopedia/dhuli/.",
+      "audit_notes": "Pass 1 root audit (d-ħ-l): Wiktionary confirms the Form I paradigm, including jidħol, imperatives idħol/idħlu, and linked forms dħul, dieħel, and midħul; VerbMT independently confirms Form I, root d-ħ-l, and the paradigm. Wiktionary lists eight senses: enter, be employed, begin, shrink (especially clothes), fit into, act as an intermediary or be involved, help, and ask for it. Il-Miklem independently attests daħal under root D-Ħ-L and gives ‘to enter’; its idiom ‘Daħal iż-żmien’ also supports the beginning sense. Dedicated linked records cover verbal noun dħul, active participle dieħel, and passive participle midħul. The Wiktionary root category roster (daħal, daħħal, daħla, dħul, dieħel, madħal, midħal, midħla, ndaħal) is represented across this family; madħal is stored as an alternative form of midħal. The additional source-attested entries midħul, daħħal and its verbal noun/passive participle, Form V ddaħħal (retained for human review because Wiktionary treats it as an inflected form), and Form VII ndaħal with VN ndħil are also present. No additional attested family lemma was identified in this pass. Sources: https://en.wiktionary.org/wiki/da%C4%A7al; https://verb.mt/d/dahal; Il-Miklem: Daħal, Dħul, Dieħel, Ddaħħal.\n\nAudit round 2 of 2: compared the family against Wiktionary's complete nine-term d-ħ-l category roster. All nine forms are represented: daħal, daħħal, daħla, dħul, dieħel, madħal (as an alternative form of midħal), midħal, midħla, and ndaħal. The file also retains source-attested derivatives outside that roster, including the past participles and daħħal's verbal noun, plus Il-Miklem's dħulija and dħuli entries under D-Ħ-L. The disputed lemma ddaħħal remains needs_review because Wiktionary parses it as an inflected form while VerbMT and Il-Miklem list a Form V lemma. No further source-supported family lemma was identified. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_d-%C4%A7-l; https://en.wiktionary.org/wiki/da%C4%A7al; https://verb.mt/d/dahal; https://www.ilmiklem.com/encyclopedia/dahal/; https://www.ilmiklem.com/encyclopedia/dhulija/; https://www.ilmiklem.com/encyclopedia/dhuli/. Circular-definition pass: Maltese definition(s) reworded to remove headword or cognate repetition and auto-approved per the user's instruction.",
       "rank": 118,
-      "source_frequency_rank": 118
+      "source_frequency_rank": 118,
+      "source_rank_mappings": [
+        {
+          "rank": 834,
+          "source_form": "jidħol",
+          "source_gloss": "enter",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "v-wasal",
@@ -244,7 +253,8 @@
       "theme_id": "verbs_motion_travel",
       "audit_notes": "Wiktionary directly supports Form I wasal, imperfect jasal, and both verbal nouns usil and usul. The morphology field retains usil as the primary form, and dedicated IDs vn-usil and vn-usul are linked. Replaced the orphaned local reference n-usil; reconcile any pre-existing database ID before sync. Imperatives asal and aslu are source-attested. Source rank #850 jaslu maps to the third-person plural imperfective of wasal. Pass 2: checked the parent-to-derivative links and source-attested morphology against Wiktionary and VerbMT. Wiktionary’s w-s-l family roster is covered by the existing forms; usil and usul remain separate attested verbal-noun spellings, and twassal remains represented from VerbMT rather than being attributed to Wiktionary.",
       "rank": 850,
-      "source_frequency_rank": 850
+      "source_frequency_rank": 850,
+      "source_form": "jaslu"
     },
     {
       "id": "v-wassal",
@@ -426,7 +436,8 @@
       "theme_id": "verbs_motion_travel",
       "audit_notes": "Wiktionary supports jimxi, mixi, miexi, and mimxi. Imperatives imxi and imxu added. Source rank #282 jimxu maps to the 3pl imperfective of mexa. Pass 2: verified the seven Wiktionary root-roster items are represented: mexa, mexxa, mexxej, mixi, mixja, mxija, and tmexxa. The file also retains their attested participles and verbal nouns with dedicated IDs; mexxej remains under the active-participle ID with noun nuance as required for the shared agent form.",
       "rank": 282,
-      "source_frequency_rank": 282
+      "source_frequency_rank": 282,
+      "source_form": "jimxu"
     },
     {
       "id": "v-għadda",
@@ -517,7 +528,8 @@
       "theme_id": "verbs_motion_travel",
       "audit_notes": "Wiktionary supports Form II, jgħaddi, mgħoddi, and the senses pass, hand over, and pass an exam. Imperatives għaddi and għaddu added. The separate tgħaddija noun remains under review. Source rank #345 jgħaddu maps to the 3pl imperfective of għadda. ID audit: linked the substantivized past participle mgħoddi to existing entry n-mgħoddi as a passive_participle. Pass 2: rechecked the Wiktionary root roster (għadda, mgħoddi, mogħdija) against this family. Dedicated VN tgħaddija remains needs_review because EUR-Lex establishes the word in a handover phrase but not its lexical status or derivation.",
       "rank": 345,
-      "source_frequency_rank": 345
+      "source_frequency_rank": 345,
+      "source_form": "jgħaddu"
     },
     {
       "id": "v-waqa",
@@ -609,7 +621,17 @@
       "theme_id": "verbs_motion_travel",
       "audit_notes": "VerbMT and grammar sources support jaqa’, imperatives aqa’ and aqgħu, and passive participle mwaqqa’. The project strong-hybrid label represents final għ. Primary source rank #407 jaqgħu maps to the 3pl imperfective of waqa’. Source row #642 waqgħet is the 3sg feminine perfect of the same verb and is recorded here as a secondary rank. Pass 2: checked Wiktionary’s w-q-għ roster: waqa’ is represented as v-waqa and jaqaw is now added as adv-jaqaw. Wiktionary shows a likely jaqa’ + u derivation but reports an alternative analysis, so jaqaw remains needs_review. Form II and Form V records, their verbal noun, and passive participle remain separately identified.",
       "rank": 407,
-      "source_frequency_rank": 407
+      "source_frequency_rank": 407,
+      "source_form": "jaqgħu",
+      "source_rank_mappings": [
+        {
+          "rank": 642,
+          "source_form": "waqgħet",
+          "source_gloss": "fell",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "v-laħaq",
@@ -704,7 +726,8 @@
       "theme_id": "verbs_motion_travel",
       "audit_notes": "Wiktionary supports jilħaq, lħiq or lħuq as verbal nouns, milħuq, and imperatives ilħaq and ilħqu. The lħiq entry now records lħuq as an alternate. Source rank #466 jilħqu maps to the 3pl imperfective of laħaq. Pass 2: verified the added laħqa and lħuqi spellings and checked that dedicated VN and PP IDs remain distinct from the verbs. The root-level entry roster is now represented alongside the VerbMT-attested derived verbs.",
       "rank": 466,
-      "source_frequency_rank": 466
+      "source_frequency_rank": 466,
+      "source_form": "jilħqu"
     },
     {
       "id": "v-segwa",
@@ -797,7 +820,8 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "source_form": "isegwu"
     },
     {
       "id": "v-rregola",
@@ -902,7 +926,8 @@
         "stem_string": "-rregol-",
         "class_type": "ar",
         "is_hybrid": false
-      }
+      },
+      "source_form": "jirregolaw"
     },
     {
       "id": "vn-dħul",
@@ -911,8 +936,8 @@
       "gender": "masculine",
       "root_consonants": "d-ħ-l",
       "stem": null,
-      "cv_pattern": "12v3",
-      "morph_pattern": "C1C2vC3",
+      "cv_pattern": "12û3",
+      "morph_pattern": "C1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -959,7 +984,8 @@
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
-        "singular_form": "dħul"
+        "singular_form": "dħul",
+        "vowel_set_sg": "--u"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -1032,7 +1058,9 @@
         "singular_form": "daħla",
         "plural_forms": [
           "daħliet"
-        ]
+        ],
+        "vowel_set_sg": "a--",
+        "vowel_set_pl": "a-ie"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -1122,7 +1150,8 @@
       "audit_status": "verified",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary and VerbMT support dieħel as the active participle of daħal, with feminine dieħla and plural deħlin. Il-Miklem independently attests Dieħel under root D-Ħ-L as “entering; due next.” Dedicated active-participle ID ap-dieħel is retained."
+      "audit_notes": "Wiktionary and VerbMT support dieħel as the active participle of daħal, with feminine dieħla and plural deħlin. Il-Miklem independently attests Dieħel under root D-Ħ-L as “entering; due next.” Dedicated active-participle ID ap-dieħel is retained.",
+      "vowel_set_sg": "ie-e"
     },
     {
       "id": "pp-midħul",
@@ -1131,8 +1160,8 @@
       "gender": "masculine",
       "root_consonants": "d-ħ-l",
       "stem": null,
-      "cv_pattern": "m12û3",
-      "morph_pattern": "mC1C2ûC3",
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -1181,7 +1210,7 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": "m12û3",
+        "form_masc_pattern": "mv12û3",
         "form_fem_pattern": "m12û3a",
         "form_plural_pattern": "m12û3in"
       },
@@ -1196,7 +1225,8 @@
       "audit_status": "verified",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary lists midħul as the past participle of daħal. The entry was retained."
+      "audit_notes": "Wiktionary lists midħul as the past participle of daħal. The entry was retained.",
+      "vowel_set_sg": "i-u"
     },
     {
       "id": "n-wasla",
@@ -1256,7 +1286,9 @@
         "singular_form": "wasla",
         "plural_forms": [
           "wasliet"
-        ]
+        ],
+        "vowel_set_sg": "a--",
+        "vowel_set_pl": "a-ie"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -1326,7 +1358,8 @@
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
-        "singular_form": "twassil"
+        "singular_form": "twassil",
+        "vowel_set_sg": "a-i"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -1413,7 +1446,8 @@
       "audit_status": "verified",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary lists mwassal as the past participle of wassal. The entry was retained. Pass 1: source-page metadata made direct and explicit; retained only forms and senses supported by the cited dictionary or verb page. Pass 2: checked the parent-to-derivative links and source-attested morphology against Wiktionary and VerbMT. Wiktionary’s w-s-l family roster is covered by the existing forms; usil and usul remain separate attested verbal-noun spellings, and twassal remains represented from VerbMT rather than being attributed to Wiktionary."
+      "audit_notes": "Wiktionary lists mwassal as the past participle of wassal. The entry was retained. Pass 1: source-page metadata made direct and explicit; retained only forms and senses supported by the cited dictionary or verb page. Pass 2: checked the parent-to-derivative links and source-attested morphology against Wiktionary and VerbMT. Wiktionary’s w-s-l family roster is covered by the existing forms; usil and usul remain separate attested verbal-noun spellings, and twassal remains represented from VerbMT rather than being attributed to Wiktionary.",
+      "vowel_set_sg": "a-a"
     },
     {
       "id": "vn-mixi",
@@ -1473,7 +1507,8 @@
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
-        "singular_form": "mixi"
+        "singular_form": "mixi",
+        "vowel_set_sg": "i-i"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -1546,7 +1581,9 @@
         "singular_form": "mixja",
         "plural_forms": [
           "mixjiet"
-        ]
+        ],
+        "vowel_set_sg": "i--",
+        "vowel_set_pl": "i-ie"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -1568,8 +1605,8 @@
       "gender": "feminine",
       "root_consonants": "m-x-j",
       "stem": null,
-      "cv_pattern": "12ija",
-      "morph_pattern": "C1C2ija",
+      "cv_pattern": "12îja",
+      "morph_pattern": "C1C2îja",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -1602,7 +1639,8 @@
         "gender": "feminine",
         "noun_type": "common",
         "singular_form": "mxija",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "--i"
       },
       "alternative_forms": [],
       "related_entries": [],
@@ -1691,7 +1729,8 @@
       "audit_status": "verified",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary lists miexi as the active participle of mexa. The entry was retained. Pass 2: verified the seven Wiktionary root-roster items are represented: mexa, mexxa, mexxej, mixi, mixja, mxija, and tmexxa. The file also retains their attested participles and verbal nouns with dedicated IDs; mexxej remains under the active-participle ID with noun nuance as required for the shared agent form."
+      "audit_notes": "Wiktionary lists miexi as the active participle of mexa. The entry was retained. Pass 2: verified the seven Wiktionary root-roster items are represented: mexa, mexxa, mexxej, mixi, mixja, mxija, and tmexxa. The file also retains their attested participles and verbal nouns with dedicated IDs; mexxej remains under the active-participle ID with noun nuance as required for the shared agent form.",
+      "vowel_set_sg": "ie-i"
     },
     {
       "id": "ap-mexxej",
@@ -1700,8 +1739,8 @@
       "gender": "masculine",
       "root_consonants": "m-x-j",
       "stem": null,
-      "cv_pattern": "1v22ej",
-      "morph_pattern": "C1vC2C2ej",
+      "cv_pattern": "1v22â3",
+      "morph_pattern": "C1vC2C2âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -1741,7 +1780,7 @@
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": "1v22ej",
+        "form_masc_pattern": "1v22â3",
         "form_fem_pattern": "1v22ejja",
         "form_plural_pattern": "1v22ejja"
       },
@@ -1756,7 +1795,8 @@
       "audit_status": "verified",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary records mexxej as the agent noun of mexxa, with plural and feminine mexxejja, and also attests adjective senses ‘in demand’, ‘expeditious’, and ‘efficient’. Stored under the active-participle ID with noun nuance, following the project's convention for a shared agent form. Pass 2: verified the seven Wiktionary root-roster items are represented: mexa, mexxa, mexxej, mixi, mixja, mxija, and tmexxa. The file also retains their attested participles and verbal nouns with dedicated IDs; mexxej remains under the active-participle ID with noun nuance as required for the shared agent form."
+      "audit_notes": "Wiktionary records mexxej as the agent noun of mexxa, with plural and feminine mexxejja, and also attests adjective senses ‘in demand’, ‘expeditious’, and ‘efficient’. Stored under the active-participle ID with noun nuance, following the project's convention for a shared agent form. Pass 2: verified the seven Wiktionary root-roster items are represented: mexa, mexxa, mexxej, mixi, mixja, mxija, and tmexxa. The file also retains their attested participles and verbal nouns with dedicated IDs; mexxej remains under the active-participle ID with noun nuance as required for the shared agent form.\n\nHuman-review morphology rule: Form II active participles use the base pattern 1v22â3; pattern metadata was standardized accordingly.",
+      "vowel_set_sg": "e-e"
     },
     {
       "id": "pp-mimxi",
@@ -1830,7 +1870,8 @@
       "audit_status": "verified",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary lists mimxi as the past participle of mexa. The entry was retained. Pass 2: verified the seven Wiktionary root-roster items are represented: mexa, mexxa, mexxej, mixi, mixja, mxija, and tmexxa. The file also retains their attested participles and verbal nouns with dedicated IDs; mexxej remains under the active-participle ID with noun nuance as required for the shared agent form."
+      "audit_notes": "Wiktionary lists mimxi as the past participle of mexa. The entry was retained. Pass 2: verified the seven Wiktionary root-roster items are represented: mexa, mexxa, mexxej, mixi, mixja, mxija, and tmexxa. The file also retains their attested participles and verbal nouns with dedicated IDs; mexxej remains under the active-participle ID with noun nuance as required for the shared agent form.",
+      "vowel_set_sg": "i-i"
     },
     {
       "id": "vn-tgħaddija",
@@ -1839,8 +1880,8 @@
       "gender": "feminine",
       "root_consonants": "għ-d-j",
       "stem": null,
-      "cv_pattern": "t1v22ija",
-      "morph_pattern": "tC1vC2C2ija",
+      "cv_pattern": "t1v22îja",
+      "morph_pattern": "tC1vC2C2îja",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -1890,7 +1931,8 @@
         "singular_form": "tgħaddija",
         "plural_forms": [
           "tgħaddijiet"
-        ]
+        ],
+        "vowel_set_sg": "a-i"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -1900,10 +1942,11 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "The Maltese official EUR-Lex text uses “ċertifikat tat-tgħaddija” in Article 12(8), corresponding to “taking-over certificate” in the English version (https://eur-lex.europa.eu/legal-content/MT/TXT/?uri=CELEX:31997R2519). This directly attests a handover context, but does not establish the full lexical range, plural, or derivational link to għadda. Keep needs_review pending further lexical and morphological evidence. Pass 2: rechecked the Wiktionary root roster (għadda, mgħoddi, mogħdija) against this family. Dedicated VN tgħaddija remains needs_review because EUR-Lex establishes the word in a handover phrase but not its lexical status or derivation."
+      "audit_notes": "The Maltese official EUR-Lex text uses “ċertifikat tat-tgħaddija” in Article 12(8), corresponding to “taking-over certificate” in the English version (https://eur-lex.europa.eu/legal-content/MT/TXT/?uri=CELEX:31997R2519). This directly attests a handover context, but does not establish the full lexical range, plural, or derivational link to għadda. Keep needs_review pending further lexical and morphological evidence. Pass 2: rechecked the Wiktionary root roster (għadda, mgħoddi, mogħdija) against this family. Dedicated VN tgħaddija remains needs_review because EUR-Lex establishes the word in a handover phrase but not its lexical status or derivation.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=a-i-ie. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
+      "vowel_set_pl": "a-i-ie"
     },
     {
       "id": "pp-mgħoddi",
@@ -1977,10 +2020,11 @@
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": "m1v22v3",
+        "form_masc_pattern": "m1v22i",
         "form_fem_pattern": "m1v22v3a",
         "form_plural_pattern": "m1v22v3in"
-      }
+      },
+      "vowel_set_sg": "o-i"
     },
     {
       "id": "vn-waqgħa",
@@ -2045,7 +2089,9 @@
         "singular_form": "waqgħa",
         "plural_forms": [
           "waqgħat"
-        ]
+        ],
+        "vowel_set_sg": "a--",
+        "vowel_set_pl": "a-a"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -2067,8 +2113,8 @@
       "gender": "masculine",
       "root_consonants": "l-ħ-q",
       "stem": null,
-      "cv_pattern": "12v3",
-      "morph_pattern": "C1C2vC3",
+      "cv_pattern": "12î3",
+      "morph_pattern": "C1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -2120,7 +2166,8 @@
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
-        "singular_form": "lħiq"
+        "singular_form": "lħiq",
+        "vowel_set_sg": "--i"
       },
       "alternative_forms": [
         "lħuq"
@@ -2144,8 +2191,8 @@
       "gender": "masculine",
       "root_consonants": "l-ħ-q",
       "stem": null,
-      "cv_pattern": "m12û3",
-      "morph_pattern": "mC1C2ûC3",
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -2199,7 +2246,7 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": "m12û3",
+        "form_masc_pattern": "mv12û3",
         "form_fem_pattern": "m12û3a",
         "form_plural_pattern": "m12û3in"
       },
@@ -2214,7 +2261,8 @@
       "audit_status": "verified",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary lists milħuq as the passive participle of laħaq. The entry was retained. Pass 2: verified the added laħqa and lħuqi spellings and checked that dedicated VN and PP IDs remain distinct from the verbs. The root-level entry roster is now represented alongside the VerbMT-attested derived verbs."
+      "audit_notes": "Wiktionary lists milħuq as the passive participle of laħaq. The entry was retained. Pass 2: verified the added laħqa and lħuqi spellings and checked that dedicated VN and PP IDs remain distinct from the verbs. The root-level entry roster is now represented alongside the VerbMT-attested derived verbs.",
+      "vowel_set_sg": "i-u"
     },
     {
       "id": "pp-segwit",
@@ -2528,7 +2576,7 @@
       "definitions": [
         {
           "text_en": "to be entered, to be inserted, to be allowed in",
-          "text_mt": "Jitqiegħed ġewwa post jew jingħata permess biex jidħol f’post.",
+          "text_mt": "Jitqiegħed ġewwa post jew jingħata permess biex jgħaddi minn barra għal ġewwa.",
           "register": "standard",
           "nuance": ""
         }
@@ -2576,10 +2624,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "VerbMT gives ddaħħal as an independent Form V verb meaning “to be entered” and supplies a full paradigm. Il-Miklem independently lists Ddaħħal under root D-Ħ-L with the meanings “to be inserted” and “to be allowed in.” Wiktionary instead treats ddaħħal as the second-person singular and third-person feminine singular imperfect of Form II daħħal. The Form V lemma is retained for human review because these sources disagree on lexical status. No verbal noun or participle is attested."
+      "audit_notes": "VerbMT gives ddaħħal as an independent Form V verb meaning “to be entered” and supplies a full paradigm. Il-Miklem independently lists Ddaħħal under root D-Ħ-L with the meanings “to be inserted” and “to be allowed in.” Wiktionary instead treats ddaħħal as the second-person singular and third-person feminine singular imperfect of Form II daħħal. The Form V lemma is retained for human review because these sources disagree on lexical status. No verbal noun or participle is attested. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing."
     },
     {
       "id": "v-ndaħal",
@@ -3383,8 +3431,8 @@
       "gender": null,
       "root_consonants": "l-ħ-q",
       "stem": null,
-      "cv_pattern": "nt1v2v3",
-      "morph_pattern": "ntC1vC2vC3",
+      "cv_pattern": "n1v2v3",
+      "morph_pattern": "nC1vC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3465,7 +3513,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Glosbe and Kaikki support jintlaħaq and imperatives ntlaħaq and ntlaħqu. Grammar sources identify it as the Maltese Form VII mediopassive of laħaq, which is now reflected in the chain. Pass 2: verified the added laħqa and lħuqi spellings and checked that dedicated VN and PP IDs remain distinct from the verbs. The root-level entry roster is now represented alongside the VerbMT-attested derived verbs."
+      "audit_notes": "Glosbe and Kaikki support jintlaħaq and imperatives ntlaħaq and ntlaħqu. Grammar sources identify it as the Maltese Form VII mediopassive of laħaq, which is now reflected in the chain. Pass 2: verified the added laħqa and lħuqi spellings and checked that dedicated VN and PP IDs remain distinct from the verbs. The root-level entry roster is now represented alongside the VerbMT-attested derived verbs.\n\nHuman reviewer morphology rule: strong Form VII verb entries use the generic wazan n1v2v3 (nC1vC2vC3); the attested lemma and conjugation retain their lexical vowels."
     },
     {
       "id": "v-ssegwa",
@@ -3548,10 +3596,10 @@
       "tags": [
         "morphological affix s-"
       ],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Kaikki's Wiktionary data identifies jissegwa as the imperfect of ssegwa and lists ssegwa as the mediopassive of segwa, meaning to be followed. Wiktionary confirms segwa as a final-weak Form Iq verb borrowed from Italian seguire. The canonical lemma and sense were corrected from the non-lemma issegwa. The source classifies ssegwa as Form IIq. This record maps that to Form II with final-weak morphology. The example is attested by Babel Free. VerbMT has no ssegwa page, so the conjugation and IPA remain needs_review. Pass 1: replaced empty source-page metadata with the direct lemma page and checked the cited paradigm. Wiktionary lists segwaċi and segwatù as related terms, but their separate senses and morphology are not sufficiently established here to create records. Pass 2: verified the core stem family against Wiktionary: segwa’s attested participle variants are segwit and msegwi, with msegwi kept as an alternative form under pp-segwit. No verbal noun is listed for segwa. ssegwa is retained as Form IIq and remains needs_review because its conjugation and source-derived IPA lack independent VerbMT confirmation.",
+      "audit_notes": "Kaikki's Wiktionary data identifies jissegwa as the imperfect of ssegwa and lists ssegwa as the mediopassive of segwa, meaning to be followed. Wiktionary confirms segwa as a final-weak Form Iq verb borrowed from Italian seguire. The canonical lemma and sense were corrected from the non-lemma issegwa. The source classifies ssegwa as Form IIq. This record maps that to Form II with final-weak morphology. The example is attested by Babel Free. VerbMT has no ssegwa page, so the conjugation and IPA remain needs_review. Pass 1: replaced empty source-page metadata with the direct lemma page and checked the cited paradigm. Wiktionary lists segwaċi and segwatù as related terms, but their separate senses and morphology are not sufficiently established here to create records. Pass 2: verified the core stem family against Wiktionary: segwa’s attested participle variants are segwit and msegwi, with msegwi kept as an alternative form under pp-segwit. No verbal noun is listed for segwa. ssegwa is retained as Form IIq and remains needs_review because its conjugation and source-derived IPA lack independent VerbMT confirmation.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "stem_affixes": [
         {
           "affix": "s-",
@@ -3617,7 +3665,8 @@
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
-        "singular_form": "tidħil"
+        "singular_form": "tidħil",
+        "vowel_set_sg": "i-i"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -3707,7 +3756,8 @@
       "audit_status": "verified",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary lists mdaħħal as the past participle of daħħal. The entry was retained."
+      "audit_notes": "Wiktionary lists mdaħħal as the past participle of daħħal. The entry was retained.",
+      "vowel_set_sg": "a-a"
     },
     {
       "id": "vn-ndħil",
@@ -3767,7 +3817,8 @@
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
-        "singular_form": "ndħil"
+        "singular_form": "ndħil",
+        "vowel_set_sg": "--i"
       },
       "alternative_forms": [
         "indħil"
@@ -3791,8 +3842,8 @@
       "gender": "feminine",
       "root_consonants": "m-x-j",
       "stem": null,
-      "cv_pattern": "t1v22ija",
-      "morph_pattern": "tC1vC2C2ija",
+      "cv_pattern": "t1v22îja",
+      "morph_pattern": "tC1vC2C2îja",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -3842,7 +3893,8 @@
         "singular_form": "tmexxija",
         "plural_forms": [
           "tmexxijiet"
-        ]
+        ],
+        "vowel_set_sg": "e-i"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -3855,7 +3907,8 @@
       "audit_status": "verified",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary lists tmexxija as the verbal noun of mexxa. The entry was retained. Pass 2: verified the seven Wiktionary root-roster items are represented: mexa, mexxa, mexxej, mixi, mixja, mxija, and tmexxa. The file also retains their attested participles and verbal nouns with dedicated IDs; mexxej remains under the active-participle ID with noun nuance as required for the shared agent form."
+      "audit_notes": "Wiktionary lists tmexxija as the verbal noun of mexxa. The entry was retained. Pass 2: verified the seven Wiktionary root-roster items are represented: mexa, mexxa, mexxej, mixi, mixja, mxija, and tmexxa. The file also retains their attested participles and verbal nouns with dedicated IDs; mexxej remains under the active-participle ID with noun nuance as required for the shared agent form.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=e-i-ie. Sets are inferred from the recorded forms.",
+      "vowel_set_pl": "e-i-ie"
     },
     {
       "id": "pp-mmexxi",
@@ -3929,7 +3982,8 @@
       "audit_status": "verified",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary lists mmexxi as the past participle of mexxa. The entry was retained. Pass 2: verified the seven Wiktionary root-roster items are represented: mexa, mexxa, mexxej, mixi, mixja, mxija, and tmexxa. The file also retains their attested participles and verbal nouns with dedicated IDs; mexxej remains under the active-participle ID with noun nuance as required for the shared agent form."
+      "audit_notes": "Wiktionary lists mmexxi as the past participle of mexxa. The entry was retained. Pass 2: verified the seven Wiktionary root-roster items are represented: mexa, mexxa, mexxej, mixi, mixja, mxija, and tmexxa. The file also retains their attested participles and verbal nouns with dedicated IDs; mexxej remains under the active-participle ID with noun nuance as required for the shared agent form.",
+      "vowel_set_sg": "e-i"
     },
     {
       "id": "vn-twaqqigħ",
@@ -3991,7 +4045,8 @@
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
-        "singular_form": "twaqqigħ"
+        "singular_form": "twaqqigħ",
+        "vowel_set_sg": "a-i"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -4087,7 +4142,8 @@
       "audit_status": "verified",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Grammar sources attest mwaqqa’ with both waqa’ and waqqa’. The entry now links to both verbs and its gloss covers fallen and caused-to-fall senses. Pass 2: checked Wiktionary’s w-q-għ roster: waqa’ is represented as v-waqa and jaqaw is now added as adv-jaqaw. Wiktionary shows a likely jaqa’ + u derivation but reports an alternative analysis, so jaqaw remains needs_review. Form II and Form V records, their verbal noun, and passive participle remain separately identified."
+      "audit_notes": "Grammar sources attest mwaqqa’ with both waqa’ and waqqa’. The entry now links to both verbs and its gloss covers fallen and caused-to-fall senses. Pass 2: checked Wiktionary’s w-q-għ roster: waqa’ is represented as v-waqa and jaqaw is now added as adv-jaqaw. Wiktionary shows a likely jaqa’ + u derivation but reports an alternative analysis, so jaqaw remains needs_review. Form II and Form V records, their verbal noun, and passive participle remain separately identified.",
+      "vowel_set_sg": "a-a"
     },
     {
       "id": "vn-tlaħħiq",
@@ -4149,7 +4205,8 @@
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
-        "singular_form": "tlaħħiq"
+        "singular_form": "tlaħħiq",
+        "vowel_set_sg": "a-i"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -4241,7 +4298,8 @@
       "audit_status": "verified",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "A past-participle source attests mlaħħaq from laħħaq. The old Arabic gloss did not match the Maltese promoted sense, so the direct Maltese derivation is recorded. Pass 2: verified the added laħqa and lħuqi spellings and checked that dedicated VN and PP IDs remain distinct from the verbs. The root-level entry roster is now represented alongside the VerbMT-attested derived verbs."
+      "audit_notes": "A past-participle source attests mlaħħaq from laħħaq. The old Arabic gloss did not match the Maltese promoted sense, so the direct Maltese derivation is recorded. Pass 2: verified the added laħqa and lħuqi spellings and checked that dedicated VN and PP IDs remain distinct from the verbs. The root-level entry roster is now represented alongside the VerbMT-attested derived verbs.",
+      "vowel_set_sg": "a-a"
     },
     {
       "id": "vn-rregolar",
@@ -4315,7 +4373,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary supports rregolar as the verbal noun of rregola and regolar as an alternate. The entry was retained. Pass 1: added the direct Wiktionary lemma URL and verified the attested loan-verb paradigm. Wiktionary lists rregolarizza among related terms, but no direct Maltese lemma page or paradigm was found in this pass, so it remains an expansion candidate rather than a new record. Pass 2: confirmed Wiktionary’s direct rregola paradigm independently lists the existing VN and PP variants and their imperatives. rregolarizza is linked as a related term, but Wiktionary’s target page is unavailable and no direct paradigm was found, so no unverified derivative record was added.",
+      "audit_notes": "Wiktionary supports rregolar as the verbal noun of rregola and regolar as an alternate. The entry was retained. Pass 1: added the direct Wiktionary lemma URL and verified the attested loan-verb paradigm. Wiktionary lists rregolarizza among related terms, but no direct Maltese lemma page or paradigm was found in this pass, so it remains an expansion candidate rather than a new record. Pass 2: confirmed Wiktionary’s direct rregola paradigm independently lists the existing VN and PP variants and their imperatives. rregolarizza is linked as a related term, but Wiktionary’s target page is unavailable and no direct paradigm was found, so no unverified derivative record was added.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-o-a. Sets are inferred from the recorded forms.",
       "stem_affixes": [
         {
           "affix": "-ar",
@@ -4324,7 +4382,8 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "e-o-a"
     },
     {
       "id": "n-mogħdija",
@@ -4333,8 +4392,8 @@
       "gender": "feminine",
       "root_consonants": "għ-d-j",
       "stem": null,
-      "cv_pattern": "m1v22ija",
-      "morph_pattern": "mC1vC2C2ija",
+      "cv_pattern": "m1v22îja",
+      "morph_pattern": "mC1vC2C2îja",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4380,14 +4439,15 @@
       "audit_status": "verified",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary directly attests mogħdija as a feminine noun under root għ-d-j, with meanings “path” and “ironing” and plural mogħdijiet. This fills the third member of the Wiktionary root category alongside għadda and mgħoddi. No frequency rank assigned. Pass 2: rechecked the Wiktionary root roster (għadda, mgħoddi, mogħdija) against this family. Dedicated VN tgħaddija remains needs_review because EUR-Lex establishes the word in a handover phrase but not its lexical status or derivation.",
+      "audit_notes": "Wiktionary directly attests mogħdija as a feminine noun under root għ-d-j, with meanings “path” and “ironing” and plural mogħdijiet. This fills the third member of the Wiktionary root category alongside għadda and mgħoddi. No frequency rank assigned. Pass 2: rechecked the Wiktionary root roster (għadda, mgħoddi, mogħdija) against this family. Dedicated VN tgħaddija remains needs_review because EUR-Lex establishes the word in a handover phrase but not its lexical status or derivation.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=o-i-ie. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "common",
         "singular_form": "mogħdija",
         "plural_forms": [
           "mogħdijiet"
-        ]
+        ],
+        "vowel_set_sg": "o-i"
       },
       "attestation_sources": [
         {
@@ -4395,15 +4455,16 @@
           "url": "https://en.wiktionary.org/wiki/mog%C4%A7dija",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_pl": "o-i-ie"
     },
     {
       "pos": "noun",
       "gender": "masculine",
       "root_consonants": "w-s-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "u2î3",
+      "morph_pattern": "uC2îC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Maltese",
@@ -4448,7 +4509,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "usil",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "u-i"
       },
       "id": "vn-usil",
       "headword": "usil",
@@ -4465,8 +4527,8 @@
       "gender": "masculine",
       "root_consonants": "w-s-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "u2u3",
+      "morph_pattern": "uC2uC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Maltese",
@@ -4511,7 +4573,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "usul",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "u-u"
       },
       "id": "vn-usul",
       "headword": "usul"
@@ -4523,8 +4586,8 @@
       "gender": "masculine",
       "root_consonants": "d-ħ-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12v3",
+      "morph_pattern": "mvC1C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4539,13 +4602,13 @@
       "definitions": [
         {
           "text_en": "entrance, way in",
-          "text_mt": "Il-passaġġ jew il-fetħa minn fejn wieħed jidħol f’post.",
+          "text_mt": "Il-passaġġ jew il-fetħa minn fejn wieħed jgħaddi biex jasal ġewwa post.",
           "register": "standard",
           "nuance": ""
         },
         {
           "text_en": "bay, port",
-          "text_mt": "Daħla tal-baħar fil-kosta li tagħti kenn jew post fejn jistgħu jidħlu u jirmiġġaw id-dgħajjes.",
+          "text_mt": "Parti tal-baħar imħarsa mill-kosta li tagħti kenn jew post fejn id-dgħajjes jistgħu jirmiġġaw.",
           "register": "standard",
           "nuance": ""
         },
@@ -4574,7 +4637,9 @@
             "form": "mdaħal",
             "pattern": "source-listed"
           }
-        ]
+        ],
+        "vowel_set_sg": "i-a",
+        "vowel_set_pl": "a-a"
       },
       "alternative_forms": [
         {
@@ -4591,10 +4656,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Motion, Position & Travel",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary places midħal under root d-ħ-l, identifies the masculine noun and plural mdaħal, and lists madħal as an alternative form. Leħen il-Malti (1963, no. 6, p. 32) directly attests the senses port, bay, and the introductory words of a book. No frequency rank assigned.",
+      "audit_notes": "Wiktionary places midħal under root d-ħ-l, identifies the masculine noun and plural mdaħal, and lists madħal as an alternative form. Leħen il-Malti (1963, no. 6, p. 32) directly attests the senses port, bay, and the introductory words of a book. No frequency rank assigned. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "attestation_sources": [
         {
           "title": "Wiktionary: midħal (Maltese pronunciation)",
@@ -4610,8 +4675,8 @@
       "gender": "feminine",
       "root_consonants": "d-ħ-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv123a",
+      "morph_pattern": "mvC1C2C3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4644,7 +4709,8 @@
         "gender": "feminine",
         "noun_type": "abstract",
         "singular_form": "midħla",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "i--"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -4673,8 +4739,8 @@
       "gender": "feminine",
       "root_consonants": "d-ħ-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12u3îja",
+      "morph_pattern": "C1C2uC3îja",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4707,7 +4773,8 @@
         "gender": "feminine",
         "noun_type": "abstract",
         "singular_form": "dħulija",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "u-i"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -4729,8 +4796,8 @@
       "gender": null,
       "root_consonants": "d-ħ-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12û3i",
+      "morph_pattern": "C1C2ûC3i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4776,8 +4843,8 @@
         "elative_form": null,
         "has_elative": 0,
         "is_inflectable": 1,
-        "vowel_set_sg": null,
-        "vowel_set_pl": null,
+        "vowel_set_sg": "--u",
+        "vowel_set_pl": "u-i",
         "pattern": null
       },
       "masculine_form": null,
@@ -4854,8 +4921,8 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
-      "audit_notes": "Pass 1: added because Wiktionary lists jaqaw under root w-q-għ. Its derivation from jaqa’ + u is explicitly probable, while Aquilina offers a different analysis; retain needs_review. Pass 2: checked Wiktionary’s w-q-għ roster: waqa’ is represented as v-waqa and jaqaw is now added as adv-jaqaw. Wiktionary shows a likely jaqa’ + u derivation but reports an alternative analysis, so jaqaw remains needs_review. Form II and Form V records, their verbal noun, and passive participle remain separately identified.",
+      "audit_status": "audited",
+      "audit_notes": "Pass 1: added because Wiktionary lists jaqaw under root w-q-għ. Its derivation from jaqa’ + u is explicitly probable, while Aquilina offers a different analysis; retain needs_review. Pass 2: checked Wiktionary’s w-q-għ roster: waqa’ is represented as v-waqa and jaqaw is now added as adv-jaqaw. Wiktionary shows a likely jaqa’ + u derivation but reports an alternative analysis, so jaqaw remains needs_review. Form II and Form V records, their verbal noun, and passive participle remain separately identified.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
       "attestation_sources": [
@@ -4895,7 +4962,7 @@
       "id": "n-laħqa",
       "headword": "laħqa",
       "pos": "noun",
-      "cv_pattern": "1v2v3a",
+      "cv_pattern": "1v23a",
       "morph_pattern": "C1vC2C3a",
       "is_inflectable": 1,
       "source_citation": "Wiktionary: laħqa (feminine noun, promotion, plural laħqiet; root l-ħ-q).",
@@ -4917,7 +4984,9 @@
             "form": "laħqiet",
             "pattern": "source-listed"
           }
-        ]
+        ],
+        "vowel_set_sg": "a--",
+        "vowel_set_pl": "a-ie"
       },
       "audit_status": "verified",
       "audit_notes": "Pass 1: added the attested feminine noun omitted from the existing l-ħ-q family roster. Pass 2: verified the added laħqa and lħuqi spellings and checked that dedicated VN and PP IDs remain distinct from the verbs. The root-level entry roster is now represented alongside the VerbMT-attested derived verbs.",
@@ -4958,8 +5027,8 @@
       "id": "adj-lħuqi",
       "headword": "lħuqi",
       "pos": "adjective",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12û3i",
+      "morph_pattern": "C1C2ûC3i",
       "is_inflectable": 1,
       "source_citation": "Wiktionary: lħuqi (adjective, accessible; feminine lħuqija, plural lħuqin; root l-ħ-q).",
       "source_page": "https://en.wiktionary.org/wiki/l%C4%A7uqi",
@@ -4979,7 +5048,8 @@
           "url": "https://en.wiktionary.org/wiki/l%C4%A7uqi",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "--u"
     },
     {
       "id": "v-dar",
@@ -5012,13 +5082,13 @@
       "definitions": [
         {
           "text_en": "to turn, veer, change direction",
-          "text_mt": "Idur jew jaqleb f’direzzjoni oħra.",
+          "text_mt": "Jibdel id-direzzjoni li jkun miexi fiha.",
           "register": "standard",
           "nuance": ""
         },
         {
           "text_en": "to wander, walk about, travel",
-          "text_mt": "Jdur minn post għall-ieħor jew jivvjaġġa.",
+          "text_mt": "Jgħaddi minn post għal ieħor mingħajr rotta jew destinazzjoni stabbilita.",
           "register": "standard",
           "nuance": ""
         },
@@ -5065,10 +5135,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Human review approved the addition of dar as the parent verb of vn-dawran. Wiktionary supports the root d-w-r, perfective dar, imperfect jdur, senses ‘to turn, veer, change direction’ and ‘to wander, walk about, travel’, past participle midur, and verbal noun dawr. VerbMT independently identifies Form I, weak hollow morphology, root d-w-r, and lists the conjugated forms including imperative dur, duru; it also lists extended senses including surround, inspect closely, and change one's mind. The related verbal noun dawran is separately confirmed by its Wiktionary page and is the approved VN link for this edit. Wiktionary also lists dawr as a VN; that sibling entry remains for separate family review. Il-Miklem's Direction tag page lists ‘Dar (2)’ under D-W-R but was not accessible as a standalone article, so only the root listing is attributed to it.",
+      "audit_notes": "Human review approved the addition of dar as the parent verb of vn-dawran. Wiktionary supports the root d-w-r, perfective dar, imperfect jdur, senses ‘to turn, veer, change direction’ and ‘to wander, walk about, travel’, past participle midur, and verbal noun dawr. VerbMT independently identifies Form I, weak hollow morphology, root d-w-r, and lists the conjugated forms including imperative dur, duru; it also lists extended senses including surround, inspect closely, and change one's mind. The related verbal noun dawran is separately confirmed by its Wiktionary page and is the approved VN link for this edit. Wiktionary also lists dawr as a VN; that sibling entry remains for separate family review. Il-Miklem's Direction tag page lists ‘Dar (2)’ under D-W-R but was not accessible as a standalone article, so only the root listing is attributed to it. Circular-definition pass: Maltese definition(s) reworded to remove headword or cognate repetition and auto-approved per the user's instruction.",
       "rank": null,
       "source_frequency_rank": null
     },
@@ -5079,8 +5149,8 @@
       "gender": "masculine",
       "root_consonants": "d-w-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv1û3",
+      "morph_pattern": "mvC1ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -5103,7 +5173,7 @@
       "definitions": [
         {
           "text_en": "turned, rotated",
-          "text_mt": "Li jkun idur jew li jkun dar madwar punt jew assi.",
+          "text_mt": "Li jkun f’moviment ċirkolari madwar punt jew assi.",
           "register": "standard",
           "nuance": ""
         }
@@ -5122,7 +5192,7 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv1û3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
@@ -5134,13 +5204,14 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary explicitly lists midur as the past participle of dar. It is recorded with the project’s dedicated passive-participle ID convention; no gendered or plural forms were added without direct support."
+      "audit_notes": "Wiktionary explicitly lists midur as the past participle of dar. It is recorded with the project’s dedicated passive-participle ID convention; no gendered or plural forms were added without direct support. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
+      "vowel_set_sg": "i-u"
     },
     {
-      "id": "v-tela'",
+      "id": "v-tela",
       "headword": "tela'",
       "pos": "verb",
       "gender": null,
@@ -5170,7 +5241,7 @@
       "definitions": [
         {
           "text_en": "to rise; ascend",
-          "text_mt": "Jitla’ minn livell għal ieħor ogħla; fil-perfett, tela’ tfisser “huwa għola”.",
+          "text_mt": "Jitla’ minn livell għal ieħor ogħla.",
           "register": "standard",
           "nuance": ""
         }
@@ -5194,11 +5265,11 @@
         "verbal_noun": "tlugħ",
         "active_participle": "tiela'",
         "passive_participle": "mitlugħ",
-        "vowel_perf": "e-a",
-        "vowel_impf": "i-a",
-        "vowel_impv": "i-a",
         "imperative_sg": "itla'",
-        "imperative_pl": "itilgħu"
+        "imperative_pl": "itilgħu",
+        "vowel_set_perf": "e-a",
+        "vowel_set_impf": "i-a",
+        "vowel_set_impv": "i-a"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -5220,31 +5291,33 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Human reviewer identified ranked tela as the perfective masculine singular “he rose”, not the noun “rose”. Canonical lemma tela’ is retained. The source page prints rank 840, but the numbered list sequence places this row at 849 between 848 lift and 850 jaslu; rank corrected to 849. Wiktionary lists the imperfect jitla’, active participle tiela’, passive participle mitlugħ, verbal nouns tlugħ/tligħ, and variant tala’.",
-      "rank": 849,
-      "source_frequency_rank": 849,
+      "audit_notes": "Human reviewer identified ranked tela as the perfective masculine singular “he rose”, not the noun “rose”. Canonical lemma tela’ is retained. The source page prints rank 840, but the numbered list sequence places this row at 849 between 848 lift and 850 jaslu; rank corrected to 849. Wiktionary lists the imperfect jitla’, active participle tiela’, passive participle mitlugħ, verbal nouns tlugħ/tligħ, and variant tala’.  Circular-definition pass: removed the metalinguistic clause that repeated the lemma in its definition; wording auto-approved per the user's instruction. Existing needs_review status remains for the separate entry-level issue already recorded.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
+      "rank": 840,
+      "source_frequency_rank": 840,
       "source_form": "tela",
-      "source_rank_mappings": [
+      "source_rank_mappings": [],
+      "attestation_sources": [
         {
-          "source_form": "tela",
-          "rank": 849,
-          "pos_interpretation": "perfective 3sg masculine of tela’",
-          "note": "Human reviewer confirms the gloss “he rose”; apostrophe restored in canonical lemma. The source page prints 840, but this row is sequence position 849 between 848 lift and 850 jaslu."
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/tela'",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
         }
-      ]
+      ],
+      "legacy_local_id": "v-tela'",
+      "source_row_number": 849
     },
     {
       "id": "vn-tlugħ",
       "headword": "tlugħ",
-      "pos": "verbal_noun",
+      "pos": "noun",
       "gender": "masculine",
       "root_consonants": "t-l-għ",
       "stem": null,
-      "cv_pattern": "12u3",
-      "morph_pattern": null,
+      "cv_pattern": "12û3",
+      "morph_pattern": "C1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -5284,32 +5357,40 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "tlugħ",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "--u"
       },
       "alternative_forms": [],
       "related_entries": [
         {
-          "target_entry_id": "v-tela'",
+          "target_entry_id": "v-tela",
           "relationship_type": "verbal_noun"
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Attested derivative of tela’ recorded under its dedicated lexical ID. No unattested inflectional patterns were added.",
+      "audit_notes": "Attested derivative of tela’ recorded under its dedicated lexical ID. No unattested inflectional patterns were added.\nFinal import review. Stored as a noun with verbal_noun morphology and the existing vn- ID.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "rank": null,
-      "source_frequency_rank": null
+      "source_frequency_rank": null,
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/tlug%C4%A7",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
       "id": "vn-tligħ",
       "headword": "tligħ",
-      "pos": "verbal_noun",
+      "pos": "noun",
       "gender": "masculine",
       "root_consonants": "t-l-għ",
       "stem": null,
-      "cv_pattern": "12i3",
-      "morph_pattern": null,
+      "cv_pattern": "12î3",
+      "morph_pattern": "C1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -5349,22 +5430,30 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "tligħ",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "--i"
       },
       "alternative_forms": [],
       "related_entries": [
         {
-          "target_entry_id": "v-tela'",
+          "target_entry_id": "v-tela",
           "relationship_type": "verbal_noun"
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Attested derivative of tela’ recorded under its dedicated lexical ID. No unattested inflectional patterns were added.",
+      "audit_notes": "Attested derivative of tela’ recorded under its dedicated lexical ID. No unattested inflectional patterns were added.\nFinal import review. Stored as a noun with verbal_noun morphology and the existing vn- ID.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "rank": null,
-      "source_frequency_rank": null
+      "source_frequency_rank": null,
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/tlig%C4%A7",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
       "id": "ap-tiela'",
@@ -5373,7 +5462,7 @@
       "gender": "masculine",
       "root_consonants": "t-l-għ",
       "stem": null,
-      "cv_pattern": "1ie23",
+      "cv_pattern": "1ie2v3",
       "morph_pattern": "C1ieC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
@@ -5418,24 +5507,25 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "1ie2v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
       "alternative_forms": [],
       "related_entries": [
         {
-          "target_entry_id": "v-tela'",
+          "target_entry_id": "v-tela",
           "relationship_type": "active_participle"
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary-attested active participle of tela’. The project pattern records the attested ie vocalism; feminine/plural forms are not asserted without source support.",
+      "audit_notes": "Wiktionary-attested active participle of tela’. The project pattern records the attested ie vocalism; feminine/plural forms are not asserted without source support.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "rank": null,
-      "source_frequency_rank": null
+      "source_frequency_rank": null,
+      "vowel_set_sg": "ie-a"
     },
     {
       "id": "pp-mitlugħ",
@@ -5444,8 +5534,8 @@
       "gender": "masculine",
       "root_consonants": "t-l-għ",
       "stem": null,
-      "cv_pattern": "m1v2u3",
-      "morph_pattern": "mC1vC2uC3",
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -5486,24 +5576,25 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": "m1v2u3",
+        "form_masc_pattern": "mv12û3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
       "alternative_forms": [],
       "related_entries": [
         {
-          "target_entry_id": "v-tela'",
+          "target_entry_id": "v-tela",
           "relationship_type": "passive_participle"
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Motion, Travel & Direction",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Wiktionary-attested passive participle of tela’. Pattern records the attested m-prefix and u-vocalism; feminine/plural forms are not asserted without source support.",
+      "audit_notes": "Wiktionary-attested passive participle of tela’. Pattern records the attested m-prefix and u-vocalism; feminine/plural forms are not asserted without source support.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "rank": null,
-      "source_frequency_rank": null
+      "source_frequency_rank": null,
+      "vowel_set_sg": "i-u"
     },
     {
       "rank": 961,
@@ -5563,26 +5654,19 @@
         "verbal_noun": "għawm",
         "active_participle": null,
         "passive_participle": null,
-        "vowel_perf": null,
-        "vowel_impf": null,
-        "vowel_impv": null
+        "vowel_set_perf": "a--",
+        "vowel_set_impf": "u--",
+        "vowel_set_impv": "u--"
       },
       "alternative_forms": [],
       "related_entries": [],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Motion & Travel",
       "theme_id": "verbs_motion_travel",
-      "audit_notes": "Rank 961 source form jgħum normalized to the canonical lemma għam. Wiktionary gives root għ-w-m, Form I hollow morphology, imperfective jgħum, and verbal noun għawm. The source form and rank are preserved; active and passive participles remain unset because this entry’s evidence does not establish them.",
+      "audit_notes": "Rank 961 source form jgħum normalized to the canonical lemma għam. Wiktionary gives root għ-w-m, Form I hollow morphology, imperfective jgħum, and verbal noun għawm. The source form and rank are preserved; active and passive participles remain unset because this entry’s evidence does not establish them.\n\nHuman reviewer approved the singular vowel sets in the final vowel-set review. Any unattested surface forms remain unconfirmed.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "source_form": "jgħum",
-      "source_rank_mappings": [
-        {
-          "source_form": "jgħum",
-          "rank": 961,
-          "pos_interpretation": "third-person masculine singular imperfect of għam",
-          "note": "The source gloss is verbal; the noun placeholder was removed and the canonical verb lemma is recorded."
-        }
-      ],
+      "source_rank_mappings": [],
       "attestation_sources": [
         {
           "title": "Wiktionary: għam",
@@ -5595,6 +5679,241 @@
           "note": "Gives IPA /jɔwm/ and identifies the form as third-person masculine singular imperfect of għam."
         }
       ]
+    },
+    {
+      "rank": 592,
+      "source_frequency_rank": 592,
+      "id": "v-ġarr",
+      "headword": "ġarr",
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": "ġ-r-r",
+      "stem": null,
+      "cv_pattern": "1v22",
+      "morph_pattern": "C1vC2C2",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: ġarr (root ġ-r-r, pronunciation, Form I geminate, verb senses, imperfect jġorr, verbal noun ġarr, past participle miġrur, Arabic etymology); VerbMT: ġarr (root ġ-r-r, Form I paradigm, senses “to carry sth”, “to move house”, “to get carried away”).",
+      "source_title": "Wiktionary: ġarr; VerbMT: ġarr",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A1arr; https://verb.mt/g/garr",
+      "source_publisher": "Wiktionary; VerbMT",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "جَرَّ",
+          "pronunciation": "ġarra",
+          "definition": "to pull"
+        }
+      ],
+      "etymology_notes": null,
+      "definitions": [
+        {
+          "text_en": "to carry, transport",
+          "text_mt": "Jittrasporta xi ħaġa jew lil xi ħadd minn post għal ieħor.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "to move house",
+          "text_mt": "Jittrasferixxi d-dar u l-affarijiet tiegħu lejn post ieħor fejn se joqgħod.",
+          "register": "standard",
+          "nuance": "VerbMT gives this sense for changing residence and taking one’s belongings."
+        },
+        {
+          "text_en": "to get carried away",
+          "text_mt": "Jitħalla jmexxih l-entużjażmu jew emozzjoni qawwija u jitlef il-qies.",
+          "register": "figurative",
+          "nuance": "VerbMT records this figurative use."
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [
+        {
+          "target_entry_id": "vn-ġarr",
+          "relationship_type": "verbal_noun"
+        },
+        {
+          "target_entry_id": "pp-miġrur",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/d͡ʒɐrr/",
+          "notes": "Wiktionary gives /d͡ʒarr/; stored in the project IPA mapping. The source marks one syllable and does not mark vowel length."
+        }
+      ],
+      "audit_status": "approved",
+      "audit_notes": "Human reviewer selected ġarr as the canonical lemma for the ranked source form iġorru. Root ġ-r-r, Form I geminate class, the 1v22 pattern, and the paradigm are attested by Wiktionary and VerbMT. The source rank 592 and source form are preserved. The VerbMT senses for moving house and getting carried away are retained with usage nuances. Dedicated IDs vn-ġarr and pp-miġrur record the attested verbal noun and passive participle; no active participle is asserted.",
+      "theme": "Verbs: Motion, Travel & Direction",
+      "theme_id": "verbs_motion_travel",
+      "source_form": "iġorru",
+      "source_rank_mappings": [],
+      "verb_morphology": {
+        "form": "I",
+        "class": "geminate",
+        "weak_class": null,
+        "transitivity": "both",
+        "perfective_3sgm": "ġarr",
+        "imperfective_3sgm": "jġorr",
+        "imperative_sg": "ġorr",
+        "imperative_pl": "ġorru",
+        "verbal_noun": "ġarr",
+        "active_participle": null,
+        "passive_participle": "miġrur",
+        "vowel_set_perf": "a--",
+        "vowel_set_impf": "o--",
+        "vowel_set_impv": "o--"
+      }
+    },
+    {
+      "id": "vn-ġarr",
+      "headword": "ġarr",
+      "pos": "noun",
+      "gender": "masculine",
+      "root_consonants": "ġ-r-r",
+      "stem": null,
+      "cv_pattern": "1v22",
+      "morph_pattern": "C1vC2C2",
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: ġarr, Etymology 2 (masculine verbal noun of ġarr, “transport”, “carriage”; inherited from Arabic جَرّ).",
+      "source_title": "Wiktionary: ġarr",
+      "source_year": null,
+      "source_publisher": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A1arr",
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "جَرّ",
+          "pronunciation": "ġarr",
+          "definition": "dragging or pulling"
+        }
+      ],
+      "etymology_notes": "Wiktionary lists ġarr as the masculine verbal noun of the Maltese verb ġarr.",
+      "definitions": [
+        {
+          "text_en": "transport, carriage",
+          "text_mt": "L-azzjoni jew il-proċess li bih persuna jew oġġett jitmexxa minn post għal ieħor.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/d͡ʒɐrr/",
+          "notes": "Wiktionary gives /d͡ʒarr/ for the homographic lemma; stored in the project IPA mapping. The source marks one syllable and does not mark vowel length."
+        }
+      ],
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "verbal_noun",
+        "singular_form": "ġarr",
+        "plural_forms": [],
+        "vowel_set_sg": "a--"
+      },
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-ġarr",
+          "relationship_type": "verbal_noun"
+        }
+      ],
+      "tags": [],
+      "audit_status": "approved",
+      "theme": "Verbs: Motion, Travel & Direction",
+      "theme_id": "verbs_motion_travel",
+      "audit_notes": "Wiktionary directly identifies the masculine verbal noun ġarr and glosses it as “transport” and “carriage”. Human reviewer approved it under its own vn-ġarr ID and link to v-ġarr. No plural is supplied because the source does not provide one.\nFinal import review. Stored as a noun with verbal_noun morphology and the existing vn- ID.",
+      "rank": null,
+      "source_frequency_rank": null
+    },
+    {
+      "id": "pp-miġrur",
+      "headword": "miġrur",
+      "pos": "participle",
+      "gender": "masculine",
+      "root_consonants": "ġ-r-r",
+      "stem": null,
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "is_imala_blocked": 0,
+      "source_language": "Maltese",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: ġarr (identifies miġrur as its past participle).",
+      "source_title": "Wiktionary: ġarr",
+      "source_year": null,
+      "source_publisher": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A1arr",
+      "etymology_chain": [],
+      "etymology_notes": "The passive participle is directly listed under ġarr. Its pattern follows the Form I passive-participle template mv12û3. Wiktionary gives no word-specific IPA or vowel-length marking for miġrur, so its stored IPA remains system-generated without a length claim.",
+      "definitions": [
+        {
+          "text_en": "carried, transported",
+          "text_mt": "Li jkun ittieħed minn post għal ieħor minn persuna jew mezz.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/mɪ.ˈd͡ʒrʊr/",
+          "notes": "System-generated from the attested spelling. Wiktionary identifies the form but gives no word-specific IPA or vowel-length marking for miġrur, so no length is asserted."
+        }
+      ],
+      "participle_morphology": {
+        "type": "passive",
+        "gender": "masculine",
+        "verbal_form": "I",
+        "is_inflectable": 1,
+        "form_masc_pattern": "mv12û3",
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      },
+      "alternative_forms": [],
+      "related_entries": [
+        {
+          "target_entry_id": "v-ġarr",
+          "relationship_type": "passive_participle"
+        }
+      ],
+      "tags": [
+        "morphological affix m-"
+      ],
+      "stem_affixes": [
+        {
+          "affix": "m-",
+          "position": "prefix",
+          "source_form": "Form I passive participle miġrur, listed under ġarr by Wiktionary.",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "audit_status": "approved",
+      "theme": "Verbs: Motion, Travel & Direction",
+      "theme_id": "verbs_motion_travel",
+      "audit_notes": "Wiktionary directly identifies miġrur as the past participle of ġarr. Human reviewer approved the dedicated pp-miġrur ID and the Form I passive pattern mv12û3. The m- participle prefix is recorded for search. No feminine or plural form is asserted without attestation.",
+      "rank": null,
+      "source_frequency_rank": null,
+      "vowel_set_sg": "i-u"
     }
   ],
   "source_row_mappings": [

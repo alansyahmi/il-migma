@@ -131,8 +131,8 @@ export async function onRequestPost({ request, env }) {
             }
 
             await client.execute({
-                sql: 'UPDATE roots SET etymology = ?, updated_at = ? WHERE id = ? OR LOWER(consonants) = LOWER(?)',
-                args: [JSON.stringify(normalized), now(), row.id, row.consonants],
+                sql: 'UPDATE roots SET etymology = ?, updated_at = ? WHERE id = ?',
+                args: [JSON.stringify(normalized), now(), row.id],
             });
             updated += 1;
             if (updated <= 20) {

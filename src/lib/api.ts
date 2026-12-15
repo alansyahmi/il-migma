@@ -158,6 +158,7 @@ export async function apiSearch(
         searchLemma?: boolean;
         searchWordForms?: boolean;
         searchEnglishGloss?: boolean;
+        pluralType?: 'broken' | 'sound' | 'both';
         includeSuggested?: boolean;
         includePending?: boolean;
         recent?: boolean;
@@ -208,6 +209,7 @@ export async function apiSearch(
     if (opts.searchLemma) params.set('lemma', 'true');
     if (opts.searchWordForms) params.set('word_forms', 'true');
     if (opts.searchEnglishGloss) params.set('gloss', 'true');
+    if (opts.pluralType) params.set('plural_type', opts.pluralType);
     if (opts.includeSuggested) params.set('suggested', 'true');
     if (opts.random) params.set('random', opts.random);
     if (opts.regex) params.set('regex', 'true');
@@ -903,50 +905,12 @@ export async function adminGetRoot(token: string, id: string) {
     }
 }
 
-export async function adminCreateRoot(token: string, data: any) {
-    try {
-        return await apiFetch('/api/admin/roots', {
-            method: 'POST',
-            headers: { Authorization: `Bearer ${token}` },
-            body: JSON.stringify(data),
-        });
-    } catch (err: any) {
-        const consonants = String(data.consonants || '').trim();
-        const id = String(data.id || '').trim() || `root-${consonants.replace(/\s+/g, '-').replace(/[^a-z0-9\u0127\u0126\u010b\u010a\u0121\u0120\u017c\u017b\u0127-]/gi, '')}`;
-        const existingIdx = DEBUG_ROOTS.findIndex((r) => r.id === id || r.consonants === consonants);
-        if (existingIdx >= 0 && !data.force) {
-            throw new Error('DUPLICATE_CONSONANTS');
-        }
-        let glosses: Array<{ en?: string; mt?: string }> = [];
-        if (Array.isArray(data.glosses)) {
-            glosses = data.glosses;
-        } else if (typeof data.gloss === 'string') {
-            try { glosses = JSON.parse(data.gloss); } catch {}
-        }
-        const newRoot: any = {
-            id,
-            consonants,
-            consonant_array: Array.isArray(data.consonant_array) ? data.consonant_array : (consonants.includes('-') ? consonants.split('-') : consonants.split('')),
-            gloss_en: glosses[0]?.en || data.gloss_en || (typeof data.gloss === 'string' && !data.gloss.startsWith('[') ? data.gloss : ''),
-            gloss_mt: glosses[0]?.mt || data.gloss_mt || '',
-            type: data.type || 'Semitic',
-            strength: data.strength || 'strong',
-            weak_class: data.weak_class || 'none',
-            vowel_set_perf: data.vowel_set_perf || 'a-a',
-            vowel_set_impf: data.vowel_set_impf || 'i-a',
-            vowel_set_imp: data.vowel_set_imp || 'i-a',
-            is_imala_blocked: data.is_imala_blocked,
-            source: data.source || undefined,
-            tags: Array.isArray(data.tags) ? data.tags : typeof data.tags === 'string' ? (data.tags.startsWith('[') ? JSON.parse(data.tags) : data.tags.split(',').map((t: string) => t.trim()).filter(Boolean)) : [],
-            ...data,
-        };
-        if (existingIdx >= 0) {
-            DEBUG_ROOTS[existingIdx] = newRoot;
-        } else {
-            DEBUG_ROOTS.push(newRoot);
-        }
-        return { ok: true, root: newRoot, message: 'Saved to local debug roots' };
-    }
+export function adminCreateRoot(token: string, data: Record<string, unknown>) {
+    return apiFetch<{ id: string; created: boolean }>('/api/admin/roots', {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${token}` },
+        body: JSON.stringify(data),
+    });
 }
 
 export async function adminUpdateRootHiddenForms(token: string, id: string, hiddenForms: string[]) {

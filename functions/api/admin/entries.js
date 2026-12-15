@@ -19,6 +19,8 @@ import { ensureTagsTables, syncEntryTags } from '../../../src/lib/entryTags.ts';
 import { ensureStemsTable, syncStemMorphology } from '../../../src/lib/stemMorphology.ts';
 import { ADJECTIVE_ENTRY_TOP_LEVEL_STRIP_FIELDS } from '../../../src/lib/adminSchema.ts';
 import { hydrateEntryRow, ENTRY_MORPHOLOGY_JOINS, ENTRY_MORPHOLOGY_SELECT } from '../../../src/lib/entryHydration.ts';
+import { executeBatch, executeSqlScript, executeSqlStatementsBestEffort } from '../../../src/lib/dbBatch.ts';
+import { syncAlternativeForms } from '../../../src/lib/entryAlternativeForms.ts';
 
 const ENTRY_ADJECTIVE_WRITE_BLOCKLIST = ADJECTIVE_ENTRY_TOP_LEVEL_STRIP_FIELDS;
 
@@ -69,85 +71,6 @@ function n(val) {
 
 // ── CRUD Helpers ─────────────────────────────────────────────────────────────
 
-async function syncAlternativeForms(client, entryId, body) {
-    if (!Array.isArray(body.alternative_forms)) return;
-
-    // ── 1. Remove old forward rows for this entry ──────────────────────────
-    await client.execute({
-        sql: "DELETE FROM alternative_forms WHERE entry_id = ?",
-        args: [entryId]
-    });
-
-    // ── 2. Remove stale reciprocal rows that pointed BACK at entryId ──────
-    await client.execute({
-        sql: "DELETE FROM alternative_forms WHERE target_entry_id = ?",
-        args: [entryId]
-    });
-    // Backward compatibility for legacy reciprocal IDs
-    await client.execute({
-        sql: "DELETE FROM alternative_forms WHERE id LIKE ?",
-        args: [`alt_%::${entryId}`]
-    });
-
-    const currentHeadwordRes = await client.execute({
-        sql: "SELECT headword FROM entries WHERE id = ?",
-        args: [entryId]
-    });
-    const currentHeadword = currentHeadwordRes.rows[0]?.headword || '';
-
-    for (let i = 0; i < body.alternative_forms.length; i++) {
-        const item = body.alternative_forms[i];
-        if (!item) continue;
-
-        const isObj = typeof item === 'object';
-        const headword = String(isObj ? (item.headword || '') : item).trim();
-        if (!headword) continue;
-
-        const type = isObj ? (item.type || 'orthographic') : 'orthographic';
-        const notes = isObj && item.notes ? String(item.notes).trim() : null;
-        let targetEntryId = isObj ? (item.target_entry_id || null) : null;
-
-        // If targetEntryId was not explicitly set, but item.id was a valid entry ID (and not an alt_* ID)
-        if (!targetEntryId && isObj && item.has_lemma_entry && item.id && !item.id.startsWith('alt_')) {
-            targetEntryId = String(item.id).trim();
-        }
-
-        // Verify targetEntryId if specified
-        if (targetEntryId) {
-            const check = await client.execute({
-                sql: "SELECT id FROM entries WHERE id = ?",
-                args: [targetEntryId]
-            });
-            if (check.rows.length === 0) {
-                targetEntryId = null;
-            }
-        }
-
-        // ── Forward row (entryId → alt) ──────────────────────────────────
-        let rowId = isObj && item.id && String(item.id).startsWith(`alt_${entryId}::`)
-            ? item.id
-            : `alt_${entryId}::${targetEntryId || uid()}`;
-
-        await client.execute({
-            sql: `INSERT INTO alternative_forms (id, entry_id, headword, type, notes, target_entry_id, sort_order)
-                  VALUES (?, ?, ?, ?, ?, ?, ?)
-                  ON CONFLICT(id) DO UPDATE SET headword = excluded.headword, type = excluded.type, notes = excluded.notes, target_entry_id = excluded.target_entry_id, sort_order = excluded.sort_order`,
-            args: [rowId, entryId, headword, type, notes, targetEntryId, i]
-        });
-
-        // ── Reciprocal row: only if targetEntryId is a distinct real entry ─
-        if (targetEntryId && targetEntryId !== entryId && currentHeadword) {
-            const reciprocalId = `alt_${targetEntryId}::${entryId}`;
-            await client.execute({
-                sql: `INSERT INTO alternative_forms (id, entry_id, headword, type, notes, target_entry_id, sort_order)
-                      VALUES (?, ?, ?, ?, ?, ?, ?)
-                      ON CONFLICT(id) DO UPDATE SET headword = excluded.headword, type = excluded.type, notes = excluded.notes, target_entry_id = excluded.target_entry_id`,
-                args: [reciprocalId, targetEntryId, currentHeadword, type, notes, entryId, 0]
-            });
-        }
-    }
-}
-
 async function renameEntryReferences(tx, oldId, newId) {
     const tablesToMove = [
         'subentries',
@@ -155,12 +78,11 @@ async function renameEntryReferences(tx, oldId, newId) {
         'dialect_variants',
         'entry_diminutives',
     ];
-    for (const table of tablesToMove) {
-        await tx.execute({
-            sql: `UPDATE ${table} SET entry_id = ? WHERE entry_id = ?`,
-            args: [newId, oldId]
-        });
-    }
+    const moveStatements = tablesToMove.map((table) => ({
+        sql: `UPDATE ${table} SET entry_id = ? WHERE entry_id = ?`,
+        args: [newId, oldId],
+    }));
+    await executeBatch(tx, moveStatements);
 
     const tablesToReplace = [
         'phonetics',
@@ -172,22 +94,20 @@ async function renameEntryReferences(tx, oldId, newId) {
         'noun_morphology',
         'participle_morphology',
     ];
-    for (const table of tablesToReplace) {
-        await tx.execute({
-            sql: `DELETE FROM ${table} WHERE entry_id = ?`,
-            args: [oldId]
-        });
-    }
+    const replaceStatements = tablesToReplace.map((table) => ({
+        sql: `DELETE FROM ${table} WHERE entry_id = ?`,
+        args: [oldId],
+    }));
+    await executeBatch(tx, replaceStatements);
 
     // Special cases
-    await tx.execute({
+    await executeBatch(tx, [{
         sql: "DELETE FROM entry_relationships WHERE entry_id = ?",
         args: [oldId]
-    });
-    await tx.execute({
+    }, {
         sql: "UPDATE entry_relationships SET target_entry_id = ? WHERE target_entry_id = ?",
         args: [newId, oldId]
-    });
+    }]);
 }
 
 function normalizeDbBoolean(value) {
@@ -209,30 +129,33 @@ export async function getEntryTableColumns(client) {
     const columns = (tableInfo.rows || []).map((r) => r.name);
     const existing = new Set(columns);
 
-    if (!existing.has('usage_notes')) {
-        try {
-            await client.execute("ALTER TABLE entries ADD COLUMN usage_notes TEXT");
-            columns.push('usage_notes');
-        } catch (error) {
-            const message = String(error?.message || error || '').toLowerCase();
-            if (!message.includes('duplicate column name') && !message.includes('already exists')) {
-                console.warn('Could not self-heal entries.usage_notes column:', error?.message || error);
-            } else {
-                columns.push('usage_notes');
-            }
-        }
-    }
+    const missingColumns = [
+        ['usage_notes', 'ALTER TABLE entries ADD COLUMN usage_notes TEXT'],
+        ['morphological_form_metadata', 'ALTER TABLE entries ADD COLUMN morphological_form_metadata TEXT'],
+    ].filter(([column]) => !existing.has(column));
 
-    if (!existing.has('morphological_form_metadata')) {
+    if (missingColumns.length > 0) {
         try {
-            await client.execute("ALTER TABLE entries ADD COLUMN morphological_form_metadata TEXT");
-            columns.push('morphological_form_metadata');
-        } catch (error) {
-            const message = String(error?.message || error || '').toLowerCase();
-            if (!message.includes('duplicate column name') && !message.includes('already exists')) {
-                console.warn('Could not self-heal entries.morphological_form_metadata column:', error?.message || error);
-            } else {
-                columns.push('morphological_form_metadata');
+            await executeSqlScript(client, missingColumns.map(([, sql]) => sql));
+            columns.push(...missingColumns.map(([column]) => column));
+        } catch (scriptError) {
+            const scriptMessage = String(scriptError?.message || scriptError || '').toLowerCase();
+            if (scriptMessage.includes('subrequest')) throw scriptError;
+
+            // The script may have applied a prefix before encountering a concurrent
+            // duplicate-column change. Retry individually to preserve self-healing.
+            for (const [column, sql] of missingColumns) {
+                try {
+                    await client.execute(sql);
+                    columns.push(column);
+                } catch (error) {
+                    const message = String(error?.message || error || '').toLowerCase();
+                    if (message.includes('duplicate column name') || message.includes('already exists')) {
+                        columns.push(column);
+                    } else {
+                        console.warn(`Could not self-heal entries.${column} column:`, error?.message || error);
+                    }
+                }
             }
         }
     }
@@ -273,16 +196,14 @@ export async function ensureAlternativeFormsTable(client) {
         `);
         const tableInfo = await client.execute("PRAGMA table_info(alternative_forms)");
         const existing = new Set((tableInfo.rows || []).map((r) => r.name));
-        if (!existing.has('notes')) {
-            try { await client.execute("ALTER TABLE alternative_forms ADD COLUMN notes TEXT"); } catch {}
-        }
-        if (!existing.has('target_entry_id')) {
-            try { await client.execute("ALTER TABLE alternative_forms ADD COLUMN target_entry_id TEXT"); } catch {}
-        }
-        if (!existing.has('sort_order')) {
-            try { await client.execute("ALTER TABLE alternative_forms ADD COLUMN sort_order INTEGER NOT NULL DEFAULT 0"); } catch {}
-        }
-    } catch {
+        const missingColumns = [];
+        if (!existing.has('notes')) missingColumns.push('ALTER TABLE alternative_forms ADD COLUMN notes TEXT');
+        if (!existing.has('target_entry_id')) missingColumns.push('ALTER TABLE alternative_forms ADD COLUMN target_entry_id TEXT');
+        if (!existing.has('sort_order')) missingColumns.push('ALTER TABLE alternative_forms ADD COLUMN sort_order INTEGER NOT NULL DEFAULT 0');
+        await executeSqlStatementsBestEffort(client, missingColumns, () => {});
+    } catch (error) {
+        const message = String(error?.message || error || '').toLowerCase();
+        if (message.includes('subrequest')) throw error;
         // Best effort
     }
 }
@@ -427,15 +348,15 @@ export async function ensureLexicalSources(client) {
             )
         `);
 
-        for (const s of KNOWN_LEXICAL_SOURCES) {
-            await client.execute({
+        await executeBatch(client, KNOWN_LEXICAL_SOURCES.map((s) => ({
                 sql: `INSERT OR IGNORE INTO lexical_sources
                       (id, name, full_title, author, year, publisher, reliability_weight, source_type, url)
                       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
                 args: [s.id, s.name, s.full_title, s.author, s.year, s.publisher, s.reliability_weight, s.source_type, s.url],
-            });
-        }
-    } catch {
+            })));
+    } catch (error) {
+        const message = String(error?.message || error || '').toLowerCase();
+        if (message.includes('subrequest')) throw error;
         // Best effort schema and seeding
     }
 }
@@ -486,6 +407,20 @@ function buildEntryWriteRecord(body, entryColumns, entryPos, allowsCommonGender 
 
 async function upsertEntryRow(tx, body, entryColumns, entryId, allowsCommonGender = false) {
     const record = buildEntryWriteRecord(body, entryColumns, body.pos, allowsCommonGender);
+    if (body.root_id) {
+        if (!entryColumns.includes('root_id')) throw new Error('Apply the entry root ID migration before assigning a root.');
+        const result = await tx.execute({
+            sql: 'SELECT consonants FROM roots WHERE id = ?',
+            args: [String(body.root_id).trim().normalize('NFC')],
+        });
+        const root = result.rows[0];
+        if (!root) throw new Error(`Unknown root ID: ${body.root_id}`);
+        if (record.root_consonants && record.root_consonants.toLowerCase().normalize('NFC') !== root.consonants) {
+            throw new Error(`Root ${body.root_id} has consonants ${root.consonants}.`);
+        }
+        record.root_id = String(body.root_id).trim().normalize('NFC');
+        record.root_consonants = root.consonants;
+    }
     const writeColumns = Object.keys(record);
     const insertColumns = ['id', 'created_at', 'updated_at', ...writeColumns];
     const insertPlaceholders = insertColumns.map(() => '?').join(', ');
@@ -644,14 +579,15 @@ async function persistEntryRecord(client, {
         await syncAlternativeForms(tx, entryId, writeBody);
 
         if (Array.isArray(writeBody.phonetics)) {
-            await tx.execute({ sql: 'DELETE FROM phonetics WHERE entry_id = ?', args: [entryId] });
+            const phoneticStatements = [{ sql: 'DELETE FROM phonetics WHERE entry_id = ?', args: [entryId] }];
             for (const ph of writeBody.phonetics) {
                 if (!ph.ipa) continue;
-                await tx.execute({
+                phoneticStatements.push({
                     sql: `INSERT INTO phonetics (id, entry_id, ipa, dialect, notes) VALUES (?, ?, ?, ?, ?)`,
                     args: [uid(), entryId, ph.ipa, ph.dialect || 'Standard', ph.notes || null],
                 });
             }
+            await executeBatch(tx, phoneticStatements);
         }
 
         if (previousId && previousId !== entryId) {
@@ -711,6 +647,7 @@ const ENTRY_WRITE_FIELD_ALLOWLIST = new Set([
     'pos',
     'gender',
     'root_consonants',
+    'root_id',
     'stem',
     'is_loanword',
     'source_language',
@@ -971,6 +908,7 @@ export function buildAdminListQuery({ q = '', pos = '', letter = '', auditStatus
         e.created_at,
         e.updated_at,
         e.root_consonants,
+        e.root_id,
         e.stem,
         e.etymology_chain,
         e.definitions,
@@ -1216,6 +1154,7 @@ export async function onRequestGet({ request, env }) {
                 created_at: row.created_at,
                 updated_at: row.updated_at || undefined,
                 root_consonants: row.root_consonants || undefined,
+                root_id: row.root_id || undefined,
                 stem: row.stem || undefined,
                 arabic,
                 etymology_chain,

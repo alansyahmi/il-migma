@@ -1,3 +1,4 @@
+import { ENTRY_ROOT_JOIN } from '../lib/entryRoot.js';
 /**
  * GET /api/search?q=<query>&pos=<pos>&limit=<n>&offset=<n>
  * Full-text search against Turso entries_fts.
@@ -15,6 +16,23 @@ import { malteseLower, malteseLowerSql } from '../lib/malteseSql.js';
 const CANONICAL_GENDERS = new Set(['masculine', 'feminine', 'common', 'neutral']);
 const VERB_STRENGTH_FILTERS = new Set(['strong', 'strong-hybrid', 'weak', 'geminated', 'doubled']);
 const VERB_WEAK_CLASS_FILTERS = new Set(['assimilative', 'hollow', 'defective']);
+const PLURAL_TYPE_FILTERS = new Set(['broken', 'sound', 'both']);
+
+function hasPluralFormsSql(column) {
+    const value = `COALESCE(${column}, '')`;
+    return `(
+        EXISTS (
+            SELECT 1
+            FROM json_each(CASE WHEN json_valid(${value}) THEN ${value} ELSE '[]' END) AS plural_row
+            WHERE TRIM(CASE
+                WHEN plural_row.type = 'object' THEN COALESCE(json_extract(plural_row.value, '$.form'), '')
+                WHEN plural_row.type = 'text' THEN plural_row.value
+                ELSE ''
+            END) <> ''
+        )
+        OR (NOT json_valid(${value}) AND TRIM(${value}) <> '')
+    )`;
+}
 
 function normalizeSuffixToken(value) {
     return String(value || '')
@@ -69,6 +87,8 @@ export async function onRequestGet({ request, env }) {
     const requestedGender = ['common', 'comm', 'c', 'mf', 'both'].includes(rawGender) ? 'common' : rawGender;
     const gender = CANONICAL_GENDERS.has(requestedGender) ? requestedGender : '';
     const rootId = url.searchParams.get('root_id')?.trim().normalize('NFC') ?? '';
+    const requestedPluralType = url.searchParams.get('plural_type')?.trim().toLowerCase() ?? '';
+    const pluralType = PLURAL_TYPE_FILTERS.has(requestedPluralType) ? requestedPluralType : '';
 
     // Radicals
     const r1 = url.searchParams.get('r1') ?? '';
@@ -117,6 +137,7 @@ export async function onRequestGet({ request, env }) {
         // fail with "no such column: e.status".
         const entryColumns = await db.execute('PRAGMA table_info(entries)');
         const hasEntryStatus = entryColumns.rows.some((column) => column.name === 'status');
+        const hasStemAffixes = entryColumns.rows.some((column) => column.name === 'stem_affixes');
 
         // Normalize search string for better matches
         const normalizedQ = q.toLowerCase().trim().normalize('NFC');
@@ -127,17 +148,8 @@ export async function onRequestGet({ request, env }) {
 
         const baseJoins = `
             FROM entries e
-            LEFT JOIN roots r ON r.rowid = (
-                SELECT r2.rowid
-                FROM roots r2
-                WHERE r2.id = e.root_consonants
-                   OR r2.consonants = e.root_consonants
-                   OR r2.id = 'root-' || e.root_consonants
-                   OR LOWER(REPLACE(r2.consonants, ' ', '')) = LOWER(REPLACE(COALESCE(e.root_consonants, ''), ' ', ''))
-                ORDER BY CASE WHEN r2.id = r2.consonants THEN 0 ELSE 1 END, r2.rowid ASC
-                LIMIT 1
-            )
-            LEFT JOIN root_pattern_forms rpf ON (e.id = rpf.id OR (rpf.root_id = r.id AND rpf.derived_form = e.headword))
+            ${ENTRY_ROOT_JOIN}
+            LEFT JOIN root_pattern_forms rpf ON ((e.id = rpf.id OR rpf.derived_form = e.headword) AND (rpf.root_id = r.id OR (r.id IS NULL AND e.id = rpf.id)))
             LEFT JOIN patterns pat ON (rpf.pattern_id = pat.id)
             ${ENTRY_MORPHOLOGY_JOINS}
         `;
@@ -222,19 +234,16 @@ export async function onRequestGet({ request, env }) {
 
         if (rootId) {
             const cleanRoot = rootId.toLowerCase().replace(/^root-/, '').trim();
-            const baseConsonants = cleanRoot.replace(/-\d+$/, '');
             sql += ` AND (
-                r.id = ? OR r.id = ?
-                OR LOWER(r.consonants) = ? OR LOWER(e.root_consonants) = ?
-                OR LOWER(REPLACE(r.consonants, ' ', '')) = ? OR LOWER(REPLACE(e.root_consonants, ' ', '')) = ?
-                OR LOWER(e.root_consonants) = ?
-                OR EXISTS (
-                    SELECT 1 FROM roots rx
-                    WHERE (rx.id = ? OR rx.id = ?)
-                      AND LOWER(TRIM(rx.consonants)) = LOWER(TRIM(e.root_consonants))
+                r.id = COALESCE(
+                    (SELECT id FROM roots WHERE id = ?),
+                    (SELECT id FROM roots WHERE id = ?),
+                    (SELECT id FROM roots WHERE LOWER(TRIM(consonants)) = ?
+                     ORDER BY CASE WHEN id = consonants THEN 0 ELSE 1 END, id LIMIT 1)
                 )
+                OR (r.id IS NULL AND e.root_id IS NULL AND LOWER(TRIM(e.root_consonants)) = ?)
             )`;
-            args.push(rootId, `root-${cleanRoot}`, cleanRoot, cleanRoot, cleanRoot, cleanRoot, baseConsonants, rootId, `root-${cleanRoot}`);
+            args.push(rootId, `root-${cleanRoot}`, cleanRoot, cleanRoot);
         }
         if (pos) {
             sql += ' AND e.pos = ?';
@@ -294,6 +303,17 @@ export async function onRequestGet({ request, env }) {
             sql += ' AND LOWER(COALESCE(nm.noun_type, \'\')) = ?';
             args.push(nounType);
         }
+        if (pluralType) {
+            const hasBrokenPlural = `(${hasPluralFormsSql('nm.plural_forms')} OR ${hasPluralFormsSql('am.plural_form')})`;
+            const hasSoundPlural = `TRIM(COALESCE(nm.sound_plural, '')) <> ''`;
+            if (pluralType === 'broken') {
+                sql += ` AND ${hasBrokenPlural} AND NOT (${hasSoundPlural})`;
+            } else if (pluralType === 'sound') {
+                sql += ` AND ${hasSoundPlural} AND NOT ${hasBrokenPlural}`;
+            } else {
+                sql += ` AND ${hasBrokenPlural} AND ${hasSoundPlural}`;
+            }
+        }
         if (vowelSet) {
             sql += ' AND (r.vowel_set_perf = ? OR vm.vowel_set_perf = ?)';
             args.push(vowelSet, vowelSet);
@@ -345,6 +365,14 @@ export async function onRequestGet({ request, env }) {
                     suffixTokenPattern,
                     suffixTokenPattern,
                 );
+                if (hasStemAffixes) {
+                    suffixMatchSql.push(`EXISTS (
+                        SELECT 1 FROM json_each(CASE WHEN json_valid(e.stem_affixes) THEN e.stem_affixes ELSE '[]' END) AS affix
+                        WHERE json_extract(affix.value, '$.position') = 'suffix'
+                          AND ${normalizedColumnSql("json_extract(affix.value, '$.affix')")} = ?
+                    )`);
+                    suffixArgs.push(normalizedSuffix);
+                }
             } else {
                 suffixMatchSql.push(`${suffixTokenColumnSql('nm.dual_form')} LIKE ?`);
                 suffixMatchSql.push(`${suffixTokenColumnSql('nm.sound_plural')} LIKE ?`);
@@ -459,8 +487,8 @@ export async function onRequestGet({ request, env }) {
 
         // Lean joins for COUNT query: only join tables that are actually referenced in WHERE conditions
         let countJoins = 'FROM entries e';
-        if (sql.includes('r.')) countJoins += " LEFT JOIN roots r ON r.rowid = (SELECT r2.rowid FROM roots r2 WHERE r2.id = e.root_consonants OR r2.consonants = e.root_consonants OR r2.id = 'root-' || e.root_consonants OR LOWER(REPLACE(r2.consonants, ' ', '')) = LOWER(REPLACE(COALESCE(e.root_consonants, ''), ' ', '')) ORDER BY CASE WHEN r2.id = r2.consonants THEN 0 ELSE 1 END, r2.rowid ASC LIMIT 1)";
-        if (sql.includes('rpf.')) countJoins += ' LEFT JOIN root_pattern_forms rpf ON (e.id = rpf.id OR (rpf.derived_form = e.headword))';
+        if (sql.includes('r.') || sql.includes('rpf.') || sql.includes('pat.')) countJoins += ` ${ENTRY_ROOT_JOIN}`;
+        if (sql.includes('rpf.') || sql.includes('pat.')) countJoins += ' LEFT JOIN root_pattern_forms rpf ON ((e.id = rpf.id OR rpf.derived_form = e.headword) AND (rpf.root_id = r.id OR (r.id IS NULL AND e.id = rpf.id)))';
         if (sql.includes('pat.')) countJoins += ' LEFT JOIN patterns pat ON (rpf.pattern_id = pat.id)';
         if (sql.includes('vm.')) countJoins += ' LEFT JOIN verb_morphology vm ON vm.entry_id = e.id';
         if (sql.includes('nm.')) countJoins += ' LEFT JOIN noun_morphology nm ON nm.entry_id = e.id';

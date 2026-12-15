@@ -127,7 +127,7 @@ export const ENTRY_HANDLED_FIELDS = [
     'definitions', 'usage_examples', 'etymology_chain', 'etymology_notes', 'usage_notes',
     'morphological_form_metadata', 'phonetics', 'tags', 'cv_pattern',
     'synonyms', 'antonyms', 'related_entries', 'alternative_forms', 'created_at', 'updated_at',
-    'root_consonants', 'source_id',
+    'root_id', 'root_consonants', 'source_id',
     'source_citation', 'source_title', 'source_year', 'source_page', 'source_publisher',
     'verb_morphology', 'noun_morphology', 'adj_morphology', 'participle_morphology', 'numeral_morphology',
     'old_id', 'zokk_morphology', 'stem', 'zokk_class', 'zokk_is_hybrid', 'zokk_agentive_suffix',
@@ -147,7 +147,7 @@ export const COMMON_FIELDS = [
     'id', 'headword', 'pos', 'is_loanword', 'source_language',
     'definitions', 'usage_examples', 'etymology_chain', 'etymology_notes', 'usage_notes', 'morphological_form_metadata', 'phonetics', 'tags', 'cv_pattern',
     'synonyms', 'antonyms', 'related_entries', 'alternative_forms',
-    'root_consonants', 'source_id',
+    'root_id', 'root_consonants', 'source_id',
     'source_citation', 'source_title', 'source_year', 'source_page', 'source_publisher'
 ];
 
@@ -238,7 +238,7 @@ export function entryPosHasNativeVowelSets(pos: string): boolean {
 }
 
 export const FORBIDDEN_FIELDS = [
-    'id', 'created_at', 'updated_at', 'root_id', 'root_pattern_form_id',
+    'id', 'created_at', 'updated_at', 'root_pattern_form_id',
     'noun_gender', 'noun_singular', 'noun_plural', 'noun_plural_forms',
     'noun_sound_plural', 'noun_dual', 'noun_diminutive', 'noun_collective',
     'noun_singulative', 'noun_paucal', 'noun_augmentative',
@@ -324,6 +324,7 @@ export function buildEntryPayload(form: Record<string, unknown> & { extraFields?
     // POS-specific manual overrides
     payload.pos = pos;
     payload.root_consonants = rootConsonants;
+    payload.root_id = rootConsonants ? String(form.root_id ?? '').trim() || null : null;
     payload.sound_suffix = soundSuffix;
     payload.morph_pattern = morphPattern;
     payload.is_loanword = inferredIsLoanword;

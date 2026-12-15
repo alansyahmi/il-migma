@@ -35,7 +35,7 @@
       "definitions": [
         {
           "text_en": "small, little, young, minor",
-          "text_mt": "Li għandu daqs jew importanza żgħira, jew li għadu f’età bikrija.",
+          "text_mt": "Li għandu daqs limitat jew li għadu ma laħaqx l-età adulta; jintuża wkoll għal xi ħaġa ta’ ftit importanza.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -51,9 +51,7 @@
           "en": "A small child who was playing in the sand."
         }
       ],
-      "related_entries": [
-        "n-ħaġa-żgħira-biex"
-      ],
+      "related_entries": [],
       "alternative_forms": [],
       "phonetics": [
         {
@@ -87,7 +85,7 @@
       "vowel_set_sg": "--i",
       "vowel_set_pl": "--a",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "i-a",
       "verb_form": null,
       "verb_type": "triliteral",
       "verb_class": null,
@@ -113,11 +111,19 @@
       "numeral_distributive": null,
       "rank": 59,
       "source_frequency_rank": 59,
-      "audit_status": "verified",
-      "audit_notes": "Wiktionary attests żgħira, plural żgħar, diminutive żgħajjar, and comparative iżgħar. Plural pattern notation now records the vowels in each written form explicitly.",
+      "audit_status": "approved",
+      "audit_notes": "Wiktionary attests żgħira, plural żgħar, diminutive żgħajjar, and comparative iżgħar. Plural pattern notation now records the vowels in each written form explicitly. Definition rewritten to avoid defining żgħir through feminine żgħira; auto-approved for the circular-definition pass.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-ħaġa-żgħira-biex. These are excluded from the push until their entries are established.",
       "theme": "Adjectives: Dimension, Size & Form",
       "theme_id": "adj_dimensions_physical",
-      "source_form": "żgħir"
+      "source_form": "żgħir",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-ħaġa-żgħira-biex",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ]
     },
     {
       "id": "adj-kbir",
@@ -126,8 +132,8 @@
       "gender": null,
       "root_consonants": "k-b-r",
       "stem": null,
-      "cv_pattern": "12v3",
-      "morph_pattern": "C1C2vC3",
+      "cv_pattern": "12î3",
+      "morph_pattern": "C1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -238,7 +244,7 @@
       "vowel_set_sg": "--i",
       "vowel_set_pl": "--a",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "i-a",
       "verb_form": null,
       "verb_type": "triliteral",
       "verb_class": null,
@@ -279,6 +285,15 @@
           "title": "Il-Miklem: Akbar, Qies - Tul, Distanza u Għoli",
           "url": "https://www.ilmiklem.com/encyclopedia/category/qies-tul-u-gholi/",
           "note": "Independently attests Akbar as “bigger, better” under root k-b-r."
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 132,
+          "source_form": "kbira",
+          "source_gloss": "great",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
         }
       ]
     },
@@ -331,9 +346,6 @@
         }
       ],
       "related_entries": [
-        "n-dawl-tal-bambin",
-        "n-dawl-talla",
-        "n-fid-dawl-tax-xemx",
         "n-sena-dawl"
       ],
       "alternative_forms": [],
@@ -395,45 +407,74 @@
       "numeral_distributive": null,
       "rank": 83,
       "source_frequency_rank": 83,
-      "audit_status": "needs_review",
-      "audit_notes": "Wiktionary attests masculine dawl, plural dwal, and the sense light. The raw extra glosses eyesight and information lack support on that page and are omitted; root spelling d-w-l is retained from the cited entry. Plural pattern notation now records the vowels in each written form explicitly.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary attests masculine dawl, plural dwal, and the sense light. The raw extra glosses eyesight and information lack support on that page and are omitted; root spelling d-w-l is retained from the cited entry. Plural pattern notation now records the vowels in each written form explicitly.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-dawl-tal-bambin, n-dawl-talla, n-fid-dawl-tax-xemx. These are excluded from the push until their entries are established.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Adjectives: Dimension, Size & Form",
       "theme_id": "adj_dimensions_physical",
-      "source_form": "dawl"
+      "source_form": "dawl",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-dawl-tal-bambin",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-dawl-talla",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-fid-dawl-tax-xemx",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/dawl",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
       "rank": 115,
       "source_frequency_rank": 115,
-      "id": "adj-rawnd",
+      "id": "n-rawnd",
       "headword": "rawnd",
-      "pos": "adjective",
-      "gender": null,
+      "pos": "noun",
+      "gender": "masculine",
       "root_consonants": null,
-      "stem": null,
+      "stem": "-rawnd-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "English",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
-      "source_title": "1000 Most Common Maltese Words",
+      "source_title": "1000 Most Common Maltese Words; Kunsill Nazzjonali tal-Ilsien Malti",
       "source_year": null,
-      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/; https://kunsilltalmalti.gov.mt/wp-content/uploads/2023/02/il-ktieb_finali_sa-Nov-08.pdf#page=97",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "English",
+          "term": "round",
+          "definition": "round"
+        }
+      ],
+      "etymology_notes": "English origin from round confirmed by human reviewer.",
       "definitions": [
         {
-          "text_en": "round",
-          "text_mt": "Forma li tixbah ċirku jew sfera.",
-          "register": {
-            "key": "standard",
-            "en": "Standard",
-            "mt": "Standard",
-            "arabised": "Miqjiesi"
-          },
+          "text_en": "round (sport)",
+          "text_mt": "Fażi waħda f’kompetizzjoni jew logħba li tinqasam f’diversi fażijiet.",
+          "register": "standard",
           "nuance": ""
         }
       ],
@@ -447,13 +488,37 @@
           "notes": "System-generated; source checks confirm the spelling and sense but provide no IPA or vowel-length marking. The system syllabifier treats this as one syllable, so there is no syllable break to mark. System candidate: /rɐwnt/."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "The source provides only the English gloss round and no dictionary citation. The adjective reading matches this category, but the precise Maltese sense and inflection need confirmation.",
+      "audit_status": "audited",
+      "audit_notes": "The source provides only the English gloss round and no dictionary citation. The adjective reading matches this category, but the precise Maltese sense and inflection need confirmation. Root/stem review: English loan from round; stem recorded as -rawnd-. This does not resolve the existing question about the exact Maltese sense and inflection.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a--. Sets are inferred from the recorded forms.\n\nFinal review: The Council lists rawnd for a sporting round, with -ijiet and -s plurals. The broad ranked gloss was interpreted in this attested noun sense.",
       "theme": "Adjectives: Dimension, Size & Form",
       "theme_id": "adj_dimensions_physical",
       "source_form": "rawnd",
-      "plural_forms": null,
-      "plural_form": null
+      "plural_forms": [
+        {
+          "form": "rawndijiet",
+          "pattern": "-ijiet"
+        },
+        {
+          "form": "rawnds",
+          "pattern": "-s"
+        }
+      ],
+      "plural_form": null,
+      "attestation_sources": [
+        {
+          "title": "1000 Most Common Maltese Words",
+          "url": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+          "note": "Ranked source row 115 gives the Maltese headword rawnd and the gloss “round”; the English origin is confirmed by human review."
+        },
+        {
+          "title": "Kunsill Nazzjonali tal-Ilsien Malti, Deċiżjonijiet 2",
+          "url": "https://kunsilltalmalti.gov.mt/wp-content/uploads/2023/02/il-ktieb_finali_sa-Nov-08.pdf#page=97",
+          "note": "Round (sport), rawnd, plural suffixes -ijiet and -s."
+        }
+      ],
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "a--"
     },
     {
       "id": "adj-twil",
@@ -462,8 +527,8 @@
       "gender": null,
       "root_consonants": "t-w-l",
       "stem": null,
-      "cv_pattern": "12v3",
-      "morph_pattern": "C1C2vC3",
+      "cv_pattern": "12î3",
+      "morph_pattern": "C1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -537,7 +602,7 @@
       "vowel_set_sg": "--i",
       "vowel_set_pl": "--a",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "i-a",
       "verb_form": null,
       "verb_type": "triliteral",
       "verb_class": null,
@@ -574,10 +639,10 @@
       "headword": "dalwaqt",
       "pos": "adverb",
       "gender": null,
-      "root_consonants": null,
+      "root_consonants": "w-q-t",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "dal1v23",
+      "morph_pattern": "dalC1vC2C3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -618,7 +683,6 @@
         }
       ],
       "related_entries": [
-        "n-filwaqt",
         "n-waqt",
         "n-waqtiet"
       ],
@@ -681,8 +745,8 @@
       "numeral_distributive": null,
       "rank": 315,
       "source_frequency_rank": 315,
-      "audit_status": "needs_review",
-      "audit_notes": "The raw gloss “second” is rejected: the cited dictionaries identify dalwaqt as an adverb, while Wiktionary also records a distinct postposition meaning “ago”. The source and POS correction are documented; precise sense selection needs a primary dictionary entry.",
+      "audit_status": "audited",
+      "audit_notes": "The raw gloss “second” is rejected: the cited dictionaries identify dalwaqt as an adverb, while Wiktionary also records a distinct postposition meaning “ago”. The source and POS correction are documented; precise sense selection needs a primary dictionary entry. Root/stem review: root w-q-t recorded from the Arabic waqt component; no Romance stem.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-filwaqt. These are excluded from the push until their entries are established.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Adjectives: Dimension, Size & Form",
       "theme_id": "adj_dimensions_physical",
       "attestation_sources": [
@@ -690,9 +754,22 @@
           "title": "Wiktionary discussion: dalwaqt (citing Aquilina 2006, Busuttil 1900, and a 1998 dictionary)",
           "url": "https://en.wiktionary.org/wiki/Talk:dalwaqt",
           "note": "The cited dictionaries treat dalwaqt as an adverb meaning now, at present, at once, shortly, before long, or soon; the discussion rejects the noun sense “second”."
+        },
+        {
+          "source": "Kunsill Nazzjonali tal-Ilsien Malti, Deċiżjonijiet 1",
+          "url": "https://kunsilltalmalti.gov.mt/wp-content/uploads/2023/01/Lista-Alfabetika.pdf#page=4",
+          "note": "Source for the recorded Maltese form or usage."
         }
       ],
-      "source_form": "dalwaqt"
+      "source_form": "dalwaqt",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-filwaqt",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ]
     },
     {
       "id": "adj-qasir",
@@ -797,7 +874,7 @@
       "vowel_set_sg": "a-i",
       "vowel_set_pl": "o--",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "a-i-a",
       "verb_form": null,
       "verb_type": "triliteral",
       "verb_class": null,
@@ -823,11 +900,83 @@
       "numeral_distributive": null,
       "rank": 327,
       "source_frequency_rank": 327,
-      "audit_status": "verified",
-      "audit_notes": "Wiktionary attests feminine qasira, five plural forms, and comparative forms. Plural pattern notation now records the vowels in each written form explicitly.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary attests feminine qasira, five plural forms, and comparative forms. Plural pattern notation now records the vowels in each written form explicitly.\n\nVowel-set pass. Written-form analysis added vowel_set_opp=a-i-a. Review plural variants qosra: o--, qsar: --a, qosor: o-o, qosrien: o-ie, iqsar: i-a.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: Recorded plural forms checked against https://en.wiktionary.org/wiki/qasir. Per-form vowel sets remain morphological inferences.",
       "theme": "Adjectives: Dimension, Size & Form",
       "theme_id": "adj_dimensions_physical",
-      "source_form": "qasir"
+      "source_form": "qasir",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "qosra",
+          "tags": [],
+          "nuance": "",
+          "pattern": "1v23a",
+          "vowel_set": "o--",
+          "sources": [
+            {
+              "title": "Wiktionary: qasir",
+              "url": "https://en.wiktionary.org/wiki/qasir"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "qsar",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12a3",
+          "vowel_set": "--a",
+          "sources": [
+            {
+              "title": "Wiktionary: qasir",
+              "url": "https://en.wiktionary.org/wiki/qasir"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "qosor",
+          "tags": [],
+          "nuance": "",
+          "pattern": "1v2v3",
+          "vowel_set": "o-o",
+          "sources": [
+            {
+              "title": "Wiktionary: qasir",
+              "url": "https://en.wiktionary.org/wiki/qasir"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "qosrien",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "o-ie",
+          "pattern": "-ien",
+          "sources": [
+            {
+              "title": "Wiktionary: qasir",
+              "url": "https://en.wiktionary.org/wiki/qasir"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "iqsar",
+          "tags": [],
+          "nuance": "",
+          "pattern": "i12v3",
+          "vowel_set": "i-a",
+          "sources": [
+            {
+              "title": "Wiktionary: qasir",
+              "url": "https://en.wiktionary.org/wiki/qasir"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "adj-fond",
@@ -908,10 +1057,10 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o--",
+      "vowel_set_pl": "o-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "o-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -938,7 +1087,7 @@
       "rank": 363,
       "source_frequency_rank": 363,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests fond as an adjective borrowed from Italian fondo, with feminine fonda and plural fondi.",
+      "audit_notes": "Wiktionary attests fond as an adjective borrowed from Italian fondo, with feminine fonda and plural fondi.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o--, vowel_set_pl=o-i, vowel_set_opp=o-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Dimension, Size & Form",
       "theme_id": "adj_dimensions_physical",
       "source_form": "fond"
@@ -1010,7 +1159,7 @@
       "rank": 381,
       "source_frequency_rank": 381,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests ilu as an adverb used with personal suffixes for durations (“for/in”) and as a postposition meaning “ago”.",
+      "audit_notes": "Wiktionary attests ilu as an adverb used with personal suffixes for durations (“for/in”) and as a postposition meaning “ago”. Root/stem review: no productive triconsonantal root or Romance stem assigned; recorded as a grammaticalized form with pronominal suffixes.",
       "theme": "Adjectives: Dimension, Size & Form",
       "theme_id": "adj_dimensions_physical",
       "stem": null,
@@ -1028,7 +1177,8 @@
           "url": "https://en.wiktionary.org/wiki/ilu",
           "note": "Maltese pronunciation IPA /ˈiː.lu/; records long /iː/ and the syllable break."
         }
-      ]
+      ],
+      "source_language": "Arabic"
     },
     {
       "id": "n-dam",
@@ -1131,13 +1281,17 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 382,
-      "source_frequency_rank": 382,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests masculine dam, inherited from Arabic ʔidām, meaning tallow.",
+      "audit_notes": "Wiktionary attests masculine dam, inherited from Arabic ʔidām, meaning tallow.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adjectives: Dimension, Size & Form",
       "theme_id": "adj_dimensions_physical",
-      "source_form": "dam"
+      "source_rank_review": [
+        {
+          "previous_rank": 382,
+          "previous_source_form": "dam",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adj-tqil",
@@ -1146,8 +1300,8 @@
       "gender": null,
       "root_consonants": "t-q-l",
       "stem": null,
-      "cv_pattern": "12v3",
-      "morph_pattern": "C1C2vC3",
+      "cv_pattern": "12î3",
+      "morph_pattern": "C1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -1226,7 +1380,7 @@
       "vowel_set_sg": "--i",
       "vowel_set_pl": "--a",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "i-a",
       "verb_form": null,
       "verb_type": "triliteral",
       "verb_class": null,
@@ -1261,14 +1415,14 @@
     {
       "rank": 548,
       "source_frequency_rank": 548,
-      "id": "adj-wiesa'",
+      "id": "adj-wiesa",
       "headword": "wiesa’",
       "pos": "adjective",
       "gender": null,
       "root_consonants": "w-s-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1ie23",
+      "morph_pattern": "C1ieC2C3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -1304,8 +1458,8 @@
           "notes": "The source supports long /ɪː/ and a syllable break after it. System IPA vowel mappings are retained; the generator’s apostrophe and break after /s/ were removed. System candidate: /ˈwɪːs.ɐ’/."
         }
       ],
-      "audit_status": "verified",
-      "audit_notes": "The ranked forms wiesgħa at #548 (wide) and #993 (broad) map to the same feminine singular form of wiesa’. Both senses are included in this entry. The raw master JSON has no separate rank 993 row; the published source list and audit checklist record it. No duplicate lexical entry is created.",
+      "audit_status": "audited",
+      "audit_notes": "The ranked forms wiesgħa at #548 (wide) and #993 (broad) map to the same feminine singular form of wiesa’. Both senses are included in this entry. The raw master JSON has no separate rank 993 row; the published source list and audit checklist record it. No duplicate lexical entry is created.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=ie--. Review plural variants wiesgħa: ie--, wesgħin: e-i, wisgħin: i-i.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review wiesgħa needs pattern or mapping check, wesgħin needs pattern or mapping check, wisgħin needs pattern or mapping check.\n\nHuman ordering preference: sound -in plurals precede -a plurals when listed for the same entry.\n\nPlural mapping audit: All three plural forms are listed. Source: https://en.wiktionary.org/wiki/wiesa%27.",
       "theme": "Adjectives: Dimension, Size & Form",
       "theme_id": "adj_dimensions_physical",
       "source_form": "wiesgħa",
@@ -1321,15 +1475,15 @@
       "feminine_form": "wiesgħa",
       "plural_forms": [
         {
-          "form": "wiesgħa",
-          "pattern": null
-        },
-        {
           "form": "wesgħin",
           "pattern": null
         },
         {
           "form": "wisgħin",
+          "pattern": null
+        },
+        {
+          "form": "wiesgħa",
           "pattern": null
         }
       ],
@@ -1345,7 +1499,52 @@
           "url": "https://education.gov.mt/wp-content/uploads/2025/11/A-Bilingual-Glossary-of-Mathematics-Terms.pdf#page=75",
           "note": "Lists wiesgħa as feminine, wiesa’ as masculine, wesgħin as plural, and usa’/l-usa’ as comparative/superlative; gives an example with wiesgħa."
         }
-      ]
+      ],
+      "vowel_set_sg": "ie-a",
+      "vowel_set_opp": "ie-a",
+      "vowel_set_pl": "e-i",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "wiesgħa",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "ie--",
+          "sources": [
+            {
+              "title": "Wiktionary: wiesa'",
+              "url": "https://en.wiktionary.org/wiki/wiesa%27"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "wesgħin",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "e-i",
+          "sources": [
+            {
+              "title": "Wiktionary: wiesa'",
+              "url": "https://en.wiktionary.org/wiki/wiesa%27"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "wisgħin",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-i",
+          "sources": [
+            {
+              "title": "Wiktionary: wiesa'",
+              "url": "https://en.wiktionary.org/wiki/wiesa%27"
+            }
+          ]
+        }
+      ],
+      "legacy_local_id": "adj-wiesa'"
     },
     {
       "rank": 596,
@@ -1355,21 +1554,34 @@
       "pos": "noun",
       "gender": "feminine",
       "root_consonants": null,
-      "stem": null,
+      "stem": "-fjur-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Sicilian",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "ciuri",
+          "definition": "flower"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "flōs",
+          "definition": "flower"
+        }
+      ],
+      "etymology_notes": "The Maltese singulative fjura is formed with -a from the collective fjur. Wiktionary traces fjur to Sicilian ciuri, formerly fiuri, and Latin flōs.",
       "definitions": [
         {
           "text_en": "flower; blossom",
@@ -1394,7 +1606,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Wiktionary identifies fjura as the singulative of collective fjur, with plural fjuri and paucal fjuriet; the singular flower senses are attested.",
+      "audit_notes": "Wiktionary identifies fjura as the singulative of collective fjur, with plural fjuri and paucal fjuriet; the singular flower senses are attested. Root/stem review: stem -fjur- recorded for collective fjur and singulative fjura; the source analysis traces the loan through Sicilian to Latin.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-a, vowel_set_pl=u-i. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Dimension, Size & Form",
       "theme_id": "adj_dimensions_physical",
       "is_collective": 0,
@@ -1420,8 +1632,24 @@
           "title": "Intercontinental Dictionary Series: fjura",
           "url": "https://ids.clld.org/units/843-705",
           "note": "Gives phonetic form ˈfjuːrɐ, independently confirming long /uː/."
+        },
+        {
+          "title": "Wiktionary: fjur (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/fjur",
+          "note": "Identifies fjur as borrowed from Sicilian ciuri (older fiuri), from Latin flōs; lists fjura as its singulative."
         }
-      ]
+      ],
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "fjura",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "u-a",
+      "vowel_set_pl": "u-i"
     },
     {
       "rank": 644,
@@ -1431,21 +1659,34 @@
       "pos": "noun",
       "gender": "masculine",
       "root_consonants": null,
-      "stem": null,
+      "stem": "-fluss-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Italian",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "flusso",
+          "definition": "flow, flux"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "fluxus",
+          "definition": "flow, flux"
+        }
+      ],
+      "etymology_notes": "The Maltese noun is traced to Italian flusso; Treccani derives Italian flusso from Latin fluxus, from fluere “to flow”.",
       "definitions": [
         {
           "text_en": "flow",
@@ -1469,12 +1710,17 @@
           "notes": "System candidate /flʊss/ was checked against Wiktionary’s Maltese phonology guidance: word-final geminates are simplified, so final /s/ is single. The cited lexical source gives no word-specific IPA or vowel-length evidence; /ʊ/ remains system-generated."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "The ranked source lists fluss as the noun flow. No primary Maltese dictionary entry was accessible in this audit, so the definition is conservatively framed and plural morphology is left unspecified.",
+      "audit_status": "audited",
+      "audit_notes": "The ranked source lists fluss as the noun flow. No primary Maltese dictionary entry was accessible in this audit, so the definition is conservatively framed and plural morphology is left unspecified. Root/stem review: Italian loan flusso, with stem -fluss-; English gloss remains based on the ranked source.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=--u. Sets are inferred from the recorded forms.\n\nFinal review: Maltese EU texts attest fluss and flussi in the flow sense. The Italian donor flusso is retained.",
       "theme": "Adjectives: Dimension, Size & Form",
       "theme_id": "adj_dimensions_physical",
       "source_form": "fluss",
-      "plural_forms": null,
+      "plural_forms": [
+        {
+          "form": "flussi",
+          "pattern": "-i"
+        }
+      ],
       "plural_form": null,
       "attestation_sources": [
         {
@@ -1486,8 +1732,21 @@
           "title": "Wiktionary: Appendix:Maltese pronunciation",
           "url": "https://en.wiktionary.org/wiki/Appendix:Maltese_pronunciation",
           "note": "Maltese phonemic transcription guidance states that word-final geminates are simplified (with specified sonorant exceptions)."
+        },
+        {
+          "title": "Vocabolario Treccani: flusso",
+          "url": "https://www.treccani.it/vocabolario/flusso1/",
+          "note": "Defines flusso as flow and derives it from Latin fluxus, from fluere “to flow”."
+        },
+        {
+          "title": "EU Official Journal, Maltese text",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/OJ_L_237_of_2023_-_MT_Maltese.pdf",
+          "note": "Attests fluss and flussi in the flow sense."
         }
-      ]
+      ],
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "--u"
     },
     {
       "id": "n-raħal",
@@ -1689,8 +1948,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o-u",
+      "vowel_set_pl": "o-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1718,8 +1977,8 @@
       "numeral_distributive": null,
       "rank": 806,
       "source_frequency_rank": 806,
-      "audit_status": "needs_review",
-      "audit_notes": "Wiktionary-derived lexical data marks proxxmu masculine or feminine by the personal gender of the referent. Recorded as common gender; the plural proxxmi remains. Stem segmentation is human-reviewed.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary-derived lexical data marks proxxmu masculine or feminine by the personal gender of the referent. Recorded as common gender; the plural proxxmi remains. Stem segmentation is human-reviewed.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-u, vowel_set_pl=o-i. Sets are inferred from the recorded forms.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Adjectives: Dimension, Size & Form",
       "theme_id": "adj_dimensions_physical",
       "source_form": "proxxmu",
@@ -1743,6 +2002,11 @@
           "title": "Wiktionary-derived Kaikki entry: proxxmu",
           "url": "https://kaikki.org/dictionary/Maltese/meaning/p/pr/proxxmu.html",
           "note": "Reports proxxmu m/f by sense, plural proxxmi, and borrowing from Sicilian pròssimu and/or Italian prossimo."
+        },
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/proxxmu",
+          "note": "Maltese sense and available inflection data reviewed."
         }
       ]
     },
@@ -1800,7 +2064,7 @@
       "vowel_set_sg": "i-a",
       "vowel_set_pl": "o-o",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "a-a",
       "verb_vowel_perf": null,
       "verb_vowel_impf": null,
       "verb_vowel_impv": null,
@@ -1835,7 +2099,9 @@
           "url": "https://en.wiktionary.org/wiki/isfar",
           "note": "Maltese pronunciation IPA /ˈɪs.far/; confirms syllable division and vowel quality."
         }
-      ]
+      ],
+      "cv_pattern": "v12v3",
+      "morph_pattern": "vC1C2vC3"
     }
   ]
 }

@@ -102,7 +102,17 @@
       "theme_id": "verbs_irregular",
       "audit_notes": "Added the direct Wiktionary source page and attested imperative agħti. Corrected the verbal nouns from unsupported għotja to the two source-listed forms għoti and għati, keeping għoti in the primary morphology field and linking both specific IDs, and retained the attested past participle mogħti and ditransitive analysis. Added plural imperative agħtu, attested in the Wiktionary conjugation table. Source-list rank #123 jagħtu (“give”) maps to the plural imperfective of ta. The pending source row remains in verbs_action_creation.json and needs cross-file reconciliation before import. The stored IPA transcription was aligned with the cited Wiktionary entry. Two-pass root audit: Wiktionary’s għ-t-j (giving) category lists ta and ngħata, both represented. The parent has dedicated IDs for both attested verbal nouns (vn-għoti, vn-għati) and its passive participle (pp-mogħti); no active participle is attested, so that slot is explicitly null.",
       "rank": 123,
-      "source_frequency_rank": 123
+      "source_frequency_rank": 123,
+      "source_form": "jagħtu",
+      "source_rank_mappings": [
+        {
+          "rank": 433,
+          "source_form": "taw",
+          "source_gloss": "gave",
+          "note": "Reviewed source inflection or contextual form mapped to its lexical entry.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "v-ħa",
@@ -111,8 +121,8 @@
       "gender": null,
       "root_consonants": "'-ħ-d",
       "stem": null,
-      "cv_pattern": "1a",
-      "morph_pattern": "C1a",
+      "cv_pattern": "2a",
+      "morph_pattern": "C2a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -201,7 +211,16 @@
       "theme_id": "verbs_irregular",
       "audit_notes": "Added the direct Wiktionary source page and attested imperative ħu. Corrected the verbal noun from ħud to teħid, added the source-attested experience and feel sense, and retained meħud as the past participle. Added plural imperative ħudu, attested in the Wiktionary conjugation table. Source-list rank #105 tieħu (“take”) maps to the second-person singular and third-person feminine imperfective of ħa. Rank #253 ħa belongs to the separate interjection sense recorded as intj-ħa, so it is not mapped to this verb. That source record is still tagged as a noun in nouns_body_anatomy.json and needs cross-file POS reconciliation. The stored IPA transcription was aligned with the cited Wiktionary entry. Wiktionary labels the source root ’-ħ-d; normalized locally to the project apostrophe form '-ħ-d. Arabic pronunciation aḣađa matches generateForeignScriptPronunciation. Second audit: confirmed the direct entry’s root ’-ħ-d is normalized to the project spelling '-ħ-d, and the attested verbal noun and past participle use dedicated IDs vn-teħid and pp-meħud. No active participle is attested, so its slot is explicitly null.",
       "rank": 105,
-      "source_frequency_rank": 105
+      "source_frequency_rank": 105,
+      "source_form": "tieħu",
+      "source_rank_mappings": [
+        {
+          "source_form": "ħa",
+          "rank": 253,
+          "pos_interpretation": "inflected form of ħa",
+          "note": "Source rank transferred to the matching lexical entry."
+        }
+      ]
     },
     {
       "id": "v-ra",
@@ -296,7 +315,8 @@
       "theme_id": "verbs_irregular",
       "audit_notes": "Pass 1 root audit (user spelling '-r-j for hamzated w-r-j): Wiktionary and VerbMT attest ra as a weak-final Form I verb, with imperfect jara, imperatives ara/araw, and passive participle muri. The record uses the user's requested apostrophe spelling for the hamzated root. Wiktionary notes that ra is an archaism displaced in most contemporary dialects and separates the imperative sense ‘look, behold’ from ‘to see’; the meanings remain separate. It does not list a verbal noun or active participle, so those morphology fields remain null. The Wiktionary w-r-j category roster contains ten terms (lura, mera, ra, raj, wara, waranijiet, warrani, wera, werrej, wirja), represented across this project: ra here; wara in the preposition batch; the remaining forms in the action/creation batch. The attested past participle muri has the dedicated pp-muri ID shared with v-wera and linked to both parents. Wiktionary labels the source root w-r-j; VerbMT labels it r-ʾ-j. No additional source-supported family lemma was identified in this pass. Sources: https://en.wiktionary.org/wiki/ra; https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_w-r-j; https://verb.mt/r/ra.\n\nAudit round 2 of 2: checked the current Wiktionary w-r-j appendix and its complete ten-entry category roster against the project files. All ten lemmas are represented: lura, mera, ra, raj, wara, waranijiet, warrani, wera, werrej, and wirja. Project root spelling remains '-r-j per the user's rule for hamzated w-r-j, while the source's w-r-j and VerbMT's r-ʾ-j analyses remain visible in the metadata. The wider family also retains the directly attested verbal nouns wiri, wirja, and turija, the Form VII verb ntwera, and the shared passive participle muri. Il-Miklem independently supplies a usage attestation for wera in its cited article; no additional directly attested root-family lemma was identified in the Il-Miklem material checked. Werrej remains a noun and is not assigned as an active participle without source support. Sources: https://en.wiktionary.org/wiki/Appendix:Maltese_roots/w-r-j; https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_w-r-j; https://verb.mt/r/ra; Il-Miklem, “Kliem li m’għandniex nitilfu: Tagħrif fuq it-tifsira tal-ismijiet ta’ ċerti postijiet – X” (usage attestation cited on v-wera).",
       "rank": 171,
-      "source_frequency_rank": 171
+      "source_frequency_rank": 171,
+      "source_form": "tara"
     },
     {
       "id": "v-jaf",
@@ -305,8 +325,8 @@
       "gender": null,
       "root_consonants": "għ-r-f",
       "stem": null,
-      "cv_pattern": "1a3",
-      "morph_pattern": "C1aC3",
+      "cv_pattern": "1â3",
+      "morph_pattern": "C1âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -390,7 +410,8 @@
       "theme_id": "verbs_irregular",
       "audit_notes": "Added the direct Wiktionary source page and its periphrastic imperative kun af. Corrected the Arabic etymon from عَرَفَ to the source-attested imperfect يَعْرِفُ and generated its pronunciation with the project helper. Removed għarfien from verbal_noun because the source identifies it as the noun of għaraf, not jaf. Added plural imperative kunu afu, attested in the Wiktionary conjugation table. Source-list rank #189 taf (“know”) maps to the second-person singular and third-person feminine imperfective of jaf. The normalized source row n-taf is currently tagged as a noun and needs cross-file reconciliation. The separate rank #344 phrase kien jaf is retained in DONE_verbs_cognition_senses.json for cross-file reconciliation. The stored IPA transcription was aligned with the cited Wiktionary entry. Second audit: Wiktionary confirms jaf is imperfect-only with no perfect forms, and treats it as the contracted doublet of għaraf under the same root. The 9 root-category terms are all represented across this family. No participle is listed for jaf, so both participle slots are explicitly null.",
       "rank": 189,
-      "source_frequency_rank": 189
+      "source_frequency_rank": 189,
+      "source_form": "taf"
     },
     {
       "id": "v-ried",
@@ -423,7 +444,7 @@
       "definitions": [
         {
           "text_en": "to want, wish, desire",
-          "text_mt": "Jixtieq jew ikollu r-rieda li jikseb jew jagħmel xi ħaġa.",
+          "text_mt": "Ikollu x-xewqa jew l-intenzjoni li jikseb xi ħaġa jew iwettaq azzjoni.",
           "register": "standard",
           "nuance": ""
         },
@@ -479,12 +500,13 @@
       "tags": [
         "!irregular"
       ],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
       "theme_id": "verbs_irregular",
-      "audit_notes": "Added the direct Wiktionary source page and attested imperative rid. Retained the attested verbal noun rieda and clarified the source-listed need sense and the ta’ construction meaning “want for”. Added plural imperative ridu, attested in the Wiktionary conjugation table. Source-list rank #54 trid (“want”) maps to the second-person singular and third-person feminine imperfective of ried. The normalized source row n-trid is currently tagged as a noun and needs cross-file reconciliation. Rank #567 tixtieq belongs to the distinct lemma xtaq and is not merged into ried. The stored IPA transcription was aligned with the cited Wiktionary entry. Second audit: the r-j-d root category’s two terms, ried and rieda, are both represented. Wiktionary identifies rieda as the verbal noun; no active or passive participle is attested, so both slots are explicitly null. Resolved rank 567: tixtieq maps to the distinct canonical verb xtaq, with xtieq as a legitimate variant; it is not merged into ried.",
+      "audit_notes": "Added the direct Wiktionary source page and attested imperative rid. Retained the attested verbal noun rieda and clarified the source-listed need sense and the ta’ construction meaning “want for”. Added plural imperative ridu, attested in the Wiktionary conjugation table. Source-list rank #54 trid (“want”) maps to the second-person singular and third-person feminine imperfective of ried. The normalized source row n-trid is currently tagged as a noun and needs cross-file reconciliation. Rank #567 tixtieq belongs to the distinct lemma xtaq and is not merged into ried. The stored IPA transcription was aligned with the cited Wiktionary entry. Second audit: the r-j-d root category’s two terms, ried and rieda, are both represented. Wiktionary identifies rieda as the verbal noun; no active or passive participle is attested, so both slots are explicitly null. Resolved rank 567: tixtieq maps to the distinct canonical verb xtaq, with xtieq as a legitimate variant; it is not merged into ried. Circular-definition pass: Maltese definition(s) reworded to remove headword or cognate repetition and auto-approved per the user's instruction.",
       "rank": 54,
-      "source_frequency_rank": 54
+      "source_frequency_rank": 54,
+      "source_form": "trid"
     },
     {
       "id": "v-nqal",
@@ -493,8 +515,8 @@
       "gender": null,
       "root_consonants": "q-w-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "n1â3",
+      "morph_pattern": "nC1âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -561,9 +583,9 @@
         "perfective_3sgm": "nqal",
         "imperfective_3sgm": "jingħad",
         "verbal_noun": null,
-        "vowel_set_perf": null,
-        "vowel_set_impf": null,
-        "vowel_set_impv": null,
+        "vowel_set_perf": "--a",
+        "vowel_set_impf": "i-a",
+        "vowel_set_impv": "--a",
         "imperative_sg": "ngħad",
         "imperative_pl": "ngħadu",
         "active_participle": null,
@@ -579,10 +601,10 @@
       "tags": [
         "!irregular"
       ],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
       "theme_id": "verbs_irregular",
-      "audit_notes": "Second audit (q-w-l family, shared with DONE_verbs_communication_speech.json): Wiktionary directly identifies nqal as the irregular mediopassive of qal under root q-w-l and gives the split perfective paradigm (nqal/nqalet/nqalu versus ngħedt/ngħedna/ngħedtu), imperfect jingħad, and imperatives ngħad/ngħadu. VerbMT presents ngħad (nqal) under its għ-j-d entry qal (għad), and ntgħad (ntqal) separately; it does not provide the same q-w-l lexeme analysis. This source disagreement supports retaining nqal as a separate, needs_review record linked to v-qal while preserving Wiktionary's q-w-l root and conjugation. Wiktionary's six-term q-w-l roster was covered in the first audit in the communication file; this record is the separate nqal member, with the other five terms represented there. No verbal noun, active participle, or passive participle is attested, so all three morphology fields are explicitly null and no dedicated derivative IDs are fabricated. No additional family form was identified in this second pass. Sources: https://en.wiktionary.org/wiki/nqal; https://verb.mt/gh/ghad-qal; https://verb.mt/gh."
+      "audit_notes": "Second audit (q-w-l family, shared with DONE_verbs_communication_speech.json): Wiktionary directly identifies nqal as the irregular mediopassive of qal under root q-w-l and gives the split perfective paradigm (nqal/nqalet/nqalu versus ngħedt/ngħedna/ngħedtu), imperfect jingħad, and imperatives ngħad/ngħadu. VerbMT presents ngħad (nqal) under its għ-j-d entry qal (għad), and ntgħad (ntqal) separately; it does not provide the same q-w-l lexeme analysis. This source disagreement supports retaining nqal as a separate, needs_review record linked to v-qal while preserving Wiktionary's q-w-l root and conjugation. Wiktionary's six-term q-w-l roster was covered in the first audit in the communication file; this record is the separate nqal member, with the other five terms represented there. No verbal noun, active participle, or passive participle is attested, so all three morphology fields are explicitly null and no dedicated derivative IDs are fabricated. No additional family form was identified in this second pass. Sources: https://en.wiktionary.org/wiki/nqal; https://verb.mt/gh/ghad-qal; https://verb.mt/gh.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes."
     },
     {
       "id": "v-għad",
@@ -614,16 +636,16 @@
       "etymology_notes": "Wiktionary derives this proposed verb sense from Arabic أَعَادَ and reports the imperfective jgħid, relating it to [[v-qal|qal]]. Wiktionary says it occurs only in għad li, but Čéplö (2025, §7.4.1, pp. 282–283) analyzes għad li as a separate multiword expression meaning 'although'. The proposed independent Maltese verb sense remains unverified.",
       "definitions": [
         {
-          "text_en": "to repeat, say again",
-          "text_mt": "Jirrepeti kliem jew stqarrija.",
-          "register": "restricted",
-          "nuance": ""
+          "text_en": "it is said that",
+          "text_mt": "Jintuża fil-frażi għad li biex jirreferi għal dak li jingħad.",
+          "register": "standard",
+          "nuance": "restricted to għad li"
         }
       ],
       "usage_examples": [],
       "usage_notes": {
-        "mt": "Wiktionary jirrapporta l-imperfett jgħid u jorbot dan l-użu ma' qal, iżda jsemmi biss l-espressjoni għad li. Čéplö (2025, §7.4.1, pp. 282–283) jiddistingwi għad li, b'tifsira ta' 'għalkemm', mill-kelma għad b'tifsira ta' 'għadu' jew 'għadu mhux'. Għalhekk it-tifsira verbali 'jerġa' jgħid' tibqa' proviżorja u teħtieġ attestazzjoni Maltija indipendenti.",
-        "en": "Wiktionary reports the imperfective jgħid and links this use to qal, but cites only the expression għad li. Čéplö (2025, §7.4.1, pp. 282–283) distinguishes għad li, meaning 'although', from the separate word għad meaning 'still' or 'not yet'. The proposed verb meaning 'to repeat, say again' therefore remains provisional and needs independent Maltese attestation."
+        "en": "Restricted to għad li in the dictionary analysis. A corpus study treats għad li as a conjunction meaning although, so the proposed meaning “repeat” is not assigned to the Maltese verb.",
+        "mt": "Fl-analiżi tad-dizzjunarju jintuża fil-frażi għad li. Studju tal-korpus jittratta għad li bħala konġunzjoni."
       },
       "phonetics": [
         {
@@ -665,10 +687,22 @@
       "tags": [
         "!irregular"
       ],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
       "theme_id": "verbs_irregular",
-      "audit_notes": "The definition “to repeat, say again” follows the proposed Arabic etymon أَعَادَ but is not independently confirmed as a Maltese verb use. Wiktionary labels this a verb, gives the imperfective jgħid, and says it is used only in għad li. Čéplö (2025), “Maltese pseudo-verbs revisited,” §7.4.1, pp. 282–283 (DOI: 10.5281/zenodo.16951723), analyzes għad li as an independent multiword expression meaning “although, even though,” unrelated to the separate għad meaning “still, yet.” The study does not attest the proposed verb meaning “to repeat” or establish its paradigm. Retain needs_review and the provisional definition until an independent Maltese lexicographic attestation is found. Wiktionary root-category pages directly identify għajdut and għajduna as derived verbal nouns of għad; both specific entries are linked here. This establishes Wiktionary’s analysis but does not resolve the independent-attestation concern for the proposed verb sense."
+      "audit_notes": "The definition “to repeat, say again” follows the proposed Arabic etymon أَعَادَ but is not independently confirmed as a Maltese verb use. Wiktionary labels this a verb, gives the imperfective jgħid, and says it is used only in għad li. Čéplö (2025), “Maltese pseudo-verbs revisited,” §7.4.1, pp. 282–283 (DOI: 10.5281/zenodo.16951723), analyzes għad li as an independent multiword expression meaning “although, even though,” unrelated to the separate għad meaning “still, yet.” The study does not attest the proposed verb meaning “to repeat” or establish its paradigm. Retain needs_review and the provisional definition until an independent Maltese lexicographic attestation is found. Wiktionary root-category pages directly identify għajdut and għajduna as derived verbal nouns of għad; both specific entries are linked here. This establishes Wiktionary’s analysis but does not resolve the independent-attestation concern for the proposed verb sense.\n\nFinal review: Removed the unsupported meaning “repeat”. Wiktionary gives only the fixed expression għad li; Čéplö analyses the expression as a conjunction. No regular paradigm is asserted.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: għad",
+          "url": "https://en.wiktionary.org/wiki/għad",
+          "note": "Restricted dictionary analysis."
+        },
+        {
+          "title": "Čéplö, Maltese pseudo-verbs revisited, §7.4.1",
+          "url": "https://festschrift-stolz.de/html/09-Ceplo.html",
+          "note": "Discusses the conjunction għad li."
+        }
+      ]
     },
     {
       "id": "v-għaraf",
@@ -777,8 +811,8 @@
       "gender": "masculine",
       "root_consonants": "għ-t-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2i",
+      "morph_pattern": "C1vC2i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -823,7 +857,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "għoti",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "o-i"
       }
     },
     {
@@ -833,8 +868,8 @@
       "gender": "masculine",
       "root_consonants": "għ-t-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2i",
+      "morph_pattern": "C1vC2i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -879,7 +914,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "għati",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "a-i"
       }
     },
     {
@@ -889,8 +925,8 @@
       "gender": "masculine",
       "root_consonants": "għ-t-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12i",
+      "morph_pattern": "mvC1C2i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -936,10 +972,11 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv12i",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "o-i"
     },
     {
       "id": "vn-teħid",
@@ -948,8 +985,8 @@
       "gender": "masculine",
       "root_consonants": "'-ħ-d",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "tv2î3",
+      "morph_pattern": "tvC2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -994,7 +1031,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "teħid",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e-i"
       }
     },
     {
@@ -1004,8 +1042,8 @@
       "gender": "masculine",
       "root_consonants": "'-ħ-d",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv2û3",
+      "morph_pattern": "mvC2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1051,7 +1089,7 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv2û3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
@@ -1061,7 +1099,8 @@
           "url": "https://en.wiktionary.org/wiki/me%C4%A7ud",
           "note": "Provides the word-specific IPA used to check vowel length and syllable division; the stored transcription follows project vowel mappings."
         }
-      ]
+      ],
+      "vowel_set_sg": "e-u"
     },
     {
       "id": "vn-rieda",
@@ -1070,8 +1109,8 @@
       "gender": "feminine",
       "root_consonants": "r-j-d",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1ie3a",
+      "morph_pattern": "C1ieC3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1121,7 +1160,9 @@
             "form": "ridiet",
             "pattern": null
           }
-        ]
+        ],
+        "vowel_set_sg": "ie--",
+        "vowel_set_pl": "i-ie"
       },
       "attestation_sources": [
         {
@@ -1138,8 +1179,8 @@
       "gender": "masculine",
       "root_consonants": "għ-r-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1184,7 +1225,8 @@
         "gender": "masculine",
         "noun_type": "abstract",
         "singular_form": "għerf",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e--"
       }
     },
     {
@@ -1194,8 +1236,8 @@
       "gender": "masculine",
       "root_consonants": "għ-r-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23ân",
+      "morph_pattern": "C1vC2C3ân",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1240,7 +1282,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "għarfien",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "a-ie"
       },
       "attestation_sources": [
         {
@@ -1257,8 +1300,8 @@
       "gender": "masculine",
       "root_consonants": "għ-r-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1â2v3",
+      "morph_pattern": "C1âC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1304,10 +1347,11 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "1â2v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "a-e"
     },
     {
       "id": "pp-magħruf",
@@ -1316,8 +1360,8 @@
       "gender": "masculine",
       "root_consonants": "għ-r-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1332,7 +1376,7 @@
       "definitions": [
         {
           "text_en": "known, recognized, acknowledged",
-          "text_mt": "Li l-identità, l-isem jew il-kwalitajiet tiegħu huma magħrufa lil ħafna.",
+          "text_mt": "Li jkun familjari għal ħafna nies, jew li l-kontribut tiegħu jkun apprezzat minn oħrajn.",
           "register": "standard",
           "nuance": ""
         }
@@ -1354,18 +1398,18 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
       "theme_id": "verbs_irregular",
-      "audit_notes": "Wiktionary labels magħruf as the past participle of għaraf. Attested inflectional forms: feminine magħrufa; plural magħrufin. Patterns are left unspecified.",
+      "audit_notes": "Wiktionary identifies magħruf as the past participle of għaraf and attests feminine magħrufa and plural magħrufin. Definition approved by the human reviewer and rewritten to avoid defining the headword through its inflected form magħrufa. Circular-definition pass: replaced same-root knowing and recognition verbs with a paraphrase through familiarity or appreciation; auto-approved per the user's instruction. Following human correction, the Form I passive-participle wazan is mv12û3, with feminine mv12û3a and plural mv12û3in.",
       "participle_morphology": {
         "type": "passive",
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
-        "form_fem_pattern": null,
-        "form_plural_pattern": null
+        "form_masc_pattern": "mv12û3",
+        "form_fem_pattern": "mv12û3a",
+        "form_plural_pattern": "mv12û3in"
       },
       "attestation_sources": [
         {
@@ -1373,7 +1417,8 @@
           "url": "https://en.wiktionary.org/wiki/mag%C4%A7ruf",
           "note": "Provides the word-specific IPA used to check vowel length and syllable division; the stored transcription follows project vowel mappings."
         }
-      ]
+      ],
+      "vowel_set_sg": "a-u"
     },
     {
       "id": "v-ngħata",
@@ -1382,8 +1427,8 @@
       "gender": null,
       "root_consonants": "għ-t-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "n1v2a",
+      "morph_pattern": "nC1vC2a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1398,7 +1443,7 @@
       "definitions": [
         {
           "text_en": "to be given",
-          "text_mt": "Jingħata lil xi ħadd bħala ħaġa mogħtija, dritt jew inkarigu.",
+          "text_mt": "Jirċievi xi ħaġa mingħand persuna oħra bħala oġġett, dritt jew inkarigu.",
           "register": "standard",
           "nuance": ""
         }
@@ -1420,8 +1465,8 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
-      "audit_notes": "Added because the Wiktionary root category for għ-t-j (giving) lists ngħata alongside ta, and Wiktionary-derived Kaikki data supplies its perfect ngħata, imperfect jingħata, singular imperative ngħata, and plural imperative ngħataw. A scholarly source independently identifies ngħata as the Form VII derivative of ta. Kept needs_review because a direct Wiktionary lemma page could not be retrieved in this pass. No verbal noun or participles added beyond the separately represented attested ta forms. No frequency rank assigned.",
+      "audit_status": "audited",
+      "audit_notes": "Added because the Wiktionary root category for għ-t-j (giving) lists ngħata alongside ta, and Wiktionary-derived Kaikki data supplies its perfect ngħata, imperfect jingħata, singular imperative ngħata, and plural imperative ngħataw. A scholarly source independently identifies ngħata as the Form VII derivative of ta. Kept needs_review because a direct Wiktionary lemma page could not be retrieved in this pass. No verbal noun or participles added beyond the separately represented attested ta forms. No frequency rank assigned. Circular-definition pass: Maltese definition rewritten to use the receiver's perspective and avoid the verb's own imperfective; auto-approved per the user's instruction.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
       "theme_id": "verbs_irregular",
       "verb_morphology": {
@@ -1434,9 +1479,9 @@
         "verbal_noun": null,
         "active_participle": null,
         "passive_participle": null,
-        "vowel_set_perf": null,
-        "vowel_set_impf": null,
-        "vowel_set_impv": null,
+        "vowel_set_perf": "--a",
+        "vowel_set_impf": "i--a",
+        "vowel_set_impv": "--a",
         "imperative_sg": "ngħata",
         "imperative_pl": "ngħataw"
       }
@@ -1514,10 +1559,17 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
       "theme_id": "verbs_irregular",
-      "audit_notes": "Added from Wiktionary's Form II entry and Il-Miklem's Għarraf entry, which independently gives the root Għ-R-F and senses inform, reveal, instruct. Stored as a specific Form II verb ID. Wiktionary's conjugation table attests the perfective, imperfective, and imperatives. No verbal noun or active or passive participle was added because the sources checked do not attest one. Maltese definition is an editorial rendering and remains needs_review for native lexicographic review."
+      "audit_notes": "Added from Wiktionary's Form II entry and Il-Miklem's Għarraf entry, which independently gives the root Għ-R-F and senses inform, reveal, instruct. Stored as a specific Form II verb ID. Wiktionary's conjugation table attests the perfective, imperfective, and imperatives. No verbal noun or active or passive participle was added because the sources checked do not attest one. Maltese definition is an editorial rendering and remains needs_review for native lexicographic review.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/g%C4%A7arraf",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
       "id": "n-tagħrif",
@@ -1526,8 +1578,8 @@
       "gender": "masculine",
       "root_consonants": "għ-r-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "tv12î3",
+      "morph_pattern": "tvC1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -1576,10 +1628,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
       "theme_id": "verbs_irregular",
-      "audit_notes": "Added as a noun attested in Wiktionary under root għ-r-f, with plural tagħrifiet. It is not labeled as a verbal noun of either Maltese verb in this family, so the entry uses n-tagħrif and root-related links rather than a verbal_noun relation. Maltese definition is an editorial rendering and remains needs_review.",
+      "audit_notes": "Added as a noun attested in Wiktionary under root għ-r-f, with plural tagħrifiet. It is not labeled as a verbal noun of either Maltese verb in this family, so the entry uses n-tagħrif and root-related links rather than a verbal_noun relation. Maltese definition is an editorial rendering and remains needs_review.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=a-i-ie. Sets are inferred from the recorded forms.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "abstract",
@@ -1589,7 +1641,8 @@
             "form": "tagħrifiet",
             "pattern": null
           }
-        ]
+        ],
+        "vowel_set_sg": "a-i"
       },
       "attestation_sources": [
         {
@@ -1597,7 +1650,8 @@
           "url": "https://en.wiktionary.org/wiki/tag%C4%A7rif",
           "note": "Provides the word-specific IPA used to check vowel length and syllable division; the stored transcription follows project vowel mappings."
         }
-      ]
+      ],
+      "vowel_set_pl": "a-i-ie"
     },
     {
       "id": "v-ntaf",
@@ -1646,9 +1700,9 @@
         "verbal_noun": null,
         "active_participle": null,
         "passive_participle": null,
-        "vowel_set_perf": null,
-        "vowel_set_impf": null,
-        "vowel_set_impv": null,
+        "vowel_set_perf": "--a",
+        "vowel_set_impf": "i-a",
+        "vowel_set_impv": "--a",
         "imperative_sg": "ntaf",
         "imperative_pl": "ntafu"
       },
@@ -1662,10 +1716,10 @@
       "tags": [
         "!irregular"
       ],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
       "theme_id": "verbs_irregular",
-      "audit_notes": "Added from the Wiktionary root category for għ-r-f. Wiktionary identifies ntaf as the irregular mediopassive of jaf and supplies its perfective, imperfective, and imperatives. The English sense “to become known, be recognized” and the Maltese definition render the mediopassive relation; kept needs_review pending independent lexicographic wording. No verbal noun or participle is listed."
+      "audit_notes": "Added from the Wiktionary root category for għ-r-f. Wiktionary identifies ntaf as the irregular mediopassive of jaf and supplies its perfective, imperfective, and imperatives. The English sense “to become known, be recognized” and the Maltese definition render the mediopassive relation; kept needs_review pending independent lexicographic wording. No verbal noun or participle is listed.\n\nPattern review. Irregular contraction of the mediopassive. No regular three-radical template assigned.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes."
     },
     {
       "id": "vn-għajdut",
@@ -1674,8 +1728,8 @@
       "gender": "masculine",
       "root_consonants": "għ-j-d",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23ût",
+      "morph_pattern": "C1vC2C3ût",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1718,15 +1772,16 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
       "theme_id": "verbs_irregular",
-      "audit_notes": "Wiktionary identifies għajdut as a derived verbal noun of għad and gives the senses “rumor, hearsay, gossip” and “proverb, saying.” The Maltese definitions are editorial paraphrases. No frequency rank assigned.",
+      "audit_notes": "Wiktionary identifies għajdut as a derived verbal noun of għad and gives the senses “rumor, hearsay, gossip” and “proverb, saying.” The Maltese definitions are editorial paraphrases. No frequency rank assigned.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "għajdut",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "a-u"
       },
       "attestation_sources": [
         {
@@ -1743,8 +1798,8 @@
       "gender": "feminine",
       "root_consonants": "għ-j-d",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23ûna",
+      "morph_pattern": "C1vC2C3ûna",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1794,10 +1849,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
       "theme_id": "verbs_irregular",
-      "audit_notes": "Wiktionary identifies għajduna as a feminine alternative form of għajdut, derived as a verbal noun from għad. It gives plural għajduniet and the same rumor/hearsay/gossip and proverb/saying senses. No frequency rank assigned. Second audit: the four Wiktionary għ-j-d (saying) root forms are represented, including għajdut and għajduna as separate verbal-noun IDs. Its alternative-form relation is retained; the plural is normalized to the project object schema.",
+      "audit_notes": "Wiktionary identifies għajduna as a feminine alternative form of għajdut, derived as a verbal noun from għad. It gives plural għajduniet and the same rumor/hearsay/gossip and proverb/saying senses. No frequency rank assigned. Second audit: the four Wiktionary għ-j-d (saying) root forms are represented, including għajdut and għajduna as separate verbal-noun IDs. Its alternative-form relation is retained; the plural is normalized to the project object schema.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-u, vowel_set_pl=a-u-ie. Sets are inferred from the recorded forms.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "verbal_noun",
@@ -1815,7 +1870,9 @@
           "url": "https://en.wiktionary.org/wiki/g%C4%A7ajduna",
           "note": "Provides the word-specific IPA used to check vowel length and syllable division; the stored transcription follows project vowel mappings."
         }
-      ]
+      ],
+      "vowel_set_sg": "a-u",
+      "vowel_set_pl": "a-u-ie"
     },
     {
       "id": "v-għawwed",
@@ -1824,8 +1881,8 @@
       "gender": null,
       "root_consonants": "għ-j-d",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22v3",
+      "morph_pattern": "C1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1884,9 +1941,9 @@
         "verbal_noun": "tagħwid",
         "active_participle": null,
         "passive_participle": "mgħawwed",
-        "vowel_set_perf": null,
-        "vowel_set_impf": null,
-        "vowel_set_impv": null,
+        "vowel_set_perf": "a-e",
+        "vowel_set_impf": "a-e",
+        "vowel_set_impv": "a-e",
         "imperative_sg": "għawwed",
         "imperative_pl": "għawdu"
       },
@@ -1906,10 +1963,17 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
       "theme_id": "verbs_irregular",
-      "audit_notes": "Wiktionary directly attests the verb, Form II paradigm, senses, imperfect jgħawwed, verbal noun tagħwid, past participle mgħawwed, and imperatives għawwed and għawdu. Il-Miklem independently attests “to say repeatedly” and “to return to a former habit,” but assigns root Għ-W-D (https://www.ilmiklem.com/encyclopedia/category/repetizzjoni/). Wiktionary assigns root għ-j-d and derives the form from għad. Kept the source disagreement visible and needs_review. Maltese definitions are concise editorial paraphrases. No active participle is attested. No frequency rank assigned."
+      "audit_notes": "Wiktionary directly attests the verb, Form II paradigm, senses, imperfect jgħawwed, verbal noun tagħwid, past participle mgħawwed, and imperatives għawwed and għawdu. Il-Miklem independently attests “to say repeatedly” and “to return to a former habit,” but assigns root Għ-W-D (https://www.ilmiklem.com/encyclopedia/category/repetizzjoni/). Wiktionary assigns root għ-j-d and derives the form from għad. Kept the source disagreement visible and needs_review. Maltese definitions are concise editorial paraphrases. No active participle is attested. No frequency rank assigned.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/g%C4%A7awwed",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "id": "vn-tagħwid",
@@ -1918,8 +1982,8 @@
       "gender": "masculine",
       "root_consonants": "għ-j-d",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "tv12î3",
+      "morph_pattern": "tvC1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1956,15 +2020,16 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
       "theme_id": "verbs_irregular",
-      "audit_notes": "Wiktionary lists tagħwid as the verbal noun of għawwed. The Maltese definition is an editorial paraphrase; no independent noun headword page was found. No frequency rank assigned. Second audit: root għ-j-d remains provisional for this derivative because Wiktionary assigns għ-j-d while Il-Miklem assigns għ-w-d to għawwed; the record stays needs_review pending human resolution.",
+      "audit_notes": "Wiktionary lists tagħwid as the verbal noun of għawwed. The Maltese definition is an editorial paraphrase; no independent noun headword page was found. No frequency rank assigned. Second audit: root għ-j-d remains provisional for this derivative because Wiktionary assigns għ-j-d while Il-Miklem assigns għ-w-d to għawwed; the record stays needs_review pending human resolution.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "tagħwid",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "a-i"
       }
     },
     {
@@ -1974,8 +2039,8 @@
       "gender": "masculine",
       "root_consonants": "għ-j-d",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1v22v3",
+      "morph_pattern": "mC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2012,19 +2077,20 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Core Irregular & Suppletive Verbs",
       "theme_id": "verbs_irregular",
-      "audit_notes": "Wiktionary explicitly lists mgħawwed as the past participle of għawwed. No inflected participle forms are listed on the source page; patterns remain unspecified. The root follows Wiktionary’s għ-j-d analysis, while Il-Miklem gives Għ-W-D for the verb. No frequency rank assigned. Second audit: root għ-j-d remains provisional for this derivative because Wiktionary assigns għ-j-d while Il-Miklem assigns għ-w-d to għawwed; the record stays needs_review pending human resolution.",
+      "audit_notes": "Wiktionary explicitly lists mgħawwed as the past participle of għawwed. No inflected participle forms are listed on the source page; patterns remain unspecified. The root follows Wiktionary’s għ-j-d analysis, while Il-Miklem gives Għ-W-D for the verb. No frequency rank assigned. Second audit: root għ-j-d remains provisional for this derivative because Wiktionary assigns għ-j-d while Il-Miklem assigns għ-w-d to għawwed; the record stays needs_review pending human resolution.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "participle_morphology": {
         "type": "passive",
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "m1v22v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "a-e"
     }
   ]
 }

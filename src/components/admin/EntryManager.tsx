@@ -377,6 +377,7 @@ export function EntryManager() {
                         headword: savedData.headword || item.headword,
                         pos: savedData.pos || item.pos,
                         gender: savedData.gender ?? item.gender,
+                        root_id: savedData.root_id ?? undefined,
                         root_consonants: savedData.root_consonants || savedData._rootConsonants || item.root_consonants,
                         text_en: savedData.text_en || savedData.definitions?.[0]?.text_en || item.text_en,
                         text_mt: savedData.text_mt || savedData.definitions?.[0]?.text_mt || item.text_mt,
@@ -710,6 +711,7 @@ export function EntryManager() {
                 pos: quickPos,
                 gender: quickGender || null,
                 root_consonants: trimmedRoot,
+                root_id: trimmedRoot === entry.root_consonants ? entry.root_id ?? null : null,
                 stem: trimmedStem,
                 arabic: trimmedArabic || null,
                 etymology_chain: currentEtyChain,
@@ -740,6 +742,7 @@ export function EntryManager() {
                             pos: quickPos,
                             gender: quickGender || undefined,
                             root_consonants: trimmedRoot || undefined,
+                            root_id: payload.root_id,
                             stem: trimmedStem || undefined,
                             arabic: trimmedArabic || undefined,
                             etymology_chain: currentEtyChain,
@@ -1220,7 +1223,7 @@ export function EntryManager() {
                                                 <h4 className="font-serif text-xl font-bold text-link hover:scale-105 transition-transform origin-left">{entry.headword}</h4>
                                             </Link>
                                             {entry.root_consonants && (
-                                                <Link to={`/root/${entry.root_consonants}`} className="text-xs font-bold text-slate-500 hover:text-link mt-1 inline-block font-mono tracking-wider">
+                                                <Link to={`/root/${entry.root_id || entry.root_consonants}`} className="text-xs font-bold text-slate-500 hover:text-link mt-1 inline-block font-mono tracking-wider">
                                                     {term('root')}: {entry.root_consonants}
                                                 </Link>
                                             )}
@@ -1608,7 +1611,7 @@ export function EntryManager() {
                                                             <div className="flex items-center gap-1.5">
                                                                 <span className="text-[9px] font-bold uppercase text-black/35 w-3.5 shrink-0" title="Root">R</span>
                                                                 <Link
-                                                                    to={`/root/${entry.root_consonants}`}
+                                                                    to={`/root/${entry.root_id || entry.root_consonants}`}
                                                                     className="font-mono text-[11px] font-semibold text-slate-700 hover:text-link bg-slate-100 hover:bg-slate-200/70 px-1.5 py-0.5 rounded border border-slate-200/50 truncate"
                                                                     title={`Root: ${entry.root_consonants}`}
                                                                 >

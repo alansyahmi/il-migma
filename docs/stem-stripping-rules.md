@@ -13,8 +13,10 @@
 2. **Strip All Productive Affixes**:
    - Do not store unstripped surface lemmas (`"biljun"`, `"żero"`, `"ċajtier"`) as `stem`.
    - Strip all inflectional endings, derivational suffixes, and separable derivational prefixes so cognate words group together on the same Stem page (e.g. `kwadruplu` + `kwadriljun` → `-kwadr-`, `deċmu` + `deċuplu` + `deċiljun` → `-deċ-`, `triljun` + `triplu` → `-tri-`).
+   - **Human-reviewed family stems:** Related forms with non-transparent surface stems may share one searchable family stem even when it is not the literal result of stripping each word’s Maltese affixes. Record each word’s actual affixes separately in `stem_affixes`; a shared family stem does not claim identical synchronic segmentation. The reviewed `frazzjoni` and `framment` families share `-franġ-` through their relation to Latin *frangere*.
 3. **Orthographic Alignment for Variant Spellings**:
    - Phonetic or spelling variants of the same loanword share the canonical orthographic stem where helpful (e.g. `zero` + `żero` → `-żer-`, `sistiljun` + `sestiljun` → `-sest-`).
+   - **Vokali tal-leħen in source forms:** When the initial `i` in a ranked or cited form is identified as the *vokali tal-leħen* before an initial consonant cluster, omit it from the project’s canonical headword and ID. Preserve the original spelling in `source_form` and `alternative_forms`, and explain the normalization in `source_rank_mappings` and audit notes. Examples: `ispazju` → **`spazju`**, `ivvjaġġar` → **`vvjaġġar`**; the same treatment is already used for `ilvant` → **`lvant`**. This is a headword normalization rule, not a general rule to remove lexical initial vowels; retain the initial vowel whenever it is part of the lexical form. Keep phonetic vowels in IPA when the pronunciation source supports them.
 4. **Multi-Root Semitic Phrases**:
    - Phrasal entries built around a single Semitic root carry that root with `stem: null` (e.g. `elf l-eluf` → `'-l-f`).
    - Expressions combining multiple distinct roots keep `root_consonants: null` and `stem: null` (e.g. `għaxar mitt elf`).
@@ -38,7 +40,9 @@
 | `-iku` / `-ika` | Technical / learned adjective | `ċentriku` → `-ċentr-`, `ċikloniku` → `-ċiklon-` |
 | `-abbli` / `-ibbli` | Possibility / capability adjective | `ċensurabbli` → `-ċensur-` |
 | `-iż` / `-iża` | Demonym / origin | `Ċiniż` → `-Ċina-` |
-| `-tura` / `-azzjoni` / `-izzjoni` / `-erija` / `-ità` / `-tà` / `-iżmu` / `-ist(a)` / `-ment` | Abstract nouns, collectives, practitioners | `ċanfrinatura` → `-ċanfrin-` |
+| `-tura` / `-azzjoni` / `-izzjoni` / `-zjoni` / `-erija` / `-ità` / `-tà` / `-iżmu` / `-ist(a)` / `-ment` | Abstract nouns, collectives, practitioners | `ċanfrinatura` → `-ċanfrin-`; `produzzjoni` → `-produċ-`; `frazzjoni` → family override `-franġ-` |
+
+In some `-zjoni` formations, a stem-final `ċ` assimilates to `z` in the surface spelling, producing `-zzjoni`. Restore the underlying `ċ` when assigning a literal morphological stem: `produzzjoni` = `-produċ-` + `-zjoni`; `frazzjoni` has the same local segmentation, `fraċ-` + `-zjoni`, while its searchable family stem is `-franġ-`.
 
 ### 3. Inflectional & Thematic Terminal Endings
 | Affix | Role | Examples |

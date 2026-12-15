@@ -79,13 +79,25 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Linked as colloquial proclitic apocope of conj-jekk.",
+    "audit_notes": "Linked as colloquial proclitic apocope of conj-jekk.\n\nRoot/stem pass, batch 6 (2026-12-14): A clipped variant of jekk; inherit its null root and keep stem null. Stem remains null under the Semitic-versus-Zokk rule.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Colloquial and spoken proclitic apocope of conditional conjunction jekk, commonly attached before consonants in rapid speech.",
       "mt": "Forma mqassra u mitkellma ta’ jekk, użata komunement fid-diskors rapidu quddiem konsonanti."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: jekk",
+        "url": "https://en.wiktionary.org/wiki/jekk",
+        "note": "Lists ’k as an alternative form of jekk."
+      },
+      {
+        "title": "Wiktionary: ’k",
+        "url": "https://en.wiktionary.org/wiki/%E2%80%99k",
+        "note": "Attests ’k as an alternative form of jekk."
+      }
+    ]
   },
   {
     "id": "conj-allura",
@@ -617,13 +629,20 @@
     "rank": 797,
     "source_frequency_rank": 797,
     "audit_status": "approved",
-    "audit_notes": "Updated ID from n-b-hekk to conj-bhekk; authored full consecutive definition and examples.",
+    "audit_notes": "Updated ID from n-b-hekk to conj-bhekk; authored full consecutive definition and examples.\n\nRoot/stem pass, batch 5 (2026-12-14): Kept root null: compound of b’ + hekk; hekk has no assigned root, and b’ is a preposition. Stem remains null under the Semitic-versus-Zokk rule.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Consecutive and illative connective introducing an outcome or logical result. Typically links two independent clauses or opens a sentence summarizing the result of preceding events.",
       "mt": "Konnettiv konsekuttiv u konklużiv li jorbot żewġ klawżoli biex juri r-riżultat loġiku jew l-effett ta’ dak li sar qabel."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "University of Malta, Journal of Maltese Studies 30: On Maltese Syntax",
+        "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/126684/1/On_Maltese_Syntax.pdf#page=32",
+        "note": "Discusses the compound conjunction biex b’hekk."
+      }
+    ]
   },
   {
     "id": "conj-basta-li",
@@ -818,13 +837,20 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Linked as dialectal variant of conj-billi.",
+    "audit_notes": "Linked as dialectal variant of conj-billi.\n\nRoot/stem pass, batch 5 (2026-12-14): Kept root null and stem null: dialectal variant of billi, with no separate root or Romance stem. Stem remains null under the Semitic-versus-Zokk rule.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Phonetic and dialectal vowel-opening variant of causal conjunction billi, heard primarily in spoken dialectal Maltese.",
       "mt": "Varjant fonetiku u djalettali ta’ billi, użat l-aktar fid-diskors reġjonali mitkellem."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: belli",
+        "url": "https://en.wiktionary.org/wiki/belli",
+        "note": "Identifies Maltese belli as a dialectal alternative form of billi."
+      }
+    ]
   },
   {
     "id": "conj-bħallikieku",
@@ -1132,16 +1158,21 @@
         "notes": null
       }
     ],
-    "rank": 35,
-    "source_frequency_rank": 35,
     "audit_status": "approved",
-    "audit_notes": "Added high-frequency purposive conjunction biex with full Arabic etymology.",
+    "audit_notes": "Added high-frequency purposive conjunction biex with full Arabic etymology.\n\nRoot/stem pass, batch 4 (2026-12-13): Kept root_consonants and stem null: contracted multi-element Arabic construction, with no single root for the whole conjunction.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Primary subordinating final (purposive) conjunction, requiring an imperfective verb in the subordinate clause to express intent or goal. Also functions as an obligatory clausal complementizer after modal and volitional predicates (e.g. ried, kellu bżonn, talab).",
       "mt": "Il-konġunzjoni finali ewlenija li tirrikjedi verb fl-imperfett biex tesprimi skop jew għan. Tiffunzjona wkoll bħala kumplementatur klawżali obbligatorju wara verbi ta’ rieda u ħtieġa (eż. ried, kellu bżonn, talab)."
-    }
+    },
+    "source_rank_review": [
+      {
+        "previous_rank": 35,
+        "previous_source_form": "biex",
+        "decision": "Previous assignment removed after checking the original source row."
+      }
+    ]
   },
   {
     "id": "conj-billi",
@@ -1264,13 +1295,20 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; causal subordinator distinguished from instrumental complementizer.",
+    "audit_notes": "Refined to Oxford and Miklem standards; causal subordinator distinguished from instrumental complementizer.\n\nRoot/stem pass, batch 5 (2026-12-14): Kept root null: contraction of bi-l-li, surface-analyzed as b’ + illi; no single root for the conjunction. Stem remains null under the Semitic-versus-Zokk rule.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Subordinating causal conjunction introducing an acknowledged antecedent premise or factual explanation, and secondarily an instrumental manner complementizer followed by an imperfective or verbal noun.",
       "mt": "Konġunzjoni subordinattiva kawżali li tintroduċi premessa magħrufa jew spjegazzjoni fattwali, kif ukoll kumplementatur strumentali tal-mod segwit minn imperfett jew nom verbali."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: billi",
+        "url": "https://en.wiktionary.org/wiki/billi",
+        "note": "Gives dialectal Arabic bi-l-lī and surface analysis b’ + illi."
+      }
+    ]
   },
   {
     "id": "conj-daqskemm",
@@ -1498,7 +1536,7 @@
     "headword": "filwaqt li",
     "pos": "conjunction",
     "gender": null,
-    "root_consonants": null,
+    "root_consonants": "w-q-t",
     "stem": null,
     "cv_pattern": null,
     "morph_pattern": null,
@@ -1613,20 +1651,27 @@
     "rank": 243,
     "source_frequency_rank": 243,
     "audit_status": "approved",
-    "audit_notes": "Updated ID prefix to conj-filwaqt-li; authored full Maltese definitions and examples.",
+    "audit_notes": "Updated ID prefix to conj-filwaqt-li; authored full Maltese definitions and examples.\n\nRoot/stem pass, batch 5 (2026-12-14): Root is assigned to the waqt component; fi and li are particles in the compound. Stem remains null under the Semitic-versus-Zokk rule.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Connects two clauses concurrently: in an adversative sense, it highlights a parallel contrast between two concurrent facts; in a temporal sense, it denotes simultaneous action.",
       "mt": "Tgħaqqad żewġ klawżoli fl-istess ħin: f’sens avversattiv turi kuntrast parallel bejn żewġ fatti, filwaqt li f’sens temporali tindika simultanjità fl-azzjoni."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: waqt",
+        "url": "https://en.wiktionary.org/wiki/waqt",
+        "note": "Attests Maltese waqt as inherited from Arabic waqt and gives root w-q-t."
+      }
+    ]
   },
   {
     "id": "conj-għalhekk",
     "headword": "għalhekk",
     "pos": "conjunction",
     "gender": null,
-    "root_consonants": null,
+    "root_consonants": "għ-l-j",
     "stem": null,
     "cv_pattern": null,
     "morph_pattern": null,
@@ -1635,10 +1680,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 74.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "74",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -1649,7 +1694,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-serracino-1975",
@@ -1708,9 +1753,16 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; illative consequence defined.",
+    "audit_notes": "Refined to Oxford and Miklem standards; illative consequence defined.\n\nRoot/stem pass, batch 5 (2026-12-14): Root is assigned to the għal component of the univerbation għ al + hekk; hekk has no assigned root. Stem remains null under the Semitic-versus-Zokk rule.\n\nCitation review: discarded the unverified page reference 74. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.",
     "theme": "Conjunctions & Connectives",
-    "theme_id": "conjunctions"
+    "theme_id": "conjunctions",
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: għalhekk",
+        "url": "https://en.wiktionary.org/wiki/g%C4%A7alhekk",
+        "note": "Analyzes għalhekk as univerbation of għal + hekk."
+      }
+    ]
   },
   {
     "id": "conj-għaliex",
@@ -1822,13 +1874,20 @@
     "rank": 78,
     "source_frequency_rank": 78,
     "audit_status": "approved",
-    "audit_notes": "Updated ID prefix to conj-għaliex; replaced generic placeholder text with causal subordinator standard.",
+    "audit_notes": "Updated ID prefix to conj-għaliex; replaced generic placeholder text with causal subordinator standard.\n\nRoot/stem pass, batch 5 (2026-12-14): Root remains null because the underlying expression is a compound with more than one Semitic constituent, not a single root-bearing form. Stem remains null under the Semitic-versus-Zokk rule.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Primary standard causal subordinator introducing an explanatory clause. Preferred in written, literary, and formal registers over conversational għax.",
       "mt": "Il-konġunzjoni subordinattiva kawżali ewlenija li tintroduċi klawżola ta’ spjegazzjoni. Ippreferuta fil-kitba u fir-reġistru formali fuq għax."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: għaliex",
+        "url": "https://en.wiktionary.org/wiki/g%C4%A7aliex",
+        "note": "Gives the underlying Arabic expression and surface analysis għal + iex."
+      }
+    ]
   },
   {
     "id": "conj-għalkemm",
@@ -1935,13 +1994,20 @@
     "rank": 311,
     "source_frequency_rank": 311,
     "audit_status": "approved",
-    "audit_notes": "Eliminated placeholder tautology; added real natural usage examples.",
+    "audit_notes": "Eliminated placeholder tautology; added real natural usage examples.\n\nRoot/stem pass, batch 5 (2026-12-14): Root remains null because għalkemm combines għal + kemm, two root-bearing constituents; no single root is assigned to the whole phrase. Stem remains null under the Semitic-versus-Zokk rule.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Primary subordinating concessive conjunction in Maltese. Introduces a subordinate clause expressing an obstacle or concession that does not prevent the realization of the main proposition.",
       "mt": "Il-konġunzjoni konċessiva ewlenija fil-Malti. Tintroduċi klawżola li tesprimi ostaklu jew fatt li minkejja fih xorta titwettaq il-propożizzjoni prinċipali."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: għalkemm",
+        "url": "https://en.wiktionary.org/wiki/g%C4%A7alkemm",
+        "note": "Analyzes għalkemm as univerbation of għal + kemm."
+      }
+    ]
   },
   {
     "id": "conj-għax",
@@ -1957,10 +2023,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 74.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "74",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -1971,7 +2037,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-brincat-2011",
@@ -1996,21 +2062,20 @@
     ],
     "etymology_chain": [
       {
-        "relationship": "Contraction of",
+        "relationship": "Possibly from",
         "language": "Arabic",
         "term": "عَلَى شَأْنِ",
         "pronunciation": "għalâ xa'ni",
         "definition": "on the matter of, for the sake of (ʿalā šaʾni)"
       },
       {
-        "relationship": "From",
-        "language": "Classical Arabic",
-        "term": "شَأْن",
-        "pronunciation": "xa'n",
-        "definition": "matter, affair, concern"
+        "relationship": "or",
+        "language": "Maltese",
+        "term": "għaliex",
+        "definition": "because"
       }
     ],
-    "etymology_notes": "Inherited from Arabic causal compound عَلَى شَأْنِ (ʿalā šaʾni, 'on account of, for the reason of'), phonetically reduced to għax (cp. Maghrebi Arabic ʿalā šān > ʿalāš > ʿaš). In modern Maltese, għax is the high-frequency unmarked causal conjunction synonymous with għaliex, preferred in conversational and standard prose.",
+    "etymology_notes": "Possibly a reduction of Arabic عَلَى شَأْنِ or a contraction of Maltese għaliex.",
     "definitions": [
       {
         "text_en": "because, since, for",
@@ -2047,13 +2112,20 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; distinction with għaliex clarified.",
+    "audit_notes": "Citation review: discarded the unverified page reference 74. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.\n\nRefined to Oxford and Miklem standards; distinction with għaliex clarified.\n\nHuman root/stem review 1/55 (2026-12-14), approved. No single root or stem assigned.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "The most frequent colloquial and general causal conjunction in Maltese. Connects a dependent reason or justification directly to the governing statement.",
       "mt": "L-aktar konġunzjoni kawżali frekwenti fid-diskors ġenerali u mitkellem. Tgħaqqad raġuni jew ġustifikazzjoni diretta mal-istqarrija prinċipali."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: għax",
+        "url": "https://en.wiktionary.org/wiki/g%C4%A7ax",
+        "note": "Lists the competing etymological analyses."
+      }
+    ]
   },
   {
     "id": "conj-hekk-kif",
@@ -2069,10 +2141,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 80.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "80",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -2083,7 +2155,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-serracino-1975",
@@ -2131,7 +2203,9 @@
     ],
     "related_entries": [
       "conj-malli",
-      "conj-meta"
+      "conj-meta",
+      "adv-hekk",
+      "adv-kif"
     ],
     "alternative_forms": [],
     "phonetics": [
@@ -2142,9 +2216,16 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; prompt temporal succession defined.",
+    "audit_notes": "Citation review: discarded the unverified page reference 80. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.\n\nRefined to Oxford and Miklem standards; prompt temporal succession defined.\n\nHuman root/stem review 2/55 (2026-12-14), approved. No single root or stem assigned.",
     "theme": "Conjunctions & Connectives",
-    "theme_id": "conjunctions"
+    "theme_id": "conjunctions",
+    "attestation_sources": [
+      {
+        "title": "University of Malta, Journal of Maltese Studies 30: On Maltese Syntax",
+        "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/126684/1/On_Maltese_Syntax.pdf#page=21",
+        "note": "Discusses the compound conjunction hekk kif."
+      }
+    ]
   },
   {
     "id": "conj-imma",
@@ -2251,7 +2332,7 @@
     "rank": 21,
     "source_frequency_rank": 21,
     "audit_status": "approved",
-    "audit_notes": "Filled missing text_mt and usage examples; cross-linked with formal counterpart iżda.",
+    "audit_notes": "Filled missing text_mt and usage examples; cross-linked with formal counterpart iżda.\n\nRoot/stem pass, batch 4 (2026-12-13): Kept root_consonants and stem null: inherited particle with no consonantal root.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
@@ -2312,21 +2393,20 @@
     ],
     "etymology_chain": [
       {
-        "relationship": "Inherited from",
+        "relationship": "Possibly from",
         "language": "Arabic",
         "term": "إِذْ ذَا",
         "definition": "at that time, then; but",
         "pronunciation": "iđ đâ"
       },
       {
-        "relationship": "From",
-        "language": "Classical Arabic",
-        "term": "إِذْ",
-        "definition": "temporal and causal particle",
-        "pronunciation": "iđ"
+        "relationship": "or",
+        "language": "Arabic",
+        "term": "أَصْدَق",
+        "definition": "more truthfully"
       }
     ],
-    "etymology_notes": "Inherited from Arabic particle compound combining إِذْ (ʾiḏ) with deictic ذَا (ḏā). In Maltese literature and formal register, iżda is the stylistic higher-register equivalent of imma.",
+    "etymology_notes": "The origin is uncertain. The earlier proposal إِذْ ذَا lacks a verified citation. Wiktionary suggests أَصْدَق as a possibility.",
     "definitions": [
       {
         "text_en": "but, however, yet",
@@ -2360,13 +2440,20 @@
     "rank": null,
     "source_frequency_rank": null,
     "audit_status": "approved",
-    "audit_notes": "Added as companion formal adversative entry to primary lemma imma.",
+    "audit_notes": "Added as companion formal adversative entry to primary lemma imma.\n\nHuman root/stem review 3/55 (2026-12-14), approved. No single root or stem assigned.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Formal and literary coordinating adversative conjunction, functionally identical to imma but reserved for formal writing, speeches, and literary texts.",
       "mt": "Konġunzjoni avversattiva formali u letterarja, funzjonalment identika għal imma iżda kkonservata għall-kitba mirquma u d-diskors uffiċjali."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: iżda",
+        "url": "https://en.wiktionary.org/wiki/i%C5%BCda",
+        "note": "Attests the conjunction and marks its etymology uncertain."
+      }
+    ]
   },
   {
     "id": "conj-jekk",
@@ -2482,13 +2569,22 @@
     "rank": 44,
     "source_frequency_rank": 44,
     "audit_status": "approved",
-    "audit_notes": "Rigorous genus-differentia definitions for both conditional and indirect interrogative senses.",
+    "audit_notes": "Rigorous genus-differentia definitions for both conditional and indirect interrogative senses.\n\nRoot/stem pass, batch 4 (2026-12-13): Kept root_consonants and stem null per human review because its proposed Arabic etymologies are uncertain.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "The primary realis conditional subordinator. Governs imperfective verbs for hypothetical or future possibilities, and perfective verbs for established past or factual conditions. Also introduces indirect polar questions.",
       "mt": "Il-konġunzjoni subordinattiva kondizzjonali reali ewlenija. Tirrikjedi l-imperfett għal possibbiltajiet ipotetiċi jew futuri, u l-perfett għal kundizzjonijiet fattwali. Tintroduċi wkoll mistoqsijiet indiretti."
-    }
+    },
+    "source_rank_mappings": [
+      {
+        "rank": 710,
+        "source_form": "jekk",
+        "source_gloss": "whether",
+        "note": "Source-list form mapped to the reviewed lemma.",
+        "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+      }
+    ]
   },
   {
     "id": "conj-jekkx",
@@ -2705,13 +2801,22 @@
     "rank": 27,
     "source_frequency_rank": 27,
     "audit_status": "approved",
-    "audit_notes": "Added correlative jew... jew sense and validated phonetic diphthong shift.",
+    "audit_notes": "Added correlative jew... jew sense and validated phonetic diphthong shift.\n\nRoot/stem pass, batch 4 (2026-12-13): Kept root_consonants and stem null: inherited conjunction from Arabic ʾaw, with no consonantal root.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "The universal coordinating disjunctive conjunction in Maltese. Used singly to offer alternative choices or paired correlatively (jew... jew...) to signal mutually exclusive alternatives.",
       "mt": "Il-konġunzjoni koordinattiva diżġuntiva universali fil-Malti. Tintuża waħedha biex toffri għażla jew f’pari korrelattivi (jew... jew...) biex turi alternattivi esklużivi."
-    }
+    },
+    "source_rank_mappings": [
+      {
+        "rank": 721,
+        "source_form": "jew",
+        "source_gloss": "either",
+        "note": "Source-list form mapped to the reviewed lemma.",
+        "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+      }
+    ]
   },
   {
     "id": "conj-kemm",
@@ -2720,17 +2825,17 @@
     "gender": null,
     "root_consonants": "k-m-m",
     "stem": null,
-    "cv_pattern": null,
-    "morph_pattern": null,
+    "cv_pattern": "1v23",
+    "morph_pattern": "C1vC2C3",
     "is_loanword": 0,
     "is_inflectable": 0,
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 88.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "88",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -2741,7 +2846,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-serracino-1975",
@@ -2807,7 +2912,7 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; correlative coordination distinguished from quantifier adverb.",
+    "audit_notes": "Refined to Oxford and Miklem standards; correlative coordination distinguished from quantifier adverb.\n\nCitation review: discarded the unverified page reference 88. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
@@ -2829,10 +2934,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 88.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "88",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -2843,7 +2948,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-serracino-1975",
@@ -2909,7 +3014,7 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; formal conditional protasis established.",
+    "audit_notes": "Refined to Oxford and Miklem standards; formal conditional protasis established.\n\nCitation review: discarded the unverified page reference 88. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions"
   },
@@ -2927,10 +3032,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 91.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "91",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -2941,7 +3046,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-brincat-2011",
@@ -3027,13 +3132,16 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; counterfactual conditional protasis distinguished from optative apodosis.",
+    "audit_notes": "Refined to Oxford and Miklem standards; counterfactual conditional protasis distinguished from optative apodosis.\n\nCitation review: discarded the unverified page reference 91. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Marks counterfactual and irrealis conditionals. In the protasis, it governs past imperfective or pluperfect verbal constructions (e.g. kieku kont naf). In the apodosis, it marks hypothetical outcome or optative regret.",
       "mt": "Tmarka speċifikament kundizzjonijiet irreali jew kuntrarji għall-fatt. Fil-protasi teħtieġ verb fil-passat (eż. kieku kont naf), filwaqt li fl-apodosi tesprimi konsegwenza ipotetika jew xewqa dwar dak li ma seħħx."
-    }
+    },
+    "rank": 163,
+    "source_frequency_rank": 163,
+    "source_form": "kieku"
   },
   {
     "id": "conj-kif-ukoll",
@@ -3125,13 +3233,25 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; additive copulative syntax defined.",
+    "audit_notes": "Refined to Oxford and Miklem standards; additive copulative syntax defined.\n\nRoot/stem pass, batch 6 (2026-12-14): Root remains null because the connective combines kif + ukoll; it is not a single-root phrase. Stem remains null under the Semitic-versus-Zokk rule.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Copulative coordinating compound conjunction joining phrases or clauses in additive combination. Functions as a formal equivalent of standard u with added focal prominence.",
       "mt": "Konġunzjoni koordinattiva kopulattiva komposta li tgħaqqad frażijiet jew klawżoli b’żieda addizzjonali. Tiffunzjona bħala ekwivalenti formali ta’ u b’aktar prominenza."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: kif ukoll",
+        "url": "https://en.wiktionary.org/wiki/kif_ukoll",
+        "note": "Attests the multiword conjunction and its meaning."
+      },
+      {
+        "title": "Wiktionary: ukoll",
+        "url": "https://en.wiktionary.org/wiki/ukoll",
+        "note": "Analyzes ukoll as u + koll; the koll component shares root k-l-l with the existing adv-ukoll entry."
+      }
+    ]
   },
   {
     "id": "conj-kollma",
@@ -3147,10 +3267,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 95.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "95",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -3161,7 +3281,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-serracino-1975",
@@ -3222,7 +3342,7 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; generalizing relative function defined.",
+    "audit_notes": "Refined to Oxford and Miklem standards; generalizing relative function defined.\n\nCitation review: discarded the unverified page reference 95. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
@@ -3244,10 +3364,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 100.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "100",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -3258,7 +3378,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-brincat-2011",
@@ -3290,14 +3410,13 @@
         "definition": "not, neither, nor"
       },
       {
-        "relationship": "From",
-        "language": "Classical Arabic",
-        "term": "لَا",
-        "pronunciation": "lâ",
-        "definition": "negative coordinating particle"
+        "relationship": "Possibly from",
+        "language": "Arabic",
+        "term": "لَمَّا",
+        "definition": "when, once (temporal and causal sense only)"
       }
     ],
-    "etymology_notes": "Inherited from Classical Arabic negative particle لَا (lā). In Maltese coordination, it functions as the correlative negative conjunction (la... u la..., or la... u anqas...) linking two negated items ('neither... nor...').",
+    "etymology_notes": "The negative pair la … la continues Arabic لَا. The temporal and causal use meaning “once, since, given that” may instead continue Arabic لَمَّا.",
     "definitions": [
       {
         "text_en": "neither... nor...",
@@ -3345,20 +3464,27 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Merged the causal-premise and negative-correlative senses of la into one conjunction entry; both source-supported definitions are retained.",
+    "audit_notes": "Citation review: discarded the unverified page reference 100. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.\n\nMerged the causal-premise and negative-correlative senses of la into one conjunction entry; both source-supported definitions are retained.\n\nHuman root/stem review 4/55 (2026-12-14), approved. No single root or stem assigned.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Negative correlative coordinator used in paired constructions (la... u la..., or la... u anqas, lanqas...) to negate two elements simultaneously. Requires negative agreement in the governing clause.",
       "mt": "Konġunzjoni koordinattiva negattiva użata f’kostruzzjonijiet imqabbla (la... u la..., jew la... u lanqas...) biex tiċħad żewġ elementi f’daqqa. Tirrikjedi qbil negattiv fil-klawżola prinċipali."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: la",
+        "url": "https://en.wiktionary.org/wiki/la",
+        "note": "Attests the negative conjunction and records a possible separate temporal etymology."
+      }
+    ]
   },
   {
     "id": "conj-la-darba",
     "headword": "la darba",
     "pos": "conjunction",
     "gender": null,
-    "root_consonants": null,
+    "root_consonants": "d-r-b",
     "stem": null,
     "cv_pattern": null,
     "morph_pattern": null,
@@ -3367,10 +3493,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 100.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "100",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -3381,7 +3507,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       }
     ],
     "etymology_chain": [
@@ -3433,20 +3559,32 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Linked as alternative spaced spelling of conj-ladarba.",
+    "audit_notes": "Linked as alternative spaced spelling of conj-ladarba.\n\nRoot/stem pass, batch 6 (2026-12-14): Spaced spelling variant of ladarba; inherit root d-r-b from the darba component. Stem remains null under the Semitic-versus-Zokk rule.\n\nCitation review: discarded the unverified page reference 100. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Spaced orthographic variant of the causal conjunction ladarba. Modern standard spelling prefers the fused single-word form ladarba.",
       "mt": "Varjant ortografiku b’żewġ kelmiet tal-konġunzjoni kawżali ladarba. L-ortografija moderna standard tippreferi l-forma magħquda ladarba."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: ladarba",
+        "url": "https://en.wiktionary.org/wiki/ladarba",
+        "note": "Lists la darba as an alternative form of ladarba."
+      },
+      {
+        "title": "Wiktionary: darba",
+        "url": "https://en.wiktionary.org/wiki/darba",
+        "note": "Attests darba under root d-r-b."
+      }
+    ]
   },
   {
     "id": "conj-ladarba",
     "headword": "ladarba",
     "pos": "conjunction",
     "gender": null,
-    "root_consonants": null,
+    "root_consonants": "d-r-b",
     "stem": null,
     "cv_pattern": null,
     "morph_pattern": null,
@@ -3540,14 +3678,26 @@
     "rank": 263,
     "source_frequency_rank": 263,
     "audit_status": "approved",
-    "audit_notes": "Transferred from nouns_abstract_cognition (where it was misfiled as a noun); authored full causal definition. Rank corrected to 263, matching the raw ladarba row (“since, seeing that”); rank 976 is trakk.",
+    "audit_notes": "Transferred from nouns_abstract_cognition (where it was misfiled as a noun); authored full causal definition. Rank corrected to 263, matching the raw ladarba row (“since, seeing that”); rank 976 is trakk.\n\nRoot/stem pass, batch 5 (2026-12-14): Root is assigned to the darba component of la + darba. Stem remains null under the Semitic-versus-Zokk rule.",
     "source_form": "ladarba",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Formal subordinating causal and conditional conjunction introducing an established fact or accepted premise that justifies the main clause’s conclusion.",
       "mt": "Konġunzjoni subordinattiva kawżali u kondizzjonali formali li tintroduċi fatt stabbilit jew premessa aċċettata li tiġġustifika l-konklużjoni prinċipali."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: ladarba",
+        "url": "https://en.wiktionary.org/wiki/ladarba",
+        "note": "Analyzes ladarba as la + darba."
+      },
+      {
+        "title": "Wiktionary: darba",
+        "url": "https://en.wiktionary.org/wiki/darba",
+        "note": "Attests darba from Arabic ḍarba and root d-r-b."
+      }
+    ]
   },
   {
     "id": "conj-li",
@@ -3652,7 +3802,7 @@
     "rank": 4,
     "source_frequency_rank": 4,
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem lexicographical standards; complementizer distinguished from relative pronoun.",
+    "audit_notes": "Refined to Oxford and Miklem lexicographical standards; complementizer distinguished from relative pronoun.\n\nRoot/stem pass, batch 4 (2026-12-13): Kept root_consonants and stem null: grammaticalized relative form with no single assignable consonantal root.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
@@ -3674,10 +3824,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 104.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "104",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -3688,7 +3838,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-brincat-2011",
@@ -3765,7 +3915,7 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; Arabic compound connective documented.",
+    "audit_notes": "Refined to Oxford and Miklem standards; Arabic compound connective documented.\n\nCitation review: discarded the unverified page reference 104. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions"
   },
@@ -3822,21 +3972,19 @@
     ],
     "etymology_chain": [
       {
-        "relationship": "Contraction of",
-        "language": "Arabic",
-        "term": "مَعَ الَّذِي",
-        "definition": "with that which (maʿa + al-laḏī)",
-        "pronunciation": "magħa allađî"
+        "relationship": "Compound of",
+        "language": "Maltese",
+        "term": "ma’ + li",
+        "definition": "with what"
       },
       {
         "relationship": "From",
-        "language": "Classical Arabic",
-        "term": "مَعَ",
-        "definition": "with, together with",
-        "pronunciation": "magħa"
+        "language": "Arabic",
+        "term": "مَعَ + الَّذِي",
+        "definition": "with + that which"
       }
     ],
-    "etymology_notes": "Compounded from preposition ma' ('with') + definite article l- + relative connector li (Arabic مَعَ الَّذِي maʿa l-laḏī). Functions as an immediate temporal subordinator expressing immediate succession of events.",
+    "etymology_notes": "Maltese ma’ and li fused to form malli. The components continue Arabic مَعَ and الَّذِي respectively.",
     "definitions": [
       {
         "text_en": "as soon as, the moment that, directly when",
@@ -3868,13 +4016,20 @@
     "rank": null,
     "source_frequency_rank": null,
     "audit_status": "approved",
-    "audit_notes": "Added essential temporal subordinator malli with full etymology and usage examples.",
+    "audit_notes": "Added essential temporal subordinator malli with full etymology and usage examples.\n\nHuman root/stem review 5/55 (2026-12-14), approved. No single root or stem assigned.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Temporal subordinator expressing immediate chronological succession between two actions. Regularly triggers the perfective aspect to indicate prompt completion before the main event.",
       "mt": "Konġunzjoni temporali li tesprimi suċċessjoni kronoloġika immedjata bejn żewġ azzjonijiet. Tipikament tirrikjedi l-perfett biex turi tlestija immedjata qabel l-azzjoni prinċipali."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: malli",
+        "url": "https://en.wiktionary.org/wiki/malli",
+        "note": "Analyzes malli as univerbation of ma’ + li."
+      }
+    ]
   },
   {
     "id": "conj-mentri",
@@ -3998,10 +4153,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 110.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "110",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -4012,7 +4167,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-brincat-2011",
@@ -4108,16 +4263,24 @@
         "notes": null
       }
     ],
-    "rank": 16,
-    "source_frequency_rank": 16,
+    "rank": 153,
+    "source_frequency_rank": 153,
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; primary temporal subordinator defined.",
+    "audit_notes": "Refined to Oxford and Miklem standards; primary temporal subordinator defined.\n\nRoot/stem pass, batch 4 (2026-12-13): Kept root_consonants and stem null: inherited temporal particle with no consonantal root.\n\nCitation review: discarded the unverified page reference 110. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "The primary unmarked temporal subordinator in Maltese. Governs indicative verbs for temporal statements and imperfective verbs for future or iterative events.",
       "mt": "Il-konġunzjoni temporali ewlenija fil-Malti. Tiggverna verbi indikattivi għal ġrajjiet stabbiliti u verbi fl-imperfett għal avvenimenti futuri jew ripetuti."
-    }
+    },
+    "source_rank_review": [
+      {
+        "previous_rank": 16,
+        "previous_source_form": "meta",
+        "decision": "Previous assignment removed after checking the original source row."
+      }
+    ],
+    "source_rank_mappings": []
   },
   {
     "id": "conj-milli",
@@ -4133,10 +4296,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 112.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "112",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -4147,7 +4310,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-serracino-1975",
@@ -4191,7 +4354,7 @@
       },
       {
         "text_en": "from what, as far as",
-        "text_mt": "Tintroduċi l-għajn jew is-sors ta’ tagħrif li minnu tkun ġejja l-informazzjoni.",
+        "text_mt": "Tintroduċi l-għajn jew is-sors ta’ tagħrif li fuqu tissejjes l-informazzjoni.",
         "register": {
           "key": "standard",
           "en": "Standard",
@@ -4224,13 +4387,20 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; comparative standard distinguished from evidential source clause.",
+    "audit_notes": "Refined to Oxford and Miklem standards; comparative standard distinguished from evidential source clause. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; auto-approved per the user's instruction.\n\nRoot/stem pass, batch 6 (2026-12-14): Kept root null: contraction of minn + li, two function elements with no single consonantal root. Stem remains null under the Semitic-versus-Zokk rule.\n\nCitation review: discarded the unverified page reference 112. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Functions primarily in comparative clauses following comparative adverbs or adjectives (aktar, anqas), and parenthetically in evidential source clauses (e.g. milli nista’ nara).",
       "mt": "Tiffunzjona primarjament fi klawżoli komparattivi wara aġġettivi jew avverbji komparattivi (aktar, anqas), u fi klawżoli evidentjali li juru s-sors ta’ tagħrif."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: milli",
+        "url": "https://en.wiktionary.org/wiki/milli",
+        "note": "Analyzes milli as a contraction of minn + li."
+      }
+    ]
   },
   {
     "id": "conj-mindu",
@@ -4246,10 +4416,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 113.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "113",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -4260,7 +4430,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-brincat-2011",
@@ -4303,7 +4473,7 @@
     "definitions": [
       {
         "text_en": "since, ever since, from the time that",
-        "text_mt": "Konġunzjoni subordinattiva temporali li tindika l-bidu ta’ mument fil-passat li minnu bdiet u ssoktat azzjoni jew qagħda kontinwa.",
+        "text_mt": "Konġunzjoni temporali li tindika li azzjoni jew qagħda bdiet fil-passat u kompliet sal-preżent.",
         "register": {
           "key": "standard",
           "en": "Standard",
@@ -4337,13 +4507,20 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; temporal inceptive subordinator defined.",
+    "audit_notes": "Refined to Oxford and Miklem standards; temporal inceptive subordinator defined. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; auto-approved per the user's instruction.\n\nRoot/stem pass, batch 6 (2026-12-14): Kept root null: inherited temporal particle from Arabic mundhu, with no assignable consonantal root. Stem remains null under the Semitic-versus-Zokk rule.\n\nCitation review: discarded the unverified page reference 113. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Subordinating temporal conjunction specifying the past starting boundary from which an ongoing state or activity continues. Frequently reinforced as minn mindu.",
       "mt": "Konġunzjoni subordinattiva temporali li tispeċifika l-bidu ta’ mument fil-passat li minnu bdiet u ssoktat azzjoni kontinwa. Spiss imsaħħa bħala minn mindu."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: mindu",
+        "url": "https://en.wiktionary.org/wiki/mindu",
+        "note": "Attests the temporal conjunction and Arabic etymon mundhu."
+      }
+    ]
   },
   {
     "id": "conj-minflok-ma",
@@ -4471,10 +4648,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 112.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "112",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -4485,7 +4662,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-serracino-1975",
@@ -4550,8 +4727,7 @@
     ],
     "related_entries": [
       "conj-peress-li",
-      "conj-għax",
-      "prep-minħabba"
+      "conj-għax"
     ],
     "alternative_forms": [],
     "phonetics": [
@@ -4562,9 +4738,17 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; Arabic min ḥabbati derivation documented.",
+    "audit_notes": "Refined to Oxford and Miklem standards; Arabic min ḥabbati derivation documented.\n\nCitation review: discarded the unverified page reference 112. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: prep-minħabba. These are excluded from the push until their entries are established.",
     "theme": "Conjunctions & Connectives",
-    "theme_id": "conjunctions"
+    "theme_id": "conjunctions",
+    "related_entry_suggestions": [
+      {
+        "target_id": "prep-minħabba",
+        "relationship_type": "related",
+        "reason": "Target absent from DONE and read-only Turso inventory",
+        "candidates": []
+      }
+    ]
   },
   {
     "id": "conj-minkejja-li",
@@ -4637,7 +4821,7 @@
     "definitions": [
       {
         "text_en": "despite the fact that, although, even though",
-        "text_mt": "Konġunzjoni subordinattiva konċessiva li tintroduċi ċirkostanza avversa li minkejja fiha xorta sseħħ l-azzjoni tal-klawżola prinċipali.",
+        "text_mt": "Konġunzjoni li tintroduċi ċirkostanza avversa li ma twaqqafx milli sseħħ l-azzjoni tal-klawżola prinċipali.",
         "register": {
           "key": "standard",
           "en": "Standard",
@@ -4671,7 +4855,7 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; Sicilian concessive origin documented.",
+    "audit_notes": "Refined to Oxford and Miklem standards; Sicilian concessive origin documented. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; auto-approved per the user's instruction.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions"
   },
@@ -4906,10 +5090,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 126.; Wiktionary: qabel ma (source-list rank 540).",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary. Wiktionary: qabel ma (source-list rank 540).",
     "source_title": "Maltese Etymological Glossary; Wiktionary: qabel ma",
     "source_year": 1973,
-    "source_page": "126; https://en.wiktionary.org/wiki/qabel%20ma",
+    "source_page": "https://en.wiktionary.org/wiki/qabel%20ma",
     "source_publisher": "Journal of Maltese Studies (University of Malta); Wiktionary",
     "sources": [
       {
@@ -4920,7 +5104,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-serracino-1975",
@@ -4998,20 +5182,18 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "The duplicate entry from the prepositions batch was consolidated here. Its rank 540, Wiktionary citation, and relation to prep-ma are preserved; the approved conjunction definition remains canonical.",
+    "audit_notes": "Citation review: discarded the unverified page reference 126. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.\n\nThe duplicate entry from the prepositions batch was consolidated here. Its rank 540, Wiktionary citation, and relation to prep-ma are preserved; the approved conjunction definition remains canonical.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Subordinating temporal conjunction expressing anteriority. Requires an imperfective verb in the subordinate clause regardless of the temporal tense of the governing proposition.",
       "mt": "Konġunzjoni subordinattiva temporali li tesprimi preċedenza. Tirrikjedi verb fl-imperfett fil-klawżola subordinata irrispettivament miż-żmien tal-klawżola prinċipali."
     },
-    "rank": 540,
-    "source_frequency_rank": 540,
-    "source_form": "qabel ma",
-    "source_rank_mappings": [
+    "source_rank_review": [
       {
-        "source_form": "qabel ma",
-        "rank": 540
+        "previous_rank": 540,
+        "previous_source_form": "qabel ma",
+        "decision": "Previous assignment removed after checking the original source row."
       }
     ]
   },
@@ -5068,14 +5250,19 @@
     ],
     "etymology_chain": [
       {
-        "relationship": "Contraction of",
-        "language": "Arabic",
-        "term": "إِلَى بِأَيِّ شَيْء",
-        "definition": "up to in order to (sa- + biex)",
-        "pronunciation": "ilâ bi'ajji xaj'"
+        "relationship": "Alternative form of",
+        "language": "Maltese",
+        "term": "biex",
+        "definition": "so that"
+      },
+      {
+        "relationship": "From",
+        "language": "North African Arabic",
+        "term": "باش",
+        "definition": "so that, in order to"
       }
     ],
-    "etymology_notes": "Compound of directional and limitative particle sa + purposive biex. In formal, administrative, and literary Maltese, sabiex functions as the stylistic elevated equivalent of biex.",
+    "etymology_notes": "Formal variant of biex. The Maghrebi Arabic comparison bāš concerns biex. The origin of the initial sa- is less certain.",
     "definitions": [
       {
         "text_en": "in order that, so that, to",
@@ -5109,23 +5296,35 @@
     "rank": null,
     "source_frequency_rank": null,
     "audit_status": "approved",
-    "audit_notes": "Added formal companion entry to biex.",
+    "audit_notes": "Added formal companion entry to biex.\n\nHuman root/stem review 6/55 (2026-12-14), approved. No single root or stem assigned.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Higher-register stylistic variant of purposive biex, predominant in formal prose, legislation, and religious or administrative registers. Requires an imperfective verb.",
       "mt": "Varjant formali u mirqum tal-konġunzjoni finali biex, dominanti fil-proża formali, fil-leġiżlazzjoni u f’testi amministrattivi. Tirrikjedi verb fl-imperfett."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Aquilina, Maltese Etymological Glossary, University of Malta catalogue",
+        "url": "https://www.um.edu.mt/library/oar/handle/123456789/26228",
+        "note": "Bibliographic record for the 1973 glossary cited in the existing entry; it does not provide a page-level citation for sabiex."
+      },
+      {
+        "title": "Wiktionary, biex",
+        "url": "https://en.wiktionary.org/wiki/biex",
+        "note": "Lists sabiex as an alternative and compares Moroccan and Tunisian bāš."
+      }
+    ]
   },
   {
     "id": "conj-sakemm",
     "headword": "sakemm",
     "pos": "conjunction",
     "gender": null,
-    "root_consonants": null,
+    "root_consonants": "k-m-m",
     "stem": null,
-    "cv_pattern": null,
-    "morph_pattern": null,
+    "cv_pattern": "sa1v23",
+    "morph_pattern": "saC1vC2C3",
     "is_loanword": 0,
     "is_inflectable": 0,
     "is_imala_blocked": 0,
@@ -5231,13 +5430,20 @@
     "rank": 294,
     "source_frequency_rank": 294,
     "audit_status": "approved",
-    "audit_notes": "Updated ID prefix from prep- to conj-; distinguished terminal and durative senses.",
+    "audit_notes": "Updated ID prefix from prep- to conj-; distinguished terminal and durative senses.\n\nRoot/stem pass, batch 5 (2026-12-14): Root is assigned to the kemm component of sa + kemm, consistent with conj-kemm. Stem remains null under the Semitic-versus-Zokk rule.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Functions as a terminal temporal subordinator (\"until\") when marking the endpoint of an action, and as a durational subordinator (\"as long as\") when denoting concurrent continuity.",
       "mt": "Tiffunzjona bħala konġunzjoni temporali terminali (\"sakemm\") meta turi t-tmiem ta’ azzjoni, u bħala konġunzjoni ta’ dewmien (\"sakemm\") meta tindika kontinwità fl-istess ħin."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: sakemm",
+        "url": "https://en.wiktionary.org/wiki/sakemm",
+        "note": "Analyzes sakemm as univerbation of sa + kemm."
+      }
+    ]
   },
   {
     "id": "conj-sija",
@@ -5455,7 +5661,7 @@
     "rank": 32,
     "source_frequency_rank": 32,
     "audit_status": "approved",
-    "audit_notes": "Eliminated scraped noise 'Kunsill'; documented prevocalic w- variant.",
+    "audit_notes": "Eliminated scraped noise 'Kunsill'; documented prevocalic w- variant.\n\nRoot/stem pass, batch 4 (2026-12-13): Kept root_consonants and stem null: inherited Semitic proclitic conjunction wa-, with no consonantal root.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
@@ -5477,10 +5683,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 138.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "138",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -5491,7 +5697,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       }
     ],
     "etymology_chain": [
@@ -5543,13 +5749,20 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Linked as archaic orthography of conj-u.",
+    "audit_notes": "Linked as archaic orthography of conj-u.\n\nRoot/stem pass, batch 6 (2026-12-14): Archaic spelling variant of u; inherit its null root and keep stem null. Stem remains null under the Semitic-versus-Zokk rule.\n\nCitation review: discarded the unverified page reference 138. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions",
     "usage_notes": {
       "en": "Historical and archaic orthographic spelling of coordinating u, formerly written before vowel-initial words. Standard modern orthography requires u in all contexts.",
       "mt": "Forma ortografika storika u tradizzjonali ta’ u, fl-imgħoddi miktuba quddiem vokali. L-ortografija moderna standard tirrikjedi u f’kull kuntest."
-    }
+    },
+    "attestation_sources": [
+      {
+        "title": "Wiktionary: u",
+        "url": "https://en.wiktionary.org/wiki/u",
+        "note": "Attests the conjunction u and its inherited Arabic conjunction source."
+      }
+    ]
   },
   {
     "id": "conj-wara-li",
@@ -5565,10 +5778,10 @@
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 138.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "138",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -5579,7 +5792,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-serracino-1975",
@@ -5646,7 +5859,7 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; Arabic warāʾa etymology defined.",
+    "audit_notes": "Refined to Oxford and Miklem standards; Arabic warāʾa etymology defined.\n\nCitation review: discarded the unverified page reference 138. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions"
   },
@@ -5655,19 +5868,19 @@
     "headword": "xħin",
     "pos": "conjunction",
     "gender": null,
-    "root_consonants": "ħ-y-n",
+    "root_consonants": "ħ-j-n",
     "stem": null,
-    "cv_pattern": null,
-    "morph_pattern": null,
+    "cv_pattern": "x1î3",
+    "morph_pattern": "xC1îC3",
     "is_loanword": 0,
     "is_inflectable": 0,
     "is_imala_blocked": 0,
     "source_language": "Arabic",
     "source_id": "src-aquilina-1973",
-    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary, p. 142.",
+    "source_citation": "Aquilina, J. (1973). Maltese Etymological Glossary.",
     "source_title": "Maltese Etymological Glossary",
     "source_year": 1973,
-    "source_page": "142",
+    "source_page": null,
     "source_publisher": "Journal of Maltese Studies (University of Malta)",
     "sources": [
       {
@@ -5678,7 +5891,7 @@
         "year": 1973,
         "page": null,
         "publisher": "Journal of Maltese Studies (University of Malta)",
-        "role": "primary attestation and lexical analysis"
+        "role": "bibliographic reference only, entry-level attribution unverified"
       },
       {
         "source_id": "src-serracino-1975",
@@ -5744,7 +5957,7 @@
       }
     ],
     "audit_status": "approved",
-    "audit_notes": "Refined to Oxford and Miklem standards; narrative temporal simultaneity defined.",
+    "audit_notes": "Refined to Oxford and Miklem standards; narrative temporal simultaneity defined.\n\nCitation review: discarded the unverified page reference 142. The University of Malta catalogue lists the glossary on pp. 1–62 (https://www.um.edu.mt/library/oar/handle/123456789/26228). Entry-level attribution remains unverified.",
     "theme": "Conjunctions & Connectives",
     "theme_id": "conjunctions"
   }

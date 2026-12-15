@@ -1,0 +1,874 @@
+[
+  {
+    "old_id": "n-dija",
+    "new_id": "vn-dija",
+    "expected_headword": "dija",
+    "expected_pos": "noun",
+    "definitions_sha256": "2c733c9b10a53243a5ec8420203aba0b15ec80363f97c0dae264b74d8fd89271",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-mawra",
+    "new_id": "vn-mawra",
+    "expected_headword": "mawra",
+    "expected_pos": "noun",
+    "definitions_sha256": "35fe71cabc29d4d9a250a87610adea6f87103bf8c8d4bdd0491fd623e153b22d",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-mawrien",
+    "new_id": "vn-mawrien",
+    "expected_headword": "mawrien",
+    "expected_pos": "noun",
+    "definitions_sha256": "9b8fa1f066b63e4381958c68d8d83ead113919aec2030f248a978525cbc19bb5",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-miġi",
+    "new_id": "vn-miġi",
+    "expected_headword": "miġi",
+    "expected_pos": "noun",
+    "definitions_sha256": "c262e79699c46ef4cfa61e6cf0e134f729a86b376a39dce6372f603f3ec4fc6e",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-sewqan",
+    "new_id": "vn-sewqan",
+    "expected_headword": "sewqan",
+    "expected_pos": "noun",
+    "definitions_sha256": "c2ff9bf98837979b15a70d99eda2ced4b8c08cb37420c48a927662a99ac085b5",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-sawqan",
+    "new_id": "vn-sawqan",
+    "expected_headword": "sawqan",
+    "expected_pos": "noun",
+    "definitions_sha256": "d3da37fa996b4f42fb4dcc6a6c78865dcfe02c04ab53eb6fd3c1558c8ed7b256",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-għajat",
+    "new_id": "vn-għajat",
+    "expected_headword": "għajat",
+    "expected_pos": "noun",
+    "definitions_sha256": "a7f661c46e139ab7349916379e4a0128222a29f50665fae25bce9d62b48a3337",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tajran",
+    "new_id": "vn-tajran",
+    "expected_headword": "tajran",
+    "expected_pos": "noun",
+    "definitions_sha256": "aa1b5c85b5e566ec194ac41f5f279807de87fa2672f7badf4efffad2e7cc93b6",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-żliq",
+    "new_id": "vn-żliq",
+    "expected_headword": "żliq",
+    "expected_pos": "noun",
+    "definitions_sha256": "b0ee5373f4288fd08a74e5f9850b215037842e3c1730a85ab6f34897b04f30dc",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-rebħ",
+    "new_id": "vn-rebħ",
+    "expected_headword": "rebħ",
+    "expected_pos": "noun",
+    "definitions_sha256": "93cd9f21642c63b3c8e151ba9ba600a87c29e55af93606a7259248a62a539093",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-ġbid",
+    "new_id": "vn-ġbid",
+    "expected_headword": "ġbid",
+    "expected_pos": "noun",
+    "definitions_sha256": "9d6f427a1ead14db98118c9d5f383ee84ddfa8c92633456683a00af229fcc7d6",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-żelaq",
+    "new_id": "vn-żelaq",
+    "expected_headword": "żelaq",
+    "expected_pos": "noun",
+    "definitions_sha256": "b0ee5373f4288fd08a74e5f9850b215037842e3c1730a85ab6f34897b04f30dc",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-dawran",
+    "new_id": "vn-dawran",
+    "expected_headword": "dawran",
+    "expected_pos": "noun",
+    "definitions_sha256": "03d8dc00b0a6c63db7fa3197ce9bd5517912d47fd699f454cc6eaaad6e8e9a8e",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tfittxija",
+    "new_id": "vn-tfittxija",
+    "expected_headword": "tfittxija",
+    "expected_pos": "noun",
+    "definitions_sha256": "3a242aa5df20485e9c1748901dfa61061efa3428ed950a2201b857e71bf27343",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-ktib",
+    "new_id": "vn-ktib",
+    "expected_headword": "ktib",
+    "expected_pos": "noun",
+    "definitions_sha256": "ab040aa89fa0f0435f6a84dd1256e4801fbe327d5900cd8e3dfe3ba652c2c514",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-wirja",
+    "new_id": "vn-wirja",
+    "expected_headword": "wirja",
+    "expected_pos": "noun",
+    "definitions_sha256": "d153f09955334ce7aa1b7d03aeb7a5620d2ba635f8fd2f26b995f03d3b8f9428",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-qsim",
+    "new_id": "vn-qsim",
+    "expected_headword": "qsim",
+    "expected_pos": "noun",
+    "definitions_sha256": "ec5586215cd8822f1359aa5fbf1fd562648665b0fb5d244136d2d4d17868efdc",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tqegħid",
+    "new_id": "vn-tqegħid",
+    "expected_headword": "tqegħid",
+    "expected_pos": "noun",
+    "definitions_sha256": "c50e49af0ce5b89e61815d0bf613fe27d5659da0f33a526e25eb5963bf9870d2",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-stennija",
+    "new_id": "vn-stennija",
+    "expected_headword": "stennija",
+    "expected_pos": "noun",
+    "definitions_sha256": "b7bd9db99fbb5d3bf80cddcd03d11f83d5a3fcf900ef7f0bb2cb44fb4d1b0baf",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-waqfien",
+    "new_id": "vn-waqfien",
+    "expected_headword": "waqfien",
+    "expected_pos": "noun",
+    "definitions_sha256": "5025d94687ef8f30be25d2bf64523c4d2e9def72852ab291d8e5a68b6d9da567",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-uqif",
+    "new_id": "vn-uqif",
+    "expected_headword": "uqif",
+    "expected_pos": "noun",
+    "definitions_sha256": "b376c1ba88bc7d96b8831b3e8db5e9d8002b979b278fcd5b89d212e5f6a77e1a",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tuqif",
+    "new_id": "vn-tuqif",
+    "expected_headword": "tuqif",
+    "expected_pos": "noun",
+    "definitions_sha256": "06e1d3750c6fc6b0d6b3c5880a0413664f3f39aa8d477dccad62caa2ebe82084",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-twaqqif",
+    "new_id": "vn-twaqqif",
+    "expected_headword": "twaqqif",
+    "expected_pos": "noun",
+    "definitions_sha256": "88e8b8e59c810116dbb88dbb25c1c419f2f391b1dade91bc04abe0bf1ac6133a",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-ftuħ",
+    "new_id": "vn-ftuħ",
+    "expected_headword": "ftuħ",
+    "expected_pos": "noun",
+    "definitions_sha256": "a40523ec14572cc731025b209c6ae951fabe0a527a5d193e97ecce1786dc54da",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-ftiħ",
+    "new_id": "vn-ftiħ",
+    "expected_headword": "ftiħ",
+    "expected_pos": "noun",
+    "definitions_sha256": "676e62f081430c8867320bac0c965f068051f7a57db8156582527da068abd129",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-ġiri",
+    "new_id": "vn-ġiri",
+    "expected_headword": "ġiri",
+    "expected_pos": "noun",
+    "definitions_sha256": "4bcc4beab127581edc80cf1baf26914d778d338b0001a92355197cc089fec851",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-ġejbien",
+    "new_id": "vn-ġejbien",
+    "expected_headword": "ġejbien",
+    "expected_pos": "noun",
+    "definitions_sha256": "19cb4ed1b716a8f45f7343fe2c3867b2dd4183049a85429a56f8407960a23507",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-ġbir",
+    "new_id": "vn-ġbir",
+    "expected_headword": "ġbir",
+    "expected_pos": "noun",
+    "definitions_sha256": "6dece3cabae302a9a1f6c5a61694cea292e5f9cb1f447776e34e5f0bae2198c4",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-qtil",
+    "new_id": "vn-qtil",
+    "expected_headword": "qtil",
+    "expected_pos": "noun",
+    "definitions_sha256": "aab83624e38ab1ce5c8b4bc9671bcd47aa9fa525489723f45228ed58528bb3b5",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-operar",
+    "new_id": "vn-operar",
+    "expected_headword": "operar",
+    "expected_pos": "noun",
+    "definitions_sha256": "aa85cb01b8ea9399cbe63eeff58ace96460791c6214f971a07bc153d465bf52d",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-qbil",
+    "new_id": "vn-qbil",
+    "expected_headword": "qbil",
+    "expected_pos": "noun",
+    "definitions_sha256": "c9e5adb3d940c5260861a185cf5f3692454d733017a343d9969eaacc1237d379",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-nfiq",
+    "new_id": "vn-nfiq",
+    "expected_headword": "nfiq",
+    "expected_pos": "noun",
+    "definitions_sha256": "fe3cd1d1dd7260cdd4d84c7e007446ea26307aba8f6348d0e7d9870eb3814aab",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-biża",
+    "new_id": "vn-biża",
+    "expected_headword": "biża'",
+    "expected_pos": "noun",
+    "definitions_sha256": "dfd1140cc474f8ddaf48ac8a4b435ef867d2c4e89e3df62e9df6efd9fc3d6621",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-bżigħ",
+    "new_id": "vn-bżigħ",
+    "expected_headword": "bżigħ",
+    "expected_pos": "noun",
+    "definitions_sha256": "dfd1140cc474f8ddaf48ac8a4b435ef867d2c4e89e3df62e9df6efd9fc3d6621",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tbeżżigħ",
+    "new_id": "vn-tbeżżigħ",
+    "expected_headword": "tbeżżigħ",
+    "expected_pos": "noun",
+    "definitions_sha256": "8b52672d4c6b41f98993cf62688dfcf19d26afe83f70600f4d1f8832f62ab2fd",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tpoġġija",
+    "new_id": "vn-tpoġġija",
+    "expected_headword": "tpoġġija",
+    "expected_pos": "noun",
+    "definitions_sha256": "411c094018c4e95746f9eccc0a4853ea735f3651b14696da983c1ea9f89b86a6",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-żamm",
+    "new_id": "vn-żamm",
+    "expected_headword": "żamm",
+    "expected_pos": "noun",
+    "definitions_sha256": "4d692d75830ae2d57df4ea34dceccd6d6f2f7e641043af9b09e85ada279f18e3",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-mess",
+    "new_id": "vn-mess",
+    "expected_headword": "mess",
+    "expected_pos": "noun",
+    "definitions_sha256": "9e8eab287af59c5e40f417985028d6ef9f6daaea2aeafddd52a372998195a360",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-ksir",
+    "new_id": "vn-ksir",
+    "expected_headword": "ksir",
+    "expected_pos": "noun",
+    "definitions_sha256": "9485d4ecd2ba9969e75b94b3f4ba01abe9f5fc4c8089075de8eb47c4a058e5ee",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-qbid",
+    "new_id": "vn-qbid",
+    "expected_headword": "qbid",
+    "expected_pos": "noun",
+    "definitions_sha256": "e7f4442d1632e9301e6b52ba3e2eb01bd283387251ed6815af44735532e93655",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-rimi",
+    "new_id": "vn-rimi",
+    "expected_headword": "rimi",
+    "expected_pos": "noun",
+    "definitions_sha256": "b589159ce0e78ccd23ae912389b1c756bfb92db58893c7b0fdd53f729cc5ccac",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-qari",
+    "new_id": "vn-qari",
+    "expected_headword": "qari",
+    "expected_pos": "noun",
+    "definitions_sha256": "207267d4baf9bfcf1086ffffbdc3e14575b11c96db4ab861afc3f79ff7573dcd",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tagħlim",
+    "new_id": "vn-tagħlim",
+    "expected_headword": "tagħlim",
+    "expected_pos": "noun",
+    "definitions_sha256": "66ea0d75d0e5f070776346726a072ced5c9fe410473d2466262e9b3215667fac",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-smigħ",
+    "new_id": "vn-smigħ",
+    "expected_headword": "smigħ",
+    "expected_pos": "noun",
+    "definitions_sha256": "9f433e37f8814bdd81e14b3e5dd717fb0c41a2b55c4ad76ece0163a34687e4e9",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tħassib",
+    "new_id": "vn-tħassib",
+    "expected_headword": "tħassib",
+    "expected_pos": "noun",
+    "definitions_sha256": "1473171dd64b529f3adc880abb06d32d1b5f40a242ef573788ebc5ca9eedce84",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-twemmin",
+    "new_id": "vn-twemmin",
+    "expected_headword": "twemmin",
+    "expected_pos": "noun",
+    "definitions_sha256": "d37d01f9758c4b8a9c0593b1dbd47d00c2606b5ced7d3f36984be71bf397581a",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-ftakir",
+    "new_id": "vn-ftakir",
+    "expected_headword": "ftakir",
+    "expected_pos": "noun",
+    "definitions_sha256": "5080b2e4e31f1082adf66092ab012c0b25117296b5c71455bed411f3ec829a6b",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tifsir",
+    "new_id": "vn-tifsir",
+    "expected_headword": "tifsir",
+    "expected_pos": "noun",
+    "definitions_sha256": "3eaef90ab3f09f243121bcfef692be9bf931ae2777ad05155f8f3e74c037ba83",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tfissir",
+    "new_id": "vn-tfissir",
+    "expected_headword": "tfissir",
+    "expected_pos": "noun",
+    "definitions_sha256": "1955263e053243c2b2af32f00b38f67b4bd320cdf02e5ef8b52cd600e020d148",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tifkir",
+    "new_id": "vn-tifkir",
+    "expected_headword": "tifkir",
+    "expected_pos": "noun",
+    "definitions_sha256": "698eeb560563644c30107ec201801f6db7c3d39ed71aa3ba39c423640e421026",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-għajnuna",
+    "new_id": "vn-għajnuna",
+    "expected_headword": "għajnuna",
+    "expected_pos": "noun",
+    "definitions_sha256": "d6d78fa51eaf2f6d34b41298fbce31a4edf7f1af92f1862cb83416bc985d4c5c",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-telf",
+    "new_id": "vn-telf",
+    "expected_headword": "telf",
+    "expected_pos": "noun",
+    "definitions_sha256": "630b9dd571dc0052e6b8eacd5d6c693811f1231b42253660cd3b6a48171e21b5",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-telfien",
+    "new_id": "vn-telfien",
+    "expected_headword": "telfien",
+    "expected_pos": "noun",
+    "definitions_sha256": "e25daf507d11ebdb81dbbc3e3bd9ed010c491b4e5ff999fab21eb0d834ff5fdd",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-xiri",
+    "new_id": "vn-xiri",
+    "expected_headword": "xiri",
+    "expected_pos": "noun",
+    "definitions_sha256": "62624fc61820a14b15f2aba04fa13097fe7aa62dfeedd3c64ad06ecadeea7087",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-bejgħ",
+    "new_id": "vn-bejgħ",
+    "expected_headword": "bejgħ",
+    "expected_pos": "noun",
+    "definitions_sha256": "48d266d9490d32d4a4c1c91a5e5aca5ed338ca3cfa22115ff092bec1f1f442b4",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-għajxien",
+    "new_id": "vn-għajxien",
+    "expected_headword": "għajxien",
+    "expected_pos": "noun",
+    "definitions_sha256": "40961965e68dca780a9035956b3b1061a60e7687f41962d7ec70643c14f76c50",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-titlif",
+    "new_id": "vn-titlif",
+    "expected_headword": "titlif",
+    "expected_pos": "noun",
+    "definitions_sha256": "6306d1e52e7650103571156e32c32e1e034ffd18e6ea11d95cfa220b7e298b74",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-daħk",
+    "new_id": "vn-daħk",
+    "expected_headword": "daħk",
+    "expected_pos": "noun",
+    "definitions_sha256": "d9c6daa7e9ed470f8b8fc0539d3ff64cb8a3236edf0ced80c58392013512b46c",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-rieda",
+    "new_id": "vn-rieda",
+    "expected_headword": "rieda",
+    "expected_pos": "noun",
+    "definitions_sha256": "f9608e6850dff5c82534503eaf71538654d043884e2d1f896e126986f9cdfaf7",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-għarfien",
+    "new_id": "vn-għarfien",
+    "expected_headword": "għarfien",
+    "expected_pos": "noun",
+    "definitions_sha256": "0e4677f40c422be7b1a13ed716dde31956100ef8ddb5c549cb0a72aff751b7fc",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-għajdut",
+    "new_id": "vn-għajdut",
+    "expected_headword": "għajdut",
+    "expected_pos": "noun",
+    "definitions_sha256": "d015a1ad05ffa0e1d6c6c31b8530688a11cd4864885d40f90dc284fcd48805a6",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-għajduna",
+    "new_id": "vn-għajduna",
+    "expected_headword": "għajduna",
+    "expected_pos": "noun",
+    "definitions_sha256": "d015a1ad05ffa0e1d6c6c31b8530688a11cd4864885d40f90dc284fcd48805a6",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-dħul",
+    "new_id": "vn-dħul",
+    "expected_headword": "dħul",
+    "expected_pos": "noun",
+    "definitions_sha256": "84bb7ee7cb0671b7523809672258c14cbc6268033cea8a384c67fcefefdadfef",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "participle-dieħel",
+    "new_id": "ap-dieħel",
+    "expected_headword": "dieħel",
+    "expected_pos": "participle",
+    "definitions_sha256": "588467f01d4e7d2fdf82cdb7c31d58fe21bc98733aa93fba51723aa10502f255",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "participle-midħul",
+    "new_id": "pp-midħul",
+    "expected_headword": "midħul",
+    "expected_pos": "participle",
+    "definitions_sha256": "a3c5d4fab780276010c120ee0b9018665279ebb5880c383a2c543e36fc9bf956",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-twassil",
+    "new_id": "vn-twassil",
+    "expected_headword": "twassil",
+    "expected_pos": "noun",
+    "definitions_sha256": "b5e440c90fb7924cdede7f2865ac8f28e8743af1a0d4c32f85220ed1b0dd25b9",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "participle-mwassal",
+    "new_id": "pp-mwassal",
+    "expected_headword": "mwassal",
+    "expected_pos": "participle",
+    "definitions_sha256": "5f44cc292b2654f656559f72d3c623b012bba492608871478be7db0a9555d9f9",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-mixi",
+    "new_id": "vn-mixi",
+    "expected_headword": "mixi",
+    "expected_pos": "noun",
+    "definitions_sha256": "c4da9cebe0cf4df3a16ad172c1cf124884b12b3f5dae77e3759e3c373533a94a",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "participle-miexi",
+    "new_id": "ap-miexi",
+    "expected_headword": "miexi",
+    "expected_pos": "participle",
+    "definitions_sha256": "43fe143eb35fc4fee8d5541c194fb573a87729997adee9a6bcf47b321b21ed0c",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "participle-mimxi",
+    "new_id": "pp-mimxi",
+    "expected_headword": "mimxi",
+    "expected_pos": "participle",
+    "definitions_sha256": "8124f8c294a3d704d0f866627aed2613eaa11113fd7aaab56bbbab801a492e10",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tgħaddija",
+    "new_id": "vn-tgħaddija",
+    "expected_headword": "tgħaddija",
+    "expected_pos": "noun",
+    "definitions_sha256": "c63e43d5dba0e80d04cd5decb278881b964cc9e537823e2d1face355906f0377",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-waqgħa",
+    "new_id": "vn-waqgħa",
+    "expected_headword": "waqgħa",
+    "expected_pos": "noun",
+    "definitions_sha256": "01f1105de62cdf7f1f71b546c0f467eeaf8d98bffd393343022113d2e15937d5",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-lħiq",
+    "new_id": "vn-lħiq",
+    "expected_headword": "lħiq",
+    "expected_pos": "noun",
+    "definitions_sha256": "47bc453b2b759d945412bfca8b017c102ee5d22324a734404fcd3721aaad2598",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "participle-milħuq",
+    "new_id": "pp-milħuq",
+    "expected_headword": "milħuq",
+    "expected_pos": "participle",
+    "definitions_sha256": "192834bf7764397399bef169149ed71147df2c6ee35be0bca5f49585ff75df85",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "participle-segwit",
+    "new_id": "pp-segwit",
+    "expected_headword": "segwit",
+    "expected_pos": "participle",
+    "definitions_sha256": "1aecf0eb57b48d9dc7cd7735e2ea1ef52613dd791fd7c2d6c69b9b2ebfc43dc2",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "participle-rregolat",
+    "new_id": "pp-rregolat",
+    "expected_headword": "rregolat",
+    "expected_pos": "participle",
+    "definitions_sha256": "f087ee4a09d0a13a8fcfa6579da4dce185907c91f65d006dcc467b3b3374b8b7",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "participle-mdaħħal",
+    "new_id": "pp-mdaħħal",
+    "expected_headword": "mdaħħal",
+    "expected_pos": "participle",
+    "definitions_sha256": "797f18d2b29b3300d277fd1e59c6b10dd984177da17b08f7805720ff4a973f4c",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-ndħil",
+    "new_id": "vn-ndħil",
+    "expected_headword": "ndħil",
+    "expected_pos": "noun",
+    "definitions_sha256": "5c85b1872a7e50bd7e78ea0611f84a4fc5e01e420da604619cf123bd7d273f77",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tmexxija",
+    "new_id": "vn-tmexxija",
+    "expected_headword": "tmexxija",
+    "expected_pos": "noun",
+    "definitions_sha256": "b42eba046867186763b9c36f54f88f25a60a1fbcef92dc0b557517eadabd6408",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "participle-mmexxi",
+    "new_id": "pp-mmexxi",
+    "expected_headword": "mmexxi",
+    "expected_pos": "participle",
+    "definitions_sha256": "8e222dd7032817e30518f56d122f0678797f2816f48c7424f978971527625cfc",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-twaqqigħ",
+    "new_id": "vn-twaqqigħ",
+    "expected_headword": "twaqqigħ",
+    "expected_pos": "noun",
+    "definitions_sha256": "b1e36a4ffead20aa3631aa228c05018589b8d8b4eab39feaa6c56e2feb185012",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "participle-mwaqqa",
+    "new_id": "pp-mwaqqa",
+    "expected_headword": "mwaqqa'",
+    "expected_pos": "participle",
+    "definitions_sha256": "2882c77aa42290daa83ec3d177916ae4f10bfb7935987122916023db385afc70",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tlaħħiq",
+    "new_id": "vn-tlaħħiq",
+    "expected_headword": "tlaħħiq",
+    "expected_pos": "noun",
+    "definitions_sha256": "96b45569ce772408c5991d0dfd0aaa205169bf3bf9abd6d985d7ae299df007a7",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "participle-mlaħħaq",
+    "new_id": "pp-mlaħħaq",
+    "expected_headword": "mlaħħaq",
+    "expected_pos": "participle",
+    "definitions_sha256": "bc25f7a4139a41ef6696ddee021b0bb8e1a720559221a2e5b2e8dcb8a4756952",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-rregolar",
+    "new_id": "vn-rregolar",
+    "expected_headword": "rregolar",
+    "expected_pos": "noun",
+    "definitions_sha256": "af1a5041c4d4517cc2506bd1bbb8619b78adcf780e30f35a5d9b0e4005e7e2cf",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-usil",
+    "new_id": "vn-usil",
+    "expected_headword": "usil",
+    "expected_pos": "noun",
+    "definitions_sha256": "e7b4eae7b3dd2facef9f4482e5b682f7bc52e4c85d41205699f710ac8161353a",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tlugħ",
+    "new_id": "vn-tlugħ",
+    "expected_headword": "tlugħ",
+    "expected_pos": "noun",
+    "definitions_sha256": "1484c77f95ce694fac72908363c92540ee180da84f8df7a3b62851752eb11b24",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tligħ",
+    "new_id": "vn-tligħ",
+    "expected_headword": "tligħ",
+    "expected_pos": "noun",
+    "definitions_sha256": "b5933fa3535cc9c50519557ef06f0b4caa38ecac4c7acadd47d7efd80d5bc5c0",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-ġarr",
+    "new_id": "vn-ġarr",
+    "expected_headword": "ġarr",
+    "expected_pos": "noun",
+    "definitions_sha256": "27d873876557a88f831700aa2ace0e9161b73ee301cfd2e0a9d7b440e4c0d54a",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-kewn",
+    "new_id": "vn-kewn",
+    "expected_headword": "kewn",
+    "expected_pos": "noun",
+    "definitions_sha256": "5b419f75d64703187c63f32ba97988b15c16e89f4bfc64c8cc55dc839a027bf9",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-kjien",
+    "new_id": "vn-kjien",
+    "expected_headword": "kjien",
+    "expected_pos": "noun",
+    "definitions_sha256": "3e3c97de61214a4fe83a67946edfdb0a20828ec64efa126cf58ddd1f58509475",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-bedu",
+    "new_id": "vn-bedu",
+    "expected_headword": "bedu",
+    "expected_pos": "noun",
+    "definitions_sha256": "4b60d02ecdb14e2b388bb964a4159bd94c2b724cfd715a926e4420ac42678a10",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-bidi",
+    "new_id": "vn-bidi",
+    "expected_headword": "bidi",
+    "expected_pos": "noun",
+    "definitions_sha256": "cea930121b2baa99a28c2293939cd5f9550f3e141066df008df87f6f95de49ff",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-twettiq",
+    "new_id": "vn-twettiq",
+    "expected_headword": "twettiq",
+    "expected_pos": "noun",
+    "definitions_sha256": "49e3ed3516233cfe6a770606f31e78601e287f89f9b9ef66cec4dbdfa8c4c875",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tħallis",
+    "new_id": "vn-tħallis",
+    "expected_headword": "tħallis",
+    "expected_pos": "noun",
+    "definitions_sha256": "f0be1d2c67dc09a7c26cebc932b6fab10a5c7bbba41d7d9a07bbd9767098484f",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-teħlis",
+    "new_id": "vn-teħlis",
+    "expected_headword": "teħlis",
+    "expected_pos": "noun",
+    "definitions_sha256": "5286a9aa3f95c6d4ae747ec409869e7aa7c721984407f7f0ca6978697d1fa4eb",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-tħellis",
+    "new_id": "vn-tħellis",
+    "expected_headword": "tħellis",
+    "expected_pos": "noun",
+    "definitions_sha256": "d4f6062998481fed31df6edcb55ef96e2c01f6def0492e03093b85856a130dee",
+    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
+  },
+  {
+    "old_id": "n-bidu",
+    "new_id": "vn-bidu",
+    "expected_headword": "bidu",
+    "expected_pos": "noun",
+    "definitions_sha256": "59b2db6e09e9c68658c99a431dd1f06ba7f3fc0b8dc0e6bf522a0a01c34af592",
+    "reason": "Reviewed verbal noun uses the dedicated ID. Preserve the legacy ID as an alias."
+  },
+  {
+    "old_id": "n-mewt",
+    "new_id": "vn-mewt",
+    "expected_headword": "mewt",
+    "expected_pos": "noun",
+    "definitions_sha256": "a4eac1b3ebb1026540d893cddc67cb56264fac39be0fdabbd64879778d26d858",
+    "reason": "Reviewed verbal noun uses the dedicated ID. Preserve the legacy ID as an alias."
+  },
+  {
+    "old_id": "n-logħob",
+    "new_id": "vn-logħob",
+    "expected_headword": "logħob",
+    "expected_pos": "noun",
+    "definitions_sha256": "038b72b17da3f948ea521cc715c54cc5f40ecced10be3e9835d52a43095c6f6a",
+    "reason": "Reviewed verbal noun uses the dedicated ID. Preserve the legacy ID as an alias."
+  },
+  {
+    "old_id": "n-żfin",
+    "new_id": "vn-żfin",
+    "expected_headword": "żfin",
+    "expected_pos": "noun",
+    "definitions_sha256": "87ae6468a6792eb9135494172a3dba340d30f3dae42f6f2e2f3f9dba3d067796",
+    "reason": "Reviewed verbal noun uses the dedicated ID. Preserve the legacy ID as an alias."
+  },
+  {
+    "old_id": "n-tluq",
+    "new_id": "vn-tluq",
+    "expected_headword": "tluq",
+    "expected_pos": "noun",
+    "definitions_sha256": "87aa457b7e232435dc49bd51176dd3d314d367c95cdaca6c94aa9cf8a54e9f45",
+    "reason": "Reviewed verbal noun uses the dedicated ID. Preserve the legacy ID as an alias."
+  },
+  {
+    "old_id": "n-setgħa",
+    "new_id": "vn-setgħa",
+    "expected_headword": "setgħa",
+    "expected_pos": "noun",
+    "definitions_sha256": "7813e7e173deb6a43fc915e67e4302d19a6c2c4a84cf7299241bff2cb06160a8",
+    "reason": "Reviewed verbal noun uses the dedicated ID. Preserve the legacy ID as an alias."
+  },
+  {
+    "old_id": "n-għażil",
+    "new_id": "vn-għażil-2",
+    "expected_headword": "għażil",
+    "expected_pos": "noun",
+    "definitions_sha256": "756d95e75c565f17ee6ffaea14537d0dfbcda952ee2d37f9b0359f1b3002f04f",
+    "reason": "Reviewed lexical identity and verbal-noun ID. Preserve the legacy ID as an alias."
+  },
+  {
+    "old_id": "n-għażil-2",
+    "new_id": "vn-għażil",
+    "expected_headword": "għażil",
+    "expected_pos": "noun",
+    "definitions_sha256": "d7b1828199f0cecf572553e6d41568f84d5ab20ea897e2191b017f0403cce963",
+    "reason": "Reviewed lexical identity and verbal-noun ID. Preserve the legacy ID as an alias."
+  },
+  {
+    "old_id": "n-titjir",
+    "new_id": "vn-titjir",
+    "expected_headword": "titjir",
+    "expected_pos": "noun",
+    "definitions_sha256": "3e9383bb4d1220ec9f9b5f449b091ce8c3ee8a65f4a55c9d061bb654b508e5d8",
+    "reason": "Reviewed lexical identity and verbal-noun ID. Preserve the legacy ID as an alias."
+  },
+  {
+    "old_id": "n-mili",
+    "new_id": "vn-mili",
+    "expected_headword": "mili",
+    "expected_pos": "noun",
+    "definitions_sha256": "4f8feb3d0abfb2491d6bfed0c2bf7ebdcc47f62e8ca6c9156ded21b99cc20ca9",
+    "reason": "Reviewed lexical identity and verbal-noun ID. Preserve the legacy ID as an alias."
+  },
+  {
+    "old_id": "n-dhur",
+    "new_id": "vn-dhur",
+    "expected_headword": "dhur",
+    "expected_pos": "noun",
+    "definitions_sha256": "3eac1a42042e362821b98c1bfd7d49d3cf8a66b0ee4525e7b83add5191cc6c23",
+    "reason": "Reviewed lexical identity and verbal-noun ID. Preserve the legacy ID as an alias."
+  },
+  {
+    "old_id": "pron-taħtiex",
+    "new_id": "adv-taħtiex",
+    "expected_headword": "taħtiex",
+    "expected_pos": "pronoun",
+    "definitions_sha256": "93bdc00be6f6f2e8218959c7f4e3c25ca10f297f80ca17e2dd08c2e6735cbc49",
+    "reason": "Human review classified the interrogative as an adverb, matching fuqiex. Preserve the previous ID as an alias."
+  }
+]

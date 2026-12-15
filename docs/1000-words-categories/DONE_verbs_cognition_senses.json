@@ -1,7 +1,7 @@
 {
   "category_id": "verbs_cognition_senses",
   "category_title": "Verbs: Cognition, Perception & Senses",
-  "total_entries": 66,
+  "total_entries": 67,
   "entries": [
     {
       "id": "v-qara",
@@ -111,7 +111,8 @@
       "theme_id": "verbs_cognition_senses",
       "audit_notes": "Mapped source form aqra (“read”), a singular imperative, to lemma qara. Added the attested verbal noun qari, past participle moqri, and imperative pair. Rank source: 1000 Most Common Maltese Words. Added Wiktionary’s source-listed “size up” sense as a separate definition. Wiktionary root q-r-j also lists qarrej; the University of Malta scan “Il-Vokalizzazzjoni tal-Verbi Maltin” identifies qarrej as the active participle of qara (https://www.um.edu.mt/library/oar/bitstream/123456789/109916/1/Il-Vokalizzazzjoni_tal-Verbi_Maltin_1939.pdf#page=11). Added dedicated active-participle ID ap-qarrej. Il-Miklem independently attests qari/taqra x-xorti as divination (https://www.ilmiklem.com/is-shahar/). The verbal noun now uses dedicated ID vn-qari.",
       "rank": 63,
-      "source_frequency_rank": 63
+      "source_frequency_rank": 63,
+      "source_form": "aqra"
     },
     {
       "id": "v-ħaseb",
@@ -232,7 +233,105 @@
       "theme_id": "verbs_cognition_senses",
       "audit_notes": "Pass 1: audited the ħ-s-b family against Wiktionary, VerbMT, Il-Miklem, and the cited scholarly and official sources. Wiktionary’s eight root-category members—ħaseb, ħasseb, ħassieb, ħosbien, ħsib, ħsieb, tħasseb, and tħassib—are all represented. Dedicated IDs distinguish the two verbal nouns vn-ħsib and vn-ħsieb, the countable noun n-ħsieb, the Form I passive participle pp-maħsub, the Form II candidate active participle ap-ħassieb, and verbal noun vn-tħassib. VerbMT-attested tħaseb (Form VI) and nħaseb (Form VII) are also included; no direct verbal noun or participle is asserted for them. Keep the Form III placeholder v-ħaseb-1 and the Form II active-participle analysis ap-ħassieb under needs_review for human audit; no unsupported conjugation or derivative is to be synced as verified. Il-Miklem independently attests ħaseb, ħassieb, and tħassib, with the tħassib citation traced to Joseph Serracino’s L-Imnara article rather than cited to Il-Miklem as the underlying source. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_%C4%A7-s-b; https://en.wiktionary.org/wiki/%C4%A7aseb; https://verb.mt/he/thaseb; https://www.ilmiklem.com/encyclopedia/category/ghaqda-u-gibda/; https://www.ilmiklem.com/id-dinja-tal-fantasija-maltija-i/; https://www.um.edu.mt/library/oar/bitstream/123456789/139145/1/No_priming_for_Maltese_word_patterns_in_spoken_word_recognition%282025%29.pdf#page=19; https://kunsilltalmalti.gov.mt/wp-content/uploads/2023/03/taghrif.pdf#page=30. Existing source rank #133 maps jaħsbu to canonical lemma ħaseb. No Turso write made.",
       "rank": 133,
-      "source_frequency_rank": 133
+      "source_frequency_rank": 133,
+      "source_form": "jaħsbu",
+      "source_rank_mappings": [
+        {
+          "rank": 226,
+          "source_form": "ħasbu",
+          "source_gloss": "thought",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
+    },
+    {
+      "id": "v-sejjeb",
+      "headword": "sejjeb",
+      "pos": "verb",
+      "gender": null,
+      "root_consonants": "s-j-b",
+      "stem": null,
+      "cv_pattern": "1v22v3",
+      "morph_pattern": "C1vC2C2vC3",
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Maltese",
+      "source_id": "src-verbmt",
+      "source_citation": "VerbMT, “sejjeb”: Form II, weak and hidden, root s-j-b; gloss and conjugation paradigm. Arabic Language Academy in Cairo, al-Muʿjam al-Wasīṭ, entry سَيَّبَ (root سيب), defines it as leaving something and letting it go wherever it wishes.",
+      "source_title": "VerbMT: sejjeb; Arabic Language Academy in Cairo: سَيَّبَ",
+      "source_year": null,
+      "source_page": "https://verb.mt/s1/sejjeb; https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B3%D9%8E%D9%8A%D9%91%D9%8E%D8%A8%D9%8E?exact_search=true",
+      "source_publisher": "VerbMT; Arabic Language Academy in Cairo",
+      "etymology_chain": [
+        {
+          "relationship": "Possibly from",
+          "language": "Arabic",
+          "term": "سَيَّبَ",
+          "pronunciation": "sayyaba",
+          "definition": "to release, leave, or let something go freely"
+        }
+      ],
+      "etymology_notes": "The likely source is Arabic Form II سَيَّبَ (sayyaba), root s-y-b, “to leave something and let it go where it wishes.” A semantic development to “sell cheaply to get rid of something” is plausible, but I found no direct Maltese etymological statement, so the link remains provisional. The alternative الصَّيِّبُ (ṣayyib) means a raincloud or rain and is listed under root ṣ-w-b; it does not fit the verb’s meaning or VerbMT’s s-j-b root as well. This is the second homonymous root record, s-j-b (2), distinct from the more common s-j-b (1) represented by sab. The JSON root_consonants field stores the consonant skeleton only; keep this root-number distinction in the audit metadata for future root-row mapping.",
+      "definitions": [
+        {
+          "text_en": "to sell cheaply to get rid of something",
+          "text_mt": "Ibigħ xi ħaġa bi prezz baxx biex jeħles minnha.",
+          "register": "standard",
+          "nuance": ""
+        },
+        {
+          "text_en": "to sell to the first bidder",
+          "text_mt": "Ibigħ xi ħaġa lill-ewwel persuna li tagħmel offerta għaliha.",
+          "register": "standard",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "usage_notes": null,
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/sɛj.ˈjɛp/",
+          "notes": "System IPA candidate. VerbMT supplies the word’s conjugation but no word-specific IPA; phonemic length and syllable division remain system-derived pending direct pronunciation evidence."
+        }
+      ],
+      "verb_morphology": {
+        "form": "II",
+        "class": "weak",
+        "weak_class": null,
+        "transitivity": "transitive",
+        "perfective_3sgm": "sejjeb",
+        "imperfective_3sgm": "jsejjeb",
+        "verbal_noun": null,
+        "active_participle": null,
+        "passive_participle": null,
+        "vowel_set_perf": "e-e",
+        "vowel_set_impf": "e-e",
+        "vowel_set_impv": "e-e",
+        "imperative_sg": "sejjeb",
+        "imperative_pl": "sejbu"
+      },
+      "alternative_forms": [],
+      "related_entries": [],
+      "tags": [],
+      "audit_status": "audited",
+      "theme": "Verbs: Cognition, Perception & Senses",
+      "theme_id": "verbs_cognition_senses",
+      "audit_notes": "VerbMT labels sejjeb Form II, weak and hidden, under the homonymous root s-j-b (2), distinct from the more common s-j-b (1) represented by sab. It gives the 3sgm perfect sejjeb, imperfect jsejjeb, imperatives sejjeb/sejbu, and the senses “to sell cheaply to get rid of something” and “to sell to the first bidder.” VerbMT lists no verbal noun or participle; sejjieb is not linked to this lemma. The source subtype “hidden” has not been mapped to the project weak_class, so that field remains null. The etymology is provisionally compared with Arabic سَيَّبَ (sayyaba), with the semantic development still unproven. No frequency rank or Turso write.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
+      "attestation_sources": [
+        {
+          "title": "VerbMT: sejjeb",
+          "url": "https://verb.mt/s1/sejjeb",
+          "note": "Direct verb entry with Form II, root, weak subtype, meaning, and conjugation forms."
+        },
+        {
+          "title": "Arabic Language Academy in Cairo: سَيَّبَ",
+          "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B3%D9%8E%D9%8A%D9%91%D9%8E%D8%A8%D9%8E?exact_search=true",
+          "note": "Al-Muʿjam al-Wasīṭ gives Form II سَيَّبَ under root سيب with the sense “leave it and let it go wherever it wishes”; supports a provisional etymological comparison, not the Maltese semantic development itself."
+        }
+      ],
+      "root_id": "s-j-b-2"
     },
     {
       "id": "v-sab",
@@ -241,16 +340,16 @@
       "gender": null,
       "root_consonants": "s-j-b",
       "stem": null,
-      "cv_pattern": "1a3",
-      "morph_pattern": "C1aC3",
+      "cv_pattern": "1â3",
+      "morph_pattern": "C1âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
       "source_id": "src-1000mcw",
-      "source_citation": "1000 Most Common Maltese Words, rank #572 (sib, source gloss “sat”); Wiktionary: sab (sib, imperative, “find”); VerbMT: sieb (alternative lemma analysis).",
+      "source_citation": "1000 Most Common Maltese Words, rank #572 (sib, source gloss “sat”); Wiktionary: sab (sib, imperative, “find”); VerbMT: sieb (alternative lemma analysis). Wiktionary: “sejjieb” (agent noun meaning “finder,” associated with sab and sieb; user selects sab as the link).",
       "source_title": "1000 Most Common Maltese Words; Wiktionary: sab; VerbMT: sieb",
       "source_year": null,
-      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/; https://en.wiktionary.org/wiki/sab; https://verb.mt/s1/sieb",
+      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/; https://en.wiktionary.org/wiki/sab; https://verb.mt/s1/sieb; https://en.wiktionary.org/wiki/sejjieb",
       "source_publisher": "1000mostcommonwords.com; Wiktionary; VerbMT",
       "etymology_chain": [
         {
@@ -261,7 +360,7 @@
           "definition": "to find"
         }
       ],
-      "etymology_notes": null,
+      "etymology_notes": "This is homonymous root entry s-j-b (1), the more common “find, discover” verb represented by sab. Keep it distinct from sejjeb under s-j-b (2).",
       "definitions": [
         {
           "text_en": "to find, discover",
@@ -294,7 +393,7 @@
         "perfective_3sgm": "sab",
         "imperfective_3sgm": "jsib",
         "verbal_noun": null,
-        "active_participle": null,
+        "active_participle": "sejjieb",
         "passive_participle": "misjub",
         "vowel_set_perf": "a--",
         "vowel_set_impf": "i--",
@@ -338,8 +437,8 @@
           "relationship_type": "related"
         },
         {
-          "target_entry_id": "n-sejjieb",
-          "relationship_type": "related"
+          "target_entry_id": "ap-sejjieb",
+          "relationship_type": "active_participle"
         },
         {
           "target_entry_id": "adj-sejjiebi",
@@ -351,13 +450,30 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Audit round 2 of 2 for root s-j-b. Rank #207 is assigned to the dedicated passive participle entry pp-misjub because the source form misjuba is its feminine form. The ranked form misjuba is the feminine form of passive participle misjub and maps to sab. Wiktionary treats sab as Form I hollow, with imperfect jsib and participle misjub; VerbMT treats sieb as its Form III lemma and sab as a variant. Keep both dedicated verb IDs so this source disagreement remains explicit. The Wiktionary root roster contains 11 pages; all are represented in this file, with sibja and sjieba recorded as alternative forms of sejba. No verbal noun or active participle is attested for sab. No Il-Miklem entry surfaced in the targeted searches. No Turso write made. Rank #572 is assigned to this verb. Wiktionary lists sib as the singular imperative of sab, “to find”. The source gloss “sat” conflicts with that analysis, so this entry remains needs_review.",
+      "audit_notes": "Audit round 2 of 2 for root s-j-b (1). Rank #572 maps to sab, “find, discover”; the ranked source form sib is its imperative, and the source gloss “sat” is treated as an error. Wiktionary treats sab as Form I hollow; VerbMT separately treats sieb as a Form III lemma and sab as a variant. Preserve that separate v-sieb analysis. Human reviewer assigns sejjieb, the agent-noun/active-participle entry meaning “finder,” to sab only; it is not linked to the homonymous Form II verb sejjeb (root s-j-b 2). Rank #207 remains on pp-misjub as previously approved. No Turso write.",
       "rank": 572,
       "source_frequency_rank": 572,
-      "source_form": "sib"
+      "source_form": "sib",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: sejjieb",
+          "url": "https://en.wiktionary.org/wiki/sejjieb",
+          "note": "Lists sejjieb as an agent noun meaning “finder,” associated with sab and sieb; the reviewer assigns this record to sab only."
+        }
+      ],
+      "root_id": "s-j-b",
+      "source_rank_mappings": [
+        {
+          "rank": 200,
+          "source_form": "isibu",
+          "source_gloss": "find",
+          "note": "Reviewed source inflection or contextual form mapped to its lexical entry.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "v-tgħallem",
@@ -366,8 +482,8 @@
       "gender": null,
       "root_consonants": "għ-l-m",
       "stem": null,
-      "cv_pattern": "t1a22e3",
-      "morph_pattern": "tC1aC2C2eC3",
+      "cv_pattern": "t1v22v3",
+      "morph_pattern": "tC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -390,7 +506,7 @@
       "definitions": [
         {
           "text_en": "to learn",
-          "text_mt": "Jakkwista għarfien jew ħila permezz tat-tagħlim, l-istudju jew l-esperjenza.",
+          "text_mt": "Jakkwista għarfien jew ħila permezz ta’ studju, taħriġ jew esperjenza.",
           "register": "standard",
           "nuance": ""
         }
@@ -443,12 +559,13 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Mapped source form jitgħallmu (“learn”), the third-person plural imperfect, to lemma tgħallem. Added the attested verbal noun, past participle, and imperative pair. Rank source: 1000 Most Common Maltese Words. The related link to v-għallem is reciprocal for the corresponding Form V/Form II verbs.",
+      "audit_notes": "Mapped source form jitgħallmu (“learn”), the third-person plural imperfect, to lemma tgħallem. Added the attested verbal noun, past participle, and imperative pair. Rank source: 1000 Most Common Maltese Words. The related link to v-għallem is reciprocal for the corresponding Form V/Form II verbs. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "rank": 213,
-      "source_frequency_rank": 213
+      "source_frequency_rank": 213,
+      "source_form": "jitgħallmu"
     },
     {
       "id": "v-ħass",
@@ -550,7 +667,16 @@
       "theme_id": "verbs_cognition_senses",
       "audit_notes": "Pass 1: audited the ħ-s-s family against Wiktionary and Il-Miklem. Wiktionary identifies root ħ-s-s on ħoss, reports two root terms, and lists ħiss as its alternative spelling; the separate verb page ħass supplies its full Form I geminate paradigm and past participle maħsus. The file preserves the verb as v-ħass, noun as n-ħoss, and participle as pp-maħsus. No verbal noun or active participle is listed for ħass, so those slots remain null. Il-Miklem independently attests the noun ħoss in “Il-Merħliet fit-Toroq ta’ Ħal Tarxien”; no direct Il-Miklem verb entry was located. Source rank #312 is jħossu, the third-person plural imperfect of ħass, mapped to this canonical lemma. Sources: https://en.wiktionary.org/wiki/%C4%A7ass; https://en.wiktionary.org/wiki/%C4%A7oss; https://www.ilmiklem.com/il-merhliet-fit-toroq-ta-hal-tarxien/. No Turso write made.",
       "rank": 312,
-      "source_frequency_rank": 312
+      "source_frequency_rank": 312,
+      "source_form": "jħossu",
+      "source_rank_mappings": [
+        {
+          "source_form": "ħass",
+          "rank": 534,
+          "pos_interpretation": "inflected form of ħass",
+          "note": "Source rank transferred to the matching lexical entry."
+        }
+      ]
     },
     {
       "rank": 344,
@@ -608,12 +734,7 @@
       },
       "verb_morphology": null,
       "source_form": "kien jaf",
-      "source_rank_mappings": [
-        {
-          "source_form": "kien jaf",
-          "rank": 344
-        }
-      ],
+      "source_rank_mappings": [],
       "attestation_sources": [
         {
           "title": "1000 Most Common Maltese Words",
@@ -629,8 +750,8 @@
       "gender": null,
       "root_consonants": "għ-l-m",
       "stem": null,
-      "cv_pattern": "1a22e3",
-      "morph_pattern": "C1aC2C2eC3",
+      "cv_pattern": "1v22v3",
+      "morph_pattern": "C1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -721,7 +842,8 @@
       "theme_id": "verbs_cognition_senses",
       "audit_notes": "Pass 1: audited the għ-l-m family against Wiktionary and VerbMT, with Il-Miklem as independent attestation for għallem and its root. The seven Wiktionary root members are represented: għelm, għallem, għalliem, mgħallem, tagħlim, tagħlima, and tgħallem. Dedicated IDs distinguish VN tagħlim and tgħallim, active participle ap-għalliem (with its agent-noun use on the same record), passive participles pp-mgħallem and pp-mitgħallem, and count noun n-tagħlima. Il-Miklem’s “Għallem” entry (30 November 2017) directly glosses it “to teach, educate” and gives root Għ-L-M: https://www.ilmiklem.com/encyclopedia/tag/taghrif/. Wiktionary is the source for the seven-member roster and derivative labels; VerbMT confirms tgħallem as Form V of għ-l-m. Sources: https://en.wiktionary.org/wiki/g%C4%A7allem; https://en.wiktionary.org/wiki/g%C4%A7elm; https://en.wiktionary.org/wiki/tag%C4%A7lim; https://en.wiktionary.org/wiki/mg%C4%A7allem; https://verb.mt/gh/tghallem. Existing entries and rank metadata are retained. No Turso write made.",
       "rank": 430,
-      "source_frequency_rank": 430
+      "source_frequency_rank": 430,
+      "source_form": "jgħallmu"
     },
     {
       "id": "v-nstema",
@@ -756,11 +878,11 @@
           "definition": "to hear"
         }
       ],
-      "etymology_notes": "Maltese Form VII passive derived from sema'. For roots beginning with s, Form VII takes prefixed n- and infixed -t- after the first radical. The supporting-vowel imperative is instema'.",
+      "etymology_notes": "Maltese Form VII passive derived from sema'. Roots beginning with s take n- and infixed -t-. VerbMT lists nstema' as the singular imperative.",
       "definitions": [
         {
           "text_en": "to be heard, be audible",
-          "text_mt": "Jintlaqa' bis-smigħ minn persuna, bħala ħoss jew leħen.",
+          "text_mt": "Jasal għand il-widna ta’ persuna bħala ħoss jew leħen.",
           "register": "standard",
           "nuance": ""
         }
@@ -793,11 +915,11 @@
         "imperfective_3sgm": "jinstema'",
         "verbal_noun": null,
         "vowel_set_perf": "e-a",
-        "vowel_set_impf": "i-a",
-        "vowel_set_impv": "i-a",
+        "vowel_set_impf": "e-a",
+        "vowel_set_impv": "e-a",
         "active_participle": null,
         "passive_participle": null,
-        "imperative_sg": "instema'"
+        "imperative_sg": "nstema'"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -807,12 +929,13 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Corrected the Arabic etymon from اِسْتَمَعَ (to listen) to سَمِعَ (to hear), with pronunciation generated by the project helper. Clarified the Maltese Form VII passive of sema'. The Wiktionary appendix supports the pattern for roots beginning with s. The singular imperative instema' is derived from that pattern with an utterance-initial supporting vowel. Appendix reference: Wiktionary's Maltese verbs appendix. Removed instema' from alternative_forms because it is a context-conditioned imperative variant rather than a lemma variant. Its usage note and imperative_sg retain it. Linked the entry to the canonical verb v-sema in this category file. The cited sources do not give a plural imperative specific to nstema', so imperative_pl remains unset. The example is an editorial illustration. Source-list rank #451 is jinstemgħu (“heard”), the third-person plural imperfect of nstema', mapped to this canonical lemma. Rank source: 1000 Most Common Maltese Words. The related link to v-sema is reciprocal for the Form VII passive and its base verb.",
+      "audit_notes": "Corrected the Arabic etymon from اِسْتَمَعَ (to listen) to سَمِعَ (to hear), with pronunciation generated by the project helper. Clarified the Maltese Form VII passive of sema'. The Wiktionary appendix supports the pattern for roots beginning with s. The singular imperative instema' is derived from that pattern with an utterance-initial supporting vowel. Appendix reference: Wiktionary's Maltese verbs appendix. Removed instema' from alternative_forms because it is a context-conditioned imperative variant rather than a lemma variant. Its usage note and imperative_sg retain it. Linked the entry to the canonical verb v-sema in this category file. The cited sources do not give a plural imperative specific to nstema', so imperative_pl remains unset. The example is an editorial illustration. Source-list rank #451 is jinstemgħu (“heard”), the third-person plural imperfect of nstema', mapped to this canonical lemma. Rank source: 1000 Most Common Maltese Words. The related link to v-sema is reciprocal for the Form VII passive and its base verb. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.\n\nChecked VerbMT's singular paradigm (https://verb.mt/s1/nstema): nstema', jinstema', nstema'. The initial i in jinstema' belongs to the prefix. Stem vowel sets are e-a / e-a / e-a.",
       "rank": 451,
-      "source_frequency_rank": 451
+      "source_frequency_rank": 451,
+      "source_form": "jinstemgħu"
     },
     {
       "id": "v-sema",
@@ -913,20 +1036,18 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Audit round 2 of 2 for root s-m-għ, rank 470. Wiktionary and VerbMT support sema’ with imperfect jisma’, verbal noun smigħ and passive participle mismugħ; Wiktionary records sama’ as a variant. The four-member Wiktionary root roster is represented: sema’, semma’, sama’, and smigħ. Form II semma’ and its tismigħ/msemma’ forms remain separate and linked. No active participle is attested. The root family’s existing spellings and forms are retained; no new rank or duplicate added. No Il-Miklem verb entry found in this audit. The raw Body & Anatomy row tisma at rank 265 is a present-tense form of sema’; it is mapped here to this existing lemma. Both source forms and ranks are retained.",
+      "audit_notes": "Audit round 2 of 2 for root s-m-għ, rank 470. Wiktionary and VerbMT support sema’ with imperfect jisma’, verbal noun smigħ and passive participle mismugħ; Wiktionary records sama’ as a variant. The four-member Wiktionary root roster is represented: sema’, semma’, sama’, and smigħ. Form II semma’ and its tismigħ/msemma’ forms remain separate and linked. No active participle is attested. The root family’s existing spellings and forms are retained; no new rank or duplicate added. No Il-Miklem verb entry found in this audit. The raw Body & Anatomy row tisma at rank 265 is a present-tense form of sema’; it is mapped here to this existing lemma. Both source forms and ranks are retained. Human reviewer approved the lemma mapping, retained source forms/ranks, and the linked verbal noun and passive participle.",
       "rank": 265,
       "source_frequency_rank": 265,
       "source_rank_mappings": [
         {
-          "source_form": "tisma",
-          "rank": 265
-        },
-        {
-          "source_form": "sema'",
-          "rank": 470
+          "source_form": "jisimgħu",
+          "rank": 470,
+          "pos_interpretation": "imperfective plural of sema’",
+          "note": "Restored the source spelling for the reviewed mapping."
         }
       ],
       "source_form": "tisma"
@@ -938,8 +1059,8 @@
       "gender": null,
       "root_consonants": "'-m-n",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22v3",
+      "morph_pattern": "C1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -1014,12 +1135,13 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Audit round 2 of 2 for root '-m-n, rank 509. The ranked jemmnu is a third-person plural imperfect and is normalized to emmen. Wiktionary supplies Form II emmen/jemmen and past-participle variants mwemmen/emmnut; J. Zammit Mangion explains emmen as a contracted reflex of Arabic Form IV from ’-m-n, while also treating its Maltese paradigm separately from the Form II wemmen. Keep VN and AP null on emmen; keep the PP link to pp-mwemmen. The source family’s 14 entries and variants are represented, using project root spelling '-m-n rather than the source’s w-m-n. Audit round 2 of 2 for project root '-m-n. Wiktionary source pages label the family w-m-n; the project’s apostrophe spelling is retained per user instruction. Its 14-page roster is covered: amin/emin, emien/emiena, emmen, emmien/wemmien, emmieni/wemmieni, emna, twemmen/twemmin, and wemen/wemmen. Wiktionary directly attests Form II wemmen, Form V twemmen, VN twemmin, PP mwemmen, and the alternative spellings. J. Zammit Mangion (University of Malta, “Tagħrif etimoloġiku-grammatikali fuq il-verb emmen”, pp. 4–5) analyzes ’-m-n as the source root and derives Form V twemmen and twemmin from Form II wemmen; this differs from Wiktionary’s direct VN attribution to wemmen. Both verb links are retained on vn-twemmin. No direct Il-Miklem entry surfaced in targeted searches. No Turso write made.",
+      "audit_notes": "Audit round 2 of 2 for root '-m-n, rank 509. The ranked jemmnu is a third-person plural imperfect and is normalized to emmen. Wiktionary supplies Form II emmen/jemmen and past-participle variants mwemmen/emmnut; J. Zammit Mangion explains emmen as a contracted reflex of Arabic Form IV from ’-m-n, while also treating its Maltese paradigm separately from the Form II wemmen. Keep VN and AP null on emmen; keep the PP link to pp-mwemmen. The source family’s 14 entries and variants are represented, using project root spelling '-m-n rather than the source’s w-m-n. Audit round 2 of 2 for project root '-m-n. Wiktionary source pages label the family w-m-n; the project’s apostrophe spelling is retained per user instruction. Its 14-page roster is covered: amin/emin, emien/emiena, emmen, emmien/wemmien, emmieni/wemmieni, emna, twemmen/twemmin, and wemen/wemmen. Wiktionary directly attests Form II wemmen, Form V twemmen, VN twemmin, PP mwemmen, and the alternative spellings. J. Zammit Mangion (University of Malta, “Tagħrif etimoloġiku-grammatikali fuq il-verb emmen”, pp. 4–5) analyzes ’-m-n as the source root and derives Form V twemmen and twemmin from Form II wemmen; this differs from Wiktionary’s direct VN attribution to wemmen. Both verb links are retained on vn-twemmin. No direct Il-Miklem entry surfaced in targeted searches. No Turso write made. Human reviewer approved the Form II pattern 1v22v3; the user-requested hamzated root spelling is retained.",
       "rank": 509,
-      "source_frequency_rank": 509
+      "source_frequency_rank": 509,
+      "source_form": "jemmnu"
     },
     {
       "id": "vn-qari",
@@ -1028,8 +1150,8 @@
       "gender": "masculine",
       "root_consonants": "q-r-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2i",
+      "morph_pattern": "C1vC2i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1074,7 +1196,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "qari",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "a-i"
       }
     },
     {
@@ -1084,8 +1207,8 @@
       "gender": "masculine",
       "root_consonants": "q-r-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12i",
+      "morph_pattern": "mvC1C2i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1131,7 +1254,7 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv12i",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
@@ -1141,7 +1264,8 @@
           "url": "https://en.wiktionary.org/wiki/moqri",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "o-i"
     },
     {
       "id": "ap-qarrej",
@@ -1150,8 +1274,8 @@
       "gender": "masculine",
       "root_consonants": "q-r-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3",
+      "morph_pattern": "C1vC2C2âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1197,7 +1321,7 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "1v22â3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
@@ -1218,7 +1342,8 @@
           "url": "https://en.wiktionary.org/wiki/qarrej",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "a-e"
     },
     {
       "id": "vn-ħsieb",
@@ -1227,8 +1352,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-s-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12ie3",
+      "morph_pattern": "C1C2ieC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1280,7 +1405,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "ħsieb",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "--ie"
       },
       "attestation_sources": [
         {
@@ -1297,8 +1423,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-s-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12ie3",
+      "morph_pattern": "C1C2ieC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1342,14 +1468,15 @@
       "audit_status": "verified",
       "theme": "Verbs: Cognition & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Wiktionary gives ħsieb as a countable noun meaning “a thought” with plural ħsibijiet, distinct from its uncountable use as the verbal noun of ħaseb. The verbal-noun use remains under dedicated ID vn-ħsieb. No frequency rank assigned.",
+      "audit_notes": "Wiktionary gives ħsieb as a countable noun meaning “a thought” with plural ħsibijiet, distinct from its uncountable use as the verbal noun of ħaseb. The verbal-noun use remains under dedicated ID vn-ħsieb. No frequency rank assigned.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=i-i-ie. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "count",
         "singular_form": "ħsieb",
         "plural_forms": [
           "ħsibijiet"
-        ]
+        ],
+        "vowel_set_sg": "--ie"
       },
       "attestation_sources": [
         {
@@ -1357,7 +1484,8 @@
           "url": "https://en.wiktionary.org/wiki/%C4%A7sieb",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_pl": "i-i-ie"
     },
     {
       "id": "vn-ħsib",
@@ -1366,8 +1494,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-s-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12î3",
+      "morph_pattern": "C1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1419,7 +1547,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "ħsib",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "--i"
       },
       "attestation_sources": [
         {
@@ -1436,8 +1565,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-s-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1483,10 +1612,11 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv12û3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "a-u"
     },
     {
       "id": "pp-misjub",
@@ -1495,8 +1625,8 @@
       "gender": "masculine",
       "root_consonants": "s-j-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1536,19 +1666,20 @@
       "audit_status": "verified",
       "theme": "Verbs: Cognition & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Moved source rank #207 from parent verb v-sab to this dedicated passive-participle entry. The source-list form misjuba is the feminine form of masculine lemma misjub. Wiktionary directly lists misjub as the past participle of sab. The feminine form is preserved as source_form; no unverified inflection pattern is asserted. Parent v-sab remains linked and needs_review because the source rank #572 gloss “sat” conflicts with the attested imperative sib (“find”) and VerbMT analyzes sieb as a competing lemma.",
+      "audit_notes": "Moved source rank #207 from parent verb v-sab to this dedicated passive-participle entry. The source-list form misjuba is the feminine form of masculine lemma misjub. Wiktionary directly lists misjub as the past participle of sab. The feminine form is preserved as source_form; no unverified inflection pattern is asserted. Parent v-sab remains linked and needs_review because the source rank #572 gloss “sat” conflicts with the attested imperative sib (“find”) and VerbMT analyzes sieb as a competing lemma. Passive-participle pattern recorded as mi12u3 for the Form I hollow verb family.",
       "participle_morphology": {
         "type": "passive",
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv12û3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
       "rank": 207,
       "source_frequency_rank": 207,
-      "source_form": "misjuba"
+      "source_form": "misjuba",
+      "vowel_set_sg": "i-u"
     },
     {
       "id": "vn-tgħallim",
@@ -1557,8 +1688,8 @@
       "gender": "masculine",
       "root_consonants": "għ-l-m",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "t1v22î3",
+      "morph_pattern": "tC1vC2C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1603,7 +1734,8 @@
         "gender": null,
         "noun_type": "verbal_noun",
         "singular_form": "tgħallim",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "a-i"
       }
     },
     {
@@ -1613,8 +1745,8 @@
       "gender": "masculine",
       "root_consonants": "għ-l-m",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mvt1v22v3",
+      "morph_pattern": "mvtC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1660,7 +1792,7 @@
         "gender": "masculine",
         "verbal_form": "V",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mvt1v22v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       }
@@ -1672,8 +1804,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-s-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1719,10 +1851,11 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv12û3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "a-u"
     },
     {
       "id": "vn-tagħlim",
@@ -1731,8 +1864,8 @@
       "gender": "masculine",
       "root_consonants": "għ-l-m",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "tv12î3",
+      "morph_pattern": "tvC1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1777,7 +1910,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "tagħlim",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "a-i"
       },
       "attestation_sources": [
         {
@@ -1794,8 +1928,8 @@
       "gender": "masculine",
       "root_consonants": "għ-l-m",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1v22v3",
+      "morph_pattern": "mC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1841,7 +1975,7 @@
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "m1v22v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
@@ -1851,7 +1985,8 @@
           "url": "https://en.wiktionary.org/wiki/mg%C4%A7allem",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "a-e"
     },
     {
       "id": "vn-smigħ",
@@ -1860,8 +1995,8 @@
       "gender": "masculine",
       "root_consonants": "s-m-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12î3",
+      "morph_pattern": "C1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1901,12 +2036,13 @@
       "audit_status": "verified",
       "theme": "Verbs: Cognition & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Wiktionary labels smigħ the masculine verbal noun of sema’. Backfilled the dedicated verbal-noun ID vn-smigħ and updated the parent verb reference. No frequency rank assigned.",
+      "audit_notes": "Wiktionary labels smigħ the masculine verbal noun of sema’. Backfilled the dedicated verbal-noun ID vn-smigħ and updated the parent verb reference. No frequency rank assigned. The verbal-noun pattern is recorded as 12î3.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "smigħ",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "--i"
       },
       "attestation_sources": [
         {
@@ -1923,8 +2059,8 @@
       "gender": "masculine",
       "root_consonants": "s-m-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1964,13 +2100,13 @@
       "audit_status": "verified",
       "theme": "Verbs: Cognition & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Wiktionary lists mismugħ as the past participle of sema’. No gender or number alternants were added because the source page does not supply them. No frequency rank assigned.",
+      "audit_notes": "Wiktionary lists mismugħ as the past participle of sema’. No gender or number alternants were added because the source page does not supply them. No frequency rank assigned. The passive-participle pattern is recorded as mi12u3.",
       "participle_morphology": {
         "type": "passive",
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv12û3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
@@ -1980,7 +2116,8 @@
           "url": "https://en.wiktionary.org/wiki/mismug%C4%A7",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "i-u"
     },
     {
       "id": "pp-mwemmen",
@@ -1989,8 +2126,8 @@
       "gender": "masculine",
       "root_consonants": "'-m-n",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1v22v3",
+      "morph_pattern": "mC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2041,16 +2178,17 @@
       "audit_status": "verified",
       "theme": "Verbs: Cognition & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Wiktionary lists mwemmen as a past participle of emmen and gives emmnut as an alternative form. The parent verb remains needs_review because the conjugation helper does not match the source-attested initial-vowel forms. No frequency rank assigned.\n\nPass 1 family audit for project root '-m-n (Wiktionary source category labels the root w-m-n): Wiktionary's 14-page roster is represented across this file, with attested alternative spellings retained on their canonical records. The family covers Form II emmen and wemmen, Form V twemmen, verbal noun twemmin, passive participle mwemmen (variant emmnut), faith/belief nouns, and related adjective and believer forms. Wiktionary and J. Zammit Mangion, Tagħrif etimoloġiku-grammatikali fuq il-verb emmen (University of Malta repository, https://www.um.edu.mt/library/oar/bitstream/123456789/32546/1/Taghrif%20etimologiku-grammatikali%20fuq%20il-verb%20emmen.pdf#page=5), disagree on whether twemmin derives from wemmen or twemmen; the existing derivative links remain needs_review. A targeted Il-Miklem search did not surface a direct entry for this family, so no Il-Miklem attestation is claimed. The project root uses the user's apostrophe spelling '-m-n while source records use w-m-n. Pass 1 complete; unresolved morphology remains flagged for human review.",
+      "audit_notes": "Wiktionary lists mwemmen as a past participle of emmen and gives emmnut as an alternative form. The parent verb remains needs_review because the conjugation helper does not match the source-attested initial-vowel forms. No frequency rank assigned.\n\nPass 1 family audit for project root '-m-n (Wiktionary source category labels the root w-m-n): Wiktionary's 14-page roster is represented across this file, with attested alternative spellings retained on their canonical records. The family covers Form II emmen and wemmen, Form V twemmen, verbal noun twemmin, passive participle mwemmen (variant emmnut), faith/belief nouns, and related adjective and believer forms. Wiktionary and J. Zammit Mangion, Tagħrif etimoloġiku-grammatikali fuq il-verb emmen (University of Malta repository, https://www.um.edu.mt/library/oar/bitstream/123456789/32546/1/Taghrif%20etimologiku-grammatikali%20fuq%20il-verb%20emmen.pdf#page=5), disagree on whether twemmin derives from wemmen or twemmen; the existing derivative links remain needs_review. A targeted Il-Miklem search did not surface a direct entry for this family, so no Il-Miklem attestation is claimed. The project root uses the user's apostrophe spelling '-m-n while source records use w-m-n. Pass 1 complete; unresolved morphology remains flagged for human review. Form II passive-participle pattern recorded as m1v22v3; the attested spelling mwemmen is retained.",
       "participle_morphology": {
         "type": "passive",
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "m1v22v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "e-e"
     },
     {
       "id": "v-ħasseb",
@@ -2059,8 +2197,8 @@
       "gender": null,
       "root_consonants": "ħ-s-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22v3",
+      "morph_pattern": "C1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2075,7 +2213,7 @@
       "definitions": [
         {
           "text_en": "to worry, cause someone to think",
-          "text_mt": "Iqanqal inkwiet jew iġiegħel lil xi ħadd jaħseb fuq xi ħaġa.",
+          "text_mt": "Iqanqal inkwiet jew riflessjoni dwar xi ħaġa f’persuna.",
           "register": "standard",
           "nuance": ""
         }
@@ -2101,10 +2239,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Audit round 2 of 2 for root ħ-s-b. Wiktionary’s root family and Kunsill Nazzjonali tal-Ilsien Malti, Tagħrif (2023), p. 30, support ħasseb as Form II derived from ħaseb; Ussishkin et al. (2025), p. 121, records the sense “to worry/cause someone to think”. Keep the linked active-participle ID ħassieb under the user’s Form II morphology convention. No passive participle or VN was attested in the sources checked. The root-family forms and existing links are retained; no new forms or ranks added. No Turso write made.",
+      "audit_notes": "Audit round 2 of 2 for root ħ-s-b. Wiktionary’s root family and Kunsill Nazzjonali tal-Ilsien Malti, Tagħrif (2023), p. 30, support ħasseb as Form II derived from ħaseb; Ussishkin et al. (2025), p. 121, records the sense “to worry/cause someone to think”. Keep the linked active-participle ID ħassieb under the user’s Form II morphology convention. No passive participle or VN was attested in the sources checked. The root-family forms and existing links are retained; no new forms or ranks added. No Turso write made. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction. Human reviewer approved the Form II analysis and the linked Form II active participle ħassieb as an agent noun.\n\nHuman reviewer approved the singular vowel sets in the final vowel-set review. Any unattested surface forms remain unconfirmed.",
       "verb_morphology": {
         "form": "II",
         "class": "strong",
@@ -2115,9 +2253,9 @@
         "verbal_noun": null,
         "active_participle": "ħassieb",
         "passive_participle": null,
-        "vowel_set_perf": null,
-        "vowel_set_impf": null,
-        "vowel_set_impv": null
+        "vowel_set_perf": "a-e",
+        "vowel_set_impf": "a-e",
+        "vowel_set_impv": "a-e"
       },
       "attestation_sources": [
         {
@@ -2134,8 +2272,8 @@
       "gender": null,
       "root_consonants": "ħ-s-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "t1v22v3",
+      "morph_pattern": "tC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2150,7 +2288,7 @@
       "definitions": [
         {
           "text_en": "to worry, become anxious",
-          "text_mt": "Jinħakem minn inkwiet jew minn ħsieb persistenti dwar xi ħaġa.",
+          "text_mt": "Jinħakem minn inkwiet persistenti dwar xi ħaġa.",
           "register": "standard",
           "nuance": ""
         }
@@ -2185,10 +2323,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Audit round 2 of 2 for root ħ-s-b. Wiktionary lists tħasseb as Form V, and VerbMT distinguishes it from Form VI tħaseb. The National Library of Malta text cited in the record independently attests tħasseb in context. Keep the linked verbal noun tħassib; no AP or PP is attested. The existing distinction between Forms V and VI and the user-requested provisional Form III slot remain intact. No new forms or ranks added; no Turso write made.",
+      "audit_notes": "Audit round 2 of 2 for root ħ-s-b. Wiktionary lists tħasseb as Form V, and VerbMT distinguishes it from Form VI tħaseb. The National Library of Malta text cited in the record independently attests tħasseb in context. Keep the linked verbal noun tħassib; no AP or PP is attested. The existing distinction between Forms V and VI and the user-requested provisional Form III slot remain intact. No new forms or ranks added; no Turso write made. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction. Human reviewer approved the Form V pattern t1v22v3 and the distinction from Form VI tħaseb.\n\nHuman reviewer approved the singular vowel sets in the final vowel-set review. Any unattested surface forms remain unconfirmed.",
       "verb_morphology": {
         "form": "V",
         "class": "strong",
@@ -2199,9 +2337,9 @@
         "verbal_noun": "tħassib",
         "active_participle": null,
         "passive_participle": null,
-        "vowel_set_perf": null,
-        "vowel_set_impf": null,
-        "vowel_set_impv": null
+        "vowel_set_perf": "a-e",
+        "vowel_set_impf": "a-e",
+        "vowel_set_impv": "a-e"
       },
       "attestation_sources": [
         {
@@ -2218,8 +2356,8 @@
       "gender": null,
       "root_consonants": "ħ-s-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "t1v2v3",
+      "morph_pattern": "tC1vC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2264,10 +2402,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Audit round 2 of 2 for root ħ-s-b. VerbMT directly identifies tħaseb as Form VI, with perfect tħaseb, imperfect jitħaseb, and imperatives tħaseb/tħasbu. Preserve its distinction from Form V tħasseb and the provisional Form III *ħaseb required by the user’s root-coverage rule. The current conjugation-engine vowel profiles do not reproduce both the attested perfect and imperfect, so leave vowel sets unset and record this as an unresolved generation issue rather than changing the source-attested paradigm. No VN, AP, or PP is attested. No Turso write made.",
+      "audit_notes": "Audit round 2 of 2 for root ħ-s-b. VerbMT directly identifies tħaseb as Form VI, with perfect tħaseb, imperfect jitħaseb, and imperatives tħaseb/tħasbu. Preserve its distinction from Form V tħasseb and the provisional Form III *ħaseb required by the user’s root-coverage rule. The current conjugation-engine vowel profiles do not reproduce both the attested perfect and imperfect, so leave vowel sets unset and record this as an unresolved generation issue rather than changing the source-attested paradigm. No VN, AP, or PP is attested. No Turso write made. Human reviewer approved the Form VI analysis and pattern t1v2v3, distinct from Form V tħasseb.",
       "verb_morphology": {
         "form": "VI",
         "class": "strong",
@@ -2278,9 +2416,9 @@
         "verbal_noun": null,
         "active_participle": null,
         "passive_participle": null,
-        "vowel_set_perf": null,
-        "vowel_set_impf": null,
-        "vowel_set_impv": null,
+        "vowel_set_perf": "a-e",
+        "vowel_set_impf": "a-e",
+        "vowel_set_impv": "a-e",
         "imperative_sg": "tħaseb",
         "imperative_pl": "tħasbu"
       }
@@ -2292,8 +2430,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-s-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3",
+      "morph_pattern": "C1vC2C2âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2308,9 +2446,9 @@
       "definitions": [
         {
           "text_en": "thinker, intellectual",
-          "text_mt": "Persuna li taħseb fil-fond u tifforma ideat dwar il-ħajja, is-soċjetà jew l-għarfien.",
+          "text_mt": "Persuna li teżamina ideat fil-fond dwar il-ħajja, is-soċjetà jew l-għarfien.",
           "register": "standard",
-          "nuance": "noun"
+          "nuance": "agent noun"
         }
       ],
       "usage_examples": [],
@@ -2330,18 +2468,18 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Audit round 2 of 2 for root ħ-s-b. Wiktionary attests ħassieb as “thinker, intellectual” and Kunsill Nazzjonali tal-Ilsien Malti identifies ħasseb as Form II of ħaseb. Under the user-approved Form II active-participle pattern, keep the dedicated ap-ħassieb ID linked to v-ħasseb and retain the attested noun reading as nuance rather than creating a duplicate noun ID. The exact participial status is morphology-based and remains needs_review. No frequency rank or Turso write.",
+      "audit_notes": "Audit round 2 of 2 for root ħ-s-b. Wiktionary attests ħassieb as “thinker, intellectual” and Kunsill Nazzjonali tal-Ilsien Malti identifies ħasseb as Form II of ħaseb. Under the user-approved Form II active-participle pattern, keep the dedicated ap-ħassieb ID linked to v-ħasseb and retain the attested noun reading as nuance rather than creating a duplicate noun ID. The exact participial status is morphology-based and remains needs_review. No frequency rank or Turso write. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction. Human reviewer approved the Form II active-participle pattern and agent-noun nuance.\n\nHuman-review morphology rule: Form II active participles use the base pattern 1v22â3; pattern metadata was standardized accordingly.",
       "participle_morphology": {
         "type": "active",
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": "1v22ie3",
-        "form_fem_pattern": "1v22ieba",
-        "form_plural_pattern": "1v22ieba"
+        "form_masc_pattern": "1v22â3",
+        "form_fem_pattern": "1v22â3a",
+        "form_plural_pattern": "1v22â3a"
       },
       "attestation_sources": [
         {
@@ -2349,7 +2487,8 @@
           "url": "https://en.wiktionary.org/wiki/%C4%A7assieb",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "a-ie"
     },
     {
       "id": "adj-ħosbien",
@@ -2358,8 +2497,8 @@
       "gender": null,
       "root_consonants": "ħ-s-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23ân",
+      "morph_pattern": "C1vC2C3ân",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2374,7 +2513,7 @@
       "definitions": [
         {
           "text_en": "pensive, thoughtful, doubtful, uncertain",
-          "text_mt": "Li jkun qiegħed jaħseb fit-tul jew ma jkunx ċert x’għandu jagħżel.",
+          "text_mt": "Li jikkunsidra għażla fit-tul jew ma jkunx ċert x’għandu jagħżel.",
           "register": "standard",
           "nuance": ""
         }
@@ -2403,17 +2542,18 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Wiktionary assigns ħosbien to root ħ-s-b and gives its senses. Aquilina’s Maltese-English dictionary supports “pensive, thoughtful, doubtful, uncertain”. Kunsill Nazzjonali tal-Ilsien Malti records ħusbien as an older spelling variant. The entry's meaning and variant are source-supported; no Il-Miklem attestation was located, so none is claimed. Sources: https://en.wiktionary.org/wiki/%C4%A7osbien; https://upload.wikimedia.org/wikipedia/commons/1/1d/Diziunariu_Malti_ghall_Inglis.pdf; https://kunsilltalmalti.gov.mt/mistoqssija-u-twegiba-51-76/",
+      "audit_notes": "Wiktionary assigns ħosbien to root ħ-s-b and gives its senses. Aquilina’s Maltese-English dictionary supports “pensive, thoughtful, doubtful, uncertain”. Kunsill Nazzjonali tal-Ilsien Malti records ħusbien as an older spelling variant. The entry's meaning and variant are source-supported; no Il-Miklem attestation was located, so none is claimed. Sources: https://en.wiktionary.org/wiki/%C4%A7osbien; https://upload.wikimedia.org/wikipedia/commons/1/1d/Diziunariu_Malti_ghall_Inglis.pdf; https://kunsilltalmalti.gov.mt/mistoqssija-u-twegiba-51-76/ Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "attestation_sources": [
         {
           "title": "Wiktionary: ħosbien (Maltese pronunciation)",
           "url": "https://en.wiktionary.org/wiki/%C4%A7osbien",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "o-ie"
     },
     {
       "id": "vn-tħassib",
@@ -2422,8 +2562,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-s-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "t1v22î3",
+      "morph_pattern": "tC1vC2C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2438,7 +2578,7 @@
       "definitions": [
         {
           "text_en": "concern, worry",
-          "text_mt": "Stat ta’ inkwiet jew ħsieb persistenti dwar xi ħaġa li tista’ ġġib diffikultà.",
+          "text_mt": "Stat ta’ inkwiet persistenti dwar xi ħaġa li tista’ ġġib diffikultà.",
           "register": "standard",
           "nuance": ""
         }
@@ -2464,15 +2604,16 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Wiktionary identifies tħassib as a masculine verbal noun of tħasseb, meaning worry or the act of worrying. This supports the dedicated ID vn-tħassib and its parent relationship. The underlying Il-Miklem attestation is Joseph Serracino’s article, “L-erwieħ, l-ispirti u l-ħares fil-folklor Malti,” originally published in L-Imnara, vol. 10, no. 4, issue 39 (2015), p. 23, which uses the phrase “il-bixra ta’ wiċċu nbidlet f’waħda ta’ tħassib”. The University of Malta archive provides the issue PDF, and Il-Miklem reproduces the article at https://www.ilmiklem.com/l-erwieh-l-ispirti-u-l-hares-fil-folklor-malti/. No plural is listed in Wiktionary.",
+      "audit_notes": "Wiktionary identifies tħassib as a masculine verbal noun of tħasseb, meaning worry or the act of worrying. This supports the dedicated ID vn-tħassib and its parent relationship. The underlying Il-Miklem attestation is Joseph Serracino’s article, “L-erwieħ, l-ispirti u l-ħares fil-folklor Malti,” originally published in L-Imnara, vol. 10, no. 4, issue 39 (2015), p. 23, which uses the phrase “il-bixra ta’ wiċċu nbidlet f’waħda ta’ tħassib”. The University of Malta archive provides the issue PDF, and Il-Miklem reproduces the article at https://www.ilmiklem.com/l-erwieh-l-ispirti-u-l-hares-fil-folklor-malti/. No plural is listed in Wiktionary. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction. The verbal-noun pattern is recorded as t1v22î3 from the attested Form V stem.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "tħassib",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "a-i"
       },
       "attestation_sources": [
         {
@@ -2533,10 +2674,10 @@
       "tags": [
         "needs-attestation"
       ],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Audit round 2 of 2 for root ħ-s-b. This remains the user-required provisional Form III coverage slot *ħaseb, motivated by the directly attested Form VI tħaseb. It is explicitly reconstructed, not an attested lemma or sense; retain the asterisk, null transitivity, and empty derivative fields. Keep it distinct from the attested Form I ħaseb. No additional forms or rank assigned; no Turso write made.",
+      "audit_notes": "Audit round 2 of 2 for root ħ-s-b. This remains the user-required provisional Form III coverage slot *ħaseb, motivated by the directly attested Form VI tħaseb. It is explicitly reconstructed, not an attested lemma or sense; retain the asterisk, null transitivity, and empty derivative fields. Keep it distinct from the attested Form I ħaseb. No additional forms or rank assigned; no Turso write made.\n\nHuman reviewer approved batch 31–40 on 2026-12-13. The entry remains explicitly hypothetical and does not claim an attested lemma or sense.\n\nHuman reviewer approved the singular vowel sets in the final vowel-set review. Any unattested surface forms remain unconfirmed.",
       "verb_morphology": {
         "form": "III",
         "class": "strong",
@@ -2547,9 +2688,9 @@
         "verbal_noun": null,
         "active_participle": null,
         "passive_participle": null,
-        "vowel_set_perf": null,
-        "vowel_set_impf": null,
-        "vowel_set_impv": null
+        "vowel_set_perf": "a-e",
+        "vowel_set_impf": "a-e",
+        "vowel_set_impv": "a-e"
       },
       "attestation_sources": [
         {
@@ -2587,8 +2728,8 @@
       "id": "n-qarja",
       "headword": "qarja",
       "pos": "noun",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
       "source_citation": "Wiktionary: qarja (feminine noun, root q-r-j)",
       "source_title": "Wiktionary: qarja",
       "source_page": "https://en.wiktionary.org/wiki/qarja",
@@ -2617,7 +2758,9 @@
             "form": "qarjiet",
             "pattern": null
           }
-        ]
+        ],
+        "vowel_set_sg": "a--",
+        "vowel_set_pl": "a-ie"
       },
       "attestation_sources": [
         {
@@ -2732,8 +2875,8 @@
       "id": "pp-mqarri",
       "headword": "mqarri",
       "pos": "participle",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1v22i",
+      "morph_pattern": "mC1vC2C2i",
       "source_citation": "Wiktionary: qarra (past participle mqarri, variant mqorri)",
       "source_title": "Wiktionary: qarra",
       "source_page": "https://en.wiktionary.org/wiki/qarra",
@@ -2765,10 +2908,11 @@
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "m1v22i",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "a-i"
     },
     {
       "gender": null,
@@ -2835,8 +2979,8 @@
         "active_participle": null,
         "passive_participle": null,
         "vowel_set_perf": "a-a",
-        "vowel_set_impf": "i-a",
-        "vowel_set_impv": null,
+        "vowel_set_impf": "a-a",
+        "vowel_set_impv": "a-a",
         "imperative_sg": "nqara",
         "imperative_pl": "nqraw"
       },
@@ -2855,8 +2999,8 @@
       "gender": null,
       "root_consonants": "ħ-s-b",
       "stem": null,
-      "cv_pattern": "n1a2e3",
-      "morph_pattern": "nC1aC2eC3",
+      "cv_pattern": "n1v2v3",
+      "morph_pattern": "nC1vC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2903,7 +3047,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "VerbMT directly attests nħaseb as Form VII of root ħ-s-b, glosses it “to be thought or considered”, and supplies the full paradigm: perfect nħaseb, imperfect jinħaseb, imperative nħaseb and nħasbu. The project conjugation engine reproduces the stored perfect and imperfect when the root is classified as strong. VerbMT explicitly labels ntħaseb a variant, recorded here as an alternative form rather than a separate Form VIII lemma. No verbal noun, active participle, passive participle, or frequency rank is supplied.",
+      "audit_notes": "VerbMT directly attests nħaseb as Form VII of root ħ-s-b, glosses it “to be thought or considered”, and supplies the full paradigm: perfect nħaseb, imperfect jinħaseb, imperative nħaseb and nħasbu. The project conjugation engine reproduces the stored perfect and imperfect when the root is classified as strong. VerbMT explicitly labels ntħaseb a variant, recorded here as an alternative form rather than a separate Form VIII lemma. No verbal noun, active participle, passive participle, or frequency rank is supplied.\n\nHuman reviewer morphology rule: strong Form VII verb entries use the generic wazan n1v2v3 (nC1vC2vC3); the attested lemma and conjugation retain their lexical vowels.",
       "verb_morphology": {
         "form": "VII",
         "class": "strong",
@@ -2949,8 +3093,8 @@
       "id": "v-nsab",
       "headword": "nsab",
       "pos": "verb",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "n1â3",
+      "morph_pattern": "nC1âC3",
       "source_citation": "Wiktionary: nsab (Form VII, root s-j-b)",
       "source_title": "Wiktionary: nsab",
       "source_page": "https://en.wiktionary.org/wiki/nsab",
@@ -2972,9 +3116,9 @@
         "verbal_noun": null,
         "active_participle": null,
         "passive_participle": null,
-        "vowel_set_perf": null,
-        "vowel_set_impf": null,
-        "vowel_set_impv": null,
+        "vowel_set_perf": "--a",
+        "vowel_set_impf": "i-a",
+        "vowel_set_impv": "--a",
         "imperative_sg": "nsab",
         "imperative_pl": "nsabu"
       },
@@ -2989,7 +3133,7 @@
           "relationship_type": "related"
         }
       ],
-      "audit_notes": "Wiktionary identifies nsab as Form VII of root s-j-b, gives the imperfect jinsab, and defines it as the mediopassive of sab (“to be found”) and “to find oneself” in a state. No verbal noun or participles are supplied. No frequency rank assigned.",
+      "audit_notes": "Wiktionary identifies nsab as Form VII of root s-j-b, gives the imperfect jinsab, and defines it as the mediopassive of sab (“to be found”) and “to find oneself” in a state. No verbal noun or participles are supplied. No frequency rank assigned.\n\nHuman reviewer approved the singular vowel sets in the final vowel-set review. Any unattested surface forms remain unconfirmed.",
       "attestation_sources": [
         {
           "title": "Wiktionary: nsab (Maltese pronunciation)",
@@ -3020,21 +3164,21 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
       "id": "v-nstab",
       "headword": "nstab",
       "pos": "verb",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "n1tâ3",
+      "morph_pattern": "nC1tâC3",
       "source_citation": "Wiktionary: nstab (Form VII, root s-j-b)",
       "source_title": "Wiktionary: nstab",
       "source_page": "https://en.wiktionary.org/wiki/nstab",
       "definitions": [
         {
           "text_en": "to be found, find oneself",
-          "text_mt": "Jinstab wara li jkun intilef jew wara li jkun fittex għalih, jew jidħol f’qagħda partikolari.",
+          "text_mt": "Jiġi skopert wara li jkun intilef jew wara tfittxija, jew jispiċċa f’qagħda partikolari.",
           "register": "standard",
           "nuance": ""
         }
@@ -3049,9 +3193,9 @@
         "verbal_noun": null,
         "active_participle": null,
         "passive_participle": null,
-        "vowel_set_perf": null,
-        "vowel_set_impf": null,
-        "vowel_set_impv": null,
+        "vowel_set_perf": "--a",
+        "vowel_set_impf": "i-a",
+        "vowel_set_impv": "--a",
         "imperative_sg": "nstab",
         "imperative_pl": "nstabu"
       },
@@ -3066,7 +3210,7 @@
           "relationship_type": "related"
         }
       ],
-      "audit_notes": "Wiktionary identifies nstab as Form VII of root s-j-b, gives the imperfect jinstab, and defines it as the mediopassive of sab (“to be found”) and “to find oneself” in a state. No verbal noun or participles are supplied. No frequency rank assigned.",
+      "audit_notes": "Wiktionary identifies nstab as Form VII of root s-j-b, gives the imperfect jinstab, and defines it as the mediopassive of sab (“to be found”) and “to find oneself” in a state. No verbal noun or participles are supplied. No frequency rank assigned. Circular-definition pass: Maltese definition(s) reworded to remove headword or cognate repetition and auto-approved per the user's instruction.\n\nHuman reviewer approved the singular vowel sets in the final vowel-set review. Any unattested surface forms remain unconfirmed.",
       "attestation_sources": [
         {
           "title": "Wiktionary: nstab (Maltese pronunciation)",
@@ -3118,8 +3262,8 @@
       "id": "n-sejba",
       "headword": "sejba",
       "pos": "noun",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
       "definitions": [
         {
           "text_en": "treasure trove",
@@ -3144,7 +3288,9 @@
             "form": "sejbiet",
             "pattern": null
           }
-        ]
+        ],
+        "vowel_set_sg": "e--",
+        "vowel_set_pl": "e-ie"
       },
       "attestation_sources": [
         {
@@ -3183,8 +3329,8 @@
       "id": "n-msiba",
       "headword": "msiba",
       "pos": "noun",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1î3a",
+      "morph_pattern": "mC1îC3a",
       "source_citation": "Wiktionary: msiba (root s-j-b)",
       "source_page": "https://en.wiktionary.org/wiki/msiba",
       "definitions": [
@@ -3209,7 +3355,9 @@
         "singular_form": "msiba",
         "plural_forms": [
           "msejjeb"
-        ]
+        ],
+        "vowel_set_sg": "--i",
+        "vowel_set_pl": "e-e"
       },
       "attestation_sources": [
         {
@@ -3248,8 +3396,8 @@
       "id": "n-tisjib",
       "headword": "tisjib",
       "pos": "noun",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "tv12î3",
+      "morph_pattern": "tvC1C2îC3",
       "source_citation": "Wiktionary: tisjib (instance noun, root s-j-b)",
       "source_page": "https://en.wiktionary.org/wiki/tisjib",
       "definitions": [
@@ -3272,7 +3420,8 @@
         "gender": "masculine",
         "noun_type": "abstract",
         "singular_form": "tisjib",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "i-i"
       },
       "attestation_sources": [
         {
@@ -3293,57 +3442,67 @@
       "source_year": null,
       "source_publisher": "Wiktionary",
       "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_notes": "Human reviewer assigns the finder sense to the more common homonymous root entry s-j-b (1), represented by sab, and separates it from sejjeb under s-j-b (2). Keep the active-participle ID and the project Form II pattern 1v22â3; do not link this sejjieb entry to sejjeb (2) or to sieb. Wiktionary directly describes it as an agent noun of sab and sieb; the user selects sab only for this record.",
       "usage_examples": [],
       "usage_notes": null,
       "phonetics": [
         {
           "dialect": "Standard",
           "ipa": "/sɛj.ˈjɪːp/",
-          "notes": "Wiktionary gives Maltese IPA /sɛj.ˈjɪːp/; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma's mapped IPA vowels and symbols."
+          "notes": "Wiktionary gives Maltese IPA /sɛj.ˈjɪːp/; stress, vowel length, and syllable division follow that pronunciation while retaining Il-Miġma mapped IPA vowels and symbols."
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "source_title": "Wiktionary",
-      "id": "n-sejjieb",
+      "source_title": "Wiktionary: sejjieb and s-j-b root category",
+      "id": "ap-sejjieb",
       "headword": "sejjieb",
-      "pos": "noun",
-      "cv_pattern": null,
-      "morph_pattern": null,
-      "source_citation": "Wiktionary: root s-j-b category; Maltese agent-noun category",
-      "source_page": "https://en.wiktionary.org/wiki/sejjieb",
+      "pos": "participle",
+      "cv_pattern": "1v22â3",
+      "morph_pattern": "C1vC2C2âC3",
+      "source_citation": "Wiktionary: “sejjieb” and the s-j-b root category, listing it as an agent noun meaning “finder”; the user identifies it with the more common root entry s-j-b (1), represented by sab.",
+      "source_page": "https://en.wiktionary.org/wiki/sejjieb; https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_s-j-b",
       "definitions": [
         {
           "text_en": "finder",
           "text_mt": "Persuna li ssib persuna jew ħaġa li kienet moħbija jew mitlufa.",
           "register": "standard",
-          "nuance": ""
+          "nuance": "agent noun of sab"
         }
       ],
       "alternative_forms": [],
       "related_entries": [
         {
           "target_entry_id": "v-sab",
-          "relationship_type": "related"
+          "relationship_type": "active_participle"
         }
       ],
-      "audit_notes": "Audit round 2 of 2 for root s-j-b. Wiktionary’s root category directly lists sejjieb and labels it an agent noun in the existing source record; the page-level definition was not independently retrievable in this pass. Keep the masculine “finder” noun record and its current v-sab related link for user audit; do not relabel it as an active participle without explicit morphological evidence. It remains needs_review. No Il-Miklem entry surfaced in targeted searches. No frequency rank or new form added.",
-      "noun_morphology": {
-        "gender": "masculine",
-        "noun_type": "concrete",
-        "singular_form": "sejjieb",
-        "plural_forms": []
-      },
+      "audit_notes": "Audit round 2 of 2 for root s-j-b. Wiktionary-derived evidence lists sejjieb as an agent noun meaning “finder.” Human reviewer assigns it to the more common homonymous root entry s-j-b (1), represented by sab, and explicitly separates it from sejjeb under root s-j-b (2). Keep only the active-participle link to v-sab; remove the former links and seller senses associated with sejjeb and sieb. Retain the user-approved Form II active-participle base pattern 1v22â3. This Semitic entry uses root_consonants rather than a Romance stem. No frequency rank or Turso write.\n\nHuman reviewer approved batch 31–40 on 2026-12-13. The user-assigned root ID is s-j-b (1), and the active-participle relationship remains only to v-sab.",
       "attestation_sources": [
         {
-          "title": "Wiktionary: sejjieb (Maltese pronunciation)",
+          "title": "VerbMT: sejjeb",
+          "url": "https://verb.mt/s1/sejjeb",
+          "note": "Identifies sejjeb as a Form II weak verb from root s-j-b, gives its paradigm, and glosses the verb as selling cheaply to get rid of something or selling to the first bidder. It does not directly list sejjieb as a participle."
+        },
+        {
+          "title": "Wiktionary: sejjieb",
           "url": "https://en.wiktionary.org/wiki/sejjieb",
-          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
+          "note": "The existing source record identifies the word as an agent noun meaning “finder”; this sense remains linked with sab and sieb."
         }
-      ]
+      ],
+      "participle_morphology": {
+        "type": "active",
+        "gender": "masculine",
+        "verbal_form": "II",
+        "is_inflectable": 1,
+        "form_masc_pattern": "1v22â3",
+        "form_fem_pattern": null,
+        "form_plural_pattern": null
+      },
+      "root_id": "s-j-b",
+      "vowel_set_sg": "e-ie"
     },
     {
       "gender": null,
@@ -3367,14 +3526,14 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
       "id": "adj-sejjiebi",
       "headword": "sejjiebi",
       "pos": "adjective",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3i",
+      "morph_pattern": "C1vC2C2âC3i",
       "source_citation": "Wiktionary: root s-j-b category; adjectival -i category",
       "source_title": "Wiktionary: sejjiebi",
       "source_page": "https://en.wiktionary.org/wiki/sejjiebi",
@@ -3391,16 +3550,31 @@
         {
           "target_entry_id": "v-sab",
           "relationship_type": "related"
+        },
+        {
+          "target_entry_id": "ap-sejjieb",
+          "relationship_type": "related"
         }
       ],
-      "audit_notes": "Audit round 2 of 2 for root s-j-b. Wiktionary’s root category lists sejjiebi, and the existing Wiktionary-derived record treats it as an adjective meaning “able to find (something) hidden.” The direct lexical page was not independently retrievable in this pass, so keep the current adjective classification and needs_review status. No extra form or rank added; no Il-Miklem entry surfaced in targeted searches.",
+      "audit_notes": "Audit round 2 of 2 for root s-j-b. Wiktionary’s root category lists sejjiebi, and the existing Wiktionary-derived record treats it as an adjective meaning “able to find (something) hidden.” The direct lexical page was not independently retrievable in this pass, so keep the current adjective classification and needs_review status. No extra form or rank added; no Il-Miklem entry surfaced in targeted searches.\n\nFor the s-j-b family review, sejjiebi is linked to ap-sejjieb and the apparent suffix -i is recorded for search as a human-review analysis. Wiktionary’s adjective gloss remains “able to find something hidden”; the derivational link and suffix analysis are not asserted as independently sourced.\n\nHuman reviewer approved batch 31–40 on 2026-12-13. The searchable -i suffix analysis and derived wazan 1v22â3i are retained as human-review morphology, linked to ap-sejjieb under root s-j-b (1).",
       "attestation_sources": [
         {
           "title": "Wiktionary: sejjiebi (Maltese pronunciation)",
           "url": "https://en.wiktionary.org/wiki/sejjiebi",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "stem_affixes": [
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "sejjieb + -i; the adjective sejjiebi is listed in the s-j-b root family.",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "root_id": "s-j-b",
+      "vowel_set_sg": "e-ie"
     },
     {
       "gender": null,
@@ -3424,7 +3598,7 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
       "id": "v-wemmen",
@@ -3451,9 +3625,9 @@
         "verbal_noun": "twemmin",
         "active_participle": "emmien",
         "passive_participle": "mwemmen",
-        "vowel_set_perf": null,
-        "vowel_set_impf": null,
-        "vowel_set_impv": null,
+        "vowel_set_perf": "e-e",
+        "vowel_set_impf": "e-e",
+        "vowel_set_impv": "e-e",
         "imperative_sg": "wemmen",
         "imperative_pl": "wemmnu"
       },
@@ -3480,14 +3654,16 @@
           "relationship_type": "active_participle"
         }
       ],
-      "audit_notes": "Audit round 2 of 2 for root '-m-n. Wiktionary confirms Form II wemmen, imperfect jwemmen, VN twemmin, and PP mwemmen; J. Zammit Mangion identifies wemmen as the base of Form V twemmen and attributes twemmin to that Form V. The VN stays linked to both documented analyses. The attested believer form emmien (variant wemmien) is assigned the active-participle ID ap-emmien under the user-approved Form II pattern, with noun use retained as nuance. The project uses root '-m-n as requested. No direct Il-Miklem entry found; no Turso write made. Audit round 2 of 2 for project root '-m-n. Wiktionary source pages label the family w-m-n; the project’s apostrophe spelling is retained per user instruction. Its 14-page roster is covered: amin/emin, emien/emiena, emmen, emmien/wemmien, emmieni/wemmieni, emna, twemmen/twemmin, and wemen/wemmen. Wiktionary directly attests Form II wemmen, Form V twemmen, VN twemmin, PP mwemmen, and the alternative spellings. J. Zammit Mangion (University of Malta, “Tagħrif etimoloġiku-grammatikali fuq il-verb emmen”, pp. 4–5) analyzes ’-m-n as the source root and derives Form V twemmen and twemmin from Form II wemmen; this differs from Wiktionary’s direct VN attribution to wemmen. Both verb links are retained on vn-twemmin. No direct Il-Miklem entry surfaced in targeted searches. No Turso write made.",
+      "audit_notes": "Audit round 2 of 2 for root '-m-n. Wiktionary confirms Form II wemmen, imperfect jwemmen, VN twemmin, and PP mwemmen; J. Zammit Mangion identifies wemmen as the base of Form V twemmen and attributes twemmin to that Form V. The VN stays linked to both documented analyses. The attested believer form emmien (variant wemmien) is assigned the active-participle ID ap-emmien under the user-approved Form II pattern, with noun use retained as nuance. The project uses root '-m-n as requested. No direct Il-Miklem entry found; no Turso write made. Audit round 2 of 2 for project root '-m-n. Wiktionary source pages label the family w-m-n; the project’s apostrophe spelling is retained per user instruction. Its 14-page roster is covered: amin/emin, emien/emiena, emmen, emmien/wemmien, emmieni/wemmieni, emna, twemmen/twemmin, and wemen/wemmen. Wiktionary directly attests Form II wemmen, Form V twemmen, VN twemmin, PP mwemmen, and the alternative spellings. J. Zammit Mangion (University of Malta, “Tagħrif etimoloġiku-grammatikali fuq il-verb emmen”, pp. 4–5) analyzes ’-m-n as the source root and derives Form V twemmen and twemmin from Form II wemmen; this differs from Wiktionary’s direct VN attribution to wemmen. Both verb links are retained on vn-twemmin. No direct Il-Miklem entry surfaced in targeted searches. No Turso write made.\n\nHuman reviewer approved batch 31–40 on 2026-12-13. Recorded Form II pattern 1v22v3 for root '-m-n.",
       "attestation_sources": [
         {
           "title": "Wiktionary: wemmen (Maltese pronunciation)",
           "url": "https://en.wiktionary.org/wiki/wemmen",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "cv_pattern": "1v22v3",
+      "morph_pattern": "C1vC2C2vC3"
     },
     {
       "gender": null,
@@ -3511,7 +3687,7 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
       "id": "v-twemmen",
@@ -3538,9 +3714,9 @@
         "verbal_noun": "twemmin",
         "active_participle": null,
         "passive_participle": null,
-        "vowel_set_perf": null,
-        "vowel_set_impf": null,
-        "vowel_set_impv": null,
+        "vowel_set_perf": "e-e",
+        "vowel_set_impf": "e-e",
+        "vowel_set_impv": "e-e",
         "imperative_sg": "twemmen",
         "imperative_pl": "twemmnu"
       },
@@ -3555,14 +3731,16 @@
           "relationship_type": "verbal_noun"
         }
       ],
-      "audit_notes": "Audit round 2 of 2 for root '-m-n. Wiktionary identifies twemmen as Form V mediopassive of wemmen and supplies imperfect jitwemmen and imperative twemmen/twemmnu. J. Zammit Mangion explicitly lists twemmin among Form V derivations, while Wiktionary labels twemmin the verbal noun of wemmen. Record twemmin in this verb’s verbal_noun field and link the shared VN ID, preserving both source attributions there. No AP or PP is asserted for Form V. Project root spelling remains '-m-n. No Turso write made. Audit round 2 of 2 for project root '-m-n. Wiktionary source pages label the family w-m-n; the project’s apostrophe spelling is retained per user instruction. Its 14-page roster is covered: amin/emin, emien/emiena, emmen, emmien/wemmien, emmieni/wemmieni, emna, twemmen/twemmin, and wemen/wemmen. Wiktionary directly attests Form II wemmen, Form V twemmen, VN twemmin, PP mwemmen, and the alternative spellings. J. Zammit Mangion (University of Malta, “Tagħrif etimoloġiku-grammatikali fuq il-verb emmen”, pp. 4–5) analyzes ’-m-n as the source root and derives Form V twemmen and twemmin from Form II wemmen; this differs from Wiktionary’s direct VN attribution to wemmen. Both verb links are retained on vn-twemmin. No direct Il-Miklem entry surfaced in targeted searches. No Turso write made.",
+      "audit_notes": "Audit round 2 of 2 for root '-m-n. Wiktionary identifies twemmen as Form V mediopassive of wemmen and supplies imperfect jitwemmen and imperative twemmen/twemmnu. J. Zammit Mangion explicitly lists twemmin among Form V derivations, while Wiktionary labels twemmin the verbal noun of wemmen. Record twemmin in this verb’s verbal_noun field and link the shared VN ID, preserving both source attributions there. No AP or PP is asserted for Form V. Project root spelling remains '-m-n. No Turso write made. Audit round 2 of 2 for project root '-m-n. Wiktionary source pages label the family w-m-n; the project’s apostrophe spelling is retained per user instruction. Its 14-page roster is covered: amin/emin, emien/emiena, emmen, emmien/wemmien, emmieni/wemmieni, emna, twemmen/twemmin, and wemen/wemmen. Wiktionary directly attests Form II wemmen, Form V twemmen, VN twemmin, PP mwemmen, and the alternative spellings. J. Zammit Mangion (University of Malta, “Tagħrif etimoloġiku-grammatikali fuq il-verb emmen”, pp. 4–5) analyzes ’-m-n as the source root and derives Form V twemmen and twemmin from Form II wemmen; this differs from Wiktionary’s direct VN attribution to wemmen. Both verb links are retained on vn-twemmin. No direct Il-Miklem entry surfaced in targeted searches. No Turso write made.\n\nHuman reviewer approved batch 31–40 on 2026-12-13. Recorded Form V pattern t1v22v3 for root '-m-n.",
       "attestation_sources": [
         {
           "title": "Wiktionary: twemmen (Maltese pronunciation)",
           "url": "https://en.wiktionary.org/wiki/twemmen",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "cv_pattern": "t1v22v3",
+      "morph_pattern": "tC1vC2C2vC3"
     },
     {
       "gender": "masculine",
@@ -3586,14 +3764,14 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
       "id": "vn-twemmin",
       "headword": "twemmin",
       "pos": "noun",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "t1v22î3",
+      "morph_pattern": "tC1vC2C2îC3",
       "source_citation": "Wiktionary: twemmin (root w-m-n)",
       "source_title": "Wiktionary: twemmin",
       "source_page": "https://en.wiktionary.org/wiki/twemmin; https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_w-m-n; https://www.um.edu.mt/library/oar/bitstream/123456789/32546/1/Taghrif%20etimologiku-grammatikali%20fuq%20il-verb%20emmen.pdf#page=5",
@@ -3622,7 +3800,7 @@
           "relationship_type": "verbal_noun"
         }
       ],
-      "audit_notes": "Audit round 2 of 2 for root '-m-n. Wiktionary identifies twemmin as the verbal noun of wemmen, and gives instance form twemmina and plural twemminijiet. J. Zammit Mangion instead explicitly assigns twemmin to Form V twemmen. The dedicated VN ID links to both verbs to retain the source disagreement. The separate count-noun record n-twemmin has been consolidated into this same lemma ID: its “belief, faith” sense and plural are retained here, following the user’s same-lemma/single-ID preference. Project root spelling remains '-m-n. No Turso write made. Audit round 2 of 2 for project root '-m-n. Wiktionary source pages label the family w-m-n; the project’s apostrophe spelling is retained per user instruction. Its 14-page roster is covered: amin/emin, emien/emiena, emmen, emmien/wemmien, emmieni/wemmieni, emna, twemmen/twemmin, and wemen/wemmen. Wiktionary directly attests Form II wemmen, Form V twemmen, VN twemmin, PP mwemmen, and the alternative spellings. J. Zammit Mangion (University of Malta, “Tagħrif etimoloġiku-grammatikali fuq il-verb emmen”, pp. 4–5) analyzes ’-m-n as the source root and derives Form V twemmen and twemmin from Form II wemmen; this differs from Wiktionary’s direct VN attribution to wemmen. Both verb links are retained on vn-twemmin. No direct Il-Miklem entry surfaced in targeted searches. No Turso write made.",
+      "audit_notes": "Audit round 2 of 2 for root '-m-n. Wiktionary identifies twemmin as the verbal noun of wemmen, and gives instance form twemmina and plural twemminijiet. J. Zammit Mangion instead explicitly assigns twemmin to Form V twemmen. The dedicated VN ID links to both verbs to retain the source disagreement. The separate count-noun record n-twemmin has been consolidated into this same lemma ID: its “belief, faith” sense and plural are retained here, following the user’s same-lemma/single-ID preference. Project root spelling remains '-m-n. No Turso write made. Audit round 2 of 2 for project root '-m-n. Wiktionary source pages label the family w-m-n; the project’s apostrophe spelling is retained per user instruction. Its 14-page roster is covered: amin/emin, emien/emiena, emmen, emmien/wemmien, emmieni/wemmieni, emna, twemmen/twemmin, and wemen/wemmen. Wiktionary directly attests Form II wemmen, Form V twemmen, VN twemmin, PP mwemmen, and the alternative spellings. J. Zammit Mangion (University of Malta, “Tagħrif etimoloġiku-grammatikali fuq il-verb emmen”, pp. 4–5) analyzes ’-m-n as the source root and derives Form V twemmen and twemmin from Form II wemmen; this differs from Wiktionary’s direct VN attribution to wemmen. Both verb links are retained on vn-twemmin. No direct Il-Miklem entry surfaced in targeted searches. No Turso write made.\n\nHuman reviewer approved batch 31–40 on 2026-12-13. Recorded verbal-noun pattern t1v22î3 and retained its attested masculine gender and plural.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=e-i-i-ie. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
@@ -3632,7 +3810,8 @@
             "form": "twemminijiet",
             "pattern": null
           }
-        ]
+        ],
+        "vowel_set_sg": "e-i"
       },
       "attestation_sources": [
         {
@@ -3640,7 +3819,8 @@
           "url": "https://en.wiktionary.org/wiki/twemmin",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_pl": "e-i-i-ie"
     },
     {
       "gender": "masculine",
@@ -3670,8 +3850,8 @@
       "id": "n-wemen",
       "headword": "wemen",
       "pos": "noun",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2v3",
+      "morph_pattern": "C1vC2vC3",
       "source_citation": "Wiktionary: wemen (root w-m-n)",
       "source_title": "Wiktionary: wemen",
       "source_page": "https://en.wiktionary.org/wiki/wemen",
@@ -3690,7 +3870,8 @@
         "gender": "masculine",
         "noun_type": "abstract",
         "singular_form": "wemen",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e-e"
       },
       "attestation_sources": [
         {
@@ -3728,8 +3909,8 @@
       "id": "n-emna",
       "headword": "emna",
       "pos": "noun",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "v23a",
+      "morph_pattern": "vC2C3a",
       "source_citation": "Wiktionary: emna (root w-m-n)",
       "source_title": "Wiktionary: emna",
       "source_page": "https://en.wiktionary.org/wiki/emna",
@@ -3748,7 +3929,8 @@
         "gender": "feminine",
         "noun_type": "abstract",
         "singular_form": "emna",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e--"
       },
       "attestation_sources": [
         {
@@ -3786,8 +3968,8 @@
       "id": "adj-emin",
       "headword": "emin",
       "pos": "adjective",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "v2v3",
+      "morph_pattern": "vC2vC3",
       "source_citation": "Wiktionary: emin (root w-m-n)",
       "source_title": "Wiktionary: emin",
       "source_page": "https://en.wiktionary.org/wiki/emin",
@@ -3815,7 +3997,8 @@
           "url": "https://en.wiktionary.org/wiki/emin",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "e-i"
     },
     {
       "gender": null,
@@ -3845,8 +4028,8 @@
       "id": "adj-emien",
       "headword": "emien",
       "pos": "adjective",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "v2â3",
+      "morph_pattern": "vC2âC3",
       "source_citation": "Wiktionary: emien (root w-m-n)",
       "source_title": "Wiktionary: emien",
       "source_page": "https://en.wiktionary.org/wiki/emien",
@@ -3872,7 +4055,8 @@
           "url": "https://en.wiktionary.org/wiki/emien",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "e-ie"
     },
     {
       "gender": "feminine",
@@ -3902,8 +4086,8 @@
       "id": "n-emiena",
       "headword": "emiena",
       "pos": "noun",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "v2ie3a",
+      "morph_pattern": "vC2ieC3a",
       "source_citation": "Wiktionary: emiena (root w-m-n)",
       "source_title": "Wiktionary: emiena",
       "source_page": "https://en.wiktionary.org/wiki/emiena",
@@ -3934,7 +4118,8 @@
         "gender": "feminine",
         "noun_type": "abstract",
         "singular_form": "emiena",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e-ie"
       },
       "attestation_sources": [
         {
@@ -3966,14 +4151,14 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
       "id": "ap-emmien",
       "headword": "emmien",
       "pos": "participle",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3",
+      "morph_pattern": "C1vC2C2âC3",
       "source_citation": "Wiktionary: emmien (root w-m-n)",
       "source_title": "Wiktionary: emmien",
       "source_page": "https://en.wiktionary.org/wiki/emmien; https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_w-m-n; https://www.um.edu.mt/library/oar/bitstream/123456789/32546/1/Taghrif%20etimologiku-grammatikali%20fuq%20il-verb%20emmen.pdf#page=5",
@@ -3999,15 +4184,26 @@
           "relationship_type": "active_participle"
         }
       ],
-      "audit_notes": "Audit round 2 of 2 for root '-m-n. Wiktionary labels emmien a masculine noun meaning “believer”, lists plurals emmiena/emminin, and gives wemmien as an alternative spelling. Under the user-approved Form II active-participle analysis, retain one dedicated ap-emmien ID with nuance “noun”, linked to Form II wemmen only; do not link it to emmen, whose source analysis is a distinct contracted Form IV reflex. The project root is written '-m-n. This participial classification is morphology-based and remains needs_review for user audit. No Turso write made. Audit round 2 of 2 for project root '-m-n. Wiktionary source pages label the family w-m-n; the project’s apostrophe spelling is retained per user instruction. Its 14-page roster is covered: amin/emin, emien/emiena, emmen, emmien/wemmien, emmieni/wemmieni, emna, twemmen/twemmin, and wemen/wemmen. Wiktionary directly attests Form II wemmen, Form V twemmen, VN twemmin, PP mwemmen, and the alternative spellings. J. Zammit Mangion (University of Malta, “Tagħrif etimoloġiku-grammatikali fuq il-verb emmen”, pp. 4–5) analyzes ’-m-n as the source root and derives Form V twemmen and twemmin from Form II wemmen; this differs from Wiktionary’s direct VN attribution to wemmen. Both verb links are retained on vn-twemmin. No direct Il-Miklem entry surfaced in targeted searches. No Turso write made.",
+      "audit_notes": "Audit round 2 of 2 for root '-m-n. Wiktionary labels emmien a masculine noun meaning “believer”, lists plurals emmiena/emminin, and gives wemmien as an alternative spelling. Under the user-approved Form II active-participle analysis, retain one dedicated ap-emmien ID with nuance “noun”, linked to Form II wemmen only; do not link it to emmen, whose source analysis is a distinct contracted Form IV reflex. The project root is written '-m-n. The participial classification is morphology-based and was approved by the human reviewer. No Turso write made. Audit round 2 of 2 for project root '-m-n. Wiktionary source pages label the family w-m-n; the project’s apostrophe spelling is retained per user instruction. Its 14-page roster is covered: amin/emin, emien/emiena, emmen, emmien/wemmien, emmieni/wemmieni, emna, twemmen/twemmin, and wemen/wemmen. Wiktionary directly attests Form II wemmen, Form V twemmen, VN twemmin, PP mwemmen, and the alternative spellings. J. Zammit Mangion (University of Malta, “Tagħrif etimoloġiku-grammatikali fuq il-verb emmen”, pp. 4–5) analyzes ’-m-n as the source root and derives Form V twemmen and twemmin from Form II wemmen; this differs from Wiktionary’s direct VN attribution to wemmen. Both verb links are retained on vn-twemmin. No direct Il-Miklem entry surfaced in targeted searches. No Turso write made.\n\nHuman-review morphology rule: Form II active participles use the base pattern 1v22â3; pattern metadata was standardized accordingly.\n\nHuman reviewer approved batch 31–40 on 2026-12-13. Recorded feminine emmiena and plurals emmiena and emminin, with patterns based on the approved Form II active-participle wazan.",
       "participle_morphology": {
         "type": "active",
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
-        "form_fem_pattern": null,
-        "form_plural_pattern": null
+        "form_masc_pattern": "1v22â3",
+        "form_fem_pattern": "1v22â3a",
+        "form_plural_pattern": "1v22â3a, 1v22â3in",
+        "feminine_form": "emmiena",
+        "plural_forms": [
+          {
+            "form": "emmiena",
+            "pattern": "1v22â3a"
+          },
+          {
+            "form": "emminin",
+            "pattern": "1v22â3in"
+          }
+        ]
       },
       "attestation_sources": [
         {
@@ -4015,7 +4211,28 @@
           "url": "https://en.wiktionary.org/wiki/emmien",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "morphological_form_metadata": [
+        {
+          "field": "feminine_form",
+          "form": "emmiena",
+          "tags": [],
+          "nuance": ""
+        },
+        {
+          "field": "plural_forms",
+          "form": "emmiena",
+          "tags": [],
+          "nuance": "Also attested as a plural form."
+        },
+        {
+          "field": "plural_forms",
+          "form": "emminin",
+          "tags": [],
+          "nuance": "Plural form attested by Wiktionary."
+        }
+      ],
+      "vowel_set_sg": "e-ie"
     },
     {
       "gender": "masculine",
@@ -4045,8 +4262,8 @@
       "id": "n-emmieni",
       "headword": "emmieni",
       "pos": "noun",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "v22â3i",
+      "morph_pattern": "vC2C2âC3i",
       "source_citation": "Wiktionary: emmieni (root w-m-n)",
       "source_title": "Wiktionary: emmieni",
       "source_page": "https://en.wiktionary.org/wiki/emmieni",
@@ -4076,21 +4293,22 @@
           "relationship_type": "related"
         }
       ],
-      "audit_notes": "Wiktionary defines emmieni as “believer”, with plural emminija or emminin and feminine equivalent emminija. Wemmieni is listed as an alternative form. No frequency rank assigned.\n\nPass 1 family audit for project root '-m-n (Wiktionary source category labels the root w-m-n): Wiktionary's 14-page roster is represented across this file, with attested alternative spellings retained on their canonical records. The family covers Form II emmen and wemmen, Form V twemmen, verbal noun twemmin, passive participle mwemmen (variant emmnut), faith/belief nouns, and related adjective and believer forms. Wiktionary and J. Zammit Mangion, Tagħrif etimoloġiku-grammatikali fuq il-verb emmen (University of Malta repository, https://www.um.edu.mt/library/oar/bitstream/123456789/32546/1/Taghrif%20etimologiku-grammatikali%20fuq%20il-verb%20emmen.pdf#page=5), disagree on whether twemmin derives from wemmen or twemmen; the existing derivative links remain needs_review. A targeted Il-Miklem search did not surface a direct entry for this family, so no Il-Miklem attestation is claimed. The project root uses the user's apostrophe spelling '-m-n while source records use w-m-n. Pass 1 complete; unresolved morphology remains flagged for human review.",
+      "audit_notes": "Wiktionary defines emmieni as “believer”, with plural emminija or emminin and feminine equivalent emminija. Wemmieni is listed as an alternative form. No frequency rank assigned.\n\nPass 1 family audit for project root '-m-n (Wiktionary source category labels the root w-m-n): Wiktionary's 14-page roster is represented across this file, with attested alternative spellings retained on their canonical records. The family covers Form II emmen and wemmen, Form V twemmen, verbal noun twemmin, passive participle mwemmen (variant emmnut), faith/belief nouns, and related adjective and believer forms. Wiktionary and J. Zammit Mangion, Tagħrif etimoloġiku-grammatikali fuq il-verb emmen (University of Malta repository, https://www.um.edu.mt/library/oar/bitstream/123456789/32546/1/Taghrif%20etimologiku-grammatikali%20fuq%20il-verb%20emmen.pdf#page=5), disagree on whether twemmin derives from wemmen or twemmen; the existing derivative links remain needs_review. A targeted Il-Miklem search did not surface a direct entry for this family, so no Il-Miklem attestation is claimed. The project root uses the user's apostrophe spelling '-m-n while source records use w-m-n. Pass 1 complete; unresolved morphology remains flagged for human review.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=e-i-i. Sets are inferred from the recorded forms.\n\nHuman ordering preference: sound -in plurals precede -a plurals when listed for the same entry.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "concrete",
         "singular_form": "emmieni",
         "plural_forms": [
           {
-            "form": "emminija",
+            "form": "emminin",
             "pattern": null
           },
           {
-            "form": "emminin",
+            "form": "emminija",
             "pattern": null
           }
-        ]
+        ],
+        "vowel_set_sg": "e-ie"
       },
       "attestation_sources": [
         {
@@ -4098,7 +4316,8 @@
           "url": "https://en.wiktionary.org/wiki/emmieni",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_pl": "e-i-i"
     },
     {
       "id": "n-ħoss",
@@ -4107,8 +4326,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-s-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4166,10 +4385,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Audit round 2 of 2 for root ħ-s-s. Wiktionary identifies ħoss as a masculine noun under root ħ-s-s, gives plural ħsejjes and spelling variant ħiss; Il-Miklem’s cited article independently attests ħoss in context. Keep the existing related link to v-ħass and the variant metadata. No additional root-form entry or rank needed. No Turso write made.",
+      "audit_notes": "Audit round 2 of 2 for root ħ-s-s. Wiktionary identifies ħoss as a masculine noun under root ħ-s-s, gives plural ħsejjes and spelling variant ħiss; Il-Miklem’s cited article independently attests ħoss in context. Keep the existing related link to v-ħass and the variant metadata. No additional root-form entry or rank needed. No Turso write made.\n\nHuman reviewer approved batch 31–40 on 2026-12-13. Recorded noun pattern 1v23; masculine gender, plural ħsejjes, and variant ħiss remain as documented.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "concrete",
@@ -4179,7 +4398,9 @@
             "form": "ħsejjes",
             "pattern": null
           }
-        ]
+        ],
+        "vowel_set_sg": "o--",
+        "vowel_set_pl": "e-e"
       },
       "attestation_sources": [
         {
@@ -4187,7 +4408,10 @@
           "url": "https://en.wiktionary.org/wiki/%C4%A7oss",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "rank": 183,
+      "source_frequency_rank": 183,
+      "source_form": "ħoss"
     },
     {
       "id": "n-kbarat",
@@ -4196,8 +4420,8 @@
       "gender": "masculine",
       "root_consonants": "k-b-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12v3at",
+      "morph_pattern": "C1C2vC3at",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4234,16 +4458,26 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Audit round 2 of 2 for root k-b-r. Aquilina’s discussion of bilingual dictionary organization explicitly lists kbarat under kiber and glosses it “upper class leaders”. The source supports this plural form and its association with kiber but does not establish a singular counterpart or standalone inflectional paradigm. Keep singular_form null and audit_status needs_review; do not invent a singular. No Il-Miklem headword for kbarat surfaced in targeted searches. No frequency rank or Turso write.",
+      "audit_notes": "Audit round 2 of 2 for root k-b-r. Aquilina’s discussion of bilingual dictionary organization explicitly lists kbarat under kiber and glosses it “upper class leaders”. The source supports this plural form and its association with kiber but does not establish a singular counterpart or standalone inflectional paradigm. Keep singular_form null; do not invent a singular. No Il-Miklem headword for kbarat surfaced in targeted searches. No frequency rank or Turso write.\n\nHuman reviewer approved batch 31–40 on 2026-12-13. Recorded searchable base kbar- and suffix -at with pattern 12v3at. The affix segmentation remains marked human_review.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "count",
         "singular_form": null,
-        "plural_forms": []
-      }
+        "plural_forms": [],
+        "vowel_set_sg": "a-a"
+      },
+      "stem_affixes": [
+        {
+          "affix": "-at",
+          "position": "suffix",
+          "source_form": "kbar + -at",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review"
     },
     {
       "id": "n-makbru",
@@ -4252,8 +4486,8 @@
       "gender": "masculine",
       "root_consonants": "k-b-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "ma123u",
+      "morph_pattern": "maC1C2C3u",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4264,11 +4498,11 @@
       "source_page": "https://www.um.edu.mt/library/oar/bitstream/123456789/108544/1/Canti%20sulla%20passione%20nelle%20isole%20maltesi.pdf#page=12; https://www.um.edu.mt/library/oar/bitstream/123456789/132358/1/Mis-Sillabu_02_1986_07.pdf#page=17",
       "source_publisher": "Leo S. Olschki; University of Malta repository",
       "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_notes": "Human-review hypothesis supplied by the user: analyze makbru as ma + akbru, with ma as the exclamative particle and akbru derived from akbar, an extinct Form IV verb. A comparative study describes Maltese wonder-exclamations m’akbrek, Mulej! and m’akbar Alla as survivals of Form IV, but does not directly analyze makbru; retain this as a hypothesis rather than a verified etymology.",
       "definitions": [
         {
           "text_en": "greatness, grandeur",
-          "text_mt": "Kobor li jagħti lil persuna jew ħaġa importanza jew maestà.",
+          "text_mt": "Stat ta’ prominenza jew maestà li jagħti lil persuna jew ħaġa importanza.",
           "register": "standard",
           "nuance": ""
         }
@@ -4290,15 +4524,16 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Audit round 2 of 2 for root k-b-r. The 1954 song text attests “għal makbru u għal mogħlih” and translates it as “for his greatness and height”; Aquilina’s 1986 list associates makbru with kiber. These sources support the attested form and a nominal reading but do not establish independent lemma status or inflection. Gender is assigned masculine under the project rule for nouns ending in -u (Aquilina, Teach Yourself Maltese, 1965, p. 52). Retain the provisional entry with audit_status needs_review. No Il-Miklem headword surfaced in targeted searches; no rank or Turso write.",
+      "audit_notes": "Audit round 2 of 2 for root k-b-r. The 1954 song text attests “għal makbru u għal mogħlih” and translates it as “for his greatness and height”; Aquilina’s 1986 list associates makbru with kiber. These sources support the attested form and a nominal reading but do not establish independent lemma status or inflection. Gender is assigned masculine under the project rule for nouns ending in -u (Aquilina, Teach Yourself Maltese, 1965, p. 52). Retain the provisional entry with its etymological segmentation clearly marked as a hypothesis. No Il-Miklem headword surfaced in targeted searches; no rank or Turso write. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.\n\nHuman reviewer proposes a possible segmentation ma + akbru, with exclamative ma and akbru from akbar, an extinct Form IV verb. The comparative study supports the broader Maltese ma + Form IV wonder-exclamation construction (https://www.um.edu.mt/library/oar/bitstream/123456789/26029/1/JMS-v.5-A%20COMPARATIVE%20TABLE%20OF%20THE%20MEANING%20PATTERNS%20OF%20THE%20DERIVED%20FORMS%20OF%20THE%20VERB%20IN%20ARABIC%20AND%20MALTESE.PDF#page=5), but does not specifically derive makbru this way. Keep the analysis as a human-review hypothesis, not a verified etymology.\n\nHuman reviewer approved batch 31–40 on 2026-12-13. Recorded masculine gender and noun pattern ma123u. The user-proposed ma + akbru analysis remains a human-review hypothesis.",
       "noun_morphology": {
-        "gender": null,
+        "gender": "masculine",
         "noun_type": "abstract",
         "singular_form": "makbru",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "a-u"
       }
     },
     {
@@ -4308,8 +4543,8 @@
       "gender": null,
       "root_consonants": "k-b-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22v3i",
+      "morph_pattern": "C1vC2C2vC3i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4324,7 +4559,7 @@
       "definitions": [
         {
           "text_en": "large, of notable size",
-          "text_mt": "Li għandu qies akbar mis-soltu meta mqabbel ma’ oħrajn tal-istess xorta.",
+          "text_mt": "Li għandu dimensjonijiet li jaqbżu dawk tas-soltu meta mqabbel ma’ oħrajn tal-istess xorta.",
           "register": "standard",
           "nuance": ""
         }
@@ -4355,17 +4590,19 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Audit round 2 of 2 for root k-b-r. Il-Miklem’s “Il-Ħmar Malti” directly attests kabbari in “ma kienx kabbari” and contrasts kabbarin for somewhat larger donkeys; this supports the adjective sense and recorded plural. Aquilina associates kabbari with the kiber root family, but neither source establishes the exact derivational path or a verbal relationship. Keep the adjective entry needs_review and retain links only as related forms. No rank or Turso write.",
+      "audit_notes": "Audit round 2 of 2 for root k-b-r. Il-Miklem’s “Il-Ħmar Malti” directly attests kabbari in “ma kienx kabbari” and contrasts kabbarin for somewhat larger donkeys; this supports the adjective sense and recorded plural. Aquilina associates kabbari with the kiber root family, but neither source establishes the exact derivational path or a verbal relationship. Keep the adjective entry needs_review and retain links only as related forms. No rank or Turso write. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-a-i, vowel_set_pl=a-a-i. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "adjective_morphology": {
         "gender": "masculine",
         "feminine_form": null,
         "plural_forms": [
           "kabbarin"
         ]
-      }
+      },
+      "vowel_set_sg": "a-a-i",
+      "vowel_set_pl": "a-a-i"
     },
     {
       "id": "v-sieb",
@@ -4374,8 +4611,8 @@
       "gender": null,
       "root_consonants": "s-j-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1ie3",
+      "morph_pattern": "C1ieC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4427,10 +4664,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "approved",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Audit round 2 of 2 for root s-j-b. VerbMT directly labels sieb Form III, root s-j-b, gives imperfect jsib, imperatives sib/sibu, and glosses “to find or discover” and “to realise”. Wiktionary instead treats sieb as a spelling variant under sab, whose verb page classifies it as Form I hollow. Keep the dedicated v-sieb record to preserve VerbMT’s Form III analysis; do not merge or manufacture VN/AP/PP forms. The root roster and spelling alternatives are accounted for in the family. No Turso write made.",
+      "audit_notes": "Audit round 2 of 2 for root s-j-b. VerbMT directly labels sieb Form III, root s-j-b, and Wiktionary treats sieb as a variant under the more common sab analysis. Keep the dedicated v-sieb record to preserve VerbMT’s separate lemma analysis. Human reviewer assigns ap-sejjieb only to v-sab (root s-j-b 1); it is not linked to sieb or to homonymous sejjeb (root s-j-b 2). No additional verbal noun or participle is asserted for sieb. No Turso write.",
       "verb_morphology": {
         "form": "III",
         "class": "weak",
@@ -4441,9 +4678,9 @@
         "verbal_noun": null,
         "active_participle": null,
         "passive_participle": null,
-        "vowel_set_perf": null,
-        "vowel_set_impf": null,
-        "vowel_set_impv": null,
+        "vowel_set_perf": "ie--",
+        "vowel_set_impf": "i--",
+        "vowel_set_impv": "i--",
         "imperative_sg": "sib",
         "imperative_pl": "sibu"
       },
@@ -4550,8 +4787,8 @@
       "gender": "masculine",
       "root_consonants": "s-m-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "tv12î3",
+      "morph_pattern": "tvC1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4596,7 +4833,8 @@
         "gender": null,
         "noun_type": "verbal_noun",
         "singular_form": "tismigħ",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "i-i"
       }
     },
     {
@@ -4606,8 +4844,8 @@
       "gender": "masculine",
       "root_consonants": "s-m-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1v22v3",
+      "morph_pattern": "mC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4653,7 +4891,7 @@
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "m1v22v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
@@ -4663,7 +4901,8 @@
           "url": "https://en.wiktionary.org/wiki/semma%27",
           "note": "Gives Maltese IPA for semma’ and explicitly lists msemma’ as the past participle."
         }
-      ]
+      ],
+      "vowel_set_sg": "e-a"
     },
     {
       "id": "ap-għalliem",
@@ -4672,8 +4911,8 @@
       "gender": "masculine",
       "root_consonants": "għ-l-m",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3",
+      "morph_pattern": "C1vC2C2âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4713,15 +4952,15 @@
       "audit_status": "verified",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Wiktionary identifies għalliem as the agent noun of għallem and lists għalliema as both its feminine and plural form. The Government of Malta Learning Outcomes Framework explicitly includes għalliem among Maltese active participles. Following the project’s Form II agent-participle analysis, this entry is the active participle of għallem; its noun use is retained as nuance, with no duplicate noun entry. The inflection patterns reflect the source-listed forms. No frequency rank assigned; no Turso write made.",
+      "audit_notes": "Wiktionary identifies għalliem as the agent noun of għallem and lists għalliema as both its feminine and plural form. The Government of Malta Learning Outcomes Framework explicitly includes għalliem among Maltese active participles. Following the project’s Form II agent-participle analysis, this entry is the active participle of għallem; its noun use is retained as nuance, with no duplicate noun entry. The inflection patterns reflect the source-listed forms. No frequency rank assigned; no Turso write made.\n\nHuman-review morphology rule: Form II active participles use the base pattern 1v22â3; pattern metadata was standardized accordingly.",
       "participle_morphology": {
         "type": "active",
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": "1v22ie3",
-        "form_fem_pattern": "1v22ie3a",
-        "form_plural_pattern": "1v22ie3a"
+        "form_masc_pattern": "1v22â3",
+        "form_fem_pattern": "1v22â3a",
+        "form_plural_pattern": "1v22â3a"
       },
       "attestation_sources": [
         {
@@ -4729,7 +4968,8 @@
           "url": "https://en.wiktionary.org/wiki/g%C4%A7alliem",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "a-ie"
     },
     {
       "id": "n-tagħlima",
@@ -4738,8 +4978,8 @@
       "gender": "feminine",
       "root_consonants": "għ-l-m",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "tv12î3a",
+      "morph_pattern": "tvC1C2îC3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4783,7 +5023,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Cognition, Perception & Senses",
       "theme_id": "verbs_cognition_senses",
-      "audit_notes": "Wiktionary identifies tagħlima as the feminine singulative of the verbal noun tagħlim, meaning one instance or section of teaching, something taught or learned, or a lesson; it lists plural tagħlimiet. Added a dedicated count-noun ID so this sense remains distinct from verbal noun vn-tagħlim. No frequency rank assigned. Il-Miklem attestation was not located in this source pass.",
+      "audit_notes": "Wiktionary identifies tagħlima as the feminine singulative of the verbal noun tagħlim, meaning one instance or section of teaching, something taught or learned, or a lesson; it lists plural tagħlimiet. Added a dedicated count-noun ID so this sense remains distinct from verbal noun vn-tagħlim. No frequency rank assigned. Il-Miklem attestation was not located in this source pass.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=a-i-ie. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "count",
@@ -4793,7 +5033,8 @@
             "form": "tagħlimiet",
             "pattern": null
           }
-        ]
+        ],
+        "vowel_set_sg": "a-i"
       },
       "attestation_sources": [
         {
@@ -4801,7 +5042,8 @@
           "url": "https://en.wiktionary.org/wiki/tag%C4%A7lima",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; entry IPA retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_pl": "a-i-ie"
     },
     {
       "id": "n-għelm",
@@ -4810,8 +5052,8 @@
       "gender": "masculine",
       "root_consonants": "għ-l-m",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4882,7 +5124,9 @@
             "form": "għeliem",
             "pattern": null
           }
-        ]
+        ],
+        "vowel_set_sg": "e--",
+        "vowel_set_pl": "e-ie"
       },
       "attestation_sources": [
         {

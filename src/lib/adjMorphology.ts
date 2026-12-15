@@ -2,6 +2,7 @@ import type { Entry } from '../types/index.ts';
 import { normalizePluralContract } from './pluralForms.ts';
 import { normalizeEntryPos } from './entryId.ts';
 import { deriveMasculineFromFeminine } from './maltesePhonology.ts';
+import { executeSqlStatementsBestEffort } from './dbBatch.ts';
 
 export const ADJ_MORPHOLOGY_DB_FIELD_KEYS = [
     'masculine_form', 'feminine_form', 'plural_form', 'elative_form',
@@ -278,15 +279,13 @@ export async function ensureAdjMorphologyTable(client: any, options: { backfill?
             ['diminutive_pattern', 'TEXT'],
         ];
 
-        for (const [col, type] of requiredColumns) {
-            if (!existingColumns.has(col)) {
-                try {
-                    await client.execute(`ALTER TABLE adj_morphology ADD COLUMN ${col} ${type}`);
-                } catch (e: unknown) {
-                    console.warn(`Could not add column ${col} to adj_morphology:`, e instanceof Error ? e.message : String(e));
-                }
-            }
-        }
+        const missingColumnStatements = requiredColumns
+            .filter(([col]) => !existingColumns.has(col))
+            .map(([col, type]) => `ALTER TABLE adj_morphology ADD COLUMN ${col} ${type}`);
+        await executeSqlStatementsBestEffort(client, missingColumnStatements, (error, sql) => {
+            const column = sql.match(/ADD COLUMN (\w+)/)?.[1] || 'unknown';
+            console.warn(`Could not add column ${column} to adj_morphology:`, error instanceof Error ? error.message : String(error));
+        });
     }
 
 

@@ -6,7 +6,7 @@ import { MalteseCharPicker } from '@/components/ui/MalteseCharPicker';
 import { IPAKeyboard } from '@/components/ui/IPAKeyboard';
 import { Button } from '@/components/ui/Button';
 import { Modal } from '@/components/ui/Modal';
-import { adminCreateEntry, adminUpdateEntry, apiLookupRootByConsonants, apiGetDistinctValues, apiGetEntry, adminCheckIdExists, invalidateDistinctValuesCache, apiSearch } from '@/lib/api';
+import { adminCreateEntry, adminUpdateEntry, apiSearchRoots, apiGetDistinctValues, apiGetEntry, adminCheckIdExists, invalidateDistinctValuesCache, apiSearch } from '@/lib/api';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { useLinguisticMode } from '@/contexts/LinguisticModeContext';
 import { useAdminConfig } from '@/lib/adminConfig';
@@ -28,7 +28,7 @@ import {
     selectNumeralRelationshipEntries,
     seedNumeralDerivedFields,
 } from '@/lib/numeralMorphology';
-import { normalizeEntryDefinitions, normalizeRootEtymologyChain, parseUsageNotes } from '@/lib/adminUtils';
+import { normalizeEntryDefinitions, normalizeRootEtymologyChain, normalizeRootGloss, parseUsageNotes } from '@/lib/adminUtils';
 import { resolveEntryMorphologyMode } from '@/lib/adminSchema';
 import { applyInflectableToggle } from '@/lib/inflectionState';
 import { resolveTagLabel } from '@/lib/tagLabel';
@@ -74,6 +74,7 @@ export interface AdminEntry {
     verb_transitivity?: string;
     verb_morphology?: VerbMorphology;
     root_consonants?: string;
+    root_id?: string | null;
     stem?: string;
     arabic?: string;
     etymology_chain?: any[];
@@ -1988,7 +1989,8 @@ export function EntryFormModal({ entry, onClose, onSaved, getToken, initialForm,
     const loadRequestSeqRef = useRef(0);
     const idCheckSeqRef = useRef(0);
     const rootLookupSeqRef = useRef(0);
-    const rootLookupCacheRef = useRef(new Map<string, any | null>());
+    const [matchingRoots, setMatchingRoots] = useState<any[]>([]);
+    const rootLookupCacheRef = useRef(new Map<string, any[]>());
     const currentSnapshot = useMemo(() => buildFormSnapshot(deferredForm), [deferredForm]);
     const isDirty = useMemo(() => {
         if (!savedSnapshot) return false;
@@ -2165,7 +2167,8 @@ export function EntryFormModal({ entry, onClose, onSaved, getToken, initialForm,
 
     // ── AUTOMATION: Root Metadata Inheritance ───────────────────────────────
     useEffect(() => {
-        const rootStr = form._rootConsonants.trim();
+        const rootStr = form._rootConsonants.trim().toLowerCase().normalize('NFC');
+        setMatchingRoots([]);
         if (!rootStr) {
             setForm(prev => prev._rootVowelSetPerf ? { ...prev, _rootVowelSetPerf: '' } : prev);
             return;
@@ -2177,13 +2180,21 @@ export function EntryFormModal({ entry, onClose, onSaved, getToken, initialForm,
 
         const timer = setTimeout(async () => {
             try {
-                let root = rootLookupCacheRef.current.get(lookupKey);
-                if (root === undefined) {
-                    root = await apiLookupRootByConsonants(rootStr);
-                    rootLookupCacheRef.current.set(lookupKey, root);
+                let roots = rootLookupCacheRef.current.get(lookupKey);
+                if (!roots) {
+                    const response = await apiSearchRoots(rootStr.split('-'));
+                    roots = response.roots.filter(candidate => candidate.consonants?.toLowerCase() === rootStr);
+                    rootLookupCacheRef.current.set(lookupKey, roots);
                 }
 
-                if (!active || requestSeq !== rootLookupSeqRef.current || !root) return;
+                if (!active || requestSeq !== rootLookupSeqRef.current) return;
+                setMatchingRoots(roots.filter(candidate => !candidate.is_virtual));
+                const root = form.root_id
+                    ? roots.find(candidate => candidate.id === form.root_id)
+                    : roots.find(candidate => candidate.id === rootStr)
+                        || roots.find(candidate => candidate.id === `root-${rootStr}`)
+                        || roots[0];
+                if (!root) return;
 
                 const rootStrength = root.strength?.toLowerCase();
 
@@ -2291,7 +2302,7 @@ export function EntryFormModal({ entry, onClose, onSaved, getToken, initialForm,
             active = false;
             clearTimeout(timer);
         };
-    }, [form._rootConsonants]);
+    }, [form._rootConsonants, form.root_id]);
 
     // Reset auto-filled status when POS changes
     useEffect(() => {
@@ -3020,7 +3031,7 @@ export function EntryFormModal({ entry, onClose, onSaved, getToken, initialForm,
 
             const sameRoot = await apiSearch('', {
                 pos: 'numeral',
-                root_id: rootConsonants,
+                root_id: form.root_id || rootConsonants,
                 limit: 100,
                 includeSuggested: true,
                 includePending: true,
@@ -3299,9 +3310,31 @@ export function EntryFormModal({ entry, onClose, onSaved, getToken, initialForm,
                         <div className="space-y-1.5 md:col-span-1">
                             <div className="flex items-center justify-between mb-1">
                                 <label className={label + " mb-0"}>{t('Root Consonants', 'Għerq')}</label>
-                                <ResetButton onClick={() => set('_rootConsonants', (entry as any)?._rootConsonants ?? (entry as any)?.root_pattern_form?.root?.consonants ?? (entry as any)?.root_consonants ?? initialForm?._rootConsonants ?? '')} title={t('Reset to original', 'Irrisettja')} />
+                                <ResetButton onClick={() => {
+                                    const original = entryToForm(entry, initialForm);
+                                    setForm(current => ({ ...current, _rootConsonants: original._rootConsonants, root_id: original.root_id }));
+                                }} title={t('Reset to original', 'Irrisettja')} />
                             </div>
-                            <input className={inp} value={form._rootConsonants || ''} onChange={e => set('_rootConsonants', e.target.value)} placeholder="e.g. k-t-b" />
+                            <input className={inp} value={form._rootConsonants || ''} onChange={e => {
+                                const consonants = e.target.value;
+                                setForm(current => ({ ...current, _rootConsonants: consonants, root_id: '' }));
+                            }} placeholder="e.g. k-t-b" />
+                            {(matchingRoots.length > 1 || form.root_id) && (
+                                <label className={label}>
+                                    {t('Root ID', 'ID tal-Għerq')}
+                                    <select className={sel} value={form.root_id} onChange={e => set('root_id', e.target.value)}>
+                                        <option value="">{t('Default root', 'Għerq awtomatiku')}</option>
+                                        {form.root_id && !matchingRoots.some(root => root.id === form.root_id) && (
+                                            <option value={form.root_id}>{form.root_id}</option>
+                                        )}
+                                        {matchingRoots.map(root => {
+                                            const gloss = normalizeRootGloss(root.gloss)[0];
+                                            const meaning = t(gloss?.en || gloss?.mt || '', gloss?.mt || gloss?.en || '');
+                                            return <option key={root.id} value={root.id}>{meaning ? `${root.id} — ${meaning}` : root.id}</option>;
+                                        })}
+                                    </select>
+                                </label>
+                            )}
                             <div className="space-y-1.5 pt-2">
                                 <label className={label}>{t('Stem', 'Żokk')}</label>
                                 <div className="relative">

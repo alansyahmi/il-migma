@@ -384,7 +384,7 @@
       "root_consonants": "ġ-m-għ",
       "stem": null,
       "cv_pattern": "1v23a",
-      "morph_pattern": null,
+      "morph_pattern": "C1vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -464,12 +464,7 @@
       "batch": "batch_1_days_week",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
-      "source_rank_mappings": [
-        {
-          "source_form": "Ġimgħa",
-          "rank": 431
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 431,
       "source_frequency_rank": 431,
       "source_form": "Ġimgħa",
@@ -766,7 +761,10 @@
       "audit_status": "verified",
       "batch": "batch_1_days_week",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "vowel_set_sg": "e-a",
+      "vowel_set_pl": "e-i",
+      "audit_notes": "Vowel-set pass. Written-form analysis added vowel_set_sg=e-a, vowel_set_pl=e-i. Sets are inferred from the recorded forms."
     },
     {
       "id": "n-btala",
@@ -775,8 +773,8 @@
       "gender": "feminine",
       "root_consonants": "b-t-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12â3a",
+      "morph_pattern": "C1C2âC3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -825,8 +823,8 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
-        "vowel_set_pl": null,
+        "vowel_set_sg": "a-a",
+        "vowel_set_pl": "a-e",
         "form_plural_pattern": null,
         "morph_pattern": null
       },
@@ -993,10 +991,97 @@
         "holidays",
         "religion"
       ],
-      "audit_status": "verified",
+      "audit_status": "audited",
       "batch": "batch_1_days_week",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Vowel-set pass. Review plural variants għidien: i-ie, għejjied: e-ie, għajjieda: a-ie, għejjud: e-u, għejud: e-u, għejieda: e-ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: All listed forms occur in the source; għejieda is archaic. Source: https://en.wiktionary.org/wiki/g%C4%A7id.",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "għidien",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-ie",
+          "pattern": "-ien",
+          "sources": [
+            {
+              "title": "Wiktionary: għid",
+              "url": "https://en.wiktionary.org/wiki/g%C4%A7id"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "għejjied",
+          "tags": [],
+          "nuance": "",
+          "pattern": "1v22â3",
+          "vowel_set": "e-ie",
+          "sources": [
+            {
+              "title": "Wiktionary: għid",
+              "url": "https://en.wiktionary.org/wiki/g%C4%A7id"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "għajjieda",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "a-ie",
+          "pattern": "-a",
+          "sources": [
+            {
+              "title": "Wiktionary: għid",
+              "url": "https://en.wiktionary.org/wiki/g%C4%A7id"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "għejjud",
+          "tags": [],
+          "nuance": "",
+          "pattern": "1v22v3",
+          "vowel_set": "e-u",
+          "sources": [
+            {
+              "title": "Wiktionary: għid",
+              "url": "https://en.wiktionary.org/wiki/g%C4%A7id"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "għejud",
+          "tags": [],
+          "nuance": "",
+          "pattern": "1v2v3",
+          "vowel_set": "e-u",
+          "sources": [
+            {
+              "title": "Wiktionary: għid",
+              "url": "https://en.wiktionary.org/wiki/g%C4%A7id"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "għejieda",
+          "tags": [],
+          "nuance": "Archaic plural.",
+          "vowel_set": "e-ie",
+          "pattern": "-a",
+          "sources": [
+            {
+              "title": "Wiktionary: għid",
+              "url": "https://en.wiktionary.org/wiki/g%C4%A7id"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "n-l-għid-il-kbir",
@@ -1068,8 +1153,8 @@
         "holidays",
         "religion"
       ],
-      "audit_status": "verified",
-      "audit_notes": "The phrase is listed as a fixed feast name under għid in Wiktionary. Malti.mt identifies Ħadd il-Għid as a variant of l-Għid il-Kbir and defines the Resurrection feast.",
+      "audit_status": "audited",
+      "audit_notes": "The phrase is listed as a fixed feast name under għid in Wiktionary. Malti.mt identifies Ħadd il-Għid as a variant of l-Għid il-Kbir and defines the Resurrection feast.\n\nVowel-set pass. Fixed multiword or plural expression; no single-word singular vowel set is assigned.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
       "source_form": "l-Għid il-Kbir",
@@ -1169,8 +1254,8 @@
         "holidays",
         "religion"
       ],
-      "audit_status": "verified",
-      "audit_notes": "Wiktionary attests the term, pronunciation, and Arabic etymology. The Archdiocesan Seminary source confirms its Christian observance and the commemoration of the Holy Spirit descending on the Apostles.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary attests the term, pronunciation, and Arabic etymology. The Archdiocesan Seminary source confirms its Christian observance and the commemoration of the Holy Spirit descending on the Apostles.\n\nVowel-set pass. Fixed multiword or plural expression; no single-word singular vowel set is assigned.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
       "source_form": "Għid il-Ħamsin",
@@ -1259,8 +1344,8 @@
         "religion",
         "archaic"
       ],
-      "audit_status": "verified",
-      "audit_notes": "Wiktionary defines the term as Epiphany and records its pronunciation; the Archdiocese of Malta also identifies Għid il-Ħammiem as a name for Epiphany. A University of Malta article discusses the alternative spelling with double m.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary defines the term as Epiphany and records its pronunciation; the Archdiocese of Malta also identifies Għid il-Ħammiem as a name for Epiphany. A University of Malta article discusses the alternative spelling with double m.\n\nVowel-set pass. Fixed multiword or plural expression; no single-word singular vowel set is assigned.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
       "source_form": "Għid il-Ħamiem",
@@ -1289,8 +1374,8 @@
       "gender": "masculine",
       "root_consonants": "j-w-m",
       "stem": null,
-      "cv_pattern": "1u3",
-      "morph_pattern": "C1uC3",
+      "cv_pattern": "1û3",
+      "morph_pattern": "C1ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -1359,10 +1444,11 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
+        "vowel_set_sg": "u--",
         "vowel_set_pl": null,
         "form_plural_pattern": "1â3, v1â3",
-        "morph_pattern": "C1uC3"
+        "morph_pattern": "C1ûC3",
+        "vowel_set_dual": "u-e"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -1382,16 +1468,11 @@
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
-      "source_rank_mappings": [
-        {
-          "source_form": "jum",
-          "rank": 177
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 177,
       "source_frequency_rank": 177,
       "source_form": "jum",
-      "audit_notes": "Raw nouns_time_calendar rank 177 (jum) mapped here. Raw source row has two senses, 24-hour day and daytime; both map to canonical jum. Wiktionary attests dual jumejn and plural jiem.",
+      "audit_notes": "Raw nouns_time_calendar rank 177 (jum) mapped here. Raw source row has two senses, 24-hour day and daytime; both map to canonical jum. Wiktionary attests dual jumejn and plural jiem.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=ie--. Sets are inferred from the recorded forms.",
       "plural_forms": [
         {
           "form": "jiem",
@@ -1399,7 +1480,8 @@
         }
       ],
       "plural_form": null,
-      "dual_form": "jumejn"
+      "dual_form": "jumejn",
+      "vowel_set_pl": "ie--"
     },
     {
       "id": "n-ġurnata",
@@ -1492,7 +1574,10 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "vowel_set_sg": "u-a-a",
+      "vowel_set_pl": "a-e",
+      "audit_notes": "Vowel-set pass. Written-form analysis added vowel_set_sg=u-a-a, vowel_set_pl=a-e. Sets are inferred from the recorded forms."
     },
     {
       "id": "n-nhar",
@@ -1567,7 +1652,7 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
+        "vowel_set_sg": "--a",
         "vowel_set_pl": null,
         "form_plural_pattern": "-ijiet",
         "morph_pattern": "C1C2âC3"
@@ -1593,7 +1678,9 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "vowel_set_pl": "a-i-ie",
+      "audit_notes": "Vowel-set pass. Written-form analysis added vowel_set_pl=a-i-ie. Sets are inferred from the recorded forms."
     },
     {
       "id": "adv-illum",
@@ -1762,8 +1849,8 @@
       "gender": null,
       "root_consonants": "b-r-ħ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "il1ie2v3",
+      "morph_pattern": "ilC1ieC2vC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -1921,7 +2008,7 @@
       "root_consonants": "għ-d-w",
       "stem": null,
       "cv_pattern": "1v2a",
-      "morph_pattern": null,
+      "morph_pattern": "C1vC2a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -2085,10 +2172,41 @@
       "tags": [
         "customs"
       ],
-      "audit_status": "verified",
+      "audit_status": "audited",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Vowel-set pass. Review plural variants għadiet: a-ie, għewejjed: e-e-e.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: Recorded plural forms checked against https://en.wiktionary.org/wiki/g%C4%A7ada. Per-form vowel sets remain morphological inferences.",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "għadiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "a-ie",
+          "pattern": "-iet",
+          "sources": [
+            {
+              "title": "Wiktionary: għada",
+              "url": "https://en.wiktionary.org/wiki/g%C4%A7ada"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "għewejjed",
+          "tags": [],
+          "nuance": "",
+          "pattern": "1wâ2v3",
+          "vowel_set": "e-e-e",
+          "sources": [
+            {
+              "title": "Wiktionary: għada",
+              "url": "https://en.wiktionary.org/wiki/g%C4%A7ada"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "adv-pitgħada",
@@ -2128,7 +2246,7 @@
       "definitions": [
         {
           "text_en": "the day after tomorrow",
-          "text_mt": "Fil-jum immedjatament ta' wara għada, jumejn oħra minn illum.",
+          "text_mt": "Fil-jum li jiġi jumejn wara llum.",
           "register": "standard",
           "nuance": ""
         }
@@ -2174,10 +2292,11 @@
         "!time",
         "!rgħajn"
       ],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; auto-approved per the user's instruction.\n\nRoot/stem pass, batch 28 (2026-12-14): root_consonants and stem remain null. Kunsill Malta explains pit- as a continuation of baʕd ‘after’ and għada as ‘tomorrow’; this is a multi-element temporal expression, so no single consonantal root or Zokk stem is assigned. Sources: https://kunsilltalmalti.gov.mt/mistoqsija-u-twegiba-77-102/ ; https://en.wiktionary.org/wiki/pitg%C4%A7ada."
     },
     {
       "id": "adv-bitgħada",
@@ -2262,7 +2381,8 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 28 (2026-12-14): root_consonants and stem remain null. This is a dialectal variant of pitgħada, a multi-element temporal expression (pit- < Arabic baʕd ‘after’ + għada ‘tomorrow’); no single root or Zokk stem is assigned. Sources: https://kunsilltalmalti.gov.mt/mistoqsija-u-twegiba-77-102/ ; https://en.wiktionary.org/wiki/pitg%C4%A7ada."
     },
     {
       "id": "adv-ilbieraħtlula",
@@ -2295,7 +2415,7 @@
       "definitions": [
         {
           "text_en": "the day before yesterday",
-          "text_mt": "Fil-jum immedjatament ta' qabel ilbieraħ, jumejn ilu minn illum.",
+          "text_mt": "Fil-jum li ġie jumejn ilu.",
           "register": "standard",
           "nuance": ""
         }
@@ -2364,10 +2484,11 @@
       "tags": [
         "!time"
       ],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; auto-approved per the user's instruction.\n\nRoot/stem pass, batch 28 (2026-12-14): root_consonants and stem remain null. The compound combines ilbieraħ with l-ula ‘the first’; the components do not yield one root or a Romance Zokk stem. Kunsill Malta discusses the spelling and popular folk analysis. Sources: https://kunsilltalmalti.gov.mt/mistoqsija-u-twegiba-77-102/ ; https://kunsilltalmalti.gov.mt/wp-content/uploads/2025/05/ktibiet-dec1.pdf#page=134."
     },
     {
       "id": "adv-bieraħtlula",
@@ -2444,7 +2565,8 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 28 (2026-12-14): root_consonants and stem remain null. Article-less variant of ilbieraħtlula; the compound has multiple lexical components and no single root or Zokk stem. Source: https://kunsilltalmalti.gov.mt/mistoqsija-u-twegiba-77-102/."
     },
     {
       "id": "adv-lbieraħtlula",
@@ -2521,7 +2643,8 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 28 (2026-12-14): root_consonants and stem remain null. Post-vocalic variant of ilbieraħtlula; the compound has multiple lexical components and no single root or Zokk stem. Source: https://kunsilltalmalti.gov.mt/mistoqsija-u-twegiba-77-102/."
     },
     {
       "id": "adv-ilbiraħtlula",
@@ -2610,7 +2733,8 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 28 (2026-12-14): root_consonants and stem remain null. Shortened spelling variant of ilbieraħtlula; the compound has multiple lexical components and no single root or Zokk stem. Kunsill Malta attests the spelling and describes the reduction of ie to i. Source: https://kunsilltalmalti.gov.mt/mistoqsija-u-twegiba-77-102/."
     },
     {
       "id": "adv-lbiraħtlula",
@@ -2687,7 +2811,8 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 28 (2026-12-14): root_consonants and stem remain null. Post-vocalic shortened variant of ilbieraħtlula; the compound has multiple lexical components and no single root or Zokk stem. Source: https://kunsilltalmalti.gov.mt/mistoqsija-u-twegiba-77-102/."
     },
     {
       "id": "adv-lbiraħtlura",
@@ -2764,7 +2889,8 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 28 (2026-12-14): root_consonants and stem remain null. Folk rhotic variant of ilbieraħtlula, shaped by lura; the expression remains multi-element and has no single root or Zokk stem. Kunsill Malta discusses the folk spelling. Sources: https://kunsilltalmalti.gov.mt/wp-content/uploads/2025/05/ktibiet-dec1.pdf#page=134 ; https://kunsilltalmalti.gov.mt/mistoqsija-u-twegiba-77-102/."
     },
     {
       "id": "adv-kuljum",
@@ -2840,7 +2966,8 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 28 (2026-12-14): root_consonants and stem remain null. Wiktionary analyzes kuljum as kull + jum, from Arabic كُلَّ يَوْمٍ; it is a multi-element expression, not a single-root lexeme or non-Semitic loan stem. Source: https://en.wiktionary.org/wiki/kuljum."
     },
     {
       "id": "n-għodwa",
@@ -2909,8 +3036,8 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
-        "vowel_set_pl": null,
+        "vowel_set_sg": "o--",
+        "vowel_set_pl": "o-ie",
         "form_plural_pattern": "-iet",
         "morph_pattern": "C1vC2C3a"
       },
@@ -3000,7 +3127,7 @@
         "plural_forms": [],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
+        "vowel_set_sg": "o-u",
         "vowel_set_pl": null,
         "form_plural_pattern": null,
         "morph_pattern": "C1vC2u"
@@ -3106,12 +3233,7 @@
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
-      "source_rank_mappings": [
-        {
-          "source_form": "filgħodu",
-          "rank": 475
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 475,
       "source_frequency_rank": 475,
       "source_form": "filgħodu",
@@ -3126,8 +3248,8 @@
       "gender": null,
       "root_consonants": "għ-d-w",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "fil-1v2u",
+      "morph_pattern": "fil-C1vC2u",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -3203,7 +3325,7 @@
       "pos": "noun",
       "gender": "masculine",
       "root_consonants": null,
-      "stem": null,
+      "stem": "-nofsinhar-",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
@@ -3224,11 +3346,11 @@
           "definition": "midday; meridian"
         }
       ],
-      "etymology_notes": null,
+      "etymology_notes": "Inherited from Arabic نِصْف النَّهَار (niṣf an-nahār). By surface analysis, the lexicalized compound contains nofs (“half, middle”) + nhar (“day”). The south sense is a semantic calque of Italian mezzogiorno. It is stored as one compound stem; no single root or wazan is assigned.",
       "definitions": [
         {
           "text_en": "noon, midday",
-          "text_mt": "Nofs il-ġurnata eżatt meta x-xemx tilħaq l-ogħla punt fis-sema, fis-siegħa tnax ta' binhar.",
+          "text_mt": "Il-ħin ċentrali tal-ġurnata meta x-xemx tilħaq l-ogħla punt fis-sema.",
           "register": "standard",
           "nuance": ""
         },
@@ -3293,22 +3415,45 @@
       "tags": [
         "!time"
       ],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
       "source_rank_mappings": [
         {
+          "rank": 767,
           "source_form": "nofsinhar",
-          "rank": 340
+          "source_gloss": "noon",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
         }
       ],
       "rank": 340,
       "source_frequency_rank": 340,
       "source_form": "nofsinhar",
-      "audit_notes": "Raw nouns_time_calendar rank 340 (nofsinhar) mapped here. Both noon and south senses are represented. IPA spelling corrected to match the cited Wiktionary pronunciation without an unsupported final-syllable geminate.",
+      "audit_notes": "Raw nouns_time_calendar rank 340 (nofsinhar) mapped here. Both noon and south senses are represented. IPA spelling corrected to match the cited Wiktionary pronunciation without an unsupported final-syllable geminate. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; auto-approved per the user's instruction.\n\nRoot/stem pass, batch 27 (2026-12-14): full compound stem -nofsinhar- recorded; no single consonantal root or wazan assigned. The south sense is noted as a calque of Italian mezzogiorno.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-i-a. Sets are inferred from the recorded forms.",
       "plural_forms": null,
-      "plural_form": null
+      "plural_form": null,
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: nofsinhar",
+          "url": "https://en.wiktionary.org/wiki/nofsinhar",
+          "note": "Attests Arabic etymology, surface compound nofs + nhar, noon and south senses, and the Italian calque relationship for “south”."
+        },
+        {
+          "title": "Kunsill Nazzjonali tal-Ilsien Malti, Innaqqsu l-Inċertezzi (Deciżjoni 1), p. 13",
+          "url": "https://kunsilltalmalti.gov.mt/wp-content/uploads/2025/05/ktibiet-dec1.pdf#page=13",
+          "note": "Lists the spaced and joined variants nofs in-nhar, nofs inhar, and nofsinhar."
+        },
+        {
+          "title": "Aquilina, Vicende dell’articolo in Maltese e in Italiano",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/57438/1/Vicende_dell_articolo_in_Maltese_e_in_Italiano.pdf#page=5",
+          "note": "Describes nofsinhar as a Semitic compound, originally nofs in-nhar, with construct-state behavior."
+        }
+      ],
+      "vowel_set_sg": "o-i-a"
     },
     {
       "id": "n-waranofsinhar",
@@ -3402,10 +3547,38 @@
       "tags": [
         "time"
       ],
-      "audit_status": "verified",
+      "audit_status": "audited",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 28 (2026-12-14): root_consonants and stem remain null. Wiktionary analyzes this as wara + nofsinhar; it is a compound phrase with multiple elements, so the multi-root rule leaves root and Zokk stem unset. It remains related to n-nofsinhar. Source: https://en.wiktionary.org/wiki/waranofsinhar.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-a-o-i-a, vowel_set_pl=a-a-o-i-a-i-ie. Review plural variants waranofsinharijiet: a-a-o-i-a-i-ie, waranofsinhari: a-a-o-i-a-i.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
+      "vowel_set_sg": "a-a-o-i-a",
+      "vowel_set_pl": "a-a-o-i-a-i-ie",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "waranofsinharijiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "a-a-o-i-a-i-ie",
+          "pattern": "-ijiet"
+        },
+        {
+          "field": "plural_forms",
+          "form": "waranofsinhari",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "a-a-o-i-a-i",
+          "pattern": "-i"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/waranofsinhar",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "id": "n-wara-nofsinhar",
@@ -3490,10 +3663,11 @@
       "tags": [
         "time"
       ],
-      "audit_status": "verified",
+      "audit_status": "audited",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 28 (2026-12-14): root_consonants and stem remain null. Open-spaced variant of waranofsinhar (wara + nofsinhar); as a multi-element expression it has no single root or Zokk stem. Source: https://en.wiktionary.org/wiki/waranofsinhar.\n\nVowel-set pass. Fixed multiword or plural expression; no single-word singular vowel set is assigned.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes."
     },
     {
       "id": "n-għaxija",
@@ -3502,8 +3676,8 @@
       "gender": "feminine",
       "root_consonants": "għ-x-j",
       "stem": null,
-      "cv_pattern": "1v2i3a",
-      "morph_pattern": "C1vC2iC3a",
+      "cv_pattern": "1v2î3a",
+      "morph_pattern": "C1vC2îC3a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -3562,10 +3736,10 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
+        "vowel_set_sg": "a-i",
         "vowel_set_pl": null,
         "form_plural_pattern": "-ijiet",
-        "morph_pattern": "C1vC2iC3a"
+        "morph_pattern": "C1vC2îC3a"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -3588,7 +3762,9 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "vowel_set_pl": "a-i-ie",
+      "audit_notes": "Vowel-set pass. Written-form analysis added vowel_set_pl=a-i-ie. Sets are inferred from the recorded forms."
     },
     {
       "id": "adv-filgħaxija",
@@ -3597,8 +3773,8 @@
       "gender": null,
       "root_consonants": "għ-x-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "fil1v2îja",
+      "morph_pattern": "filC1vC2îja",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -3676,12 +3852,7 @@
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
-      "source_rank_mappings": [
-        {
-          "source_form": "filgħaxija",
-          "rank": 939
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 939,
       "source_frequency_rank": 939,
       "source_form": "filgħaxija",
@@ -3696,8 +3867,8 @@
       "gender": "feminine",
       "root_consonants": "għ-x-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "fil1v2îja",
+      "morph_pattern": "filC1vC2îja",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -3787,7 +3958,10 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "vowel_set_sg": "i-a-i",
+      "vowel_set_pl": "i-a-i-ie",
+      "audit_notes": "Vowel-set pass. Written-form analysis added vowel_set_sg=i-a-i, vowel_set_pl=i-a-i-ie. Sets are inferred from the recorded forms."
     },
     {
       "id": "adv-fil-għaxija",
@@ -3796,8 +3970,8 @@
       "gender": null,
       "root_consonants": "għ-x-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "fil-1v2îja",
+      "morph_pattern": "fil-C1vC2îja",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -3873,8 +4047,8 @@
       "gender": "feminine",
       "root_consonants": "għ-x-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "fil-1v2îja",
+      "morph_pattern": "fil-C1vC2îja",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -3950,10 +4124,11 @@
       "tags": [
         "time"
       ],
-      "audit_status": "verified",
+      "audit_status": "audited",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Vowel-set pass. Fixed multiword or plural expression; no single-word singular vowel set is assigned.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes."
     },
     {
       "id": "adv-flgħaxija",
@@ -3962,8 +4137,8 @@
       "gender": null,
       "root_consonants": "għ-x-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "fl1v2îja",
+      "morph_pattern": "flC1vC2îja",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -4039,8 +4214,8 @@
       "gender": "feminine",
       "root_consonants": "għ-x-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "fl1v2îja",
+      "morph_pattern": "flC1vC2îja",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -4094,7 +4269,7 @@
         "plural_forms": [],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
+        "vowel_set_sg": "a-i",
         "vowel_set_pl": null,
         "form_plural_pattern": null,
         "morph_pattern": null
@@ -4192,7 +4367,7 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
+        "vowel_set_sg": "e--",
         "vowel_set_pl": null,
         "form_plural_pattern": "12â3i, -ijiet",
         "morph_pattern": "C1vC2C3"
@@ -4219,20 +4394,15 @@
       "tags": [
         "!time"
       ],
-      "audit_status": "verified",
+      "audit_status": "audited",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
-      "source_rank_mappings": [
-        {
-          "source_form": "lejl",
-          "rank": 246
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 246,
       "source_frequency_rank": 246,
       "source_form": "lejl",
-      "audit_notes": "Raw nouns_time_calendar rank 246 (lejl) mapped here. Raw night noun maps to the existing canonical noun.",
+      "audit_notes": "Raw nouns_time_calendar rank 246 (lejl) mapped here. Raw night noun maps to the existing canonical noun.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=ie-i. Review plural variants ljieli: ie-i, lejlijiet: e-i-ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review ljieli needs pattern or mapping check.\n\nPlural mapping audit: Both recorded plural spellings are listed at https://en.wiktionary.org/wiki/lejl.",
       "plural_forms": [
         {
           "form": "ljieli",
@@ -4243,7 +4413,37 @@
           "pattern": "-ijiet"
         }
       ],
-      "plural_form": null
+      "plural_form": null,
+      "vowel_set_pl": "ie-i",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "ljieli",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "ie-i",
+          "sources": [
+            {
+              "title": "Wiktionary: lejl",
+              "url": "https://en.wiktionary.org/wiki/lejl"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "lejlijiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "e-i-ie",
+          "pattern": "-ijiet",
+          "sources": [
+            {
+              "title": "Wiktionary: lejl",
+              "url": "https://en.wiktionary.org/wiki/lejl"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "n-lejla",
@@ -4276,7 +4476,7 @@
       "definitions": [
         {
           "text_en": "evening, single night",
-          "text_mt": "Lejl wieħed determinat jew il-medda tal-bidu tiegħu; serata.",
+          "text_mt": "Il-parti tal-ġurnata bejn inżul ix-xemx u nofsillejl.",
           "register": "standard",
           "nuance": ""
         },
@@ -4318,10 +4518,11 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
-        "vowel_set_pl": null,
+        "vowel_set_sg": "e--",
+        "vowel_set_pl": "e-ie",
         "form_plural_pattern": "-iet",
-        "morph_pattern": "C1vC2C3a"
+        "morph_pattern": "C1vC2C3a",
+        "vowel_set_dual": "e-e"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -4337,10 +4538,11 @@
       "tags": [
         "time"
       ],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; auto-approved per the user's instruction."
     },
     {
       "id": "n-nofsillejl",
@@ -4437,7 +4639,9 @@
       "audit_status": "verified",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 28 (2026-12-14): root_consonants and stem remain null. The compound is nofs + il-lejl, combining the separate Semitic lexemes nofs and lejl; no single root or Zokk stem applies. Wiktionary lists nofsillejl under both components. Sources: https://en.wiktionary.org/wiki/nofs ; https://en.wiktionary.org/wiki/lejl.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-i-e. Sets are inferred from the recorded forms.",
+      "vowel_set_sg": "o-i-e"
     },
     {
       "id": "n-nofs-il-lejl",
@@ -4523,10 +4727,11 @@
       "tags": [
         "time"
       ],
-      "audit_status": "verified",
+      "audit_status": "audited",
       "batch": "batch_2_days_times",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 28 (2026-12-14): root_consonants and stem remain null. Open-spaced variant of nofsillejl, combining nofs + il-lejl; no single root or Zokk stem applies. Sources: https://en.wiktionary.org/wiki/nofs ; https://en.wiktionary.org/wiki/lejl.\n\nVowel-set pass. Fixed multiword or plural expression; no single-word singular vowel set is assigned.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes."
     },
     {
       "id": "adv-binhar",
@@ -4535,8 +4740,8 @@
       "gender": null,
       "root_consonants": "n-h-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "bi12â3",
+      "morph_pattern": "biC1C2âC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -4609,8 +4814,8 @@
       "gender": null,
       "root_consonants": "l-j-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "bil1v23",
+      "morph_pattern": "bilC1vC2C3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -4758,7 +4963,9 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "vowel_set_sg": "a-a",
+      "audit_notes": "Vowel-set pass. Written-form analysis added vowel_set_sg=a-a. Sets are inferred from the recorded forms."
     },
     {
       "id": "n-frar",
@@ -4842,7 +5049,9 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "vowel_set_sg": "--a",
+      "audit_notes": "Vowel-set pass. Written-form analysis added vowel_set_sg=--a. Sets are inferred from the recorded forms."
     },
     {
       "id": "n-marzu",
@@ -4851,6 +5060,15 @@
       "gender": "masculine",
       "root_consonants": null,
       "stem": "-marz-",
+      "stem_affixes": [
+        {
+          "affix": "-u",
+          "position": "suffix",
+          "source_form": "marzu",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
@@ -4926,7 +5144,9 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 29 (2026-12-14): retained searchable stem -marz- and recorded Maltese final -u as a suffix on source form marzu. This is surface segmentation for stem search; Sicilian/Italian donor forms and their endings remain as recorded in the etymology chain. Stem-affix analysis remains human_review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-u. Sets are inferred from the recorded forms.",
+      "vowel_set_sg": "a-u"
     },
     {
       "id": "n-april",
@@ -5010,7 +5230,9 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "vowel_set_sg": "a-i",
+      "audit_notes": "Vowel-set pass. Written-form analysis added vowel_set_sg=a-i. Sets are inferred from the recorded forms."
     },
     {
       "id": "n-mejju",
@@ -5019,6 +5241,15 @@
       "gender": "masculine",
       "root_consonants": null,
       "stem": "-mejj-",
+      "stem_affixes": [
+        {
+          "affix": "-u",
+          "position": "suffix",
+          "source_form": "mejju",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
@@ -5094,7 +5325,9 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 29 (2026-12-14): retained searchable stem -mejj- and recorded Maltese final -u as a suffix on source form mejju. This is surface segmentation for stem search; Sicilian/Italian donor forms and their endings remain as recorded in the etymology chain. Stem-affix analysis remains human_review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-u. Sets are inferred from the recorded forms.",
+      "vowel_set_sg": "e-u"
     },
     {
       "id": "n-ġunju",
@@ -5103,6 +5336,15 @@
       "gender": "masculine",
       "root_consonants": null,
       "stem": "-ġunj-",
+      "stem_affixes": [
+        {
+          "affix": "-u",
+          "position": "suffix",
+          "source_form": "ġunju",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
@@ -5178,7 +5420,9 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 29 (2026-12-14): retained searchable stem -ġunj- and recorded Maltese final -u as a suffix on source form ġunju. This is surface segmentation for stem search; Sicilian/Italian donor forms and their endings remain as recorded in the etymology chain. Stem-affix analysis remains human_review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-u. Sets are inferred from the recorded forms.",
+      "vowel_set_sg": "u-u"
     },
     {
       "id": "n-lulju",
@@ -5187,6 +5431,15 @@
       "gender": "masculine",
       "root_consonants": null,
       "stem": "-lulj-",
+      "stem_affixes": [
+        {
+          "affix": "-u",
+          "position": "suffix",
+          "source_form": "lulju",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
@@ -5262,7 +5515,9 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 29 (2026-12-14): retained searchable stem -lulj- and recorded Maltese final -u as a suffix on source form lulju. This is surface segmentation for stem search; Sicilian/Italian donor forms and their endings remain as recorded in the etymology chain. Stem-affix analysis remains human_review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-u. Sets are inferred from the recorded forms.",
+      "vowel_set_sg": "u-u"
     },
     {
       "id": "n-awwissu",
@@ -5271,6 +5526,15 @@
       "gender": "masculine",
       "root_consonants": null,
       "stem": "-awwiss-",
+      "stem_affixes": [
+        {
+          "affix": "-u",
+          "position": "suffix",
+          "source_form": "awwissu",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
@@ -5346,7 +5610,9 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 29 (2026-12-14): retained searchable stem -awwiss- and recorded Maltese final -u as a suffix on source form awwissu. This is surface segmentation for stem search; Sicilian/Italian donor forms and their endings remain as recorded in the etymology chain. Stem-affix analysis remains human_review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-i-u. Sets are inferred from the recorded forms.",
+      "vowel_set_sg": "a-i-u"
     },
     {
       "id": "n-settembru",
@@ -5355,6 +5621,15 @@
       "gender": "masculine",
       "root_consonants": null,
       "stem": "-settembr-",
+      "stem_affixes": [
+        {
+          "affix": "-u",
+          "position": "suffix",
+          "source_form": "settembru",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
@@ -5430,7 +5705,9 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 29 (2026-12-14): retained searchable stem -settembr- and recorded Maltese final -u as a suffix on source form settembru. This is surface segmentation for stem search; Sicilian/Italian donor forms and their endings remain as recorded in the etymology chain. Stem-affix analysis remains human_review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-e-u. Sets are inferred from the recorded forms.",
+      "vowel_set_sg": "e-e-u"
     },
     {
       "id": "n-ottubru",
@@ -5439,6 +5716,15 @@
       "gender": "masculine",
       "root_consonants": null,
       "stem": "-ottubr-",
+      "stem_affixes": [
+        {
+          "affix": "-u",
+          "position": "suffix",
+          "source_form": "ottubru",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
@@ -5514,7 +5800,9 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 29 (2026-12-14): retained searchable stem -ottubr- and recorded Maltese final -u as a suffix on source form ottubru. This is surface segmentation for stem search; Sicilian/Italian donor forms and their endings remain as recorded in the etymology chain. Stem-affix analysis remains human_review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-u-u. Sets are inferred from the recorded forms.",
+      "vowel_set_sg": "o-u-u"
     },
     {
       "id": "n-novembru",
@@ -5523,6 +5811,15 @@
       "gender": "masculine",
       "root_consonants": null,
       "stem": "-novembr-",
+      "stem_affixes": [
+        {
+          "affix": "-u",
+          "position": "suffix",
+          "source_form": "novembru",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
@@ -5598,7 +5895,9 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 29 (2026-12-14): retained searchable stem -novembr- and recorded Maltese final -u as a suffix on source form novembru. This is surface segmentation for stem search; Sicilian/Italian donor forms and their endings remain as recorded in the etymology chain. Stem-affix analysis remains human_review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-e-u. Sets are inferred from the recorded forms.",
+      "vowel_set_sg": "o-e-u"
     },
     {
       "id": "n-diċembru",
@@ -5607,6 +5906,15 @@
       "gender": "masculine",
       "root_consonants": null,
       "stem": "-diċembr-",
+      "stem_affixes": [
+        {
+          "affix": "-u",
+          "position": "suffix",
+          "source_form": "diċembru",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
@@ -5682,7 +5990,9 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "audit_notes": "Root/stem pass, batch 29 (2026-12-14): retained searchable stem -diċembr- and recorded Maltese final -u as a suffix on source form diċembru. This is surface segmentation for stem search; Sicilian/Italian donor forms and their endings remain as recorded in the etymology chain. Stem-affix analysis remains human_review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-e-u. Sets are inferred from the recorded forms.",
+      "vowel_set_sg": "i-e-u"
     },
     {
       "id": "n-rebbiegħa",
@@ -5691,8 +6001,8 @@
       "gender": "feminine",
       "root_consonants": "r-b-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3a",
+      "morph_pattern": "C1vC2C2âC3a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -5751,7 +6061,7 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
+        "vowel_set_sg": "e-ie",
         "vowel_set_pl": null,
         "form_plural_pattern": "-at",
         "morph_pattern": null
@@ -5766,12 +6076,7 @@
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
-      "source_rank_mappings": [
-        {
-          "source_form": "rebbiegħa",
-          "rank": 663
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 663,
       "source_frequency_rank": 663,
       "source_form": "rebbiegħa",
@@ -5782,7 +6087,8 @@
         }
       ],
       "plural_form": null,
-      "audit_notes": "Raw nouns_nature_geography rank 663 is mapped to this existing canonical season entry. Wiktionary is cited for the lemma; plural pattern left unset pending morphology review."
+      "audit_notes": "Raw nouns_nature_geography rank 663 is mapped to this existing canonical season entry. Wiktionary is cited for the lemma; plural pattern left unset pending morphology review.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=e-i-a. Sets are inferred from the recorded forms.",
+      "vowel_set_pl": "e-i-a"
     },
     {
       "id": "n-sajf",
@@ -5791,8 +6097,8 @@
       "gender": "masculine",
       "root_consonants": "s-j-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -5851,8 +6157,8 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
-        "vowel_set_pl": null,
+        "vowel_set_sg": "a--",
+        "vowel_set_pl": "--u",
         "form_plural_pattern": "12û3",
         "morph_pattern": null
       },
@@ -5866,12 +6172,7 @@
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
-      "source_rank_mappings": [
-        {
-          "source_form": "sajf",
-          "rank": 557
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 557,
       "source_frequency_rank": 557,
       "source_form": "sajf",
@@ -5891,8 +6192,8 @@
       "gender": "feminine",
       "root_consonants": "ħ-r-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2î3a",
+      "morph_pattern": "C1vC2îC3a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -5955,7 +6256,7 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
+        "vowel_set_sg": "a-i",
         "vowel_set_pl": null,
         "form_plural_pattern": "12v22v3",
         "morph_pattern": null
@@ -5966,10 +6267,42 @@
         "time",
         "seasons"
       ],
-      "audit_status": "verified",
+      "audit_status": "audited",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "vowel_set_pl": "e-e",
+      "audit_notes": "Vowel-set pass. Written-form analysis added vowel_set_pl=e-e. Review plural variants ħrejjef: e-e, ħrajjef: a-e.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: Recorded plural forms checked against https://en.wiktionary.org/wiki/%C4%A7arifa. Per-form vowel sets remain morphological inferences.",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "ħrejjef",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12v22v3",
+          "vowel_set": "e-e",
+          "sources": [
+            {
+              "title": "Wiktionary: ħarifa",
+              "url": "https://en.wiktionary.org/wiki/%C4%A7arifa"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "ħrajjef",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12v22v3",
+          "vowel_set": "a-e",
+          "sources": [
+            {
+              "title": "Wiktionary: ħarifa",
+              "url": "https://en.wiktionary.org/wiki/%C4%A7arifa"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "n-xitwa",
@@ -5978,8 +6311,8 @@
       "gender": "feminine",
       "root_consonants": "x-t-w",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -6038,8 +6371,8 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
-        "vowel_set_pl": null,
+        "vowel_set_sg": "i--",
+        "vowel_set_pl": "--ie",
         "form_plural_pattern": "12â3i",
         "morph_pattern": null
       },
@@ -6053,12 +6386,7 @@
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
-      "source_rank_mappings": [
-        {
-          "source_form": "xitwa",
-          "rank": 571
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 571,
       "source_frequency_rank": 571,
       "source_form": "xitwa",
@@ -6078,8 +6406,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-j-n",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1î3",
+      "morph_pattern": "C1îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -6135,7 +6463,7 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
+        "vowel_set_sg": "i--",
         "vowel_set_pl": null,
         "form_plural_pattern": "-ijiet",
         "morph_pattern": null
@@ -6149,23 +6477,19 @@
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
-      "source_rank_mappings": [
-        {
-          "source_form": "ħin",
-          "rank": 43
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 43,
       "source_frequency_rank": 43,
       "source_form": "ħin",
-      "audit_notes": "Raw nouns_time_calendar rank 43 (ħin) mapped here. Raw source rank for the canonical time noun.",
+      "audit_notes": "Raw nouns_time_calendar rank 43 (ħin) mapped here. Raw source rank for the canonical time noun.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=i-i-ie. Sets are inferred from the recorded forms.",
       "plural_forms": [
         {
           "form": "ħinijiet",
           "pattern": "-ijiet"
         }
       ],
-      "plural_form": null
+      "plural_form": null,
+      "vowel_set_pl": "i-i-ie"
     },
     {
       "id": "n-medda",
@@ -6174,8 +6498,8 @@
       "gender": "feminine",
       "root_consonants": "m-d-d",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -6237,8 +6561,8 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
-        "vowel_set_pl": null,
+        "vowel_set_sg": "e--",
+        "vowel_set_pl": "e-e",
         "form_plural_pattern": "1v2v3",
         "morph_pattern": null
       },
@@ -6260,12 +6584,7 @@
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
-      "source_rank_mappings": [
-        {
-          "source_form": "medda",
-          "rank": 241
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 241,
       "source_frequency_rank": 241,
       "source_form": "medda",
@@ -6369,16 +6688,11 @@
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
-      "source_rank_mappings": [
-        {
-          "source_form": "perjodu",
-          "rank": 782
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 782,
       "source_frequency_rank": 782,
       "source_form": "perjodu",
-      "audit_notes": "Raw nouns_time_calendar rank 782 (perjodu) mapped here. Raw source rank maps to the canonical loan noun.",
+      "audit_notes": "Raw nouns_time_calendar rank 782 (perjodu) mapped here. Raw source rank maps to the canonical loan noun.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-o-u, vowel_set_pl=e-o-i. Sets are inferred from the recorded forms.",
       "plural_forms": [
         {
           "form": "perjodi",
@@ -6394,7 +6708,9 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "e-o-u",
+      "vowel_set_pl": "e-o-i"
     },
     {
       "id": "n-sena",
@@ -6403,8 +6719,8 @@
       "gender": "feminine",
       "root_consonants": "s-n-w",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2a",
+      "morph_pattern": "C1vC2a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -6460,10 +6776,11 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
-        "vowel_set_pl": null,
+        "vowel_set_sg": "e--",
+        "vowel_set_pl": "--i",
         "form_plural_pattern": "12î3",
-        "morph_pattern": null
+        "morph_pattern": null,
+        "vowel_set_dual": "e-e"
       },
       "alternative_forms": [],
       "related_entries": [],
@@ -6475,12 +6792,7 @@
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
       "source_form": "sena",
-      "source_rank_mappings": [
-        {
-          "source_form": "sena",
-          "rank": 117
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 117,
       "source_frequency_rank": 117,
       "audit_notes": "The Body & Anatomy source row also lists sena at rank 117; that source rank is merged here to avoid duplicate lemma IDs."
@@ -6492,8 +6804,8 @@
       "gender": "masculine",
       "root_consonants": "x-h-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2v3",
+      "morph_pattern": "C1vC2vC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -6555,10 +6867,11 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
-        "vowel_set_pl": null,
+        "vowel_set_sg": "a-a",
+        "vowel_set_pl": "--u",
         "form_plural_pattern": "12û3",
-        "morph_pattern": null
+        "morph_pattern": null,
+        "vowel_set_dual": "a-e"
       },
       "alternative_forms": [],
       "related_entries": [],
@@ -6570,12 +6883,7 @@
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
-      "source_rank_mappings": [
-        {
-          "source_form": "xahar",
-          "rank": 590
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 590,
       "source_frequency_rank": 590,
       "source_form": "xahar",
@@ -6682,14 +6990,16 @@
       "rank": 907,
       "source_frequency_rank": 907,
       "source_form": "istaġun",
-      "audit_notes": "The frequency-list form istaġun is mapped to the existing canonical lemma staġun. The source form and rank are preserved; the canonical entry already records masculine gender, plural staġuni, pronunciation, and Sicilian/Latin etymology.",
+      "audit_notes": "The frequency-list form istaġun is mapped to the existing canonical lemma staġun. The source form and rank are preserved; the canonical entry already records masculine gender, plural staġuni, pronunciation, and Sicilian/Latin etymology.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-u, vowel_set_pl=a-u-i. Sets are inferred from the recorded forms.",
       "attestation_sources": [
         {
           "title": "Wiktionary: staġun",
           "url": "https://en.wiktionary.org/wiki/sta%C4%A1un",
           "note": "Labels staġun masculine, gives plural staġuni, and lists istaġun as an alternative form."
         }
-      ]
+      ],
+      "vowel_set_sg": "a-u",
+      "vowel_set_pl": "a-u-i"
     },
     {
       "id": "n-siegħa",
@@ -6699,7 +7009,7 @@
       "root_consonants": "s-w-għ",
       "stem": null,
       "cv_pattern": "1â3a",
-      "morph_pattern": null,
+      "morph_pattern": "C1âC3a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -6770,20 +7080,15 @@
       "tags": [
         "!time"
       ],
-      "audit_status": "verified",
+      "audit_status": "audited",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
-      "source_rank_mappings": [
-        {
-          "source_form": "siegħa",
-          "rank": 453
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 453,
       "source_frequency_rank": 453,
       "source_form": "siegħa",
-      "audit_notes": "Raw nouns_time_calendar rank 453 (siegħa) mapped here. Raw hour noun maps to the canonical entry. Wiktionary attests sigħat and lists swiegħi as obsolete; that status is retained in this audit note.",
+      "audit_notes": "Raw nouns_time_calendar rank 453 (siegħa) mapped here. Raw hour noun maps to the canonical entry. Wiktionary attests sigħat and lists swiegħi as obsolete; that status is retained in this audit note.\n\nVowel-set pass. Review plural variants sigħat: i-a, swiegħi: ie-i.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review swiegħi needs pattern or mapping check.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "plural_forms": [
         {
           "form": "sigħat",
@@ -6795,7 +7100,24 @@
         }
       ],
       "plural_form": null,
-      "dual_form": "sagħtejn"
+      "dual_form": "sagħtejn",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "sigħat",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-a",
+          "pattern": "-at"
+        },
+        {
+          "field": "plural_forms",
+          "form": "swiegħi",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "ie-i"
+        }
+      ]
     },
     {
       "id": "n-minuta",
@@ -6881,16 +7203,11 @@
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
       "theme_id": "time_calendar",
-      "source_rank_mappings": [
-        {
-          "source_form": "minuta",
-          "rank": 441
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 441,
       "source_frequency_rank": 441,
       "source_form": "minuta",
-      "audit_notes": "Raw nouns_time_calendar rank 441 (minuta) mapped here. Raw unit-of-time rank maps to the canonical loan noun.",
+      "audit_notes": "Raw nouns_time_calendar rank 441 (minuta) mapped here. Raw unit-of-time rank maps to the canonical loan noun.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-u-a, vowel_set_pl=i-u-i. Sets are inferred from the recorded forms.",
       "plural_forms": [
         {
           "form": "minuti",
@@ -6906,7 +7223,9 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "i-u-a",
+      "vowel_set_pl": "i-u-i"
     },
     {
       "id": "n-sekonda",
@@ -6991,7 +7310,10 @@
       "audit_status": "verified",
       "batch": "batch_3_months_seasons_units",
       "theme": "Time, Days & Calendar",
-      "theme_id": "time_calendar"
+      "theme_id": "time_calendar",
+      "vowel_set_sg": "e-o-a",
+      "vowel_set_pl": "e-o-i",
+      "audit_notes": "Vowel-set pass. Written-form analysis added vowel_set_sg=e-o-a, vowel_set_pl=e-o-i. Sets are inferred from the recorded forms."
     }
   ],
   "tag_guidelines": {

@@ -145,13 +145,16 @@ export const STEM_STRIPPING_AFFIX_GROUPS: StemAffixGroup[] = [
                 ],
             },
             {
-                affix: '-erija / -azzjoni / -izzjoni / -tura / -ità / -tà / -iżmu / -ist(a)',
+                affix: '-erija / -zjoni / -azzjoni / -izzjoni / -tura / -ità / -tà / -iżmu / -ist(a)',
                 position: 'suffix',
                 category: 'nominal_adjectival',
-                descriptionEn: 'Abstract noun, collective place, or practitioner suffixes.',
-                descriptionMt: 'Suffissi ta’ nom astratt, post kollettiv jew prattikant.',
+                descriptionEn: 'Abstract noun, collective place, or practitioner suffixes. In -zjoni formations, a stem-final ċ may assimilate to z in the surface spelling; restore ċ in a literal morphological stem. Explicit family overrides may group related forms under a shared searchable stem.',
+                descriptionMt: 'Suffissi ta’ nom astratt, post kollettiv jew prattikant. Fil-forom b’-zjoni, ċ fl-aħħar taz-zokk tista’ tinbidel f’z fil-kitba; fiż-zokk morfoloġiku litterali terġa’ tinkiteb ċ. Eċċezzjonijiet tal-familja jistgħu jgħaqqdu forom relatati taħt zokk wieħed għat-tfittxija.',
                 examples: [
                     { headword: 'ċanfrinatura', stem: '-ċanfrin-' },
+                    { headword: 'produzzjoni', stem: '-produċ-' },
+                    { headword: 'frazzjoni', stem: '-franġ-' },
+                    { headword: 'framment', stem: '-franġ-' },
                 ],
             },
         ],
@@ -276,13 +279,28 @@ const SUFFIX_STRIPPING_PATTERNS: RegExp[] = [
     /[uoaei]$/i,
 ];
 
+// Human-reviewed shared searchable stem for the frazzjoni / framment family.
+// Each entry still records its own productive affixes and surface morphology.
+const STEM_FAMILY_OVERRIDES: Record<string, string> = {
+    frazzjoni: '-franġ-',
+    frazzjonijiet: '-franġ-',
+    frazzjonament: '-franġ-',
+    frazzjonat: '-franġ-',
+    framment: '-franġ-',
+    frammenti: '-franġ-',
+    frammenta: '-franġ-',
+    frammentazzjoni: '-franġ-',
+    frammentat: '-franġ-',
+};
+
 /**
  * Strips known productive Romance/loanword suffixes from a surface lemma and
  * returns hyphen-delimited canonical Zokk stem notation (`-stem-`).
  *
  * Intended as a normalization helper for loanwords; lexical stems should always
  * still verify whether a morphological base (like `-żer-` vs `-zer-` or `-bi-`)
- * is already established.
+ * is already established. Human-reviewed family overrides may intentionally
+ * group etymologically related forms whose surface morphology is not transparent.
  */
 export function suggestStrippedStem(
     headword: string,
@@ -298,8 +316,19 @@ export function suggestStrippedStem(
 
     if (!cleaned) return '';
 
+    const familyOverride = STEM_FAMILY_OVERRIDES[cleaned];
+    if (familyOverride) return familyOverride;
+
     const HAS_VOWEL_RE = /[aeiouàèìòùâêîôû]/i;
     let base = cleaned;
+
+    // In -zjoni nouns, stem-final ċ can assimilate to z and appear as zzjoni.
+    // Restore the underlying ċ for the searchable canonical stem.
+    const assimilatedZjoniBase = base.replace(/zzjoni$/i, 'ċ');
+    if (assimilatedZjoniBase !== base && assimilatedZjoniBase.length >= minBaseLength && HAS_VOWEL_RE.test(assimilatedZjoniBase)) {
+        return `-${assimilatedZjoniBase}-`;
+    }
+
     for (const pattern of SUFFIX_STRIPPING_PATTERNS) {
         if (!includeTrailingVowels && pattern.source === '[uoaei]$') continue;
         const candidate = base.replace(pattern, '');

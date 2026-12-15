@@ -88,7 +88,8 @@
       "audit_status": "verified",
       "audit_notes": "Refined to Il-Miġma and Oxford lexicographical standard. Tautology eliminated; etymology updated to reflect participle apocope of sejjer.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "root_id": "s-j-r-2"
     },
     {
       "id": "adv-ukoll",
@@ -254,8 +255,8 @@
       "gender": null,
       "root_consonants": "ż-j-d",
       "stem": null,
-      "cv_pattern": "1v3",
-      "morph_pattern": "C1vC3",
+      "cv_pattern": "1î3",
+      "morph_pattern": "C1îC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -410,7 +411,7 @@
       "rank": 71,
       "source_frequency_rank": 71,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Populated missing Maltese definition and full Arabic etymology.",
+      "audit_notes": "Refined to Il-Miġma standard. Populated missing Maltese definition and full Arabic etymology. Root/stem review: Arabic locative form hāhunā is not assigned a single productive triconsonantal root or a Romance stem.",
       "theme": "Adverbs & Modal Particles",
       "theme_id": "adverbs_particles"
     },
@@ -446,7 +447,7 @@
       "definitions": [
         {
           "text_en": "out, outside, outdoors, abroad",
-          "text_mt": "Fi spazju miftuħ u mhux ġewwa bini jew post magħluq, f'art barranija jew f'pajjiż ieħor, fil-beraħ.",
+          "text_mt": "Fi spazju miftuħ u mhux ġewwa bini jew post magħluq, f’pajjiż ieħor jew fil-beraħ.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -473,8 +474,8 @@
       ],
       "rank": 85,
       "source_frequency_rank": 85,
-      "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Tautology eliminated from Maltese definition.",
+      "audit_status": "approved",
+      "audit_notes": "Refined to Il-Miġma standard. Tautology eliminated from Maltese definition. Circular-definition pass: removed the same-family adjective barranija from the definition; auto-approved per the user's instruction.",
       "theme": "Adverbs & Modal Particles",
       "theme_id": "adverbs_particles"
     },
@@ -556,7 +557,7 @@
       "rank": 91,
       "source_frequency_rank": 91,
       "audit_status": "verified",
-      "audit_notes": "ID normalized from n- prefix to adv-. Populated missing Maltese definition and full etymology.",
+      "audit_notes": "ID normalized from n- prefix to adv-. Populated missing Maltese definition and full etymology. Root/stem review: multi-component phrase from darba and oħra; no single root or Romance stem is assigned.",
       "theme": "Adverbs & Modal Particles",
       "theme_id": "adverbs_particles"
     },
@@ -567,8 +568,8 @@
       "gender": null,
       "root_consonants": "f-t-t",
       "stem": null,
-      "cv_pattern": "12v3",
-      "morph_pattern": "C1C2vC3",
+      "cv_pattern": "12î3",
+      "morph_pattern": "C1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -718,12 +719,27 @@
           "notes": null
         }
       ],
-      "rank": 122,
-      "source_frequency_rank": 122,
+      "rank": 114,
+      "source_frequency_rank": 114,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Eliminated circular tautologies in both senses and replaced mismatched usage example.",
+      "audit_notes": "Refined to Il-Miġma standard. Eliminated circular tautologies in both senses and replaced mismatched usage example.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 122,
+          "previous_source_form": "biss",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "source_form": "biss",
+          "rank": 129,
+          "pos_interpretation": "adverb",
+          "note": "Corrected source rank after checking the original list."
+        }
+      ]
     },
     {
       "id": "adv-ħafna",
@@ -786,12 +802,33 @@
           "notes": null
         }
       ],
-      "rank": 135,
-      "source_frequency_rank": 135,
+      "rank": 127,
+      "source_frequency_rank": 127,
       "audit_status": "verified",
-      "audit_notes": "ID normalized from adj- to adv-. Populated missing Maltese definition and full etymology.",
+      "audit_notes": "ID normalized from adj- to adv-. Populated missing Maltese definition and full etymology.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 135,
+          "previous_source_form": "ħafna",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "source_form": "ħafna",
+          "rank": 141,
+          "pos_interpretation": "adverb",
+          "note": "Corrected source rank after checking the original list."
+        },
+        {
+          "source_form": "ħafna",
+          "rank": 159,
+          "pos_interpretation": "adverb",
+          "note": "Corrected source rank after checking the original list."
+        }
+      ]
     },
     {
       "id": "adv-wisq",
@@ -853,12 +890,20 @@
           "notes": null
         }
       ],
-      "rank": 139,
-      "source_frequency_rank": 139,
+      "rank": 148,
+      "source_frequency_rank": 148,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Restored Semitic root w-s-għ (stem set to null); removed slash from English text.",
+      "audit_notes": "Refined to Il-Miġma standard. Restored Semitic root w-s-għ (stem set to null); removed slash from English text.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 139,
+          "previous_source_form": "wisq",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": []
     },
     {
       "id": "adv-hemm",
@@ -940,12 +985,20 @@
           "notes": null
         }
       ],
-      "rank": 147,
-      "source_frequency_rank": 147,
+      "rank": 152,
+      "source_frequency_rank": 152,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Populated missing Maltese definitions for locative and existential senses.",
+      "audit_notes": "Refined to Il-Miġma standard. Populated missing Maltese definitions for locative and existential senses. Root/stem pass (human-approved 2026-12-13): root_consonants and stem remain null; hemm is a lexicalized locative/existential particle without a single assigned root or Romance stem.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 147,
+          "previous_source_form": "hemm",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": []
     },
     {
       "id": "adv-aktar",
@@ -1017,12 +1070,27 @@
           "notes": null
         }
       ],
-      "rank": 153,
-      "source_frequency_rank": 153,
+      "rank": 176,
+      "source_frequency_rank": 176,
       "audit_status": "verified",
-      "audit_notes": "ID normalized from n- prefix to adv-. Populated missing Maltese definition and Arabic elative etymology.",
+      "audit_notes": "ID normalized from n- prefix to adv-. Populated missing Maltese definition and Arabic elative etymology.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 153,
+          "previous_source_form": "aktar",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "source_form": "aktar",
+          "rank": 185,
+          "pos_interpretation": "adverb",
+          "note": "Corrected source rank after checking the original list."
+        }
+      ]
     },
     {
       "id": "adv-issa",
@@ -1081,12 +1149,20 @@
           "notes": null
         }
       ],
-      "rank": 159,
-      "source_frequency_rank": 159,
+      "rank": 199,
+      "source_frequency_rank": 199,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Populated missing Maltese definition and accurate Arabic etymology.",
+      "audit_notes": "Refined to Il-Miġma standard. Populated missing Maltese definition and accurate Arabic etymology.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 159,
+          "previous_source_form": "issa",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": []
     },
     {
       "id": "adv-qatt",
@@ -1152,12 +1228,27 @@
           "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
-      "rank": 173,
-      "source_frequency_rank": 173,
+      "rank": 223,
+      "source_frequency_rank": 223,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Restored Semitic root q-t-t (stem set to null); cleaned definition phrasing.",
+      "audit_notes": "Refined to Il-Miġma standard. Restored Semitic root q-t-t (stem set to null); cleaned definition phrasing.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 173,
+          "previous_source_form": "qatt",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "source_form": "qatt",
+          "rank": 308,
+          "pos_interpretation": "adverb",
+          "note": "Corrected source rank after checking the original list."
+        }
+      ]
     },
     {
       "id": "adv-tard",
@@ -1218,12 +1309,20 @@
           "notes": null
         }
       ],
-      "rank": 181,
-      "source_frequency_rank": 181,
+      "rank": 240,
+      "source_frequency_rank": 240,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Definition polished to Oxford genus-differentia format.",
+      "audit_notes": "Refined to Il-Miġma standard. Definition polished to Oxford genus-differentia format.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 181,
+          "previous_source_form": "tard",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": []
     },
     {
       "id": "adv-flimkien",
@@ -1284,12 +1383,20 @@
           "notes": null
         }
       ],
-      "rank": 182,
-      "source_frequency_rank": 182,
+      "rank": 276,
+      "source_frequency_rank": 276,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Tautology eliminated; restored Semitic root m-k-n (stem set to null).",
+      "audit_notes": "Refined to Il-Miġma standard. Tautology eliminated; restored Semitic root m-k-n (stem set to null).\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 182,
+          "previous_source_form": "flimkien",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": []
     },
     {
       "id": "adv-dejjem",
@@ -1351,12 +1458,20 @@
           "notes": null
         }
       ],
-      "rank": 185,
-      "source_frequency_rank": 185,
+      "rank": 287,
+      "source_frequency_rank": 287,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Replaced English string artifact with native Maltese definition.",
+      "audit_notes": "Refined to Il-Miġma standard. Replaced English string artifact with native Maltese definition.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 185,
+          "previous_source_form": "dejjem",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": []
     },
     {
       "id": "adv-spiss",
@@ -1418,12 +1533,20 @@
           "notes": null
         }
       ],
-      "rank": 195,
-      "source_frequency_rank": 195,
+      "rank": 292,
+      "source_frequency_rank": 292,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Replaced corrupt usage example sentence.",
+      "audit_notes": "Refined to Il-Miġma standard. Replaced corrupt usage example sentence.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 195,
+          "previous_source_form": "spiss",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": []
     },
     {
       "id": "adv-hawn-fuq",
@@ -1517,12 +1640,20 @@
           "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
-      "rank": 206,
-      "source_frequency_rank": 206,
+      "rank": 307,
+      "source_frequency_rank": 307,
       "audit_status": "verified",
-      "audit_notes": "ID normalized from n- to adv-. Populated missing Maltese definitions for spatial and textual senses.",
+      "audit_notes": "ID normalized from n- to adv-. Populated missing Maltese definitions for spatial and textual senses. Root/stem pass (human-approved 2026-12-13): root_consonants and stem remain null; hawn fuq combines two elements and has no single searchable root or Romance stem.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 206,
+          "previous_source_form": "hawn fuq",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": []
     },
     {
       "id": "adv-bogħod",
@@ -1581,12 +1712,20 @@
           "notes": null
         }
       ],
-      "rank": 216,
-      "source_frequency_rank": 216,
+      "rank": 395,
+      "source_frequency_rank": 395,
       "audit_status": "verified",
-      "audit_notes": "ID normalized from n- prefix to adv-. Definition refined to locative adverb format.",
+      "audit_notes": "ID normalized from n- prefix to adv-. Definition refined to locative adverb format.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 216,
+          "previous_source_form": "bogħod",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": []
     },
     {
       "id": "adv-malajr",
@@ -1654,12 +1793,20 @@
           "notes": null
         }
       ],
-      "rank": 217,
-      "source_frequency_rank": 217,
+      "rank": 436,
+      "source_frequency_rank": 436,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Corrected spurious Latin and Arabic etymology chain to Sicilian aria loan compound.",
+      "audit_notes": "Refined to Il-Miġma standard. Corrected spurious Latin and Arabic etymology chain to Sicilian aria loan compound.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 217,
+          "previous_source_form": "malajr",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": []
     },
     {
       "id": "adv-kmieni",
@@ -1720,12 +1867,20 @@
           "notes": null
         }
       ],
-      "rank": 221,
-      "source_frequency_rank": 221,
+      "rank": 461,
+      "source_frequency_rank": 461,
       "audit_status": "verified",
-      "audit_notes": "ID normalized from adj- to adv-. Refined definition to eliminate circularity.",
+      "audit_notes": "ID normalized from adj- to adv-. Refined definition to eliminate circularity.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 221,
+          "previous_source_form": "kmieni",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": []
     },
     {
       "id": "adv-inqas",
@@ -1792,12 +1947,27 @@
           "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
-      "rank": 249,
-      "source_frequency_rank": 249,
+      "rank": 474,
+      "source_frequency_rank": 474,
       "audit_status": "verified",
-      "audit_notes": "ID normalized from adj- to adv-. Populated missing Maltese definition and Arabic elative etymology.",
+      "audit_notes": "ID normalized from adj- to adv-. Populated missing Maltese definition and Arabic elative etymology.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 249,
+          "previous_source_form": "inqas",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "source_form": "inqas",
+          "rank": 610,
+          "pos_interpretation": "adverb",
+          "note": "Corrected source rank after checking the original list."
+        }
+      ]
     },
     {
       "id": "adv-bil-mod",
@@ -1865,12 +2035,20 @@
           "notes": null
         }
       ],
-      "rank": 251,
-      "source_frequency_rank": 251,
+      "rank": 485,
+      "source_frequency_rank": 485,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Eliminated circular tautology; provided accurate etymology and usage example.",
+      "audit_notes": "Refined to Il-Miġma standard. Eliminated circular tautology; provided accurate etymology and usage example.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 251,
+          "previous_source_form": "bil-mod",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": []
     },
     {
       "id": "adv-forsi",
@@ -1929,12 +2107,20 @@
           "notes": null
         }
       ],
-      "rank": 255,
-      "source_frequency_rank": 255,
+      "rank": 510,
+      "source_frequency_rank": 510,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Replaced flawed sentence with natural usage example.",
+      "audit_notes": "Refined to Il-Miġma standard. Replaced flawed sentence with natural usage example.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 255,
+          "previous_source_form": "forsi",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": []
     },
     {
       "id": "adv-f-daqqa",
@@ -1943,8 +2129,8 @@
       "gender": null,
       "root_consonants": "d-q-q",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "f’1v23a",
+      "morph_pattern": "f’C1vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -2092,12 +2278,27 @@
           "notes": null
         }
       ],
-      "rank": 279,
-      "source_frequency_rank": 279,
+      "rank": 653,
+      "source_frequency_rank": 653,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Definition polished to precise degree semantics.",
+      "audit_notes": "Refined to Il-Miġma standard. Definition polished to precise degree semantics.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 279,
+          "previous_source_form": "pjuttost",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "source_form": "pjuttost",
+          "rank": 809,
+          "pos_interpretation": "adverb",
+          "note": "Corrected source rank after checking the original list."
+        }
+      ]
     },
     {
       "id": "part-mhux-se",
@@ -2165,12 +2366,20 @@
           "notes": null
         }
       ],
-      "rank": 288,
-      "source_frequency_rank": 288,
+      "rank": 752,
+      "source_frequency_rank": 752,
       "audit_status": "verified",
-      "audit_notes": "ID normalized from n- to part-. Populated missing Maltese definition and compound etymology.",
+      "audit_notes": "ID normalized from n- to part-. Populated missing Maltese definition and compound etymology. Root/stem pass (human-approved 2026-12-13): root_consonants and stem remain null; mhux se is a multi-particle phrase without a single assignable root or Romance stem.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 288,
+          "previous_source_form": "mhux se",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": []
     },
     {
       "id": "intj-jekk-jogħġbok",
@@ -2236,12 +2445,20 @@
           "notes": null
         }
       ],
-      "rank": 295,
-      "source_frequency_rank": 295,
+      "rank": 765,
+      "source_frequency_rank": 765,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma standard. Definition polished to avoid self-reference; etymology provided.",
+      "audit_notes": "Refined to Il-Miġma standard. Definition polished to avoid self-reference; etymology provided.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 295,
+          "previous_source_form": "jekk jogħġbok",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "source_rank_mappings": []
     },
     {
       "id": "adv-hawnhekk",
@@ -2333,12 +2550,17 @@
           "notes": null
         }
       ],
-      "rank": 72,
-      "source_frequency_rank": 72,
       "audit_status": "verified",
-      "audit_notes": "Added as full lemma. Etymology derived from hawn and hekk; Oxford and Miklem compliant.",
+      "audit_notes": "Added as full lemma. Etymology derived from hawn and hekk; Oxford and Miklem compliant. Root/stem pass (human-approved 2026-12-13): root_consonants and stem remain null; the reinforced locative form has no single assignable root or Romance stem.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 72,
+          "previous_source_form": "hawnhekk",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adv-hawna",
@@ -2421,12 +2643,17 @@
           "notes": null
         }
       ],
-      "rank": 73,
-      "source_frequency_rank": 73,
       "audit_status": "verified",
-      "audit_notes": "Added as full lemma for dialectal alternative form of hawn.",
+      "audit_notes": "Added as full lemma for dialectal alternative form of hawn. Root/stem pass (human-approved 2026-12-13): root_consonants and stem remain null; hawna is a spoken variant of hawn, not a separate root-bearing stem.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 73,
+          "previous_source_form": "hawna",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adv-hawni",
@@ -2509,12 +2736,17 @@
           "notes": null
         }
       ],
-      "rank": 74,
-      "source_frequency_rank": 74,
       "audit_status": "verified",
-      "audit_notes": "Added as full lemma for regional dialectal variant of hawn.",
+      "audit_notes": "Added as full lemma for regional dialectal variant of hawn. Root/stem pass (human-approved 2026-12-13): root_consonants and stem remain null; hawni is a regional variant of hawn, not a separate root-bearing stem.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 74,
+          "previous_source_form": "hawni",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adv-hemmhekk",
@@ -2604,12 +2836,17 @@
           "notes": null
         }
       ],
-      "rank": 148,
-      "source_frequency_rank": 148,
       "audit_status": "verified",
-      "audit_notes": "Added as full lemma. Compound of hemm and hekk, parallel to hawnhekk.",
+      "audit_notes": "Added as full lemma. Compound of hemm and hekk, parallel to hawnhekk. Root/stem pass (human-approved 2026-12-13): root_consonants and stem remain null; the compound has no single assignable root or Romance stem.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 148,
+          "previous_source_form": "hemmhekk",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adv-iktar",
@@ -2691,12 +2928,17 @@
           "notes": null
         }
       ],
-      "rank": 154,
-      "source_frequency_rank": 154,
       "audit_status": "verified",
-      "audit_notes": "Added as full lemma for orthographic variant iktar.",
+      "audit_notes": "Added as full lemma for orthographic variant iktar.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 154,
+          "previous_source_form": "iktar",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "part-sa",
@@ -2777,12 +3019,17 @@
           "notes": null
         }
       ],
-      "rank": 46,
-      "source_frequency_rank": 46,
       "audit_status": "verified",
-      "audit_notes": "Added as full lemma for dialectal and archaic variant sa.",
+      "audit_notes": "Added as full lemma for dialectal and archaic variant sa.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 46,
+          "previous_source_form": "sa",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adv-bass",
@@ -2863,12 +3110,17 @@
           "notes": null
         }
       ],
-      "rank": 123,
-      "source_frequency_rank": 123,
       "audit_status": "verified",
-      "audit_notes": "Added as full lemma for dialectal variant bass.",
+      "audit_notes": "Added as full lemma for dialectal variant bass.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 123,
+          "previous_source_form": "bass",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adv-hekk",
@@ -2950,7 +3202,7 @@
       "rank": 165,
       "source_frequency_rank": 165,
       "audit_status": "verified",
-      "audit_notes": "Refined to Il-Miġma and Oxford lexicographical standard. Manner deictic adverb cross-referenced with hawnhekk and hemmhekk.",
+      "audit_notes": "Refined to Il-Miġma and Oxford lexicographical standard. Manner deictic adverb cross-referenced with hawnhekk and hemmhekk. Root/stem pass (human-approved 2026-12-13): root_consonants and stem remain null; hekk is a lexicalized deictic adverb with no single assigned root or Romance stem.",
       "theme": "Adverbs & Modal Particles",
       "theme_id": "adverbs_particles"
     },
@@ -3036,12 +3288,17 @@
           "notes": null
         }
       ],
-      "rank": 92,
-      "source_frequency_rank": 92,
       "audit_status": "verified",
-      "audit_notes": "Analytic lemma form for darb'oħra; Oxford and Miklem compliant.",
+      "audit_notes": "Analytic lemma form for darb'oħra; Oxford and Miklem compliant. Root/stem pass (human-approved 2026-12-13): root_consonants and stem remain null; darba oħra combines two elements and has no single assignable root or Romance stem.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 92,
+          "previous_source_form": "darba oħra",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adv-hawnfuq",
@@ -3142,12 +3399,17 @@
           "notes": "Historical Vassalli-style pronunciation, replacing ʔ with q (human review)."
         }
       ],
-      "rank": 207,
-      "source_frequency_rank": 207,
       "audit_status": "verified",
-      "audit_notes": "Solid orthographic variant lemma for hawn fuq; reciprocal links verified.",
+      "audit_notes": "Solid orthographic variant lemma for hawn fuq; reciprocal links verified. Root/stem pass (human-approved 2026-12-13): root_consonants and stem remain null, matching the spaced phrase hawn fuq.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adverbs & Modal Particles",
-      "theme_id": "adverbs_particles"
+      "theme_id": "adverbs_particles",
+      "source_rank_review": [
+        {
+          "previous_rank": 207,
+          "previous_source_form": "hawnfuq",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adv-isfel",
@@ -3158,8 +3420,8 @@
       "gender": null,
       "root_consonants": "s-f-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "v12v3",
+      "morph_pattern": "vC1C2vC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -3204,15 +3466,7 @@
           "notes": null
         }
       ],
-      "source_rank_mappings": [
-        {
-          "rank": 196,
-          "source_form": "isfel",
-          "source_file": "nouns_abstract_cognition.json",
-          "source_pos": "noun",
-          "note": "The raw category labels this adverb as a noun; Wiktionary attests the down and downstairs adverb senses."
-        }
-      ],
+      "source_rank_mappings": [],
       "audit_status": "verified",
       "audit_notes": "Moved out of the noun-labelled source category after checking the Maltese Wiktionary entry, which classifies isfel as an adverb and gives the senses “down” and “downstairs.” Wiktionary traces it to Arabic أَسْفَل and gives /ˈɪs.fɛl/. Source: https://en.wiktionary.org/wiki/isfel.",
       "theme": "Adverbs & Particles",
@@ -3280,15 +3534,7 @@
           "notes": null
         }
       ],
-      "source_rank_mappings": [
-        {
-          "rank": 394,
-          "source_form": "iva",
-          "source_file": "nouns_abstract_cognition.json",
-          "source_pos": "noun",
-          "note": "The raw category labels this interjection as a noun; Wiktionary lists Maltese iva as an interjection meaning “yes.”"
-        }
-      ],
+      "source_rank_mappings": [],
       "audit_status": "verified",
       "audit_notes": "Moved from the noun-labelled source category after checking the Maltese Wiktionary entry, which classifies iva as an interjection meaning “yes,” gives colloquial forms ijwa, ija, and iwa, and traces the form to Arabic. Source: https://en.wiktionary.org/wiki/iva.",
       "theme": "Adverbs & Particles",
@@ -3358,8 +3604,8 @@
           "notes": "System-generated IPA and syllable breaks. Deċiżjonijiet 1 and Treccani support the spelling and meaning but do not give a word-specific IPA or vowel-length marking; no source-supported length adjustment was available."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Added as a separate adverb. The National Council’s Deċiżjonijiet 1 list explicitly records pereżempju with the gloss “as an example.” Its structure corresponds to Italian per esempio. The project stem strips the lexicalized per- component and final -u for search, recording both as human-reviewed affixes. No frequency rank is assigned.",
+      "audit_status": "audited",
+      "audit_notes": "Added as a separate adverb. The National Council’s Deċiżjonijiet 1 list explicitly records pereżempju with the gloss “as an example.” Its structure corresponds to Italian per esempio. The project stem strips the lexicalized per- component and final -u for search, recording both as human-reviewed affixes. No frequency rank is assigned.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Adverbs & Modal Particles",
       "theme_id": "adverbs_particles",
       "source_form": "pereżempju",
@@ -3400,8 +3646,8 @@
       "gender": null,
       "root_consonants": "għ-j-d",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1â3",
+      "morph_pattern": "C1âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -3425,7 +3671,7 @@
       "definitions": [
         {
           "text_en": "still; yet",
-          "text_mt": "Tindika li stat jew azzjoni għadu għaddej, jew li xi ħaġa għadha ma seħħitx.",
+          "text_mt": "Tindika li stat jew azzjoni tkompli fil-preżent, jew li xi ħaġa ma tkunx seħħet sa dan il-mument.",
           "register": "standard",
           "nuance": ""
         }
@@ -3440,22 +3686,14 @@
           "notes": "Wiktionary IPA."
         }
       ],
-      "rank": null,
-      "source_frequency_rank": null,
-      "audit_status": "needs_review",
-      "audit_notes": "Rank 537 source form għadhom was tagged as a noun but is an adverbial/pronominal form of għad (“still, yet”). Wiktionary explicitly lists the adverb and says it takes pronominal suffixes; the 3pl form is mapped here. The complete suffix paradigm remains to be source-checked.",
+      "rank": 537,
+      "source_frequency_rank": 537,
+      "audit_status": "audited",
+      "audit_notes": "Rank 537 source form għadhom was tagged as a noun but is an adverbial/pronominal form of għad (“still, yet”). Wiktionary explicitly lists the adverb and says it takes pronominal suffixes; the 3pl form is mapped here. The definition was rewritten to avoid explaining għad through its inflected forms għadu/għadha. The complete suffix paradigm remains to be source-checked.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Adverbs & Modal Particles",
       "theme_id": "adverbs_particles",
-      "source_form": null,
-      "source_rank_mappings": [
-        {
-          "source_form": "għadhom",
-          "rank": 537,
-          "source_pos": "noun",
-          "normalized_pos": "adverb",
-          "note": "3pl pronominal form of għad, “still; yet”."
-        }
-      ],
+      "source_form": "għadhom",
+      "source_rank_mappings": [],
       "pronominal_forms": {
         "3pl": "għadhom"
       },
@@ -3475,21 +3713,28 @@
       "pos": "adverb",
       "gender": null,
       "root_consonants": null,
-      "stem": null,
+      "stem": "-abbord-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Italian",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "a bordo",
+          "definition": "on board"
+        }
+      ],
+      "etymology_notes": "Borrowed from Italian a bordo “on board”; Aquilina explicitly records this etymology. The fused Maltese adverb is treated as a single fixed stem.",
       "definitions": [
         {
           "text_en": "aboard; on board",
@@ -3508,8 +3753,8 @@
           "notes": "System-generated IPA candidate. No direct Wiktionary IPA page was found. Syllable breaks follow the project generator; vowel length remains system-derived. System output: /ˈɐb.bɔrt/."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Human reviewer approved adverb as the primary POS and asked to note adpositional use. Rank 569 and raw source form abbord are preserved; the original English gloss “board” is erroneous. Glosbe attests the meaning “aboard” and labels the usage adverb/adposition.",
+      "audit_status": "audited",
+      "audit_notes": "Human reviewer approved adverb as the primary POS and asked to note adpositional use. Rank 569 and raw source form abbord are preserved; the original English gloss “board” is erroneous. Glosbe attests the meaning “aboard” and labels the usage adverb/adposition.\n\nRoot/stem pass, batch 4 (2026-12-13): root_consonants null; stem -abbord-. Recorded as an Italian loan from a bordo. No productive Maltese affix is segmented; stem affix review is human_review.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Adverbs & Modal Particles",
       "theme_id": "adverbs_particles",
       "source_form": "abbord",
@@ -3520,8 +3765,15 @@
           "title": "Glosbe: abbord",
           "url": "https://glosbe.com/mt/en/abbord",
           "note": "Attests “aboard” and labels abbord as both adverb and adposition; the example uses it without an expressed complement."
+        },
+        {
+          "title": "Aquilina, The Problems of a Bilingual Dictionary",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/49365/1/The%20problems%20of%20a%20bilingual%20dictionary.pdf#page=4",
+          "note": "Explicitly gives abbord as borrowed from Italian a bordo."
         }
-      ]
+      ],
+      "stem_affixes": [],
+      "stem_affix_review": "human_review"
     },
     {
       "id": "adv-inkella",
@@ -3534,7 +3786,7 @@
         }
       ],
       "gender": null,
-      "root_consonants": null,
+      "root_consonants": "k-w-n",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_title": "Wiktionary",
@@ -3542,8 +3794,16 @@
       "source_citation": "1000 Most Common Maltese Words #652; Wiktionary: inkella",
       "source_publisher": "Wiktionary",
       "tags": null,
-      "etymology_notes": null,
-      "etymology_chain": [],
+      "etymology_notes": "Probably from the Arabic construction إِنْ كَانَ لَا (in kāna lā, “if it were not so”). The assigned root k-w-n follows kāna; this etymology remains explicitly probable.",
+      "etymology_chain": [
+        {
+          "relationship": "Probably from",
+          "language": "Arabic",
+          "term": "إِنْ كَانَ لَا",
+          "definition": "if it were not so",
+          "pronunciation": "in kâna lâ"
+        }
+      ],
       "is_collective": 0,
       "is_singulative": 0,
       "collective_form": null,
@@ -3584,7 +3844,7 @@
       "rank": 652,
       "source_frequency_rank": 652,
       "audit_status": "verified",
-      "audit_notes": "Rank 652 is the adverb inkella (“else, otherwise”), as directly classified by the Maltese Wiktionary entry. The source form and rank are retained; moved from the abstract-noun batch to the adverbs batch. Wiktionary also records nkella as an informal alternative after a vowel, and jonkella/jankella as alternatives. Source: https://en.wiktionary.org/wiki/inkella.",
+      "audit_notes": "Rank 652 is the adverb inkella (“else, otherwise”), as directly classified by the Maltese Wiktionary entry. The source form and rank are retained; moved from the abstract-noun batch to the adverbs batch. Wiktionary also records nkella as an informal alternative after a vowel, and jonkella/jankella as alternatives. Source: https://en.wiktionary.org/wiki/inkella.\n\nRoot/stem pass, batch 4 (2026-12-13): assigned root k-w-n from the kāna element of the probable Arabic source construction. The etymological uncertainty is retained; stem remains null for this Semitic item.",
       "theme": "Adverbs & Modal Particles",
       "theme_id": "adverbs_particles",
       "source_form": "inkella",
@@ -3592,7 +3852,7 @@
         {
           "title": "Wiktionary: inkella (Maltese)",
           "url": "https://en.wiktionary.org/wiki/inkella",
-          "note": "Provides word-specific IPA used to check vowel length and syllable division; stored transcription uses project vowel mappings."
+          "note": "Records nkella and jonkella/jankella as alternative forms, gives the probable Arabic etymology إن كان لا, and supplies word-specific IPA."
         }
       ],
       "phonetics": [
@@ -3601,7 +3861,9 @@
           "ipa": "/ɪn.ˈkɛl.lɐ/",
           "notes": "Wiktionary gives /ɪnˈkɛl.la/. Stored IPA uses project vowel mappings and source-supported syllable division, vowel length, and stress. System candidate: /ɪn.ˈkɛl.lɐ/."
         }
-      ]
+      ],
+      "stem": null,
+      "source_language": "Arabic"
     }
   ]
 }

@@ -185,24 +185,24 @@ export async function onRequestPost({ request, env }) {
             }
 
             const updateReciprocal = async (targetCons, relType) => {
-                if (!targetCons || targetCons === currentConsonants) return;
+                if (!targetCons || targetCons === id) return;
                 // Fetch current root's gloss for reciprocal entries
                 const currentRootRes = await client.execute({
-                    sql: `SELECT gloss, consonants FROM roots WHERE id = ? OR LOWER(consonants) = LOWER(?)`,
-                    args: [id, consonants]
+                    sql: `SELECT gloss, consonants FROM roots WHERE id = ?`,
+                    args: [id]
                 });
-                const targetRes = await client.execute({ sql: `SELECT synonyms, antonyms FROM roots WHERE id = ? OR LOWER(consonants) = LOWER(?)`, args: [targetCons, targetCons] });
+                const targetRes = await client.execute({ sql: `SELECT id, synonyms, antonyms FROM roots WHERE id = ? OR LOWER(consonants) = LOWER(?) ORDER BY CASE WHEN id = ? THEN 0 ELSE 1 END, id LIMIT 1`, args: [targetCons, targetCons, targetCons] });
                 if (targetRes.rows.length === 0) return;
 
                 const targetData = targetRes.rows[0];
                 let targetList = targetData[relType] ? (typeof targetData[relType] === 'string' ? JSON.parse(targetData[relType]) : targetData[relType]) : [];
 
-                const exists = targetList.some(item => item.id === currentConsonants || item.headword === currentConsonants);
+                const exists = targetList.some(item => (item.id || item.headword) === id);
                 if (!exists) {
-                    targetList.push({ id: currentConsonants, headword: currentConsonants, pos: 'ROOT', gloss_en: currentGloss.en, gloss_mt: currentGloss.mt });
+                    targetList.push({ id, headword: currentConsonants, pos: 'ROOT', gloss_en: currentGloss.en, gloss_mt: currentGloss.mt });
                     await client.execute({
-                        sql: `UPDATE roots SET ${relType} = ?, updated_at = datetime('now') WHERE consonants = ?`,
-                        args: [JSON.stringify(targetList), targetCons]
+                        sql: `UPDATE roots SET ${relType} = ?, updated_at = datetime('now') WHERE id = ?`,
+                        args: [JSON.stringify(targetList), targetData.id]
                     });
                 }
             };
@@ -241,7 +241,7 @@ export async function onRequestDelete({ request, env }) {
             });
             return json({ ids: idList, deleted: true });
         } else {
-            await client.execute({ sql: 'DELETE FROM roots WHERE id = ? OR LOWER(consonants) = LOWER(?)', args: [id, id] });
+            await client.execute({ sql: 'DELETE FROM roots WHERE id = ?', args: [id] });
             return json({ id, deleted: true });
         }
     } catch (e) {

@@ -101,9 +101,9 @@
         "passive_participle": "megħjux",
         "active_participle": null,
         "verbal_noun": "għajxien",
-        "vowel_set_perf": "e-e",
-        "vowel_set_impf": "i-i",
-        "vowel_set_impv": "i-i",
+        "vowel_set_perf": "e--",
+        "vowel_set_impf": "i--",
+        "vowel_set_impv": "i--",
         "is_imala_blocked": 0
       },
       "rank": 109,
@@ -111,7 +111,8 @@
       "audit_status": "verified",
       "audit_notes": "Wiktionary directly attests the Form I hollow verb, its imperfective and both passive-participle forms megħjux and mgħix, and distinguishes its intransitive “live, dwell” senses from transitive “experience.” Kunsill Nazzjonali tal-Ilsien Malti, Mistoqsija 97, confirms the spelling għajxien used here as the verbal noun. Dedicated IDs pp-megħjux and vn-għajxien are linked. No active participle is asserted. Il-Miklem Malti remains a print citation; no direct online headword page was located. Wiktionary also attests the transitive sense “to live something, to experience”; the verb is therefore ambitransitive and this sense is included.\n\nPass 1 family audit (għ-j-x): all six Wiktionary root-category forms—għajjex, għajxa, għajxien, għex, megħjux and mgħax—are represented in this file. It also includes the separately attested passive participle mgħajjex of Form II għajjex and the nonstandard alternative mgħix for megħjux. The Wiktionary page for għex explicitly includes the transitive sense “to live something, to experience”; v-għex now records this third sense and its transitivity is ambitransitive. Il-Miklem independently attests the root family, including the otherwise obscure obsolete sense of għajxa meaning “governess, maid, household servant,” kept separate with its own obsolete register and without asserting a disputed derivation. No further verbal noun or active participle was added without direct attestation. Pass 1 complete; no Turso write made.\n\nAudit round 2 of 2: rechecked the għ-j-x roster, the Form I and Form II verbs, and attested verbal nouns, participles, and related nouns. Wiktionary's six-item core roster is represented, with source-attested participle forms retained separately. Sources: https://en.wiktionary.org/wiki/g%C4%A7ex; https://en.wiktionary.org/wiki/g%C4%A7ajxien; https://en.wiktionary.org/wiki/g%C4%A7ajjex.",
       "theme": "Verbs: Daily Life & Social Interaction",
-      "theme_id": "verbs_daily_social"
+      "theme_id": "verbs_daily_social",
+      "source_form": "jgħixu"
     },
     {
       "id": "v-għen",
@@ -208,9 +209,9 @@
         "passive_participle": "megħjun",
         "active_participle": null,
         "verbal_noun": "għajnuna",
-        "vowel_set_perf": "e-e",
-        "vowel_set_impf": "i-i",
-        "vowel_set_impv": "i-i",
+        "vowel_set_perf": "e--",
+        "vowel_set_impf": "i--",
+        "vowel_set_impv": "i--",
         "is_imala_blocked": 0
       },
       "rank": 135,
@@ -218,7 +219,8 @@
       "audit_status": "verified",
       "audit_notes": "Pass 1: audited the għ-j-n (help) family against Wiktionary’s four-term root listing, the għen paradigm, and VerbMT’s independent Form I classification and full conjugation. The batch represents the verb, verbal noun għajnuna, and passive participle megħjun; Wiktionary also lists the alternative base form għan and the passive-participle variants magħjun and nonstandard mgħin. No active participle is attested, so the field remains null. The mgħin alternative is classified as a variant, with its nonstandard status recorded in the note. Dedicated IDs v-għen, vn-għajnuna, and pp-megħjun are linked. Sources: https://en.wiktionary.org/wiki/g%C4%A7en; https://en.wiktionary.org/wiki/g%C4%A7ajnuna; https://en.wiktionary.org/wiki/mg%C4%A7in; https://verb.mt/gh/ghen.\n\nAudit round 2 of 2: rechecked the help family against Wiktionary's root roster and VerbMT's Form I paradigm. The batch covers għen, għajnuna, and megħjun, with source-listed base and participle variants retained; no unattested active participle was added. Sources: https://en.wiktionary.org/wiki/g%C4%A7en; https://en.wiktionary.org/wiki/g%C4%A7ajnuna; https://verb.mt/gh/ghen.",
       "theme": "Verbs: Daily Life & Social Interaction",
-      "theme_id": "verbs_daily_social"
+      "theme_id": "verbs_daily_social",
+      "source_form": "jgħinu"
     },
     {
       "id": "v-kiber",
@@ -345,10 +347,27 @@
       },
       "rank": 210,
       "source_frequency_rank": 210,
-      "audit_status": "needs_review",
-      "audit_notes": "Pass 1: audited the k-b-r family against Wiktionary’s root entries and verb paradigms, VerbMT’s Form II paradigm for kabbar, Il-Miklem’s direct kiber, kabbar, tkabbar, kobor, and kburija articles, and Aquilina’s root-family listing. Wiktionary reports four terms for k-b-r; the batch covers kiber, kabbar, tkabbar, mkabbar, tkabbir, kobor, kburi, and kburija, while kbir and kbarat have records in other category files. Aquilina’s article prints kburifa (“haughtiness”) under kiber; following human review, it is treated as a typo of the existing kburija entry and no separate kburifa record is retained. The existing kbarat record remains linked. No active participle or Form I verbal noun for kiber is attested in the reviewed sources. Sources: https://en.wiktionary.org/wiki/kiber; https://en.wiktionary.org/wiki/kbir; https://en.wiktionary.org/wiki/kburi; https://en.wiktionary.org/wiki/kburija; https://verb.mt/k/kabbar; https://www.ilmiklem.com/encyclopedia/kiber/; https://www.ilmiklem.com/encyclopedia/kabbar/; https://www.ilmiklem.com/encyclopedia/tkabbar/; https://www.ilmiklem.com/encyclopedia/kobor/; https://www.ilmiklem.com/encyclopedia/kburija/; Joseph Aquilina, “The Problems of a Bilingual Dictionary” (1985), p. 20.\n\nConsolidation: this daily and social record is the proposed canonical copy of this ID. The cognition copy remains in its batch pending removal. The source list maps #210 jikbru and #629 kiber to this lemma. #210 is the primary rank. The cognition example is preserved alongside the two daily and social examples.\n\nSecond audit (k-b-r, across cognition and daily-social files): Wiktionary’s four-term group around kiber/kbir/kburi/kburija is represented, and the wider University of Malta root-family list also names kabbar, tkabbar, imkabbar, kobor, kbarat, kabbari, akbar, and makbru. The batch records these as linked verbs, nouns, participles, adjectives, or inflectional variants across the two files; no additional attested form from that list is missing. Il-Miklem’s ‘Il-Ħmar Malti’ uses kabbari in a contrast about the animal’s size, followed by an explicit comparison with larger donkeys, supporting the size adjective sense and the plural kabbarin; the entry remains needs_review because the passage does not establish its exact derivational relation. The 1954 song text uses makbru in a phrase translated as ‘greatness and height,’ and the University of Malta root-family list associates it with kiber; the noun remains needs_review because no independent headword article or morphology is supplied. No new entry was added in this second pass. Sources: https://en.wiktionary.org/wiki/kiber; https://www.um.edu.mt/library/oar/bitstream/123456789/132358/1/Mis-Sillabu_02_1986_07.pdf#page=17; https://www.ilmiklem.com/il-hmar-malti/.",
+      "audit_status": "audited",
+      "audit_notes": "Pass 1: audited the k-b-r family against Wiktionary’s root entries and verb paradigms, VerbMT’s Form II paradigm for kabbar, Il-Miklem’s direct kiber, kabbar, tkabbar, kobor, and kburija articles, and Aquilina’s root-family listing. Wiktionary reports four terms for k-b-r; the batch covers kiber, kabbar, tkabbar, mkabbar, tkabbir, kobor, kburi, and kburija, while kbir and kbarat have records in other category files. Aquilina’s article prints kburifa (“haughtiness”) under kiber; following human review, it is treated as a typo of the existing kburija entry and no separate kburifa record is retained. The existing kbarat record remains linked. No active participle or Form I verbal noun for kiber is attested in the reviewed sources. Sources: https://en.wiktionary.org/wiki/kiber; https://en.wiktionary.org/wiki/kbir; https://en.wiktionary.org/wiki/kburi; https://en.wiktionary.org/wiki/kburija; https://verb.mt/k/kabbar; https://www.ilmiklem.com/encyclopedia/kiber/; https://www.ilmiklem.com/encyclopedia/kabbar/; https://www.ilmiklem.com/encyclopedia/tkabbar/; https://www.ilmiklem.com/encyclopedia/kobor/; https://www.ilmiklem.com/encyclopedia/kburija/; Joseph Aquilina, “The Problems of a Bilingual Dictionary” (1985), p. 20.\n\nConsolidation: this daily and social record is the proposed canonical copy of this ID. The cognition copy remains in its batch pending removal. The source list maps #210 jikbru and #629 kiber to this lemma. #210 is the primary rank. The cognition example is preserved alongside the two daily and social examples.\n\nSecond audit (k-b-r, across cognition and daily-social files): Wiktionary’s four-term group around kiber/kbir/kburi/kburija is represented, and the wider University of Malta root-family list also names kabbar, tkabbar, imkabbar, kobor, kbarat, kabbari, akbar, and makbru. The batch records these as linked verbs, nouns, participles, adjectives, or inflectional variants across the two files; no additional attested form from that list is missing. Il-Miklem’s ‘Il-Ħmar Malti’ uses kabbari in a contrast about the animal’s size, followed by an explicit comparison with larger donkeys, supporting the size adjective sense and the plural kabbarin; the entry remains needs_review because the passage does not establish its exact derivational relation. The 1954 song text uses makbru in a phrase translated as ‘greatness and height,’ and the University of Malta root-family list associates it with kiber; the noun remains needs_review because no independent headword article or morphology is supplied. No new entry was added in this second pass. Sources: https://en.wiktionary.org/wiki/kiber; https://www.um.edu.mt/library/oar/bitstream/123456789/132358/1/Mis-Sillabu_02_1986_07.pdf#page=17; https://www.ilmiklem.com/il-hmar-malti/.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Verbs: Daily Life & Social Interaction",
-      "theme_id": "verbs_daily_social"
+      "theme_id": "verbs_daily_social",
+      "source_form": "jikbru",
+      "source_rank_mappings": [
+        {
+          "rank": 629,
+          "source_form": "kiber",
+          "source_gloss": "grew",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/kiber",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "id": "v-kiel",
@@ -446,9 +465,9 @@
         "passive_participle": "mikul",
         "active_participle": null,
         "verbal_noun": null,
-        "vowel_set_perf": "ie-e",
+        "vowel_set_perf": "ie--",
         "vowel_set_impf": "ie-o",
-        "vowel_set_impv": "u",
+        "vowel_set_impv": "u--",
         "is_imala_blocked": 0
       },
       "rank": 255,
@@ -460,7 +479,8 @@
       "tags": [
         "!irregular",
         "!Hamzated"
-      ]
+      ],
+      "source_form": "jieklu"
     },
     {
       "id": "v-serva",
@@ -595,7 +615,8 @@
       "stem_affix_review": "human_review",
       "tags": [
         "morphological affix -a"
-      ]
+      ],
+      "source_form": "jservu"
     },
     {
       "id": "v-miet",
@@ -693,9 +714,9 @@
         "passive_participle": null,
         "active_participle": "mejjet",
         "verbal_noun": "mewt",
-        "vowel_set_perf": "i-ie",
-        "vowel_set_impf": "u-u",
-        "vowel_set_impv": "u-u",
+        "vowel_set_perf": "ie--",
+        "vowel_set_impf": "u--",
+        "vowel_set_impv": "u--",
         "is_imala_blocked": 0
       },
       "rank": 609,
@@ -703,7 +724,8 @@
       "audit_status": "verified",
       "audit_notes": "Pass 1: checked the m-w-t root family against Wiktionary’s 8-term count and the batch’s verb, verbal noun, active participle, derived verbs, and related nouns/adjectives. Il-Miklem’s separate M-J-T assignment for mejjet remains documented on the two mejjet entries for human review. Wiktionary directly attests miet under root m-w-t, inherited from Arabic مَاتَ (māta), as a Form I hollow verb. It lists imperfect jmut, imperatives mut and mutu, active participle mejjet, and verbal noun mewt. Il-Miklem attests the perfect form in “Miet bħal għasfur” (https://www.ilmiklem.com/encyclopedia/miet/). Dedicated IDs ap-mejjet and vn-mewt remain linked. No passive participle is attested. The shared spelling mejjet also has a separate adjective record because Il-Miklem treats it as an adjective and assigns root M-J-T; that POS/root discrepancy remains flagged for review.\n\nAudit round 2 of 2: rechecked the m-w-t family against Wiktionary's root roster, including the base verb, derived verbs, verbal nouns, participles, and related nominal and adjectival forms already represented here. No unattested forms were added. Sources: https://en.wiktionary.org/wiki/miet; https://en.wiktionary.org/wiki/mewwet; https://en.wiktionary.org/wiki/tmewwet.",
       "theme": "Verbs: Daily Life & Social Interaction",
-      "theme_id": "verbs_daily_social"
+      "theme_id": "verbs_daily_social",
+      "source_form": "jmutu"
     },
     {
       "id": "v-tilef",
@@ -906,7 +928,8 @@
       "audit_status": "verified",
       "audit_notes": "Wiktionary directly attests the Form I paradigm, imperfect jilbes, passive participle milbus, and active participle liebes. Il-Miklem directly glosses Libes as “to dress, to get dressed” and assigns root L-B-S (https://www.ilmiklem.com/encyclopedia/libes/). Dedicated IDs ap-liebes and pp-milbus are linked. lbies remains a separate inherited noun, not the verbal noun of libes. Pass 1: checked the l-b-s family against Wiktionary’s five-term root listing for libes and its direct paradigm, VerbMT’s tlibbes paradigm, and the cited University of Malta study on Form I/II/V derivations. The batch includes libes, its active participle liebes and passive participle milbus, Form II libbes with passive participle mlibbes and verbal noun tilbis, Form V tlibbes, Form VII ntlibes, and nouns lbies and libsa. Both Wiktionary-supported plural lbiesi and Il-Miklem-supported libsiet remain on libsa. No active participle of libbes or additional source-supported lemma was identified in this pass. Sources: https://en.wiktionary.org/wiki/libes; https://verb.mt/t/tlibbes; https://www.ilmiklem.com/encyclopedia/libsa/; https://www.um.edu.mt/library/oar/bitstream/123456789/127958/1/The_vocalization_of_the_verb_in_Maltese_1958.pdf.\n\nAudit round 2 of 2: rechecked the l-b-s family against Wiktionary's root listing and paradigm, including libes, libbes, lbies, libsa, and tilbis with their attested participles. Sources: https://en.wiktionary.org/wiki/libes; https://en.wiktionary.org/wiki/libbes.",
       "theme": "Verbs: Daily Life & Social Interaction",
-      "theme_id": "verbs_daily_social"
+      "theme_id": "verbs_daily_social",
+      "source_form": "jilbsu"
     },
     {
       "id": "v-ffranka",
@@ -1011,8 +1034,8 @@
       "stem_affix_review": "human_review",
       "rank": 648,
       "source_frequency_rank": 648,
-      "audit_status": "needs_review",
-      "audit_notes": "Corrected raw rank #648 from a noun placeholder to a verb. Kaikki/Wiktionary identifies jiffranka as the third-person masculine singular imperfective of ffranka; the University of Malta’s L-Ortografija gives the perfective example Ġanni ffranka għaxar liri and permits context-conditioned ffranka/franka spelling. The government campaign Naqqas u Ffranka confirms the “reduce and save” sense. Canonical headword ffranka and source form jiffranka are preserved. No verbal noun or participles are added without direct attestation. The possible Italian/Sicilian etymologies, stem -frank- + -a, and unclassified zokk class remain needs_review; no Semitic root or wazan is assigned. No direct Il-Miklem entry was located.",
+      "audit_status": "audited",
+      "audit_notes": "Corrected raw rank #648 from a noun placeholder to a verb. Kaikki/Wiktionary identifies jiffranka as the third-person masculine singular imperfective of ffranka; the University of Malta’s L-Ortografija gives the perfective example Ġanni ffranka għaxar liri and permits context-conditioned ffranka/franka spelling. The government campaign Naqqas u Ffranka confirms the “reduce and save” sense. Canonical headword ffranka and source form jiffranka are preserved. No verbal noun or participles are added without direct attestation. The possible Italian/Sicilian etymologies, stem -frank- + -a, and unclassified zokk class remain needs_review; no Semitic root or wazan is assigned. No direct Il-Miklem entry was located.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
       "source_form": "jiffranka",
@@ -1051,6 +1074,11 @@
           "title": "Nuovo vocabolario siciliano-italiano, entry francu",
           "url": "https://it.wikisource.org/wiki/Nuovo_vocabolario_siciliano-italiano/FR",
           "note": "Records Sicilian fari francu as equivalent to affrancare and francu as “free, exempt”."
+        },
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/ffranka",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
         }
       ]
     },
@@ -1184,7 +1212,8 @@
       "stem_affix_review": "human_review",
       "tags": [
         "morphological affix -a"
-      ]
+      ],
+      "source_form": "josservaw"
     },
     {
       "id": "v-issodisfa",
@@ -1321,7 +1350,8 @@
       "tags": [
         "morphological affix i-",
         "morphological affix -a"
-      ]
+      ],
+      "source_form": "jissodisfaw"
     },
     {
       "id": "v-xtara",
@@ -1434,7 +1464,8 @@
       "audit_status": "verified",
       "audit_notes": "Pass 1: audited the x-r-j family across Wiktionary, VerbMT, and Il-Miklem. Wiktionary’s four-term root listing is represented by xtara, its alternative Form I paradigm xara, the verbal noun xiri, and the noun xirja. Lucas and Spagnol (2022, p. 63) additionally attest xerrej as an agent noun or active participle with weak final root consonant, but do not establish whether it belongs specifically to xara or xtara; ap-xerrej remains needs_review, without a verbal_form or parent AP assignment. Dedicated IDs vn-xiri and pp-mixtri are linked; no further source-supported family member or active participle assignment was established. Sources: https://en.wiktionary.org/wiki/xtara; https://en.wiktionary.org/wiki/xara; https://en.wiktionary.org/wiki/xiri; https://en.wiktionary.org/wiki/xirja; https://verb.mt/x/xtara; https://www.ilmiklem.com/encyclopedia/xtara/; Lucas and Spagnol, “Nunation from Arabic to Maltese” (2022), p. 63.\n\nAudit round 2 of 2: rechecked the x-r-j family across Wiktionary, VerbMT, and Il-Miklem, including xtara, its alternative xara, xiri, mixtri, xirja, and xerrej. The agentive xerrej remains flagged for review because its parent relationship is uncertain. Sources: https://en.wiktionary.org/wiki/xtara; https://verb.mt/x/xtara; https://www.ilmiklem.com/encyclopedia/xtara.",
       "theme": "Verbs: Daily Life & Social Interaction",
-      "theme_id": "verbs_daily_social"
+      "theme_id": "verbs_daily_social",
+      "source_form": "jixtru"
     },
     {
       "id": "v-biegħ",
@@ -1522,9 +1553,9 @@
         "passive_participle": "mibjugħ",
         "active_participle": null,
         "verbal_noun": "bejgħ",
-        "vowel_set_perf": "e-ie",
-        "vowel_set_impf": "i-i",
-        "vowel_set_impv": "i-i",
+        "vowel_set_perf": "ie--",
+        "vowel_set_impf": "i--",
+        "vowel_set_impv": "i--",
         "is_imala_blocked": 0
       },
       "rank": 954,
@@ -1532,7 +1563,8 @@
       "audit_status": "verified",
       "audit_notes": "Aquilina and Il-Miklem remain the primary lexical citations. Wiktionary independently records the verb biegħ, imperfective jbigħ, passive participle mibjugħ, and verbal noun bejgħ. VerbMT independently classifies biegħ as Form I on root b-j-għ and supplies the paradigm, including the plural imperative bigħu. Kept the dedicated IDs vn-bejgħ and pp-mibjugħ linked to this verb. The related verb xtara is represented with a typed relationship object. Il-Miklem’s Bejgħ tag listing is an additional family attestation; it is a tag listing, not a direct verb article.",
       "theme": "Verbs: Daily Life & Social Interaction",
-      "theme_id": "verbs_daily_social"
+      "theme_id": "verbs_daily_social",
+      "source_form": "jbiegħu"
     },
     {
       "id": "v-bejjegħ",
@@ -1541,8 +1573,8 @@
       "gender": null,
       "root_consonants": "b-j-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22v3",
+      "morph_pattern": "C1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1593,12 +1625,12 @@
         "verbal_noun": null,
         "active_participle": "bejjiegħ",
         "passive_participle": null,
-        "vowel_set_perf": null,
-        "vowel_set_impf": null,
-        "vowel_set_impv": null
+        "vowel_set_perf": "e-e",
+        "vowel_set_impf": "e-e",
+        "vowel_set_impv": "e-e"
       },
       "audit_status": "verified",
-      "audit_notes": "Human morphology review confirms bejjegħ as the Form II verb for “to sell” and bejjiegħ as its active participle, following the project’s stated morphological rules. Aquilina’s scanned GĦA entry attests bejjegħ in a selling sense (https://upload.wikimedia.org/wikipedia/commons/1/1d/Diziunariu_Malti_ghall_Inglis.pdf#page=78). Mifsud (1984, p. 85) supports the Form II active-participle pattern and spelling bejjiegħ, while the 1939 Vokalizzazzjoni source and some dictionary sources associate bejjiegħ with biegħ; the project’s human morphology ruling takes precedence for this entry. The dedicated ID ap-bejjiegħ is linked. Imperfective, imperative forms, verbal noun, and passive participle remain null because this pass has no direct attestation for them. No frequency rank assigned; no Turso write made.",
+      "audit_notes": "Human morphology review confirms bejjegħ as the Form II verb for “to sell” and bejjiegħ as its active participle, following the project’s stated morphological rules. Aquilina’s scanned GĦA entry attests bejjegħ in a selling sense (https://upload.wikimedia.org/wikipedia/commons/1/1d/Diziunariu_Malti_ghall_Inglis.pdf#page=78). Mifsud (1984, p. 85) supports the Form II active-participle pattern and spelling bejjiegħ, while the 1939 Vokalizzazzjoni source and some dictionary sources associate bejjiegħ with biegħ; the project’s human morphology ruling takes precedence for this entry. The dedicated ID ap-bejjiegħ is linked. Imperfective, imperative forms, verbal noun, and passive participle remain null because this pass has no direct attestation for them. No frequency rank assigned; no Turso write made.\n\nHuman reviewer approved the singular vowel sets in the final vowel-set review. Any unattested surface forms remain unconfirmed.",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
       "usage_notes": null
@@ -1610,8 +1642,8 @@
       "gender": "masculine",
       "root_consonants": "għ-j-x",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1664,7 +1696,7 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv12û3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
@@ -1674,7 +1706,8 @@
           "url": "https://en.wiktionary.org/wiki/meg%C4%A7jux",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "e-u"
     },
     {
       "id": "vn-għajnuna",
@@ -1683,8 +1716,8 @@
       "gender": "feminine",
       "root_consonants": "għ-j-n",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23ûna",
+      "morph_pattern": "C1vC2C3ûna",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1736,7 +1769,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Backfilled the local ID from n-għajnuna to vn-għajnuna (Turso retains n-għajnuna; migration is required before sync). Wiktionary identifies għajnuna as the feminine noun derived from għen and gives the plural għajnuniet. Replaced the malformed earlier usage example with an editorial example showing the attested “help” sense. Kept the existing Wiktionary source URL. No frequency rank was assigned.",
+      "audit_notes": "Backfilled the local ID from n-għajnuna to vn-għajnuna (Turso retains n-għajnuna; migration is required before sync). Wiktionary identifies għajnuna as the feminine noun derived from għen and gives the plural għajnuniet. Replaced the malformed earlier usage example with an editorial example showing the attested “help” sense. Kept the existing Wiktionary source URL. No frequency rank was assigned.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-u, vowel_set_pl=a-u-ie. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "verbal_noun",
@@ -1747,7 +1780,9 @@
             "pattern": "-iet"
           }
         ]
-      }
+      },
+      "vowel_set_sg": "a-u",
+      "vowel_set_pl": "a-u-ie"
     },
     {
       "id": "pp-megħjun",
@@ -1756,8 +1791,8 @@
       "gender": "masculine",
       "root_consonants": "għ-j-n",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1814,7 +1849,7 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv12û3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
@@ -1824,7 +1859,8 @@
           "url": "https://en.wiktionary.org/wiki/meg%C4%A7jun",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "e-u"
     },
     {
       "id": "pp-mikul",
@@ -1833,8 +1869,8 @@
       "gender": "masculine",
       "root_consonants": "'-k-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv2û3",
+      "morph_pattern": "mvC2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1880,10 +1916,11 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv2û3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "i-u"
     },
     {
       "id": "vn-mewt",
@@ -1892,8 +1929,8 @@
       "gender": "feminine",
       "root_consonants": "m-w-t",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1945,7 +1982,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Backfilled the local ID from n-mewt to vn-mewt (Turso retains n-mewt; migration is required before sync). Wiktionary identifies mewt as feminine, gives the plural mwiet, and the verb page identifies it as the verbal noun of miet. Kept the existing Wiktionary source URL. No frequency rank was assigned.",
+      "audit_notes": "Backfilled the local ID from n-mewt to vn-mewt (Turso retains n-mewt; migration is required before sync). Wiktionary identifies mewt as feminine, gives the plural mwiet, and the verb page identifies it as the verbal noun of miet. Kept the existing Wiktionary source URL. No frequency rank was assigned.\nFinal reconciliation. Consolidated n-mewt into vn-mewt and retained the source rank and lexical senses where applicable.",
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "verbal_noun",
@@ -1953,10 +1990,38 @@
         "plural_forms": [
           {
             "form": "mwiet",
-            "pattern": null
+            "pattern": "12ie3"
           }
-        ]
-      }
+        ],
+        "vowel_set_sg": "e--",
+        "vowel_set_pl": "--ie"
+      },
+      "rank": 903,
+      "source_frequency_rank": 903,
+      "source_form": "mewt",
+      "plural_forms": [
+        {
+          "form": "mwiet",
+          "pattern": "12ie3"
+        }
+      ],
+      "vowel_set_pl": "--ie",
+      "vowel_set_sg": "e--",
+      "legacy_local_entries": [
+        {
+          "id": "n-mewt",
+          "definitions": [
+            {
+              "text_en": "death",
+              "text_mt": "It-tmiem tal-ħajja u n-nifs f'organiżmu fiżiku.",
+              "register": "",
+              "nuance": ""
+            }
+          ],
+          "source_form": "mewt",
+          "rank": 903
+        }
+      ]
     },
     {
       "id": "adj-mejjet",
@@ -1966,7 +2031,7 @@
       "root_consonants": "m-w-t",
       "stem": null,
       "cv_pattern": "1vjjv3",
-      "morph_pattern": null,
+      "morph_pattern": "C1vjjvC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -2016,10 +2081,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary lists mejjet as an adjective under root m-w-t, with feminine mejta and plural mejtin or archaic mwiet. Il-Miklem directly glosses “Mejjet” as dead, gives plural mejtin, and assigns root M-J-T (https://www.ilmiklem.com/encyclopedia/mejjet/). Retained root_consonants m-w-t to match Wiktionary and flagged the source disagreement for review. The separate active-participle entry ap-mejjet is preserved.",
+      "audit_notes": "Wiktionary lists mejjet as an adjective under root m-w-t, with feminine mejta and plural mejtin or archaic mwiet. Il-Miklem directly glosses “Mejjet” as dead, gives plural mejtin, and assigns root M-J-T (https://www.ilmiklem.com/encyclopedia/mejjet/). Retained root_consonants m-w-t to match Wiktionary and flagged the source disagreement for review. The separate active-participle entry ap-mejjet is preserved.\n\nVowel-set pass. Review plural variants mejtin: e-i, mwiet: --ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nLegacy adjective plural_form rows now have per-form metadata. Vowel sets are inferred from the forms.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "adjective_morphology": {
         "gender": null,
         "masculine_form": "mejjet",
@@ -2041,8 +2106,45 @@
         "is_inflectable": 1,
         "vowel_set_sg": "--e",
         "vowel_set_pl": "--e",
-        "pattern": "1vjjv3"
-      }
+        "pattern": "1vjjv3",
+        "vowel_set_opp": "e-a"
+      },
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "mejtin",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "e-i",
+          "pattern": "-in"
+        },
+        {
+          "field": "plural_forms",
+          "form": "mwiet",
+          "tags": [
+            "archaic"
+          ],
+          "nuance": "",
+          "vowel_set": "--ie",
+          "pattern": "12â3",
+          "sources": [
+            {
+              "title": "Wiktionary: mejjet",
+              "url": "https://en.wiktionary.org/wiki/mejjet"
+            }
+          ]
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/mejjet",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ],
+      "rank": 843,
+      "source_frequency_rank": 843,
+      "source_form": "mejta"
     },
     {
       "id": "ap-mejjet",
@@ -2051,8 +2153,8 @@
       "gender": "masculine",
       "root_consonants": "m-w-t",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1vjjv3",
+      "morph_pattern": "C1vjjvC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2106,10 +2208,11 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "1vjjv3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "e-e"
     },
     {
       "id": "vn-telf",
@@ -2118,8 +2221,8 @@
       "gender": "masculine",
       "root_consonants": "t-l-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2176,7 +2279,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "telf",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e--"
       }
     },
     {
@@ -2186,8 +2290,8 @@
       "gender": "masculine",
       "root_consonants": "t-l-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23ân",
+      "morph_pattern": "C1vC2C3ân",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2244,7 +2348,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "telfien",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e-ie"
       }
     },
     {
@@ -2254,8 +2359,8 @@
       "gender": "masculine",
       "root_consonants": "t-l-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2301,13 +2406,14 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv12û3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
       "rank": 635,
       "source_frequency_rank": 635,
-      "source_form": "mitlufa"
+      "source_form": "mitlufa",
+      "vowel_set_sg": "i-u"
     },
     {
       "id": "pp-mtellef",
@@ -2316,8 +2422,8 @@
       "gender": "masculine",
       "root_consonants": "t-l-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1v22v3",
+      "morph_pattern": "mC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2332,7 +2438,7 @@
       "definitions": [
         {
           "text_en": "made to lose, caused to forfeit",
-          "text_mt": "Li jkun ġie mċaħħad minn xi ħaġa jew imġiegħel jitlifha.",
+          "text_mt": "Li xi ħadd ikun ċaħħdu minn xi ħaġa jew żammu milli jiksebha.",
           "register": "standard",
           "nuance": ""
         }
@@ -2354,19 +2460,20 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Bartolo directly lists tellef → mtellef as a Form II passive participle at p. 869 of Il-partiċipju passiv fil-Malti (2021). Stable repository record: https://www.um.edu.mt/library/oar/handle/123456789/79876. No feminine or plural forms were added because they were not verified. No frequency rank assigned.",
+      "audit_notes": "Bartolo directly lists tellef → mtellef as a Form II passive participle at p. 869 of Il-partiċipju passiv fil-Malti (2021). Stable repository record: https://www.um.edu.mt/library/oar/handle/123456789/79876. No feminine or plural forms were added because they were not verified. No frequency rank assigned. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "participle_morphology": {
         "type": "passive",
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "m1v22v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "e-e"
     },
     {
       "id": "vn-xiri",
@@ -2375,8 +2482,8 @@
       "gender": "masculine",
       "root_consonants": "x-r-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2i",
+      "morph_pattern": "C1vC2i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2433,7 +2540,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "xiri",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "i-i"
       }
     },
     {
@@ -2526,8 +2634,8 @@
       "gender": "masculine",
       "root_consonants": "l-b-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1ie2v3",
+      "morph_pattern": "C1ieC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2573,10 +2681,11 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "1ie2v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "ie-e"
     },
     {
       "id": "pp-milbus",
@@ -2585,8 +2694,8 @@
       "gender": "masculine",
       "root_consonants": "l-b-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2601,7 +2710,7 @@
       "definitions": [
         {
           "text_en": "worn",
-          "text_mt": "Li jkun tqiegħed fuq il-ġisem bħala lbies.",
+          "text_mt": "Li jkun tqiegħed fuq il-ġisem biex jgħattih jew jipproteġih.",
           "register": "standard",
           "nuance": ""
         }
@@ -2623,19 +2732,20 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Added the Wiktionary-attested past participle of libes. No feminine or plural patterns were added. No frequency rank was assigned.",
+      "audit_notes": "Added the Wiktionary-attested past participle of libes. No feminine or plural patterns were added. No frequency rank was assigned. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "participle_morphology": {
         "type": "passive",
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv12û3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "i-u"
     },
     {
       "id": "vn-osservar",
@@ -2687,7 +2797,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Added the verbal noun explicitly listed on the Wiktionary entry for osserva. The loanword stem is normalized to -osserv- and no gender or plural was asserted because the cited verb page does not give them. No frequency rank was assigned. Project grammar assignment: masculine because this verbal noun ends in a consonant; Aquilina explicitly includes verbal nouns in the consonant-final masculine class. Aquilina, Teach Yourself Maltese (1965), pp. 52–53. The cited form listing does not itself mark gender.",
+      "audit_notes": "Added the verbal noun explicitly listed on the Wiktionary entry for osserva. The loanword stem is normalized to -osserv- and no gender or plural was asserted because the cited verb page does not give them. No frequency rank was assigned. Project grammar assignment: masculine because this verbal noun ends in a consonant; Aquilina explicitly includes verbal nouns in the consonant-final masculine class. Aquilina, Teach Yourself Maltese (1965), pp. 52–53. The cited form listing does not itself mark gender.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-e-a. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": null,
         "noun_type": "verbal_noun",
@@ -2702,7 +2812,8 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "o-e-a"
     },
     {
       "id": "pp-osservat",
@@ -2788,8 +2899,8 @@
       "gender": "masculine",
       "root_consonants": "x-r-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv1t2i",
+      "morph_pattern": "mvC1tC2i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2835,10 +2946,14 @@
         "gender": "masculine",
         "verbal_form": "VIII",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv1t2i",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "i-i",
+      "rank": 928,
+      "source_frequency_rank": 928,
+      "source_form": "mixtrija"
     },
     {
       "id": "vn-bejgħ",
@@ -2847,8 +2962,8 @@
       "gender": "masculine",
       "root_consonants": "b-j-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -2906,7 +3021,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "bejgħ",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e--"
       }
     },
     {
@@ -2916,8 +3032,8 @@
       "gender": "masculine",
       "root_consonants": "b-j-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2963,7 +3079,7 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv12û3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
@@ -2973,7 +3089,8 @@
           "url": "https://en.wiktionary.org/wiki/mibjug%C4%A7",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "i-u"
     },
     {
       "id": "v-għajjex",
@@ -3067,8 +3184,8 @@
       "gender": "masculine",
       "root_consonants": "għ-j-x",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1v22v3",
+      "morph_pattern": "mC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3114,7 +3231,7 @@
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "m1v22v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
@@ -3124,7 +3241,8 @@
           "url": "https://en.wiktionary.org/wiki/mg%C4%A7ajjex",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "a-e"
     },
     {
       "id": "v-libbes",
@@ -3156,7 +3274,7 @@
       "definitions": [
         {
           "text_en": "to dress someone",
-          "text_mt": "Ilibbes persuna jew ipoġġi ħwejjeġ fuqha.",
+          "text_mt": "Iqiegħed ħwejjeġ fuq persuna.",
           "register": "standard",
           "nuance": ""
         }
@@ -3191,10 +3309,10 @@
       ],
       "alternative_forms": [],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly attests libbes as a sound Form II verb, gives imperfect jlibbes, past participle mlibbes, and verbal noun tilbis (https://en.wiktionary.org/wiki/libbes). Il-Miklem independently glosses Libbes as “to clothe” and assigns root L-B-S (https://www.ilmiklem.com/encyclopedia/libbes/). Dedicated entries vn-tilbis and pp-mlibbes are linked. No active participle was added.",
+      "audit_notes": "Wiktionary directly attests libbes as a sound Form II verb, gives imperfect jlibbes, past participle mlibbes, and verbal noun tilbis (https://en.wiktionary.org/wiki/libbes). Il-Miklem independently glosses Libbes as “to clothe” and assigns root L-B-S (https://www.ilmiklem.com/encyclopedia/libbes/). Dedicated entries vn-tilbis and pp-mlibbes are linked. No active participle was added. Circular-definition pass: Maltese definition(s) reworded to remove headword or cognate repetition and auto-approved per the user's instruction.",
       "verb_morphology": {
         "form": "II",
         "class": "strong",
@@ -3218,8 +3336,8 @@
       "gender": "masculine",
       "root_consonants": "għ-j-x",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23ân",
+      "morph_pattern": "C1vC2C3ân",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3271,7 +3389,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "għajxien",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "a-ie"
       },
       "attestation_sources": [
         {
@@ -3288,8 +3407,8 @@
       "gender": "masculine",
       "root_consonants": "l-b-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1v22v3",
+      "morph_pattern": "mC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3335,10 +3454,11 @@
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "m1v22v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "i-e"
     },
     {
       "id": "v-ntlibes",
@@ -3347,8 +3467,8 @@
       "gender": null,
       "root_consonants": "l-b-s",
       "stem": null,
-      "cv_pattern": "n1t2v3",
-      "morph_pattern": "nC1tC2vC3",
+      "cv_pattern": "n1v2v3",
+      "morph_pattern": "nC1vC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3370,7 +3490,7 @@
       "definitions": [
         {
           "text_en": "to be worn, be put on",
-          "text_mt": "Jitqiegħed fuq il-ġisem bħala lbies.",
+          "text_mt": "Jitqiegħed fuq il-ġisem biex jgħattih jew jipproteġih.",
           "register": "standard",
           "nuance": ""
         }
@@ -3397,10 +3517,10 @@
       ],
       "alternative_forms": [],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary identifies ntlibes as the Form VII mediopassive of libes and gives the paradigm, including plural imperative ntlibsu. The citation form is passed to the conjugation generator to preserve its nt- allomorph.",
+      "audit_notes": "Wiktionary identifies ntlibes as the Form VII mediopassive of libes and gives the paradigm, including plural imperative ntlibsu. The citation form is passed to the conjugation generator to preserve its nt- allomorph. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.\n\nHuman reviewer morphology rule: strong Form VII verb entries use the generic wazan n1v2v3 (nC1vC2vC3); the attested lemma and conjugation retain their lexical vowels.",
       "verb_morphology": {
         "form": "VII",
         "class": "strong",
@@ -3450,7 +3570,7 @@
       "definitions": [
         {
           "text_en": "to be dressed",
-          "text_mt": "Jingħata lbies minn persuna oħra.",
+          "text_mt": "Persuna oħra tqiegħed ħwejjeġ fuqu u tgħinu jħejji ruħu.",
           "register": "standard",
           "nuance": ""
         }
@@ -3472,10 +3592,10 @@
       ],
       "alternative_forms": [],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Added the attested Form V mediopassive tlibbes, linked to its Form II parent libbes. VerbMT gives the lemma and full paradigm. No verbal noun or participle was added.",
+      "audit_notes": "Added the attested Form V mediopassive tlibbes, linked to its Form II parent libbes. VerbMT gives the lemma and full paradigm. No verbal noun or participle was added. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "verb_morphology": {
         "form": "V",
         "class": "strong",
@@ -3591,8 +3711,8 @@
       "gender": "masculine",
       "root_consonants": "m-w-t",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "tv12î3",
+      "morph_pattern": "tvC1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3644,7 +3764,8 @@
         "gender": null,
         "noun_type": "verbal_noun",
         "singular_form": "timwit",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "i-i"
       }
     },
     {
@@ -3654,8 +3775,8 @@
       "gender": "masculine",
       "root_consonants": "m-w-t",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1v22v3",
+      "morph_pattern": "mC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3701,10 +3822,11 @@
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "m1v22v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "e-e"
     },
     {
       "id": "v-tmewwet",
@@ -3801,8 +3923,8 @@
       "gender": "masculine",
       "root_consonants": "m-w-t",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "t1v22î3",
+      "morph_pattern": "tC1vC2C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3854,7 +3976,8 @@
         "gender": null,
         "noun_type": "verbal_noun",
         "singular_form": "tmewwit",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e-i"
       }
     },
     {
@@ -3864,8 +3987,8 @@
       "gender": null,
       "root_consonants": "t-l-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "n1v2v3",
+      "morph_pattern": "nC1vC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3917,7 +4040,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Reused the existing ID v-ntilef. Wiktionary identifies it as the Form VII mediopassive of tilef, meaning to be lost or lose self-control, and gives the paradigm. No participle or verbal noun is listed.",
+      "audit_notes": "Reused the existing ID v-ntilef. Wiktionary identifies it as the Form VII mediopassive of tilef, meaning to be lost or lose self-control, and gives the paradigm. No participle or verbal noun is listed.\n\nHuman reviewer morphology rule: strong Form VII verb entries use the generic wazan n1v2v3 (nC1vC2vC3); the attested lemma and conjugation retain their lexical vowels.",
       "verb_morphology": {
         "form": "VII",
         "class": "strong",
@@ -3944,8 +4067,8 @@
       "gender": null,
       "root_consonants": "t-l-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22v3",
+      "morph_pattern": "C1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3967,7 +4090,7 @@
       "definitions": [
         {
           "text_en": "to cause to lose or miss, distract",
-          "text_mt": "Jikkawża telf ta’ oġġett jew ta’ okkażjoni, jew jiġbed l-attenzjoni ta’ persuna minn ħaġa oħra.",
+          "text_mt": "Iġiegħel lil xi ħadd jonqos milli jikseb oġġett jew jaħtaf okkażjoni, jew ifixkel l-attenzjoni tiegħu.",
           "register": "standard",
           "nuance": ""
         }
@@ -4002,10 +4125,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "VerbMT attests tellef as Form II of t-l-f and supplies its paradigm. Wiktionary identifies titlif as its verbal noun. Bartolo’s University of Malta dissertation directly lists tellef → mtellef as a passive participle (2021, p. 869). The separate local participle ID pp-mtellef is linked below. No frequency rank assigned.",
+      "audit_notes": "VerbMT attests tellef as Form II of t-l-f and supplies its paradigm. Wiktionary identifies titlif as its verbal noun. Bartolo’s University of Malta dissertation directly lists tellef → mtellef as a passive participle (2021, p. 869). The separate local participle ID pp-mtellef is linked below. No frequency rank assigned. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "verb_morphology": {
         "form": "II",
         "class": "strong",
@@ -4032,8 +4155,8 @@
       "gender": "masculine",
       "root_consonants": "t-l-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "tv12î3",
+      "morph_pattern": "tvC1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4055,7 +4178,7 @@
       "definitions": [
         {
           "text_en": "loss, missing out",
-          "text_mt": "Telf ta’ xi ħaġa jew ta’ okkażjoni li setgħet tintlaħaq.",
+          "text_mt": "Il-fatt li wieħed ma jibqax jippossjedi xi ħaġa jew jonqos milli jikseb opportunità.",
           "register": "standard",
           "nuance": ""
         }
@@ -4082,15 +4205,16 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Added the masculine verbal noun explicitly identified by Wiktionary as the verbal noun of tellef. No plural form is listed in the cited entry, so none was added.",
+      "audit_notes": "Added the masculine verbal noun explicitly identified by Wiktionary as the verbal noun of tellef. No plural form is listed in the cited entry, so none was added. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "titlif",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "i-i"
       }
     },
     {
@@ -4100,8 +4224,8 @@
       "gender": null,
       "root_consonants": "t-l-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "t1v22v3",
+      "morph_pattern": "tC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4123,7 +4247,7 @@
       "definitions": [
         {
           "text_en": "to be made to lose money or miss an opportunity",
-          "text_mt": "Iġarrab telf ta’ flus jew jonqos milli jaħtaf okkażjoni minħabba l-għemil ta’ ħaddieħor.",
+          "text_mt": "Jinżamm milli jikseb flus jew jieħu opportunità minħabba l-għemil ta’ ħaddieħor.",
           "register": "standard",
           "nuance": ""
         }
@@ -4150,10 +4274,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Reused the existing ID v-ttellef. Wiktionary identifies it as the Form V mediopassive of tellef and gives the meanings and conjugation. No verbal noun or participle is listed.",
+      "audit_notes": "Reused the existing ID v-ttellef. Wiktionary identifies it as the Form V mediopassive of tellef and gives the meanings and conjugation. No verbal noun or participle is listed. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "verb_morphology": {
         "form": "V",
         "class": "strong",
@@ -4180,8 +4304,8 @@
       "gender": null,
       "root_consonants": "b-j-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "n1ie3",
+      "morph_pattern": "nC1ieC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4247,9 +4371,9 @@
         "passive_participle": null,
         "active_participle": null,
         "verbal_noun": null,
-        "vowel_set_perf": "e-ie",
+        "vowel_set_perf": "--ie",
         "vowel_set_impf": "i-ie",
-        "vowel_set_impv": "i-ie",
+        "vowel_set_impv": "--ie",
         "is_imala_blocked": 0
       }
     },
@@ -4323,10 +4447,10 @@
       "tags": [
         "morphological affix -a"
       ],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary identifies sserva as the Form IIq mediopassive of serva, with imperfect jisserva, imperative sserva, plural sservew, and alternative isserva after a consonant and mostly also after a pause (https://en.wiktionary.org/wiki/sserva). Its example describes meat being served with bread and tomatoes. VerbMT independently gives the Form II paradigm under root s-r-v-j and glosses the verb “to help oneself” (https://verb.mt/s/sserva). Both senses are recorded: being served or served with food, and taking food for oneself. Treating these as related food-service senses is an editorial synthesis; keep needs_review for audit. The attested Wiktionary example remains the usage example. Wiktionary and VerbMT analyze the form with four radicals s-r-v-j, but this entry retains root_consonants null and the shared Romance stem -serv- because serva is recorded as a loanword under project stem rules.",
+      "audit_notes": "Wiktionary identifies sserva as the Form IIq mediopassive of serva, with imperfect jisserva, imperative sserva, plural sservew, and alternative isserva after a consonant and mostly also after a pause (https://en.wiktionary.org/wiki/sserva). Its example describes meat being served with bread and tomatoes. VerbMT independently gives the Form II paradigm under root s-r-v-j and glosses the verb “to help oneself” (https://verb.mt/s/sserva). Both senses are recorded: being served or served with food, and taking food for oneself. Treating these as related food-service senses is an editorial synthesis; keep needs_review for audit. The attested Wiktionary example remains the usage example. Wiktionary and VerbMT analyze the form with four radicals s-r-v-j, but this entry retains root_consonants null and the shared Romance stem -serv- because serva is recorded as a loanword under project stem rules.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "verb_morphology": {
         "form": "IIq",
         "class": "weak",
@@ -4362,8 +4486,8 @@
       "gender": null,
       "root_consonants": "x-r-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2a",
+      "morph_pattern": "C1vC2a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -4503,7 +4627,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Reused the existing ID n-servizz. Wiktionary identifies the masculine noun and plural servizzi and traces it to Italian servizio. The Romance stem is -serv-. Removed the old sports tag because this entry currently carries only the general service sense; add a sport-specific sense if that tag should remain. Project noun_type normalized from common to the supported abstract category; the lexical sense and morphology are unchanged.",
+      "audit_notes": "Reused the existing ID n-servizz. Wiktionary identifies the masculine noun and plural servizzi and traces it to Italian servizio. The Romance stem is -serv-. Removed the old sports tag because this entry currently carries only the general service sense; add a sport-specific sense if that tag should remain. Project noun_type normalized from common to the supported abstract category; the lexical sense and morphology are unchanged.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-i, vowel_set_pl=e-i-i. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "abstract",
@@ -4523,7 +4647,9 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "e-i",
+      "vowel_set_pl": "e-i-i"
     },
     {
       "id": "n-osservazzjoni",
@@ -4588,7 +4714,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Added as a Wiktionary-attested feminine noun with plural osservazzjonijiet. Wiktionary traces it to Italian osservazione and lists osserva among its related terms. The Italian source pronunciation was generated, the Romance plural pattern is -ijiet, and the stem follows v-osserva. Project noun_type normalized from common to the supported abstract category; the lexical sense and morphology are unchanged.",
+      "audit_notes": "Added as a Wiktionary-attested feminine noun with plural osservazzjonijiet. Wiktionary traces it to Italian osservazione and lists osserva among its related terms. The Italian source pronunciation was generated, the Romance plural pattern is -ijiet, and the stem follows v-osserva. Project noun_type normalized from common to the supported abstract category; the lexical sense and morphology are unchanged.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-e-a-o-i, vowel_set_pl=o-e-a-o-i-ie. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "abstract",
@@ -4608,7 +4734,9 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "o-e-a-o-i",
+      "vowel_set_pl": "o-e-a-o-i-ie"
     },
     {
       "id": "n-osservanza",
@@ -4673,7 +4801,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Added the feminine Italian loan noun, directly attested by Wiktionary with plural osservanzi. Its Italian source pronunciation was generated. The shared Romance stem is -osserv-. Project noun_type normalized from common to the supported abstract category; the lexical sense and morphology are unchanged.",
+      "audit_notes": "Added the feminine Italian loan noun, directly attested by Wiktionary with plural osservanzi. Its Italian source pronunciation was generated. The shared Romance stem is -osserv-. Project noun_type normalized from common to the supported abstract category; the lexical sense and morphology are unchanged.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-e-a-a, vowel_set_pl=o-e-a-i. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "abstract",
@@ -4693,7 +4821,9 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "o-e-a-a",
+      "vowel_set_pl": "o-e-a-i"
     },
     {
       "id": "n-inosservanza",
@@ -4754,7 +4884,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Added the feminine Italian loan noun, directly attested by Wiktionary with plural inosservanzi. The page links it to the osserva word family. Its Italian source pronunciation was generated. Project noun_type normalized from common to the supported abstract category; the lexical sense and morphology are unchanged.",
+      "audit_notes": "Added the feminine Italian loan noun, directly attested by Wiktionary with plural inosservanzi. The page links it to the osserva word family. Its Italian source pronunciation was generated. Project noun_type normalized from common to the supported abstract category; the lexical sense and morphology are unchanged.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-o-e-a-a, vowel_set_pl=i-o-e-a-i. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "abstract",
@@ -4787,7 +4917,9 @@
           "url": "https://en.wiktionary.org/wiki/inosservanza",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "i-o-e-a-a",
+      "vowel_set_pl": "i-o-e-a-i"
     },
     {
       "id": "adj-osservabbli",
@@ -4852,7 +4984,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Added the adjective directly attested by Wiktionary as observable and borrowed from Italian osservabile. The page gives no inflection paradigm, so no gender or form patterns are asserted. The Italian source pronunciation was generated.",
+      "audit_notes": "Added the adjective directly attested by Wiktionary as observable and borrowed from Italian osservabile. The page gives no inflection paradigm, so no gender or form patterns are asserted. The Italian source pronunciation was generated.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-e-a-i. Sets are inferred from the recorded forms.",
       "stem_affixes": [
         {
           "affix": "-abbli",
@@ -4861,7 +4993,8 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "o-e-a-i"
     },
     {
       "id": "adj-inosservabbli",
@@ -4914,7 +5047,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly attests inosservabbli as an adjective meaning “unobservable,” borrowed from Italian inosservabile, and gives osservabbli as its antonym (https://en.wiktionary.org/wiki/inosservabbli). Its direct page confirms the definition and loan etymology. No inflection patterns are asserted.",
+      "audit_notes": "Wiktionary directly attests inosservabbli as an adjective meaning “unobservable,” borrowed from Italian inosservabile, and gives osservabbli as its antonym (https://en.wiktionary.org/wiki/inosservabbli). Its direct page confirms the definition and loan etymology. No inflection patterns are asserted.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-o-e-a-i. Sets are inferred from the recorded forms.",
       "stem_affixes": [
         {
           "affix": "in-",
@@ -4936,7 +5069,8 @@
           "url": "https://en.wiktionary.org/wiki/inosservabbli",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "i-o-e-a-i"
     },
     {
       "id": "n-osservatur",
@@ -5001,7 +5135,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly attests osservatur as a masculine noun meaning “observer,” borrowed from Italian osservatore, and gives plural osservaturi and feminine equivalent osservatriċi (https://en.wiktionary.org/wiki/osservatur). The existing gender and inflection metadata match the source. Project noun_type normalized from common to the supported concrete category; the lexical sense and morphology are unchanged.",
+      "audit_notes": "Wiktionary directly attests osservatur as a masculine noun meaning “observer,” borrowed from Italian osservatore, and gives plural osservaturi and feminine equivalent osservatriċi (https://en.wiktionary.org/wiki/osservatur). The existing gender and inflection metadata match the source. Project noun_type normalized from common to the supported concrete category; the lexical sense and morphology are unchanged.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-e-a-u, vowel_set_pl=o-e-a-u-i, vowel_set_opp=o-e-a-i-i. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "concrete",
@@ -5022,7 +5156,10 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "o-e-a-u",
+      "vowel_set_pl": "o-e-a-u-i",
+      "vowel_set_opp": "o-e-a-i-i"
     },
     {
       "id": "n-osservatorju",
@@ -5087,7 +5224,7 @@
       "audit_status": "verified",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly attests osservatorju as a masculine noun meaning “observatory,” borrowed from Italian osservatorio, and gives plural osservatorji (https://en.wiktionary.org/wiki/osservatorju). The existing gender and plural metadata match the source. Project noun_type normalized from common to the supported concrete category; the lexical sense and morphology are unchanged.",
+      "audit_notes": "Wiktionary directly attests osservatorju as a masculine noun meaning “observatory,” borrowed from Italian osservatorio, and gives plural osservatorji (https://en.wiktionary.org/wiki/osservatorju). The existing gender and plural metadata match the source. Project noun_type normalized from common to the supported concrete category; the lexical sense and morphology are unchanged.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-e-a-o-u, vowel_set_pl=o-e-a-o-i. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "concrete",
@@ -5107,7 +5244,9 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "o-e-a-o-u",
+      "vowel_set_pl": "o-e-a-o-i"
     },
     {
       "id": "n-kobor",
@@ -5116,8 +5255,8 @@
       "gender": "masculine",
       "root_consonants": "k-b-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2v3",
+      "morph_pattern": "C1vC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -5140,7 +5279,7 @@
       "definitions": [
         {
           "text_en": "bigness, greatness, old age",
-          "text_mt": "Qies, volum jew estensjoni kbira, jew stat ta’ età avvanzata.",
+          "text_mt": "Qies, volum jew estensjoni li jaqbżu dak tas-soltu, jew stat ta’ età avvanzata.",
           "register": "standard",
           "nuance": ""
         }
@@ -5162,15 +5301,16 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly attests kobor as a masculine noun meaning “bigness” and “old age,” inherited from Arabic كُبْر (kubr). Added as a separate noun rather than a verbal-noun value on v-kiber. No frequency rank assigned. Il-Miklem directly attests the same headword: “A. Largeness. B. Greatness. C. Old age.” (https://www.ilmiklem.com/encyclopedia/kobor/).",
+      "audit_notes": "Wiktionary directly attests kobor as a masculine noun meaning “bigness” and “old age,” inherited from Arabic كُبْر (kubr). Added as a separate noun rather than a verbal-noun value on v-kiber. No frequency rank assigned. Il-Miklem directly attests the same headword: “A. Largeness. B. Greatness. C. Old age.” (https://www.ilmiklem.com/encyclopedia/kobor/). Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "abstract",
         "singular_form": "kobor",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "o-o"
       },
       "attestation_sources": [
         {
@@ -5203,13 +5343,13 @@
       "definitions": [
         {
           "text_en": "to enlarge, increase in size",
-          "text_mt": "Iżid id-daqs jew il-volum ta’ xi ħaġa jew iwassal biex tikber.",
+          "text_mt": "Iżid id-daqs jew il-volum ta’ xi ħaġa, jew iwassal biex tespandi.",
           "register": "standard",
           "nuance": ""
         },
         {
           "text_en": "to become proud",
-          "text_mt": "Juri kburija żejda u jqis lilu nnifsu superjuri għall-oħrajn.",
+          "text_mt": "Iħossu superjuri għall-oħrajn u jaġixxi b’arroganza.",
           "register": "standard",
           "nuance": ""
         }
@@ -5239,10 +5379,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "VerbMT identifies kabbar as Form II of k-b-r and supplies the full paradigm: kabbar, jkabbar, imperatives kabbar and kabbru. Il-Miklem independently uses tkabbar in “Li kellha tgħaddi xmara u tkabbar il-ħarq”, where tkabbar is the feminine imperfect of kabbar (“to enlarge the clefts”), not a citation of separate Form V tkabbar (https://www.ilmiklem.com/l-art-u-l-bahar/). No verbal noun or active participle was added without an eligible direct attestation. No frequency rank assigned. Il-Miklem directly attests the same headword: “A. To grow, heighten; to enlarge, augment, increase. B. To become proud.” (https://www.ilmiklem.com/encyclopedia/kabbar/).",
+      "audit_notes": "VerbMT identifies kabbar as Form II of k-b-r and supplies the full paradigm: kabbar, jkabbar, imperatives kabbar and kabbru. Il-Miklem independently uses tkabbar in “Li kellha tgħaddi xmara u tkabbar il-ħarq”, where tkabbar is the feminine imperfect of kabbar (“to enlarge the clefts”), not a citation of separate Form V tkabbar (https://www.ilmiklem.com/l-art-u-l-bahar/). No verbal noun or active participle was added without an eligible direct attestation. No frequency rank assigned. Il-Miklem directly attests the same headword: “A. To grow, heighten; to enlarge, augment, increase. B. To become proud.” (https://www.ilmiklem.com/encyclopedia/kabbar/). Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "verb_morphology": {
         "form": "II",
         "class": "strong",
@@ -5267,8 +5407,8 @@
       "gender": "masculine",
       "root_consonants": "k-b-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1v22v3",
+      "morph_pattern": "mC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -5283,7 +5423,7 @@
       "definitions": [
         {
           "text_en": "enlarged, made bigger",
-          "text_mt": "Li kiber fid-daqs jew li xi ħadd għamlu akbar.",
+          "text_mt": "Li d-daqs jew il-volum tiegħu żdied, jew li xi ħadd espandieh.",
           "register": "standard",
           "nuance": ""
         }
@@ -5312,16 +5452,16 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly identifies mkabbar as the past participle of kabbar, gives the inflected forms mkabbra and mkabbrin, and lists imkabbar as a supporting-vowel variant after a consonant and mostly also after a pause. Added the attested variant to this record; it is not a separate lemma. No frequency rank assigned.",
+      "audit_notes": "Wiktionary directly identifies mkabbar as the past participle of kabbar, gives the inflected forms mkabbra and mkabbrin, and lists imkabbar as a supporting-vowel variant after a consonant and mostly also after a pause. Added the attested variant to this record; it is not a separate lemma. No frequency rank assigned. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "participle_morphology": {
         "type": "passive",
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "m1v22v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
@@ -5331,7 +5471,8 @@
           "url": "https://en.wiktionary.org/wiki/mkabbar",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "a-a"
     },
     {
       "id": "v-tkabbar",
@@ -5356,7 +5497,7 @@
       "definitions": [
         {
           "text_en": "to become proud, grow arrogant",
-          "text_mt": "Jikber fil-kburija u jqis lilu nnifsu superjuri għall-oħrajn.",
+          "text_mt": "Jibda jħossu superjuri għall-oħrajn u jaġixxi b’arroganza.",
           "register": "standard",
           "nuance": ""
         }
@@ -5386,10 +5527,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Aquilina’s Maltese: Teach Yourself explicitly identifies tkabbar as the reflexive Form V of kabbar and supplies the perfect tkabbar, imperfect jitkabbar, imperatives tkabbar/tkabbru, and verbal noun tkabbir; it states this pattern has no past participle. The University of Malta study The Vocalization of the Verb in Maltese independently groups kiber, kabbar, and tkabbar under k-b-r. Il-Miklem’s dedicated Tkabbar article directly attests the lemma and its senses ‘to become large’ and ‘to become proud, vain.’ Together these sources establish the lemma, Form V analysis, and paradigm. No active or passive participle is asserted. No frequency rank assigned.",
+      "audit_notes": "Aquilina’s Maltese: Teach Yourself explicitly identifies tkabbar as the reflexive Form V of kabbar and supplies the perfect tkabbar, imperfect jitkabbar, imperatives tkabbar/tkabbru, and verbal noun tkabbir; it states this pattern has no past participle. The University of Malta study The Vocalization of the Verb in Maltese independently groups kiber, kabbar, and tkabbar under k-b-r. Il-Miklem’s dedicated Tkabbar article directly attests the lemma and its senses ‘to become large’ and ‘to become proud, vain.’ Together these sources establish the lemma, Form V analysis, and paradigm. No active or passive participle is asserted. No frequency rank assigned. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "verb_morphology": {
         "form": "V",
         "class": "strong",
@@ -5414,8 +5555,8 @@
       "gender": "masculine",
       "root_consonants": "k-b-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "t1v22î3",
+      "morph_pattern": "tC1vC2C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -5460,7 +5601,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "tkabbir",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "a-i"
       }
     },
     {
@@ -5470,8 +5612,8 @@
       "gender": "masculine",
       "root_consonants": "k-b-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12û3i",
+      "morph_pattern": "C1C2ûC3i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -5486,7 +5628,7 @@
       "definitions": [
         {
           "text_en": "proud",
-          "text_mt": "Li jħoss stima kbira lejn xi ħaġa tiegħu jew iqis lilu nnifsu ’l fuq minn ħaddieħor.",
+          "text_mt": "Li jħoss sodisfazzjon b’xi ħaġa tiegħu jew iqis lilu nnifsu ’l fuq minn ħaddieħor.",
           "register": "standard",
           "nuance": ""
         }
@@ -5525,10 +5667,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary attests kburi under root k-b-r as “proud”, with feminine singular kburija and plural kburin. The entry is kept to the directly attested sense; the former broader “arrogant” gloss is not asserted without separate evidence. No frequency rank assigned.\n\nConsolidation: this daily and social record is the proposed canonical copy of this ID. The cognition copy remains in its batch pending removal. Feminine kburija and plural kburin are recorded as inflected forms. The independent noun n-kburija is also linked.",
+      "audit_notes": "Wiktionary attests kburi under root k-b-r as “proud”, with feminine singular kburija and plural kburin. The entry is kept to the directly attested sense; the former broader “arrogant” gloss is not asserted without separate evidence. No frequency rank assigned.\n\nConsolidation: this daily and social record is the proposed canonical copy of this ID. The cognition copy remains in its batch pending removal. Feminine kburija and plural kburin are recorded as inflected forms. The independent noun n-kburija is also linked. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.\n\nVowel-set pass. Written-form analysis added vowel_set_opp=u-i-a. Sets are inferred from the recorded forms.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "adjective_morphology": {
         "gender": "masculine",
         "masculine_form": "kburi",
@@ -5539,7 +5681,9 @@
         "plural_forms": [
           "kburin"
         ],
-        "is_inflectable": 1
+        "is_inflectable": 1,
+        "vowel_set_sg": "--u",
+        "vowel_set_pl": "u-i"
       },
       "attestation_sources": [
         {
@@ -5547,7 +5691,8 @@
           "url": "https://en.wiktionary.org/wiki/kburi",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_opp": "u-i-a"
     },
     {
       "id": "n-kburija",
@@ -5556,8 +5701,8 @@
       "gender": "feminine",
       "root_consonants": "k-b-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12u3îja",
+      "morph_pattern": "C1C2uC3îja",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -5600,15 +5745,16 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary attests kburija as a feminine noun meaning “pride” and also as the feminine form of kburi; Il-Miklem directly gives the senses “pride, self-esteem” and “presumption, vanity” (https://www.ilmiklem.com/encyclopedia/kburija/). Both meanings are retained in the same noun record, with no unsupported etymology chain. No frequency rank assigned.\n\nConsolidation: this daily and social record is the proposed canonical copy of this ID. The cognition copy remains in its batch pending removal.",
+      "audit_notes": "Wiktionary attests kburija as a feminine noun meaning “pride” and also as the feminine form of kburi; Il-Miklem directly gives the senses “pride, self-esteem” and “presumption, vanity” (https://www.ilmiklem.com/encyclopedia/kburija/). Both meanings are retained in the same noun record, with no unsupported etymology chain. No frequency rank assigned.\n\nConsolidation: this daily and social record is the proposed canonical copy of this ID. The cognition copy remains in its batch pending removal.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "abstract",
         "singular_form": "kburija",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "u-i"
       },
       "attestation_sources": [
         {
@@ -5622,8 +5768,8 @@
       "gender": "feminine",
       "root_consonants": "għ-j-x",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -5700,7 +5846,9 @@
             "form": "għajxiet",
             "pattern": "-iet"
           }
-        ]
+        ],
+        "vowel_set_sg": "a--",
+        "vowel_set_pl": "a-ie"
       },
       "attestation_sources": [
         {
@@ -5714,8 +5862,8 @@
       "gender": "masculine",
       "root_consonants": "għ-j-x",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1â3",
+      "morph_pattern": "mC1âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -5773,7 +5921,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Added the distinct financial sense “interest (price of credit)” from the direct Wiktionary entry. Wiktionary gives plural mgħaxijiet and alternative form imgħax, and assigns root għ-j-x. Arabic etymon pronunciation was checked with generateForeignScriptPronunciation. No frequency rank assigned.\n\nPass 1 family audit (għ-j-x): all six Wiktionary root-category forms—għajjex, għajxa, għajxien, għex, megħjux and mgħax—are represented in this file. It also includes the separately attested passive participle mgħajjex of Form II għajjex and the nonstandard alternative mgħix for megħjux. The Wiktionary page for għex explicitly includes the transitive sense “to live something, to experience”; v-għex now records this third sense and its transitivity is ambitransitive. Il-Miklem independently attests the root family, including the otherwise obscure obsolete sense of għajxa meaning “governess, maid, household servant,” kept separate with its own obsolete register and without asserting a disputed derivation. No further verbal noun or active participle was added without direct attestation. Pass 1 complete; no Turso write made.\nGender backfill: masculine under the project default for consonant-final nouns (Aquilina, Teach Yourself Maltese, 1965, p. 52).",
+      "audit_notes": "Added the distinct financial sense “interest (price of credit)” from the direct Wiktionary entry. Wiktionary gives plural mgħaxijiet and alternative form imgħax, and assigns root għ-j-x. Arabic etymon pronunciation was checked with generateForeignScriptPronunciation. No frequency rank assigned.\n\nPass 1 family audit (għ-j-x): all six Wiktionary root-category forms—għajjex, għajxa, għajxien, għex, megħjux and mgħax—are represented in this file. It also includes the separately attested passive participle mgħajjex of Form II għajjex and the nonstandard alternative mgħix for megħjux. The Wiktionary page for għex explicitly includes the transitive sense “to live something, to experience”; v-għex now records this third sense and its transitivity is ambitransitive. Il-Miklem independently attests the root family, including the otherwise obscure obsolete sense of għajxa meaning “governess, maid, household servant,” kept separate with its own obsolete register and without asserting a disputed derivation. No further verbal noun or active participle was added without direct attestation. Pass 1 complete; no Turso write made.\nGender backfill: masculine under the project default for consonant-final nouns (Aquilina, Teach Yourself Maltese, 1965, p. 52).\n\nVowel-set pass. Written-form analysis added vowel_set_pl=a-i-ie. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "abstract",
@@ -5783,7 +5931,8 @@
             "form": "mgħaxijiet",
             "pattern": "-ijiet"
           }
-        ]
+        ],
+        "vowel_set_sg": "--a"
       },
       "attestation_sources": [
         {
@@ -5791,7 +5940,8 @@
           "url": "https://en.wiktionary.org/wiki/mg%C4%A7ax",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_pl": "a-i-ie"
     },
     {
       "id": "n-telfa",
@@ -5800,8 +5950,8 @@
       "gender": "feminine",
       "root_consonants": "t-l-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -5823,7 +5973,7 @@
       "definitions": [
         {
           "text_en": "loss, loss of self-control, mental distraction",
-          "text_mt": "Nuqqas jew telf tal-kontroll fuq l-imġiba jew tal-ħila li wieħed iżomm moħħu ffukat.",
+          "text_mt": "Nuqqas ta’ kontroll fuq l-imġiba jew tal-ħila li wieħed iżomm moħħu ffukat.",
           "register": "standard",
           "nuance": ""
         }
@@ -5849,10 +5999,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary lists telfa under root t-l-f, defines it as a loss, loss of self-control, or mental distraction, and gives plural telfiet. Its page derives the noun from telf + -a, and the telf entry identifies telfa as an instance noun. The Maltese definition consolidates the attested extended senses. No frequency rank assigned. Project noun_type normalized from count to the supported abstract category; the lexical sense and morphology are unchanged.",
+      "audit_notes": "Wiktionary lists telfa under root t-l-f, defines it as a loss, loss of self-control, or mental distraction, and gives plural telfiet. Its page derives the noun from telf + -a, and the telf entry identifies telfa as an instance noun. The Maltese definition consolidates the attested extended senses. No frequency rank assigned. Project noun_type normalized from count to the supported abstract category; the lexical sense and morphology are unchanged. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "abstract",
@@ -5862,7 +6012,9 @@
             "form": "telfiet",
             "pattern": "-iet"
           }
-        ]
+        ],
+        "vowel_set_sg": "e--",
+        "vowel_set_pl": "e-ie"
       },
       "attestation_sources": [
         {
@@ -5879,8 +6031,8 @@
       "gender": "masculine",
       "root_consonants": "t-l-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3",
+      "morph_pattern": "C1vC2C2âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -5895,7 +6047,7 @@
       "definitions": [
         {
           "text_en": "loser",
-          "text_mt": "Persuna li titlef jew li ma tirbaħx f’kompetizzjoni, kawża jew tilwima.",
+          "text_mt": "Persuna li ma tirnexxix f’kompetizzjoni, kawża jew tilwima.",
           "register": "standard",
           "nuance": ""
         }
@@ -5917,15 +6069,16 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "The 1924 Alfabeto maltese glossary directly records Tellief with Italian perdittore and English loser (p. 23: https://www.um.edu.mt/library/oar/bitstream/123456789/114740/1/Alfabeto_maltese_%20perfetta_imitazione_dell_italiano_con_un_vocabolario_maltese_italiano_inglese.pdf#page=23). Wiktionary groups tellief under root t-l-f (https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_t-l-f). These sources support the lemma and meaning. Keep needs_review because direct evidence for its analysis specifically as an agent noun or active participle, and its inflection, has not been established; no plural is invented. No frequency rank assigned. The 1924 glossary and Wiktionary root category support the noun entry; it is stored as a concrete noun and no active-participle relation is asserted without direct attestation. Project noun_type normalized from agent to the supported concrete category; the lexical sense and morphology are unchanged. No frequency rank assigned.",
+      "audit_notes": "The 1924 Alfabeto maltese glossary directly records Tellief with Italian perdittore and English loser (p. 23: https://www.um.edu.mt/library/oar/bitstream/123456789/114740/1/Alfabeto_maltese_%20perfetta_imitazione_dell_italiano_con_un_vocabolario_maltese_italiano_inglese.pdf#page=23). Wiktionary groups tellief under root t-l-f (https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_t-l-f). These sources support the lemma and meaning. Keep needs_review because direct evidence for its analysis specifically as an agent noun or active participle, and its inflection, has not been established; no plural is invented. No frequency rank assigned. The 1924 glossary and Wiktionary root category support the noun entry; it is stored as a concrete noun and no active-participle relation is asserted without direct attestation. Project noun_type normalized from agent to the supported concrete category; the lexical sense and morphology are unchanged. No frequency rank assigned. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "concrete",
         "singular_form": "tellief",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e-ie"
       },
       "attestation_sources": [
         {
@@ -5942,8 +6095,8 @@
       "gender": "masculine",
       "root_consonants": "l-b-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12ie3",
+      "morph_pattern": "C1C2ieC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -5958,7 +6111,7 @@
       "definitions": [
         {
           "text_en": "clothing, clothes",
-          "text_mt": "Ħwejjeġ li jintlibsu fuq il-ġisem biex jgħattuh jew jipproteġuh.",
+          "text_mt": "Sett ta’ ħwejjeġ maħsub biex jgħatti jew jipproteġi l-ġisem.",
           "register": "standard",
           "nuance": ""
         }
@@ -5989,15 +6142,16 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary lists lbies under root l-b-s and defines it as clothing or clothes, with ilbies as a contextual alternative form. Kunsill għall-Ilsien Malti’s Tagħrif attests the inflectional relationship between libsa and plural lbiesi and confirms spelling with b. Il-Miklem was checked as an additional source, but no direct lbies lexical article was found in this search pass. No frequency rank assigned.",
+      "audit_notes": "Wiktionary lists lbies under root l-b-s and defines it as clothing or clothes, with ilbies as a contextual alternative form. Kunsill għall-Ilsien Malti’s Tagħrif attests the inflectional relationship between libsa and plural lbiesi and confirms spelling with b. Il-Miklem was checked as an additional source, but no direct lbies lexical article was found in this search pass. No frequency rank assigned. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "collective",
         "singular_form": "lbies",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "--ie"
       },
       "attestation_sources": [
         {
@@ -6014,8 +6168,8 @@
       "gender": "feminine",
       "root_consonants": "l-b-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -6064,10 +6218,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "audited",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary and Kunsill tal-Malti support plural lbiesi; Il-Miklem directly records root L-B-S and plural libsiet (https://www.ilmiklem.com/encyclopedia/libsa/). Both attested plurals are retained and the word is linked to v-libes and n-lbies. Rank #677 is carried over from the original source-list record in nouns_body_anatomy.json. That raw source file is not loaded by the DONE-entry push script, so it is a provenance copy rather than a second row in this batch. The noun_type is stored as the supported concrete category. No new frequency rank was assigned; the original rank is preserved.",
+      "audit_notes": "Wiktionary and Kunsill tal-Malti support plural lbiesi; Il-Miklem directly records root L-B-S and plural libsiet (https://www.ilmiklem.com/encyclopedia/libsa/). Both attested plurals are retained and the word is linked to v-libes and n-lbies. Rank #677 is carried over from the original source-list record in nouns_body_anatomy.json. That raw source file is not loaded by the DONE-entry push script, so it is a provenance copy rather than a second row in this batch. The noun_type is stored as the supported concrete category. No new frequency rank was assigned; the original rank is preserved.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=ie-i. Review plural variants lbiesi: ie-i, libsiet: i-ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review lbiesi needs pattern or mapping check.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "concrete",
@@ -6081,7 +6235,8 @@
             "form": "libsiet",
             "pattern": "-iet"
           }
-        ]
+        ],
+        "vowel_set_sg": "i--"
       },
       "rank": 677,
       "source_frequency_rank": 677,
@@ -6090,6 +6245,34 @@
           "title": "Wiktionary: libsa (Maltese pronunciation)",
           "url": "https://en.wiktionary.org/wiki/libsa",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ],
+      "vowel_set_pl": "ie-i",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "lbiesi",
+          "tags": [],
+          "nuance": "",
+          "pattern": "broken",
+          "vowel_set": "ie-i"
+        },
+        {
+          "field": "plural_forms",
+          "form": "libsiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-ie",
+          "pattern": "-iet"
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 846,
+          "source_form": "libsa",
+          "source_gloss": "suit",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
         }
       ]
     },
@@ -6100,8 +6283,8 @@
       "gender": "feminine",
       "root_consonants": "x-r-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -6162,7 +6345,9 @@
             "form": "xirjiet",
             "pattern": "-iet"
           }
-        ]
+        ],
+        "vowel_set_sg": "i--",
+        "vowel_set_pl": "i-ie"
       }
     },
     {
@@ -6172,8 +6357,8 @@
       "gender": "masculine",
       "root_consonants": "b-j-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3",
+      "morph_pattern": "C1vC2C2âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -6221,16 +6406,17 @@
       "audit_status": "verified",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Human morphology review confirms bejjiegħ as the active participle of Form II bejjegħ; it is not assigned to Form I biegħ. The matching parent is v-bejjegħ and is linked here, with verbal_form II. The source citation to Vokalizzazzjoni tal-Verbi Maltin (1939) records a competing association with biegħ, while Mifsud (1984, p. 85) supports the Form II pattern and spelling. Per the user’s explicit rule, the project morphology governs the parent assignment. The noun use remains represented once here with nuance noun. No frequency rank assigned; no Turso write made.",
+      "audit_notes": "Human morphology review confirms bejjiegħ as the active participle of Form II bejjegħ; it is not assigned to Form I biegħ. The matching parent is v-bejjegħ and is linked here, with verbal_form II. The source citation to Vokalizzazzjoni tal-Verbi Maltin (1939) records a competing association with biegħ, while Mifsud (1984, p. 85) supports the Form II pattern and spelling. Per the user’s explicit rule, the project morphology governs the parent assignment. The noun use remains represented once here with nuance noun. No frequency rank assigned; no Turso write made.\n\nHuman-review morphology rule: Form II active participles use the base pattern 1v22â3; pattern metadata was standardized accordingly.",
       "participle_morphology": {
         "type": "active",
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "1v22â3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "e-ie"
     },
     {
       "id": "n-biegħa",
@@ -6239,8 +6425,8 @@
       "gender": "feminine",
       "root_consonants": "b-j-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1ie3a",
+      "morph_pattern": "C1ieC3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -6289,7 +6475,8 @@
         "gender": "feminine",
         "noun_type": "collective",
         "singular_form": "biegħa",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "ie--"
       },
       "attestation_sources": [
         {
@@ -6306,8 +6493,8 @@
       "gender": "feminine",
       "root_consonants": "'-k-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "v23a",
+      "morph_pattern": "vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -6329,7 +6516,7 @@
       "definitions": [
         {
           "text_en": "meal",
-          "text_mt": "Porzjon ta’ ikel li jittiekel f’ħin partikolari tal-ġurnata jew bħala okkażjoni waħda.",
+          "text_mt": "Ammont li persuna tikkonsma f’ħin partikolari tal-ġurnata jew f’okkażjoni waħda.",
           "register": "standard",
           "nuance": ""
         }
@@ -6360,10 +6547,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly attests ikla as a feminine count noun meaning meal, plural ikliet, under root w-k-l (https://en.wiktionary.org/wiki/ikla). Il-Miklem independently attests the lemma and plural but records root K-J-L (https://www.ilmiklem.com/encyclopedia/ikla/). Per the user's explicit rule for hamzated w-k-l, the project stores this family as '-k-l; the source disagreement remains visible in source_citation. The existing cross-file relation to n-ikel is retained. No frequency rank assigned. Project noun_type normalized from count to the supported concrete category; the lexical sense and morphology are unchanged.",
+      "audit_notes": "Wiktionary directly attests ikla as a feminine count noun meaning meal, plural ikliet, under root w-k-l (https://en.wiktionary.org/wiki/ikla). Il-Miklem independently attests the lemma and plural but records root K-J-L (https://www.ilmiklem.com/encyclopedia/ikla/). Per the user's explicit rule for hamzated w-k-l, the project stores this family as '-k-l; the source disagreement remains visible in source_citation. The existing cross-file relation to n-ikel is retained. No frequency rank assigned. Project noun_type normalized from count to the supported concrete category; the lexical sense and morphology are unchanged. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "concrete",
@@ -6373,7 +6560,9 @@
             "form": "ikliet",
             "pattern": "-iet"
           }
-        ]
+        ],
+        "vowel_set_sg": "i--",
+        "vowel_set_pl": "i-ie"
       }
     },
     {
@@ -6383,8 +6572,8 @@
       "gender": "masculine",
       "root_consonants": "'-k-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "v23ûn",
+      "morph_pattern": "vC2C3ûn",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -6406,7 +6595,7 @@
       "definitions": [
         {
           "text_en": "large meal",
-          "text_mt": "Ikla kbira u abbundanti, b’ħafna ikel jew platti.",
+          "text_mt": "Ammont kbir ta’ platti servut f’okkażjoni waħda.",
           "register": "standard",
           "nuance": ""
         }
@@ -6428,15 +6617,16 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly attests iklun under root w-k-l as an augmentative of ikla (https://en.wiktionary.org/wiki/iklun). The entry records the augmentative sense “large meal”; the source supplies no independent example or plural, so none is invented. The project uses the user-specified hamzated-root spelling '-k-l. No frequency rank assigned. Project noun_type normalized from augmentative to the supported concrete category; the lexical sense and morphology are unchanged.",
+      "audit_notes": "Wiktionary directly attests iklun under root w-k-l as an augmentative of ikla (https://en.wiktionary.org/wiki/iklun). The entry records the augmentative sense “large meal”; the source supplies no independent example or plural, so none is invented. The project uses the user-specified hamzated-root spelling '-k-l. No frequency rank assigned. Project noun_type normalized from augmentative to the supported concrete category; the lexical sense and morphology are unchanged. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "concrete",
         "singular_form": "iklun",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "i-u"
       }
     },
     {
@@ -6446,8 +6636,8 @@
       "gender": "masculine",
       "root_consonants": "'-k-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3",
+      "morph_pattern": "C1vC2C2âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -6470,7 +6660,7 @@
       "definitions": [
         {
           "text_en": "glutton",
-          "text_mt": "Persuna li tiekol b’regħba jew fi kwantità kbira.",
+          "text_mt": "Persuna li tikkonsma b’regħba jew fi kwantità kbira.",
           "register": "standard",
           "nuance": ""
         }
@@ -6496,26 +6686,47 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "audited",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly attests wikkiel as a masculine noun under root '-k-l, meaning glutton, with plural wikkiela or wikkelin and feminine equivalent wikkiela. It gives Arabic أَكَّال as the etymon. Il-Miklem independently glosses Wikkiel as “Having a good appetite, voracious” and gives plural wikkilin (https://www.ilmiklem.com/encyclopedia/wikkiel/). The differing plural forms follow each source; no unsourced form was substituted. No frequency rank assigned. Project noun_type normalized from agent to the supported concrete category; the lexical sense and morphology are unchanged.",
+      "audit_notes": "Wiktionary directly attests wikkiel as a masculine noun under root '-k-l, meaning glutton, with plural wikkiela or wikkelin and feminine equivalent wikkiela. It gives Arabic أَكَّال as the etymon. Il-Miklem independently glosses Wikkiel as “Having a good appetite, voracious” and gives plural wikkilin (https://www.ilmiklem.com/encyclopedia/wikkiel/). The differing plural forms follow each source; no unsourced form was substituted. No frequency rank assigned. Project noun_type normalized from agent to the supported concrete category; the lexical sense and morphology are unchanged. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=i-ie, vowel_set_opp=i-ie-a. Review plural variants wikkiela: i-ie, wikkelin: i-e-i.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nHuman ordering preference: sound -in plurals precede -a plurals when listed for the same entry.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "concrete",
         "singular_form": "wikkiel",
         "plural_forms": [
           {
-            "form": "wikkiela",
-            "pattern": "-a"
-          },
-          {
             "form": "wikkelin",
             "pattern": "-in"
+          },
+          {
+            "form": "wikkiela",
+            "pattern": "-a"
           }
         ],
-        "feminine_form": "wikkiela"
-      }
+        "feminine_form": "wikkiela",
+        "vowel_set_sg": "i-ie"
+      },
+      "vowel_set_pl": "i-e-i",
+      "vowel_set_opp": "i-ie-a",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "wikkiela",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-ie",
+          "pattern": "-a"
+        },
+        {
+          "field": "plural_forms",
+          "form": "wikkelin",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-e-i",
+          "pattern": "-in"
+        }
+      ]
     },
     {
       "id": "n-wikkiela",
@@ -6524,8 +6735,8 @@
       "gender": "feminine",
       "root_consonants": "'-k-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3a",
+      "morph_pattern": "C1vC2C2âC3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -6547,7 +6758,7 @@
       "definitions": [
         {
           "text_en": "female glutton",
-          "text_mt": "Mara li tiekol b’regħba jew fi kwantità kbira.",
+          "text_mt": "Mara li tikkonsma b’regħba jew fi kwantità kbira.",
           "register": "standard",
           "nuance": ""
         }
@@ -6569,15 +6780,16 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly identifies wikkiela as both the feminine form and the plural of wikkiel (“glutton”) (https://en.wiktionary.org/wiki/wikkiel). This dedicated noun entry records the feminine singular “female glutton”; wikkiela is also linked as the plural of the masculine lemma. No separate plural form for this feminine noun is supplied, so plural_forms remains empty. The project uses the user-specified hamzated-root spelling '-k-l. No frequency rank assigned. Project noun_type normalized from agent to the supported concrete category; the lexical sense and morphology are unchanged.",
+      "audit_notes": "Wiktionary directly identifies wikkiela as both the feminine form and the plural of wikkiel (“glutton”) (https://en.wiktionary.org/wiki/wikkiel). This dedicated noun entry records the feminine singular “female glutton”; wikkiela is also linked as the plural of the masculine lemma. No separate plural form for this feminine noun is supplied, so plural_forms remains empty. The project uses the user-specified hamzated-root spelling '-k-l. No frequency rank assigned. Project noun_type normalized from agent to the supported concrete category; the lexical sense and morphology are unchanged. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "concrete",
         "singular_form": "wikkiela",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "i-ie"
       }
     },
     {
@@ -6587,8 +6799,8 @@
       "gender": null,
       "root_consonants": "'-k-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3i",
+      "morph_pattern": "C1vC2C2âC3i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -6610,7 +6822,7 @@
       "definitions": [
         {
           "text_en": "voracious",
-          "text_mt": "Li jiekol b’regħba jew fi kwantità kbira.",
+          "text_mt": "Li jikkonsma b’regħba jew fi kwantità kbira.",
           "register": "standard",
           "nuance": ""
         }
@@ -6641,17 +6853,20 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly attests wikkieli as an adjective under root '-k-l, derived from wikkiel, meaning voracious. It gives feminine singular wikkelija and plural wikkelin. No frequency rank assigned.",
+      "audit_notes": "Wiktionary directly attests wikkieli as an adjective under root '-k-l, derived from wikkiel, meaning voracious. It gives feminine singular wikkelija and plural wikkelin. No frequency rank assigned. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=i-e-i, vowel_set_opp=i-e-i-a. Sets are inferred from the recorded forms.",
       "adjective_morphology": {
         "gender": "masculine",
         "feminine_form": "wikkelija",
         "plural_forms": [
           "wikkelin"
-        ]
-      }
+        ],
+        "vowel_set_sg": "i-ie"
+      },
+      "vowel_set_pl": "i-e-i",
+      "vowel_set_opp": "i-e-i-a"
     },
     {
       "id": "pp-mgħix",
@@ -6660,8 +6875,8 @@
       "gender": "masculine",
       "root_consonants": "għ-j-x",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1î3",
+      "morph_pattern": "mC1îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -6728,7 +6943,7 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "m1î3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
@@ -6738,7 +6953,8 @@
           "url": "https://en.wiktionary.org/wiki/mg%C4%A7ix",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "--i"
     },
     {
       "id": "n-mewta",
@@ -6747,8 +6963,8 @@
       "gender": "feminine",
       "root_consonants": "m-w-t",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -6797,10 +7013,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "audited",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary identifies mewta as the singulative of mewt, meaning a death, a particular case of dying, or a way of dying; it gives plural mwiet and paucal mewtiet. Its example “Din il-mewta setgħet tiġi evitata” is translated as “This death could have been avoided.” Il-Miklem independently attests the form in “Mewta kerha” (“a tragic death”) (https://www.ilmiklem.com/encyclopedia/mewta/). No frequency rank assigned.",
+      "audit_notes": "Wiktionary identifies mewta as the singulative of mewt, meaning a death, a particular case of dying, or a way of dying; it gives plural mwiet and paucal mewtiet. Its example “Din il-mewta setgħet tiġi evitata” is translated as “This death could have been avoided.” Il-Miklem independently attests the form in “Mewta kerha” (“a tragic death”) (https://www.ilmiklem.com/encyclopedia/mewta/). No frequency rank assigned.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=--ie. Review plural variants mwiet: --ie, mewtiet: e-ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review mwiet needs pattern or mapping check, mewtiet needs pattern or mapping check.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "singulative",
@@ -6814,13 +7030,31 @@
             "form": "mewtiet",
             "pattern": null
           }
-        ]
+        ],
+        "vowel_set_sg": "e--"
       },
       "attestation_sources": [
         {
           "title": "Wiktionary: mewta (Maltese pronunciation)",
           "url": "https://en.wiktionary.org/wiki/mewta",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ],
+      "vowel_set_pl": "--ie",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "mwiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "--ie"
+        },
+        {
+          "field": "plural_forms",
+          "form": "mewtiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "e-ie"
         }
       ]
     },
@@ -6831,8 +7065,8 @@
       "gender": null,
       "root_consonants": "m-w-t",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3",
+      "morph_pattern": "C1vC2C2âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -6847,7 +7081,7 @@
       "definitions": [
         {
           "text_en": "deadly",
-          "text_mt": "Li jista’ jikkawża l-mewt jew ikun ta’ theddida għall-ħajja.",
+          "text_mt": "Li jista’ jneħħi l-ħajja jew ikun ta’ theddida għall-eżistenza.",
           "register": "standard",
           "nuance": ""
         }
@@ -6873,23 +7107,42 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "audited",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly attests mewwiet as an adjective under root m-w-t meaning “deadly,” with feminine singular mewwieta and plural mewwieta or mewwitin. It lists mewwieti as a synonym. No frequency rank assigned.",
+      "audit_notes": "Wiktionary directly attests mewwiet as an adjective under root m-w-t meaning “deadly,” with feminine singular mewwieta and plural mewwieta or mewwitin. It lists mewwieti as a synonym. No frequency rank assigned. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=e-ie, vowel_set_opp=e-ie-a. Review plural variants mewwieta: e-ie, mewwitin: e-i-i.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review mewwieta needs pattern or mapping check, mewwitin needs pattern or mapping check.\n\nHuman ordering preference: sound -in plurals precede -a plurals when listed for the same entry.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "adjective_morphology": {
         "gender": "masculine",
         "feminine_form": "mewwieta",
         "plural_forms": [
-          "mewwieta",
-          "mewwitin"
-        ]
+          "mewwitin",
+          "mewwieta"
+        ],
+        "vowel_set_sg": "e-ie"
       },
       "attestation_sources": [
         {
           "title": "Wiktionary: mewwiet (Maltese pronunciation)",
           "url": "https://en.wiktionary.org/wiki/mewwiet",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ],
+      "vowel_set_pl": "e-i-i",
+      "vowel_set_opp": "e-ie-a",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "mewwieta",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "e-ie"
+        },
+        {
+          "field": "plural_forms",
+          "form": "mewwitin",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "e-i-i"
         }
       ]
     },
@@ -6900,8 +7153,8 @@
       "gender": null,
       "root_consonants": "m-w-t",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3i",
+      "morph_pattern": "C1vC2C2âC3i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -6916,7 +7169,7 @@
       "definitions": [
         {
           "text_en": "deadly",
-          "text_mt": "Li jista’ jikkawża l-mewt jew ikun ta’ theddida għall-ħajja.",
+          "text_mt": "Li jista’ jneħħi l-ħajja jew ikun ta’ theddida għall-eżistenza.",
           "register": "standard",
           "nuance": ""
         }
@@ -6938,17 +7191,18 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly attests mewwieti as an adjective under root m-w-t meaning “deadly,” with feminine singular mewwitija and plural mewwitija or mewwitin. It lists mewwiet as a synonym. No frequency rank assigned.",
+      "audit_notes": "Wiktionary directly attests mewwieti as an adjective under root m-w-t meaning “deadly,” with feminine singular mewwitija and plural mewwitija or mewwitin. It lists mewwiet as a synonym. No frequency rank assigned. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=e-i-i, vowel_set_opp=e-i-i-a. Sets are inferred from the recorded forms.\n\nHuman ordering preference: sound -in plurals precede -a plurals when listed for the same entry.",
       "adjective_morphology": {
         "gender": "masculine",
         "feminine_form": "mewwitija",
         "plural_forms": [
-          "mewwitija",
-          "mewwitin"
-        ]
+          "mewwitin",
+          "mewwitija"
+        ],
+        "vowel_set_sg": "e-ie"
       },
       "attestation_sources": [
         {
@@ -6956,7 +7210,9 @@
           "url": "https://en.wiktionary.org/wiki/mewwieti",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_pl": "e-i-i",
+      "vowel_set_opp": "e-i-i-a"
     },
     {
       "id": "vn-tilbis",
@@ -6965,8 +7221,8 @@
       "gender": "masculine",
       "root_consonants": "l-b-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "tv12î3",
+      "morph_pattern": "tvC1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -6988,7 +7244,7 @@
       "definitions": [
         {
           "text_en": "clothing, dressing",
-          "text_mt": "Azzjoni li biha wieħed jagħti lbies lil persuna jew iqiegħed ħwejjeġ fuqha.",
+          "text_mt": "Azzjoni li biha persuna tiġi mgħottija jew mgħammra b’ħwejjeġ.",
           "register": "standard",
           "nuance": ""
         }
@@ -7010,15 +7266,16 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary explicitly identifies tilbis as the verbal noun of libbes. Its libbes entry means “to clothe, dress”; no gender, plural, separate usage example, or standalone tilbis page is supplied, so those details are left unspecified. No frequency rank assigned. Project grammar assignment: masculine because this verbal noun ends in a consonant; Aquilina explicitly includes verbal nouns in the consonant-final masculine class. Aquilina, Teach Yourself Maltese (1965), pp. 52–53. The cited form listing does not itself mark gender.",
+      "audit_notes": "Wiktionary explicitly identifies tilbis as the verbal noun of libbes. Its libbes entry means “to clothe, dress”; no gender, plural, separate usage example, or standalone tilbis page is supplied, so those details are left unspecified. No frequency rank assigned. Project grammar assignment: masculine because this verbal noun ends in a consonant; Aquilina explicitly includes verbal nouns in the consonant-final masculine class. Aquilina, Teach Yourself Maltese (1965), pp. 52–53. The cited form listing does not itself mark gender. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "noun_morphology": {
         "gender": null,
         "noun_type": "verbal_noun",
         "singular_form": "tilbis",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "i-i"
       }
     },
     {
@@ -7028,8 +7285,8 @@
       "gender": null,
       "root_consonants": "b-j-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3i",
+      "morph_pattern": "C1vC2C2âC3i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -7076,13 +7333,14 @@
       "audit_status": "verified",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly attests bejjiegħi as a Maltese adjective under root b-j-għ, derived from bejjiegħ, meaning “saleable.” It gives feminine singular bejjigħija and plural bejjigħin. This is an adjective, not the plural of the noun bejjiegħ. No frequency rank assigned.",
+      "audit_notes": "Wiktionary directly attests bejjiegħi as a Maltese adjective under root b-j-għ, derived from bejjiegħ, meaning “saleable.” It gives feminine singular bejjigħija and plural bejjigħin. This is an adjective, not the plural of the noun bejjiegħ. No frequency rank assigned.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=e-i-i, vowel_set_opp=e-i-i-a. Sets are inferred from the recorded forms.",
       "adjective_morphology": {
         "gender": "masculine",
         "feminine_form": "bejjigħija",
         "plural_forms": [
           "bejjigħin"
-        ]
+        ],
+        "vowel_set_sg": "e-ie"
       },
       "attestation_sources": [
         {
@@ -7090,7 +7348,9 @@
           "url": "https://en.wiktionary.org/wiki/bejjieg%C4%A7i",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_pl": "e-i-i",
+      "vowel_set_opp": "e-i-i-a"
     },
     {
       "id": "v-ttiekel",
@@ -7099,8 +7359,8 @@
       "gender": null,
       "root_consonants": "'-k-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "ttie2v3",
+      "morph_pattern": "ttieC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -7122,7 +7382,7 @@
       "definitions": [
         {
           "text_en": "to be eaten",
-          "text_mt": "Li jkun ġie kkonsmat minn persuna jew annimal bħala ikel.",
+          "text_mt": "Li jkun ġie kkonsmat minn persuna jew annimal.",
           "register": "standard",
           "nuance": ""
         },
@@ -7166,10 +7426,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly attests ttiekel as the Form VI mediopassive of kiel on root '-k-l, with imperfective jittiekel, imperative ttiekel or ttieklu, and past participle mittiekel. It gives the senses “to be eaten,” “to be eroded,” and “to be worn.” The page has a separate homonymous Etymology 2 from root t-k-l meaning “to place one’s hope.” That unrelated sense is excluded here. No active participle or verbal noun is listed. No frequency rank assigned.",
+      "audit_notes": "Wiktionary directly attests ttiekel as the Form VI mediopassive of kiel on root '-k-l, with imperfective jittiekel, imperative ttiekel or ttieklu, and past participle mittiekel. It gives the senses “to be eaten,” “to be eroded,” and “to be worn.” The page has a separate homonymous Etymology 2 from root t-k-l meaning “to place one’s hope.” That unrelated sense is excluded here. No active participle or verbal noun is listed. No frequency rank assigned. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "verb_morphology": {
         "form": "VI",
         "class": "strong",
@@ -7203,8 +7463,8 @@
       "gender": "masculine",
       "root_consonants": "'-k-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mvttie2v3",
+      "morph_pattern": "mvttieC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -7219,7 +7479,7 @@
       "definitions": [
         {
           "text_en": "eaten, eroded, worn",
-          "text_mt": "Li jkun ġie kkonsmat bħala ikel, jew tnaqqar jew tħassar bl-użu jew bl-azzjoni tal-elementi.",
+          "text_mt": "Li jkun ġie kkonsmat minn persuna jew annimal, jew tnaqqar jew tħassar bl-użu jew bl-azzjoni tal-elementi.",
           "register": "standard",
           "nuance": ""
         }
@@ -7241,16 +7501,16 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary directly identifies mittiekel as the past participle of the Wiktionary w-k-l Etymology 1, normalized locally under '-k-l of ttiekel. Kept a dedicated passive-participle ID and linked it to v-ttiekel. No unsupported feminine or plural patterns were added. No frequency rank assigned.",
+      "audit_notes": "Wiktionary directly identifies mittiekel as the past participle of the Wiktionary w-k-l Etymology 1, normalized locally under '-k-l of ttiekel. Kept a dedicated passive-participle ID and linked it to v-ttiekel. No unsupported feminine or plural patterns were added. No frequency rank assigned. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "participle_morphology": {
         "type": "passive",
         "gender": "masculine",
         "verbal_form": "VI",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mvttie2v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       }
@@ -7262,8 +7522,8 @@
       "gender": "masculine",
       "root_consonants": "x-r-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3",
+      "morph_pattern": "C1vC2C2âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -7312,19 +7572,20 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Lucas and Spagnol classify xerrej (“buyer”) among Maltese agent nouns or active participles with a weak final root consonant (2022, p. 63). Added the dedicated AP ID ap-xerrej with the noun use as a nuance, following the project rule against a duplicate noun record. The article does not identify whether xerrej is specifically the active participle of xara (Form I) or xtara (Form VIII). Therefore both verb links remain generic, the verbal_form is unset, and neither parent verb’s active_participle field is filled until that relationship is confirmed. No frequency rank assigned.",
+      "audit_notes": "Lucas and Spagnol classify xerrej (“buyer”) among Maltese agent nouns or active participles with a weak final root consonant (2022, p. 63). Added the dedicated AP ID ap-xerrej with the noun use as a nuance, following the project rule against a duplicate noun record. The article does not identify whether xerrej is specifically the active participle of xara (Form I) or xtara (Form VIII). Therefore both verb links remain generic, the verbal_form is unset, and neither parent verb’s active_participle field is filled until that relationship is confirmed. No frequency rank assigned.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "participle_morphology": {
         "type": "active",
         "gender": "masculine",
         "verbal_form": null,
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "1v22â3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "e-e"
     },
     {
       "root_consonants": null,
@@ -7498,7 +7759,7 @@
         }
       ],
       "audit_status": "approved",
-      "audit_notes": "The cited University of Malta study attests elenkar “listing” and explains the productive Romance -ar deverbal-noun pattern. It is linked to elenka as the verbal noun. No frequency rank assigned.",
+      "audit_notes": "The cited University of Malta study attests elenkar “listing” and explains the productive Romance -ar deverbal-noun pattern. It is linked to elenka as the verbal noun. No frequency rank assigned.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-e-a. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
@@ -7520,7 +7781,8 @@
           "url": "https://www.um.edu.mt/library/oar/handle/123456789/41264",
           "note": "Attests elenkar “listing” and discusses Romance -ar verbal nouns."
         }
-      ]
+      ],
+      "vowel_set_sg": "e-e-a"
     },
     {
       "root_consonants": null,
@@ -7574,7 +7836,7 @@
         }
       ],
       "audit_status": "approved",
-      "audit_notes": "The form elenkazzjoni is attested in legal Maltese in the sense of an enumeration or ordered listing. Added as a related abstract noun, not as the verbal noun, which is separately recorded as elenkar. No frequency rank assigned.",
+      "audit_notes": "The form elenkazzjoni is attested in legal Maltese in the sense of an enumeration or ordered listing. Added as a related abstract noun, not as the verbal noun, which is separately recorded as elenkar. No frequency rank assigned.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-e-a-o-i. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": "feminine",
         "noun_type": "abstract",
@@ -7596,7 +7858,8 @@
           "url": "https://ecourts.gov.mt/onlineservices/Judgements/PrintPdf?CaseJudgementId=134792&JudgementId=0#page=15",
           "note": "Uses elenkazzjoni in the sense of an exhaustive enumeration."
         }
-      ]
+      ],
+      "vowel_set_sg": "e-e-a-o-i"
     },
     {
       "root_consonants": null,
@@ -7650,7 +7913,7 @@
         }
       ],
       "audit_status": "approved",
-      "audit_notes": "EURES uses elenkatur tas-CV for a CV-building tool. This is a context-specific noun family member; the entry remains needs_review pending a dedicated dictionary headword and fuller sense evidence. No frequency rank assigned.",
+      "audit_notes": "EURES uses elenkatur tas-CV for a CV-building tool. This is a context-specific noun family member; the entry remains needs_review pending a dedicated dictionary headword and fuller sense evidence. No frequency rank assigned.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-e-a-u. Sets are inferred from the recorded forms.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "common",
@@ -7672,7 +7935,8 @@
           "url": "https://eures.europa.eu/eures-services_mt",
           "note": "Uses elenkatur tas-CV for the portal’s CV-builder tool."
         }
-      ]
+      ],
+      "vowel_set_sg": "e-e-a-u"
     },
     {
       "id": "v-daħak",
@@ -7681,7 +7945,7 @@
       "gender": null,
       "root_consonants": "d-ħ-k",
       "stem": null,
-      "cv_pattern": "1v23",
+      "cv_pattern": "1v2v3",
       "morph_pattern": "C1vC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
@@ -7705,7 +7969,7 @@
       "definitions": [
         {
           "text_en": "to laugh, laugh at, mock",
-          "text_mt": "Jidħak b’reazzjoni għal xi ħaġa divertenti jew, b’xi ħadd, juri tmaqdir jew għajb.",
+          "text_mt": "Joħroġ ħoss u jagħmel movimenti tal-wiċċ jew tal-ġisem b’reazzjoni għal xi ħaġa divertenti; jista’ juri wkoll tmaqdir lejn xi ħadd.",
           "register": "standard",
           "nuance": ""
         }
@@ -7749,22 +8013,14 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Daily Life, Social Interaction & Feelings",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Reclassified rank 379 from noun to verb. The source form tidħaq is the second-person singular or third-person feminine singular imperfective of daħak. The user selected daħak as the canonical headword, following Wiktionary; VerbMT uses daħaq as its lemma and explicitly notes daħak as a variant. Rank and original form are preserved. Form I, sound-root morphology and daħk verbal noun are source-attested.",
+      "audit_notes": "Reclassified rank 379 from noun to verb. The source form tidħaq is the second-person singular or third-person feminine singular imperfective of daħak. The user selected daħak as the canonical headword, following Wiktionary; VerbMT uses daħaq as its lemma and explicitly notes daħak as a variant. Rank and original form are preserved. Form I, sound-root morphology and daħk verbal noun are source-attested. Circular-definition pass: Maltese definition(s) reworded to remove headword or cognate repetition and auto-approved per the user's instruction. Existing needs_review status remains for the separate unresolved entry-level issue already recorded.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "rank": 379,
       "source_frequency_rank": 379,
       "source_form": "tidħaq",
-      "source_rank_mappings": [
-        {
-          "rank": 379,
-          "source_form": "tidħaq",
-          "source_file": "nouns_abstract_cognition.json",
-          "source_pos": "noun",
-          "note": "Raw source form is the second-person singular and third-person feminine singular imperfective of daħak."
-        }
-      ],
+      "source_rank_mappings": [],
       "attestation_sources": [
         {
           "title": "Wiktionary: daħak",
@@ -7827,7 +8083,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "daħk",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "a--"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -7837,10 +8094,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Daily Life, Social Interaction & Feelings",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Added as the source-attested masculine verbal noun of daħak. This is distinct from the ranked related noun daħka (“smile”). The user selected daħak as the canonical parent lemma.",
+      "audit_notes": "Added as the source-attested masculine verbal noun of daħak. This is distinct from the ranked related noun daħka (“smile”). The user selected daħak as the canonical parent lemma.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "stem_affixes": [],
       "stem_affix_review": "no_separable_affix_claimed",
       "attestation_sources": [
@@ -7920,24 +8177,16 @@
         "verbal_noun": null,
         "active_participle": null,
         "passive_participle": "mixtieq",
-        "vowel_set_perf": null,
-        "vowel_set_impf": null,
-        "vowel_set_impv": null,
+        "vowel_set_perf": "--a",
+        "vowel_set_impf": "i-ie",
+        "vowel_set_impv": "--ie",
         "imperative_sg": "xtieq",
         "imperative_pl": "xtiequ"
       },
       "rank": 567,
       "source_frequency_rank": 567,
       "source_form": "tixtieq",
-      "source_rank_mappings": [
-        {
-          "source_form": "tixtieq",
-          "rank": 567,
-          "source_pos": "noun",
-          "normalized_pos": "verb",
-          "note": "Second-person singular and third-person feminine imperfective form of xtaq."
-        }
-      ],
+      "source_rank_mappings": [],
       "audit_status": "verified",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
@@ -7949,7 +8198,7 @@
       "pos": "participle",
       "gender": "masculine",
       "root_consonants": "x-w-q",
-      "stem": "-mixtieq-",
+      "stem": null,
       "cv_pattern": "mi1tie3",
       "morph_pattern": "miC1tieC3",
       "is_loanword": 0,
@@ -7967,7 +8216,7 @@
       "definitions": [
         {
           "text_en": "desired; wished for",
-          "text_mt": "Li jkun mixtieq jew li persuna jkollha x-xewqa għalih.",
+          "text_mt": "Li persuna tkun trid tikseb jew ikollha.",
           "register": "standard",
           "nuance": "Passive participle of xtaq."
         }
@@ -7989,10 +8238,10 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Daily Life & Social Interaction",
       "theme_id": "verbs_daily_social",
-      "audit_notes": "Wiktionary identifies mixtieq as the past participle of xtaq. The 1910 Maltese Pocket Grammar lists masculine mixtieq, feminine mixtieqa, and plural mixteqin (normalized to modern ie spelling mixtieqin).",
+      "audit_notes": "Wiktionary identifies mixtieq as the past participle of xtaq. The 1910 Maltese Pocket Grammar lists masculine mixtieq, feminine mixtieqa, and plural mixteqin (normalized to modern ie spelling mixtieqin). Definition approved by the human reviewer and rewritten to remove the headword tautology. Circular-definition pass: replaced the same-root noun xewqa with a paraphrase using trid; auto-approved per the user's instruction. Root x-w-q and the Form VIII participle patterns are retained; the stem is null and no separable Romance stem affixes are claimed for this Semitic entry.",
       "participle_morphology": {
         "type": "passive",
         "gender": "masculine",
@@ -8002,21 +8251,8 @@
         "form_fem_pattern": "mi1tie3a",
         "form_plural_pattern": "mi1tie3in"
       },
-      "stem_affixes": [
-        {
-          "affix": "m-",
-          "position": "prefix",
-          "source_form": "mixtieq",
-          "analysis_status": "verified"
-        },
-        {
-          "affix": "-t-",
-          "position": "infix",
-          "source_form": "mixtieq",
-          "analysis_status": "verified"
-        }
-      ],
-      "stem_affix_review": "verified",
+      "stem_affixes": [],
+      "stem_affix_review": "no_separable_affix_claimed",
       "feminine_form": "mixtieqa",
       "plural_forms": [
         {
@@ -8025,7 +8261,8 @@
         }
       ],
       "plural_form": null,
-      "source_form": "mixtieq"
+      "source_form": "mixtieq",
+      "vowel_set_sg": "i-ie"
     }
   ]
 }

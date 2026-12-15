@@ -522,8 +522,8 @@ function StemSearchPanelContent() {
                 >
                     <p className="text-xs text-black/65 leading-relaxed mb-4">
                         {language === 'mt'
-                            ? "Kull kelma mhux Semitika tinżamm b'zokk kanoniku (-zokk-) wara li jitneħħew l-affissi flessivi u derivattivi ħalli forom relatati jinġabru flimkien."
-                            : "Non-Semitic loanwords store a canonical hyphen-delimited stem (-stem-) after stripping inflectional and derivational affixes so cognate words group together."}
+                            ? "Il-kliem mhux Semitiku juża zokk kanoniku (-zokk-) għat-tfittxija. Forom relatati jistgħu jaqsmu l-istess zokk tal-familja anki meta l-analiżi tal-affissi tagħhom tkun differenti."
+                            : "Non-Semitic loanwords use a canonical hyphen-delimited searchable stem (-stem-). Related forms can share a human-reviewed family stem even when their individual affix analyses differ."}
                     </p>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                         {STEM_STRIPPING_AFFIX_GROUPS.map((group) => (

@@ -93,6 +93,7 @@ export const INITIAL_FORM_STATE = {
     tags: '',
     _formLabel: '',
     _rootConsonants: '',
+    root_id: '',
     _rootVowelSetPerf: '',
     _weakClass: '',
     _hasDual: false,
@@ -912,7 +913,7 @@ export function buildLoadedEntryPatch(full: any, _prev: AdminForm): Partial<Admi
     const patch: Partial<AdminForm> = {};
     (patch as any)._manualFormMasc = false;
 
-    const coreFields = ['id', 'headword', 'pos', 'gender', 'definitions', 'usage_examples', 'usage_example', 'usage_example_en', 'phonetics', 'tags', 'is_loanword', 'is_inflectable_singular', 'is_inflectable_plural', 'is_inflectable', 'morphological_form_metadata'];
+    const coreFields = ['id', 'headword', 'pos', 'gender', 'definitions', 'usage_examples', 'usage_example', 'usage_example_en', 'phonetics', 'tags', 'is_loanword', 'is_inflectable_singular', 'is_inflectable_plural', 'is_inflectable', 'morphological_form_metadata', 'root_id'];
 
     Object.keys(fullForm).forEach(key => {
         const val = (fullForm as any)[key];
@@ -958,6 +959,14 @@ export function hydrateEntryRow(row: Record<string, unknown> | undefined | null)
     payload.definitions = parseJsonArray(row.definitions);
     payload.etymology_chain = parseJsonArray(row.etymology_chain);
     payload.morphological_form_metadata = normalizeMorphologicalFormMetadata(row.morphological_form_metadata);
+    payload.stem_affixes = parseJsonArray(row.stem_affixes);
+    if (typeof row.refinement_metadata === 'string') {
+        try {
+            payload.refinement_metadata = JSON.parse(row.refinement_metadata);
+        } catch {
+            payload.refinement_metadata = undefined;
+        }
+    }
     const parsedUsageNotes = parseUsageNotes(row.usage_notes);
     if (parsedUsageNotes) {
         payload.usage_notes = parsedUsageNotes;

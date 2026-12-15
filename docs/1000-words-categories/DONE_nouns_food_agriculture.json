@@ -81,7 +81,9 @@
           "ipa": "/ˈɪ.kɛl/",
           "notes": "System IPA matched the Wiktionary pronunciation, including stress and syllable break. System candidate: /ˈɪk.ɛl/."
         }
-      ]
+      ],
+      "cv_pattern": "v2v3",
+      "morph_pattern": "vC2vC3"
     },
     {
       "id": "n-qasam",
@@ -192,7 +194,7 @@
       ],
       "plural_form": null,
       "vowel_set_sg": "a-a",
-      "vowel_set_pl": "---",
+      "vowel_set_pl": "o--",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -220,8 +222,8 @@
       "numeral_distributive": null,
       "rank": 419,
       "source_frequency_rank": 419,
-      "audit_status": "verified",
-      "audit_notes": "Reviewed as the noun qasam, distinct from the homographic verb. Wiktionary attests the senses portion or section and a section of land, with plurals oqsma, qsam, and qsum. Plural pattern notation now records the vowels in each written form explicitly. The duplicate noun entry in the action-creation batch was merged here. Its portion/section sense, Wiktionary and Il-Miklem citations, plural forms, and relation to v-qasam are preserved.",
+      "audit_status": "audited",
+      "audit_notes": "Reviewed as the noun qasam, distinct from the homographic verb. Wiktionary attests the senses portion or section and a section of land, with plurals oqsma, qsam, and qsum. Plural pattern notation now records the vowels in each written form explicitly. The duplicate noun entry in the action-creation batch was merged here. Its portion/section sense, Wiktionary and Il-Miklem citations, plural forms, and relation to v-qasam are preserved.\n\nVowel-set pass. Review plural variants oqsma: o--, qsam: --a, qsum: --u.\n\nPlural vowel-set pass: o-- represents the first recorded plural oqsma. Other recorded plural variants retain their own written forms.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: All three plurals are listed for the noun. Source: https://en.wiktionary.org/wiki/qasam.",
       "theme": "Nouns: Food, Sustenance & Agriculture",
       "theme_id": "nouns_food_agriculture",
       "source_form": "qasam",
@@ -242,7 +244,8 @@
             "form": "qsum",
             "pattern": null
           }
-        ]
+        ],
+        "vowel_set_sg": "a-a"
       },
       "attestation_sources": [
         {
@@ -254,6 +257,50 @@
           "title": "Il-Miklem, Ix-Xtut taż-Żebbuġ, l-Għasri, u l-Għarb (III)",
           "url": "https://www.ilmiklem.com/ix-xtut-taz-zebbug-l-ghasri-u-l-gharb-iii/",
           "note": "Attests qasam for a large agricultural property."
+        }
+      ],
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "oqsma",
+          "tags": [],
+          "nuance": "",
+          "pattern": "o123a",
+          "vowel_set": "o--",
+          "sources": [
+            {
+              "title": "Wiktionary: qasam",
+              "url": "https://en.wiktionary.org/wiki/qasam"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "qsam",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12a3",
+          "vowel_set": "--a",
+          "sources": [
+            {
+              "title": "Wiktionary: qasam",
+              "url": "https://en.wiktionary.org/wiki/qasam"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "qsum",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12u3",
+          "vowel_set": "--u",
+          "sources": [
+            {
+              "title": "Wiktionary: qasam",
+              "url": "https://en.wiktionary.org/wiki/qasam"
+            }
+          ]
         }
       ]
     },
@@ -455,15 +502,13 @@
       "verb_passive_ptcp": null,
       "alternative_forms": [],
       "related_entries": [
-        "n-abjad-ħalib",
-        "n-ħalib-magħqud",
-        "n-ħalib-maħlul",
+        "adj-abjad-ħalib",
         "n-tal-ħalib"
       ],
       "rank": 670,
       "source_frequency_rank": 670,
-      "audit_status": "needs_review",
-      "audit_notes": "Reviewed against Wiktionary: masculine noun with plural ħlejjeb or ħalibijiet and senses milk and juice. The exact scope of the second sense is underspecified in the cited entry and remains needs_review. Related targets n-abjad-ħalib, n-ħalib-magħqud, n-ħalib-maħlul, and n-tal-ħalib are not present in the local category files, so their links still need a database-level target check.",
+      "audit_status": "audited",
+      "audit_notes": "Reviewed against Wiktionary: masculine noun with plural ħlejjeb or ħalibijiet and senses milk and juice. The exact scope of the second sense is underspecified in the cited entry and remains needs_review. Related targets n-abjad-ħalib, n-ħalib-magħqud, n-ħalib-maħlul, and n-tal-ħalib are not present in the local category files, so their links still need a database-level target check.\n\nVowel-set pass. Review plural variants ħlejjeb: e-e, ħalibijiet: a-i-i-ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review ħlejjeb needs pattern or mapping check, ħalibijiet needs pattern or mapping check.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-ħalib-magħqud, n-ħalib-maħlul. These are excluded from the push until their entries are established.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Nouns: Food, Sustenance & Agriculture",
       "theme_id": "nouns_food_agriculture",
       "source_form": "ħalib",
@@ -473,6 +518,38 @@
           "dialect": "Standard",
           "ipa": "/ħaˈlɪːp/",
           "notes": "Source-checked against Wiktionary. System candidate /ˈħɐl.ɪp/ was corrected for final-syllable stress and long /iː/. System candidate: /ˈħɐl.ɪp/."
+        }
+      ],
+      "cv_pattern": "1v2î3",
+      "morph_pattern": "C1vC2îC3",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "ħlejjeb",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "e-e"
+        },
+        {
+          "field": "plural_forms",
+          "form": "ħalibijiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "a-i-i-ie"
+        }
+      ],
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-ħalib-magħqud",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-ħalib-maħlul",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
         }
       ]
     },
@@ -537,11 +614,7 @@
           "en": "They gathered fresh fruit from the garden trees in summer."
         }
       ],
-      "related_entries": [
-        "n-fruttata",
-        "n-fruttina",
-        "n-fruttiera"
-      ],
+      "related_entries": [],
       "alternative_forms": [],
       "phonetics": [
         {
@@ -567,10 +640,10 @@
       "masculine_form": "frott",
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "--o",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "o-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -596,11 +669,31 @@
       "numeral_distributive": null,
       "rank": 755,
       "source_frequency_rank": 755,
-      "audit_status": "needs_review",
-      "audit_notes": "Corrected the mistranslation “mir-raħal”. Wiktionary attests the fruit sense, collective morphology, and Sicilian or Italian borrowing; Il-Miklem also records Frott as fruit. Stem normalized to -frott-. Related targets n-fruttata, n-fruttina, and n-fruttiera are not present in the local category files, so their links still need a database-level target check.",
+      "audit_status": "audited",
+      "audit_notes": "Corrected the mistranslation “mir-raħal”. Wiktionary attests the fruit sense, collective morphology, and Sicilian or Italian borrowing; Il-Miklem also records Frott as fruit. Stem normalized to -frott-. Related targets n-fruttata, n-fruttina, and n-fruttiera are not present in the local category files, so their links still need a database-level target check.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=--o, vowel_set_opp=o-a. Sets are inferred from the recorded forms.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-fruttata, n-fruttina, n-fruttiera. These are excluded from the push until their entries are established.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Nouns: Food, Sustenance & Agriculture",
       "theme_id": "nouns_food_agriculture",
-      "source_form": "frott"
+      "source_form": "frott",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-fruttata",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-fruttina",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-fruttiera",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ]
     },
     {
       "id": "n-qamħ",
@@ -692,10 +785,10 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
-      "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "--u",
+      "vowel_set_dual": "a-e",
+      "vowel_set_opp": "a-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -721,11 +814,36 @@
       "numeral_distributive": null,
       "rank": 811,
       "source_frequency_rank": 811,
-      "audit_status": "needs_review",
-      "audit_notes": "Reviewed against Wiktionary: collective masculine noun, singulative qamħa, dual qamħtejn, plurals qmuħ or qmieħ, paucal qamħiet. Corrected Semitic root and removed the erroneous loanword stem. The related target n-qamħirrum is not present in the local category files, so its link still needs a database-level target check. Plural pattern notation now records the vowels in each written form explicitly.",
+      "audit_status": "audited",
+      "audit_notes": "Reviewed against Wiktionary: collective masculine noun, singulative qamħa, dual qamħtejn, plurals qmuħ or qmieħ, paucal qamħiet. Corrected Semitic root and removed the erroneous loanword stem. The related target n-qamħirrum is not present in the local category files, so its link still needs a database-level target check. Plural pattern notation now records the vowels in each written form explicitly.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=--u. Review plural variants qmuħ: --u, qmieħ: --ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: Food, Sustenance & Agriculture",
       "theme_id": "nouns_food_agriculture",
-      "source_form": "qamħ"
+      "source_form": "qamħ",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "qmuħ",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12u3",
+          "vowel_set": "--u"
+        },
+        {
+          "field": "plural_forms",
+          "form": "qmieħ",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12ie3",
+          "vowel_set": "--ie"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/qam%C4%A7",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
       "id": "n-laħam",
@@ -854,11 +972,37 @@
       "numeral_distributive": null,
       "rank": 817,
       "source_frequency_rank": 817,
-      "audit_status": "verified",
-      "audit_notes": "Reviewed against Wiktionary: collective masculine noun with singular unit laħma and plurals laħmijiet, lħum, and lħumijiet. Added the attested wood-thickness sense. Plural pattern notation now records the vowels in each written form explicitly.",
+      "audit_status": "audited",
+      "audit_notes": "Reviewed against Wiktionary: collective masculine noun with singular unit laħma and plurals laħmijiet, lħum, and lħumijiet. Added the attested wood-thickness sense. Plural pattern notation now records the vowels in each written form explicitly.\n\nVowel-set pass. Review plural variants laħmijiet: a-i-ie, lħum: --u, lħumijiet: u-i-ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "theme": "Nouns: Food, Sustenance & Agriculture",
       "theme_id": "nouns_food_agriculture",
-      "source_form": "laħam"
+      "source_form": "laħam",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "laħmijiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "a-i-ie",
+          "pattern": "-ijiet"
+        },
+        {
+          "field": "plural_forms",
+          "form": "lħum",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12u3",
+          "vowel_set": "--u"
+        },
+        {
+          "field": "plural_forms",
+          "form": "lħumijiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "u-i-ie",
+          "pattern": "-ijiet"
+        }
+      ]
     },
     {
       "rank": 869,
@@ -869,8 +1013,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-b-ż",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -918,17 +1062,19 @@
       "dual_form": "ħbiżtejn",
       "paucal_form": "ħobżiet",
       "plural_forms": null,
-      "plural_form": null
+      "plural_form": null,
+      "vowel_set_sg": "o--",
+      "vowel_set_dual": "i-e"
     },
     {
       "id": "n-tuffieħ",
       "headword": "tuffieħ",
       "pos": "noun",
       "gender": "masculine",
-      "root_consonants": null,
+      "root_consonants": "t-f-ħ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22ie3",
+      "morph_pattern": "C1vC2C2ieC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -948,7 +1094,7 @@
           "pronunciation": "tuffâħ"
         }
       ],
-      "etymology_notes": null,
+      "etymology_notes": "Inherited from Arabic تُفَّاح (tuffāḥ). The Arabic lexicon cites it under root ت-ف-ح as a lexical item, without a productive root family; the Maltese entry therefore records the etymological consonants but leaves the wazan fields unset.",
       "definitions": [
         {
           "text_en": "apple, apples (collective)",
@@ -999,10 +1145,10 @@
       "masculine_form": "tuffieħ",
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "u-ie",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "u-ie-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -1029,10 +1175,75 @@
       "rank": 927,
       "source_frequency_rank": 927,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against Wiktionary: collective masculine noun, singulative tuffieħa, paucal tuffiħat, and alternative form toffieħ. Definition rewritten to avoid defining the headword with itself.",
+      "audit_notes": "Reviewed against Wiktionary: collective masculine noun, singulative tuffieħa, paucal tuffiħat, and alternative form toffieħ. Definition rewritten to avoid defining the headword with itself.\n\nRoot/stem pass, batch 23 (2026-12-14): root t-f-ħ recorded from the Arabic etymon and Arabic lexical entry; it is cited as a unique lexical item, so no wazan is inferred. The established singular, paucal forms, collective status, and alternative toffieħ are retained.\n\nVowel-set pass. Written-form analysis added vowel_set_opp=u-ie-a. Sets are inferred from the recorded forms.",
       "theme": "Nouns: Food, Sustenance & Agriculture",
       "theme_id": "nouns_food_agriculture",
-      "source_form": "tuffieħ"
+      "source_form": "tuffieħ",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "tuffieħa",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-at",
+          "position": "suffix",
+          "source_form": "tuffiħat",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-iet",
+          "position": "suffix",
+          "source_form": "tuffiħiet",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "morphological_form_metadata": [
+        {
+          "field": "singulative_form",
+          "form": "tuffieħa",
+          "tags": [
+            "singulative"
+          ],
+          "nuance": "singulative formed with suffix -a"
+        },
+        {
+          "field": "paucal_form",
+          "form": "tuffiħat",
+          "tags": [
+            "paucal"
+          ],
+          "nuance": "paucal form"
+        },
+        {
+          "field": "paucal_form",
+          "form": "tuffiħiet",
+          "tags": [
+            "paucal",
+            "variant"
+          ],
+          "nuance": "alternate paucal form attested by Wiktionary"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: tuffieħ",
+          "url": "https://en.wiktionary.org/wiki/tuffie%C4%A7",
+          "note": "Attests Arabic origin, masculine collective status, singulative tuffieħa, paucal tuffiħat or tuffiħiet, and alternative toffieħ."
+        },
+        {
+          "title": "Lane, An Arabic-English Lexicon, root ت ف ح",
+          "url": "https://www.thelastdialogue.org/wp-content/uploads/2020/09/Lanes-Lexicon-Arabic-Dictionary-Root-Word-%D8%AA-Ta.pdf#page=18",
+          "note": "Lists تُفَّاح under root ت ف ح and describes it as a lexical item with no productive family, supporting root t-f-ħ while leaving the Maltese wazan unset."
+        },
+        {
+          "title": "Kliem u Storja: Humour in Maltese Proverbs",
+          "url": "https://kliemustorja.com/2019/11/30/humour-in-maltese-proverbs/",
+          "note": "Attests tuffieħ in the proverb “Għall-fqir, il-qamar musbieħ, u l-basal tuffieħ.”"
+        }
+      ]
     },
     {
       "id": "n-melħ",
@@ -1146,11 +1357,29 @@
       "numeral_distributive": null,
       "rank": 995,
       "source_frequency_rank": 995,
-      "audit_status": "verified",
-      "audit_notes": "Reviewed against Wiktionary: masculine noun inherited from Arabic, root m-l-ħ, plural mlieħ or mlieħi. Corrected the erroneous etymon gloss and Maltese definition. Plural pattern notation now records the vowels in each written form explicitly.",
+      "audit_status": "audited",
+      "audit_notes": "Reviewed against Wiktionary: masculine noun inherited from Arabic, root m-l-ħ, plural mlieħ or mlieħi. Corrected the erroneous etymon gloss and Maltese definition. Plural pattern notation now records the vowels in each written form explicitly.\n\nVowel-set pass. Review plural variants mlieħ: --ie, mlieħi: ie-i.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "theme": "Nouns: Food, Sustenance & Agriculture",
       "theme_id": "nouns_food_agriculture",
-      "source_form": "melħ"
+      "source_form": "melħ",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "mlieħ",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12ie3",
+          "vowel_set": "--ie"
+        },
+        {
+          "field": "plural_forms",
+          "form": "mlieħi",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12ie3i",
+          "vowel_set": "ie-i"
+        }
+      ]
     }
   ]
 }

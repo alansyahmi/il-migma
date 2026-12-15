@@ -653,6 +653,7 @@ export function Root() {
                                                     pos: 'verb',
                                                     verb_class: rootObj?.strength || '',
                                                     _rootConsonants: rootObj?.consonants || '',
+                                                    root_id: rootObj?.is_virtual ? '' : rootObj?.id || '',
                                                     _formLabel: row.form,
                                                     verb_vowel_perf: rootObj?.vowel_set_perf || '',
                                                     verb_vowel_impf: rootObj?.vowel_set_impf || '',
@@ -697,6 +698,7 @@ export function Root() {
                                                     participle_type: 'passive',
                                                     _formLabel: row.form,
                                                     _rootConsonants: rootObj?.consonants || '',
+                                                    root_id: rootObj?.is_virtual ? '' : rootObj?.id || '',
                                                 });
                                             }
                                             setShowForm(true);
@@ -736,6 +738,7 @@ export function Root() {
                                                     participle_type: 'active',
                                                     _formLabel: row.form,
                                                     _rootConsonants: rootObj?.consonants || '',
+                                                    root_id: rootObj?.is_virtual ? '' : rootObj?.id || '',
                                                 });
                                             }
                                             setShowForm(true);
@@ -773,6 +776,7 @@ export function Root() {
                                                     pos: 'noun',
                                                     _formLabel: row.form,
                                                     _rootConsonants: rootObj?.consonants || '',
+                                                    root_id: rootObj?.is_virtual ? '' : rootObj?.id || '',
                                                 });
                                             }
                                             setShowForm(true);
@@ -846,6 +850,7 @@ export function Root() {
                                                                                 created_at: '',
                                                                                 is_loanword: false,
                                                                                 _rootConsonants: rootObj?.consonants || '',
+                                                                                root_id: rootObj?.is_virtual ? '' : rootObj?.id || '',
                                                                             } as any);
                                                                         }
                                                                         setInitialFormData(null);
@@ -1019,7 +1024,7 @@ export function Root() {
                                             icon: <Plus size={12} />,
                                             onClick: () => {
                                                 setEditEntry(null);
-                                                setInitialFormData({ _rootConsonants: rootObj.consonants });
+                                                setInitialFormData({ _rootConsonants: rootObj.consonants, root_id: rootObj.is_virtual ? '' : rootObj.id });
                                                 setShowForm(true);
                                             }
                                         }

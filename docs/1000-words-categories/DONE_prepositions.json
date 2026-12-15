@@ -195,7 +195,24 @@
       "usage_notes": {
         "en": "Fundamental genitive and possessive marker linking a possessed noun to its possessor. Shortens to proclitic t' before vowel-initial words or silent għ. Fuses with the definite article as tal-, tat-, tad-, tas-, etc. Takes independent possessive pronominal suffix clitics: tiegħi, tiegħek, tiegħu, tagħha, tagħna, tagħkom, tagħhom.",
         "mt": "Prepożizzjoni ġenitiva u pussessiva ewlenija li torbot l-oġġett mal-possessur tiegħu. Titqassar f'forma proklitika t' quddiem vokali jew konsonanti muti. Tingħaqad mal-artiklu bħala tal-, tat-, tad-, tas-, eċċ. Tittieħed bil-pronomi mehmuża indipendenti: tiegħi, tiegħek, tiegħu, tagħha, tagħna, tagħkom, tagħhom."
-      }
+      },
+      "source_form": "tiegħu",
+      "source_rank_mappings": [
+        {
+          "rank": 167,
+          "source_form": "tagħha",
+          "source_gloss": "her",
+          "note": "Reviewed source inflection or contextual form mapped to its lexical entry.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        },
+        {
+          "rank": 187,
+          "source_form": "tiegħi",
+          "source_gloss": "my",
+          "note": "Reviewed source inflection or contextual form mapped to its lexical entry.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "prep-bħala",
@@ -447,7 +464,7 @@
       ],
       "related_entries": [
         "prep-għall",
-        "prep-għala"
+        "adv-għala"
       ],
       "alternative_forms": [
         {
@@ -462,8 +479,8 @@
           "headword": "għala",
           "type": "orthographic",
           "has_lemma_entry": true,
-          "target_entry_id": "prep-għala",
-          "target_id": "prep-għala",
+          "target_entry_id": "adv-għala",
+          "target_id": "adv-għala",
           "notes": "Variant form used interrogatively ('għala?' - why?) or in fixed phrases."
         }
       ],
@@ -520,8 +537,8 @@
       "numeral_distributive": null,
       "rank": 7,
       "source_frequency_rank": 7,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": {
@@ -536,7 +553,14 @@
       "usage_notes": {
         "en": "Primary dative, purposive, and benefactive preposition. Fuses with the definite article as għall-. Takes pronominal suffix clitics with glide or stem lengthening: għalija, għalik, għalih, għaliha, għalina, għalikom, għalihom. Also appears in the interrogative compound għala ('why').",
         "mt": "Prepożizzjoni ewlenija ta' skop, benefiċċju jew destinazzjoni. Tingħaqad mal-artiklu bħala għall-. Tiħu l-pronomi mehmuża: għalija, għalik, għalih, għaliha, għalina, għalikom, għalihom. Tintuża wkoll fil-forma interrogattiva għala."
-      }
+      },
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/g%C4%A7al",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "id": "adv-fuq",
@@ -545,8 +569,8 @@
       "gender": null,
       "root_consonants": "f-w-q",
       "stem": null,
-      "cv_pattern": "1v2",
-      "morph_pattern": "C1vC2",
+      "cv_pattern": "1û2",
+      "morph_pattern": "C1ûC2",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -618,7 +642,7 @@
       ],
       "related_entries": [
         "adv-l-fuq",
-        "pron-fuqiex"
+        "adv-fuqiex"
       ],
       "alternative_forms": [
         {
@@ -633,8 +657,8 @@
           "headword": "fuqiex",
           "type": "orthographic",
           "has_lemma_entry": true,
-          "target_entry_id": "pron-fuqiex",
-          "target_id": "pron-fuqiex",
+          "target_entry_id": "adv-fuqiex",
+          "target_id": "adv-fuqiex",
           "notes": "Interrogative form with enclitic -x ('on what? about what?')."
         }
       ],
@@ -696,8 +720,8 @@
       "numeral_distributive": null,
       "rank": 8,
       "source_frequency_rank": 8,
-      "audit_status": "pending",
-      "audit_notes": "🔄 *(Duplicate: also at #188)*",
+      "audit_status": "audited",
+      "audit_notes": "🔄 *(Duplicate: also at #188)*\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": {
@@ -712,7 +736,23 @@
       "usage_notes": {
         "en": "Can function either as a preposition governing a noun phrase (e.g. fuq il-mejda) or as an independent adverb of place (e.g. tela' fuq). Does not fuse with the article. Takes standard pronominal suffix clitics: fuqi, fuqek, fuqu, fuqha, fuqna, fuqkom, fuqhom. Also forms directional phrase 'l fuq and interrogative fuqiex.",
         "mt": "Tiffunzjona kemm bħala prepożizzjoni kif ukoll bħala avverbju ta' post. Ma tingħaqadx mal-artiklu ddeterminat. Tiħu l-pronomi mehmuża: fuqi, fuqek, fuqu, fuqha, fuqna, fuqkom, fuqhom. Tifforma wkoll il-frażi direzzjonali 'l fuq u l-forma interrogattiva fuqiex."
-      }
+      },
+      "source_rank_mappings": [
+        {
+          "rank": 188,
+          "source_form": "fuq",
+          "source_gloss": "over",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/fuq",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "id": "prep-ma",
@@ -870,7 +910,7 @@
       "rank": 10,
       "source_frequency_rank": 10,
       "audit_status": "approved",
-      "audit_notes": "Corrected from negative particle 'ma' to the major comitative preposition ma' ('with') with full pronominal clitic paradigm and orthographic alt-forms.",
+      "audit_notes": "Corrected from negative particle 'ma' to the major comitative preposition ma' ('with') with full pronominal clitic paradigm and orthographic alt-forms.\n\nRoot/stem pass, batch 7 (2026-12-14): root_consonants and stem remain null; Inherited Arabic comitative preposition; it has no assignable consonantal root and is not a non-Semitic Zokk stem.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "sources": null,
@@ -886,7 +926,15 @@
       "usage_notes": {
         "en": "Comitative preposition indicating accompaniment, conjunction, or temporal simultaneity. Shortens to proclitic m' before vowel-initial words or silent għ. Fuses with the definite article as mal-, mas-, mar-, etc. Inflects irregularly with the root glide stem: miegħi, miegħek, miegħu, magħha, magħna, magħkom, magħhom.",
         "mt": "Prepożizzjoni komitattiva ewlenija ta' kumpanija, akkumpanjament jew simultanjetà. Titqassar fi m' quddiem vokali jew konsonanti muti. Tingħaqad mal-artiklu bħala mal-, mas-, mar-, eċċ. Tisref bil-forma irregolari miegħ-: miegħi, miegħek, miegħu, magħha, magħna, magħkom, magħhom."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ma'",
+          "url": "https://en.wiktionary.org/wiki/ma%27",
+          "note": "Identifies Maltese ma' as inherited from Arabic مَعَ (maʕa, “with”)."
+        }
+      ],
+      "source_form": "ma"
     },
     {
       "id": "prep-fi",
@@ -1043,7 +1091,7 @@
       "rank": 13,
       "source_frequency_rank": 13,
       "audit_status": "approved",
-      "audit_notes": "Refined lemma entry for core locative, temporal, and state preposition fi with complete pronominal clitic paradigm and related contracted variants. Added source rank #428 (fihom) from the noun-labelled raw row; this form is already included in the attested pronominal paradigm.",
+      "audit_notes": "Refined lemma entry for core locative, temporal, and state preposition fi with complete pronominal clitic paradigm and related contracted variants. Added source rank #428 (fihom) from the noun-labelled raw row; this form is already included in the attested pronominal paradigm.\n\nRoot/stem pass, batch 7 (2026-12-14): root_consonants and stem remain null; Inherited Arabic preposition; it has no assignable consonantal root and is not a non-Semitic Zokk stem.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": {
@@ -1066,6 +1114,13 @@
           "source_file": "nouns_abstract_cognition.json",
           "source_pos": "noun",
           "note": "Raw source form is the third-person plural pronominal form of preposition fi; the English gloss “contain” describes its contextual meaning."
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: fi",
+          "url": "https://en.wiktionary.org/wiki/fi",
+          "note": "Attests Maltese fi as an Arabic-derived preposition."
         }
       ]
     },
@@ -1112,7 +1167,7 @@
         },
         {
           "text_en": "from, since, starting at",
-          "text_mt": "Jindika l-bidu ta' perijodu jew il-mument li minnu bdiet azzjoni",
+          "text_mt": "Jindika l-bidu ta’ perjodu jew il-punt taż-żmien meta tibda azzjoni",
           "nuance": "temporal origin or duration",
           "register": {
             "key": "standard",
@@ -1234,7 +1289,7 @@
       "rank": 17,
       "source_frequency_rank": 17,
       "audit_status": "approved",
-      "audit_notes": "Refined lemma entry for core ablative, temporal, partitive, and causal preposition minn with full pronominal clitic paradigm and related phrase cross-links.",
+      "audit_notes": "Refined lemma entry for core ablative, temporal, partitive, and causal preposition minn with full pronominal clitic paradigm and related phrase cross-links. Temporal definition rewritten to avoid explaining minn through its suffixed form minnu; auto-approved for the circular-definition pass.\n\nRoot/stem pass, batch 7 (2026-12-14): root_consonants and stem remain null; Inherited Arabic preposition; it has no assignable consonantal root and is not a non-Semitic Zokk stem.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": {
@@ -1249,7 +1304,30 @@
       "usage_notes": {
         "en": "Primary ablative, source, and partitive preposition. Fuses with the definite article as mill-, mit-, mid-, mis-, etc. Takes pronominal suffix clitics with geminated nasal stem: minni, minnek, minnu, minnha, minna, minnkom, minnhom.",
         "mt": "Prepożizzjoni ablattiva ewlenija ta' oriġini, sors, direzzjoni jew kawża. Tingħaqad mal-artiklu bħala mill-, mit-, mid-, mis-, eċċ. Tisref bil-pronomi mehmuża: minni, minnek, minnu, minnha, minna, minnkom, minnhom."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: minn",
+          "url": "https://en.wiktionary.org/wiki/minn",
+          "note": "Identifies Maltese minn as inherited from Arabic مِنْ (min)."
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 18,
+          "source_form": "minn",
+          "source_gloss": "by",
+          "note": "Reviewed source inflection or contextual form mapped to its lexical entry.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        },
+        {
+          "rank": 161,
+          "source_form": "minnhom",
+          "source_gloss": "them",
+          "note": "Reviewed source inflection or contextual form mapped to its lexical entry.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "art-l",
@@ -1317,8 +1395,8 @@
       "vowel_set_opp": null,
       "rank": 29,
       "source_frequency_rank": 29,
-      "audit_status": "pending",
-      "audit_notes": "ℹ️ Definite article prefix 'l-' listed as standalone headword",
+      "audit_status": "audited",
+      "audit_notes": "ℹ️ Definite article prefix 'l-' listed as standalone headword\n\nRoot/stem pass, batch 7 (2026-12-14): root_consonants and stem remain null; Reduced form of the Arabic definite article; it is a grammatical particle, not a consonantal root or Zokk stem.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "usage_examples": [
@@ -1342,7 +1420,16 @@
       "usage_notes": {
         "en": "Proclitic form of the definite article il-. Used directly before words beginning with a vowel or silent għ or h, and after a preceding word ending in a vowel.",
         "mt": "Forma proklitika tal-artiklu definit 'il-'. Tintuża quddiem kliem li jibda b'vokali jew għ u h muti, jew wara kelma li tispiċċa b'vokali."
-      }
+      },
+      "root_consonants": null,
+      "stem": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: l-",
+          "url": "https://en.wiktionary.org/wiki/l-",
+          "note": "Attests Maltese l- as the definite article."
+        }
+      ]
     },
     {
       "id": "prep-tal",
@@ -1498,7 +1585,8 @@
       "usage_notes": {
         "en": "Contracted fused form of the preposition ta' and the definite article il-. The liquid l assimilates before coronal (sun) consonants as tat-, tad-, tas-, tar-, taz-, taż-, tax-, tan-, taċ-.",
         "mt": "Prepożizzjoni artikolata magħquda tal-prepożizzjoni 'ta'' u l-artiklu 'il-'. Il-konsonanti l tassimila quddiem konsonanti xemxin bħala tat-, tad-, tas-, tar-, eċċ."
-      }
+      },
+      "source_form": "tal"
     },
     {
       "id": "prep-fil",
@@ -1648,14 +1736,27 @@
       "rank": 34,
       "source_frequency_rank": 34,
       "audit_status": "approved",
-      "audit_notes": "Corrected from erroneous crowd entry 'elephant' to the articulated preposition fil- ('in the'). Removed noun plural metadata from this indeclinable preposition; the listed plural belongs to a homographic noun, not the preposition.",
+      "audit_notes": "Corrected from erroneous crowd entry 'elephant' to the articulated preposition fil- ('in the'). Removed noun plural metadata from this indeclinable preposition; the listed plural belongs to a homographic noun, not the preposition.\n\nRoot/stem pass, batch 7 (2026-12-14): root_consonants and stem remain null; Contraction of fi + il-, two function words; the compound has no single assignable consonantal root and no Zokk stem.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "sources": null,
       "usage_notes": {
         "en": "Contracted fused form of the preposition fi and the definite article il-. The liquid l assimilates before coronal consonants as fit-, fid-, fis-, fir-, fiz-, fiż-, fix-, fin-, fiċ-.",
         "mt": "Prepożizzjoni artikolata magħquda tal-prepożizzjoni 'fi' u l-artiklu 'il-'. Il-konsonanti l tassimila quddiem konsonanti xemxin bħala fit-, fid-, fis-, fir-, eċċ."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: fi",
+          "url": "https://en.wiktionary.org/wiki/fi",
+          "note": "Supports the prepositional element fi."
+        },
+        {
+          "title": "Wiktionary: il-",
+          "url": "https://en.wiktionary.org/wiki/il-",
+          "note": "Supports the definite-article element il-."
+        }
+      ],
+      "source_form": "fil"
     },
     {
       "id": "prep-bħal",
@@ -1818,7 +1919,16 @@
       "usage_notes": {
         "en": "Primary comparative and equative preposition expressing similarity, resemblance, or exemplification. Fuses with the definite article as bħall- (and assimilates before coronals, e.g. bħas-silġ, bħar-riħ). Takes standard possessive clitics: bħali, bħalek, bħalu, bħalha, bħalna, bħalkom, bħalhom.",
         "mt": "Prepożizzjoni komparattiva u ekwattiva ewlenija li tindika xebh, mod, jew eżempju. Tingħaqad mal-artiklu bħala bħall- (u tassimila quddiem konsonanti xemxin, eż. bħas-silġ, bħar-riħ). Tiħu l-pronomi mehmuża: bħali, bħalek, bħalu, bħalha, bħalna, bħalkom, bħalhom."
-      }
+      },
+      "source_rank_mappings": [
+        {
+          "rank": 164,
+          "source_form": "bħal",
+          "source_gloss": "like",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "adj-qrib",
@@ -1827,8 +1937,8 @@
       "gender": null,
       "root_consonants": "q-r-b",
       "stem": null,
-      "cv_pattern": "12v3",
-      "morph_pattern": "C1C2vC3",
+      "cv_pattern": "12î3",
+      "morph_pattern": "C1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -1986,7 +2096,16 @@
       "usage_notes": {
         "en": "Functions primarily as an adjective or adverb of proximity (e.g. qrib ħafna). Frequently functions as an improper preposition governing a noun phrase directly or via preposition ta' (qrib il-baħar, qrib il-knisja). Forms fixed prepositional phrases fil-qrib and mill-qrib.",
         "mt": "Tiffunzjona bħala aġġettiv, avverbju jew prepożizzjoni mhux proprja li tindika qrubija spazjali jew temporali (eż. qrib il-baħar). Tifforma l-frażijiet avverbjali fissi fil-qrib u mill-qrib."
-      }
+      },
+      "source_rank_mappings": [
+        {
+          "rank": 245,
+          "source_form": "qrib",
+          "source_gloss": "close",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "prep-wara",
@@ -2149,7 +2268,23 @@
       "usage_notes": {
         "en": "Spatial and temporal preposition indicating location behind or time after. Does not fuse with the definite article. Inflects irregularly with the weak glide root '-r-j: 1sg warajja, 2sg warajk, 3sg.m warajh, 3sg.f warajha, 1pl warajna, 2pl warajkom, 3pl warajhom. Also forms directional phrase minn wara.",
         "mt": "Prepożizzjoni spazjali u temporali li tindika pożizzjoni wara oġġett jew wara ġrajja. Ma tingħaqadx mal-artiklu ddeterminat. Tisref bl-għerq dgħajjef '-r-j: warajja, warajk, warajh, warajha, warajna, warajkom, warajhom. Tifforma wkoll il-frażi spazjali minn wara."
-      }
+      },
+      "source_rank_mappings": [
+        {
+          "rank": 445,
+          "source_form": "wara",
+          "source_gloss": "behind",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        },
+        {
+          "rank": 860,
+          "source_form": "wara",
+          "source_gloss": "post",
+          "note": "Reviewed source inflection or contextual form mapped to its lexical entry.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "prep-taħt",
@@ -2227,7 +2362,7 @@
       ],
       "related_entries": [
         "adv-minn-taħt",
-        "pron-taħtiex"
+        "adv-taħtiex"
       ],
       "alternative_forms": [
         {
@@ -2242,9 +2377,9 @@
           "headword": "taħtiex",
           "type": "orthographic",
           "has_lemma_entry": true,
-          "target_entry_id": "pron-taħtiex",
-          "target_id": "pron-taħtiex",
-          "notes": "Interrogative form with enclitic -x ('under what?')."
+          "notes": "Interrogative form with enclitic -x ('under what?').",
+          "target_entry_id": "adv-taħtiex",
+          "target_id": "adv-taħtiex"
         }
       ],
       "phonetics": [
@@ -2300,8 +2435,8 @@
       "numeral_distributive": null,
       "rank": 125,
       "source_frequency_rank": 125,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": {
@@ -2316,14 +2451,21 @@
       "usage_notes": {
         "en": "Primary spatial, conditional, and subordinate preposition. Does not fuse with the definite article. Takes standard pronominal suffix clitics: taħti, taħtek, taħtu, taħtha, taħtna, taħtkom, taħthom. Also forms directional minn taħt and interrogative taħtiex.",
         "mt": "Prepożizzjoni spazjali u figurattiva ewlenija. Ma tingħaqadx mal-artiklu ddeterminat. Tiħu l-pronomi mehmuża: taħti, taħtek, taħtu, taħtha, taħtna, taħtkom, taħthom. Tifforma wkoll il-frażi minn taħt u l-forma interrogattiva taħtiex."
-      }
+      },
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/ta%C4%A7t",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "rank": 128,
       "source_frequency_rank": 128,
       "id": "n-permezz",
       "headword": "permezz",
-      "pos": "preposition",
+      "pos": "noun",
       "gender": null,
       "root_consonants": null,
       "stem": "permezz",
@@ -2393,13 +2535,19 @@
           "notes": null
         }
       ],
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\nFinal import review. The noun is the nominal element of the construction permezz ta’.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "usage_notes": {
         "en": "Noun of Romance origin ('per mezzo') functioning predominantly in the compound prepositional phrase permezz ta' ('by means of, through'). Takes stem 'permezz'.",
         "mt": "Nom ta' nisel Rumanz użat l-aktar fil-frażi prepożizzjonali komposta permezz ta' biex jindika l-istrument jew il-mezz ta' azzjoni."
+      },
+      "noun_morphology": {
+        "gender": "masculine",
+        "noun_type": "common",
+        "singular_form": "permezz",
+        "plural_forms": []
       }
     },
     {
@@ -2825,7 +2973,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": "---",
+      "vowel_set_sg": "e--",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -3173,8 +3321,8 @@
       "numeral_distributive": null,
       "rank": 429,
       "source_frequency_rank": 429,
-      "audit_status": "pending",
-      "audit_notes": "🔄 *(Duplicate: also at #922)* Pattern notation now records the vowels in the written form explicitly.",
+      "audit_status": "audited",
+      "audit_notes": "🔄 *(Duplicate: also at #922)* Pattern notation now records the vowels in the written form explicitly.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": {
@@ -3189,7 +3337,14 @@
       "usage_notes": {
         "en": "Spatial and presence preposition derived from root q-d-m. Does not fuse with the definite article. Takes standard pronominal suffix clitics: quddiemi, quddiemek, quddiemu, quddiemha, quddiemna, quddiemkom, quddiemhom. Also forms directional phrases 'l quddiem and minn quddiem.",
         "mt": "Prepożizzjoni spazjali ta' quddiem u preżenza. Ma tingħaqadx mal-artiklu ddeterminat. Tisref bil-pronomi mehmuża: quddiemi, quddiemek, quddiemu, quddiemha, quddiemna, quddiemkom, quddiemhom. Tifforma wkoll il-frażijiet 'l quddiem u minn quddiem."
-      }
+      },
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/quddiem",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "id": "prep-lejn",
@@ -3328,7 +3483,7 @@
       "rank": 480,
       "source_frequency_rank": 480,
       "audit_status": "approved",
-      "audit_notes": "Refined lemma entry for directional, attitudinal, and approximative preposition lejn with complete assimilated pronominal clitic paradigm (lejja..lejhom).",
+      "audit_notes": "Refined lemma entry for directional, attitudinal, and approximative preposition lejn with complete assimilated pronominal clitic paradigm (lejja..lejhom).\n\nRoot/stem pass, batch 7 (2026-12-14): root_consonants and stem remain null; Inherited from the Arabic phrase إِلَى أَيْنَ; this grammaticalized multi-element form has no single consonantal root and no Zokk stem.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": {
@@ -3343,7 +3498,14 @@
       "usage_notes": {
         "en": "Directional and attitudinal preposition. Does not fuse with the definite article. Takes standard pronominal suffix clitics: lejni, lejnek, lejnu, lejnha, lejna, lejnkom, lejnhom.",
         "mt": "Prepożizzjoni direzzjonali u ta' attitudni li tindika orjentazzjoni jew moviment lejn mira. Ma tingħaqadx mal-artiklu ddeterminat. Tisref bil-pronomi mehmuża: lejni, lejnek, lejnu, lejnha, lejna, lejnkom, lejnhom."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: lejn",
+          "url": "https://en.wiktionary.org/wiki/lejn",
+          "note": "Gives Arabic إِلَى أَيْنَ as the etymon and analyzes the Maltese form as a compound."
+        }
+      ]
     },
     {
       "id": "prep-kontra",
@@ -3516,8 +3678,8 @@
       "gender": null,
       "root_consonants": "t-w-l",
       "stem": null,
-      "cv_pattern": "1v2",
-      "morph_pattern": "C1vC2",
+      "cv_pattern": "1û2",
+      "morph_pattern": "C1ûC2",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -3782,10 +3944,8 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 517,
-      "source_frequency_rank": 517,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "Root/stem pass, batch 7 (2026-12-14): root_consonants and stem remain null; Inherited from Arabic li- and remodeled through personal forms; this preposition has no assignable consonantal root and no Zokk stem.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": {
@@ -3800,7 +3960,24 @@
       "usage_notes": {
         "en": "Differential object marker introducing definite direct objects, and dative preposition marking indirect objects. Shortens to proclitic 'l in fixed spatial phrases ('l fuq, 'l isfel, 'l hemm, 'l quddiem). Takes standard pronominal suffix clitics: lili, lilek, lilu, lilha, lilna, lilkom, lilhom.",
         "mt": "Prepożizzjoni ewlenija li tintuża bħala markatur tal-oġġett dirett definit jew l-oġġett indirett. Titqassar fi 'l fi frażijiet direzzjonali fissi ('l fuq, 'l isfel, 'l quddiem). Tisref bil-pronomi mehmuża: lili, lilek, lilu, lilha, lilna, lilkom, lilhom."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: lil",
+          "url": "https://en.wiktionary.org/wiki/lil",
+          "note": "Explains the Arabic prepositional source and Maltese backformation from the personal forms."
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 517,
+          "previous_source_form": "lil",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "rank": 172,
+      "source_frequency_rank": 172,
+      "source_form": "lilu"
     },
     {
       "id": "prep-l",
@@ -3921,17 +4098,29 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 518,
-      "source_frequency_rank": 518,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "Root/stem pass, batch 7 (2026-12-14): root_consonants and stem remain null; Proclitic reduction of lil; retain null root and stem in line with its function-word source.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Proclitic shortened form of preposition lil, used predominantly in directional fixed adverbs ('l hawn, 'l hemm, 'l fuq, 'l isfel, 'l quddiem, 'l bogħod).",
         "mt": "Għamla mqassra proklitika tal-prepożizzjoni 'lil' użata fi frażijiet avverbjali direzzjonali ('l hawn, 'l hemm, 'l fuq, 'l isfel, 'l quddiem)."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: lil",
+          "url": "https://en.wiktionary.org/wiki/lil",
+          "note": "Supports the source preposition lil; the reduced proclitic has no independent consonantal root or Zokk stem."
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 518,
+          "previous_source_form": "'l",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "art-il",
@@ -4056,17 +4245,29 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 519,
-      "source_frequency_rank": 519,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "Root/stem pass, batch 7 (2026-12-14): root_consonants and stem remain null; Inherited Arabic definite article; it is a grammatical particle, not a consonantal root or Zokk stem.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Full standard form of the definite article. Used before words beginning with a consonant (except coronal sun consonants, where the liquid l assimilates as it-, id-, is-, ir-, iz-, iż-, ix-, in-, iċ-).",
         "mt": "Il-forma sħiħa standard tal-artiklu definit. Tintuża quddiem konsonanti qamrin (għall-konsonanti xemxin il-konsonanti l tassimila bħala it-, id-, is-, ir-, eċċ.)."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: il-",
+          "url": "https://en.wiktionary.org/wiki/il-",
+          "note": "Attests Maltese il- as the definite article."
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 519,
+          "previous_source_form": "il-",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "prep-t",
@@ -4198,17 +4399,29 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 520,
-      "source_frequency_rank": 520,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Proclitic reduced variant of genitive preposition ta'. Used directly before words beginning with a vowel or silent għ or h (e.g. t'Alla, t'għada, t'issa).",
         "mt": "Forma mqassra proklitika tal-prepożizzjoni 'ta'', użata quddiem kliem li jibda b'vokali jew b'għ u h muti (eż. t'Alla, t'għada, t'issa)."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 520,
+          "previous_source_form": "t'",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/t'",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "id": "prep-m",
@@ -4323,17 +4536,29 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 521,
-      "source_frequency_rank": 521,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "Root/stem pass, batch 7 (2026-12-14): root_consonants and stem remain null; Proclitic reduction of ma'; retain null root and stem in line with the inherited Arabic function word.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Proclitic reduced variant of comitative preposition ma'. Used directly before words beginning with a vowel or silent għ or h (e.g. m'Alla, m'ommu).",
         "mt": "Forma mqassra proklitika tal-prepożizzjoni 'ma'', użata quddiem kliem li jibda b'vokali jew b'għ u h muti (eż. m'Alla, m'ommu)."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ma'",
+          "url": "https://en.wiktionary.org/wiki/ma%27",
+          "note": "Supports the source preposition ma', inherited from Arabic مَعَ."
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 521,
+          "previous_source_form": "m'",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "prep-f",
@@ -4452,17 +4677,34 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 522,
-      "source_frequency_rank": 522,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "Root/stem pass, batch 8 (2026-12-14): Proclitic reduction of fi; inherit the null root and stem because the source is an Arabic function word.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Proclitic reduced variant of inessive preposition fi. Used directly before words beginning with a vowel or silent għ or h (e.g. f'April, f'idejh, f'għajnejh).",
         "mt": "Forma mqassra proklitika tal-prepożizzjoni 'fi', użata quddiem kliem li jibda b'vokali jew b'għ u h muti (eż. f'April, f'idejh, f'għajnejh)."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: fi",
+          "url": "https://en.wiktionary.org/wiki/fi",
+          "note": "Supports the full preposition fi from which f’ is reduced."
+        },
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/f'",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 522,
+          "previous_source_form": "f'",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "prep-għall",
@@ -4583,27 +4825,32 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 523,
-      "source_frequency_rank": 523,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Contracted fused form of preposition għal and the definite article il-. The liquid l assimilates before coronal consonants as għat-, għad-, għas-, għar-, għaz-, għaż-, għax-, għan-, għaċ-.",
         "mt": "Prepożizzjoni artikolata magħquda tal-prepożizzjoni 'għal' mal-artiklu ddeterminat 'il-'. Il-konsonanti l tassimila quddiem konsonanti xemxin."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 523,
+          "previous_source_form": "għall-",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
-      "id": "prep-għala",
+      "id": "adv-għala",
       "headword": "għala",
-      "pos": "preposition",
+      "pos": "adverb",
       "gender": null,
       "root_consonants": "għ-l-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2a",
+      "morph_pattern": "C1vC2a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -4708,17 +4955,29 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 524,
-      "source_frequency_rank": 524,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal review: Wiktionary identifies għala as an alternative of għaliex “why”; the interrogative adverb is the canonical analysis here.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Interrogative and prospective variant form of preposition għal, used to inquire about reasons or causes (e.g. għala le? 'why not?').",
         "mt": "Għamla interrogattiva u varjanti tal-prepożizzjoni 'għal' użata biex tistaqsi r-raġuni jew l-iskop (eż. għala le?)."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: għaliex",
+          "url": "https://en.wiktionary.org/wiki/għaliex",
+          "note": "Lists għala as an alternative form."
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 524,
+          "previous_source_form": "għala",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "prep-mal",
@@ -4839,17 +5098,34 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 525,
-      "source_frequency_rank": 525,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "Root/stem pass, batch 8 (2026-12-14): Fusion of ma’ + il-; the two function elements have no single assignable consonantal root or Zokk stem.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Contracted fused form of comitative preposition ma' and the definite article il-. The liquid l assimilates before coronal consonants as mat-, mad-, mas-, mar-, maz-, maż-, max-, man-, maċ-.",
         "mt": "Prepożizzjoni artikolata magħquda tal-prepożizzjoni 'ma'' mal-artiklu ddeterminat 'il-'. Il-konsonanti l tassimila quddiem konsonanti xemxin bħala mas-, mar-, eċċ."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ma'",
+          "url": "https://en.wiktionary.org/wiki/ma%27",
+          "note": "Supports the comitative element ma’."
+        },
+        {
+          "title": "Wiktionary: il-",
+          "url": "https://en.wiktionary.org/wiki/il-",
+          "note": "Supports the definite article il-."
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 525,
+          "previous_source_form": "mal-",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "prep-mill",
@@ -4970,17 +5246,34 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 526,
-      "source_frequency_rank": 526,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "Root/stem pass, batch 8 (2026-12-14): Fusion of minn + il-; the two function elements have no single assignable consonantal root or Zokk stem.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Contracted fused form of ablative preposition minn and the definite article il-. The liquid l assimilates before coronal consonants as mit-, mid-, mis-, mir-, miz-, miż-, mix-, min-, miċ-.",
         "mt": "Prepożizzjoni artikolata magħquda tal-prepożizzjoni 'minn' mal-artiklu ddeterminat 'il-'. Il-konsonanti l tassimila quddiem konsonanti xemxin bħala mit-, mid-, mis-, eċċ."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: minn",
+          "url": "https://en.wiktionary.org/wiki/minn",
+          "note": "Supports the ablative preposition minn."
+        },
+        {
+          "title": "Wiktionary: il-",
+          "url": "https://en.wiktionary.org/wiki/il-",
+          "note": "Supports the definite article il-."
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 526,
+          "previous_source_form": "mill-",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "prep-bħall",
@@ -5101,17 +5394,22 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 527,
-      "source_frequency_rank": 527,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Contracted fused form of comparative preposition bħal and the definite article il-. The liquid l assimilates before coronal consonants as bħat-, bħad-, bħas-, bħar-, bħaz-, bħaż-, bħax-, bħan-, bħaċ-.",
         "mt": "Prepożizzjoni artikolata magħquda tal-prepożizzjoni 'bħal' mal-artiklu ddeterminat 'il-'. Il-konsonanti l tassimila quddiem konsonanti xemxin bħala bħas-, bħar-, eċċ."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 527,
+          "previous_source_form": "bħall-",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "prep-madwar",
@@ -5120,8 +5418,8 @@
       "gender": null,
       "root_consonants": "d-w-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12â3",
+      "morph_pattern": "mvC1C2âC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -5242,17 +5540,29 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 528,
-      "source_frequency_rank": 528,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Compound preposition and approximative adverb composed of comitative ma' + noun dwar. Does not fuse with the definite article.",
         "mt": "Prepożizzjoni komposta u avverbju approssimattiv mibni minn ma' u dwar. Ma tingħaqadx mal-artiklu ddeterminat."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 528,
+          "previous_source_form": "madwar",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/madwar",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "id": "prep-matul",
@@ -5261,8 +5571,8 @@
       "gender": null,
       "root_consonants": "t-w-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv1û3",
+      "morph_pattern": "mvC1ûC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -5383,10 +5693,10 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 529,
-      "source_frequency_rank": 529,
-      "audit_status": "pending",
-      "audit_notes": "Merged the duplicate preposition from the dimensions batch. The temporal and spatial senses are consolidated here and source rank 456 is preserved; the ranked entry at 529 remains canonical. The two source IPA records differed in syllable notation, so the ranked entry transcription remains canonical pending pronunciation review.",
+      "rank": 456,
+      "source_frequency_rank": 456,
+      "audit_status": "audited",
+      "audit_notes": "Merged the duplicate preposition from the dimensions batch. The temporal and spatial senses are consolidated here and source rank 456 is preserved; the ranked entry at 529 remains canonical. The two source IPA records differed in syllable notation, so the ranked entry transcription remains canonical pending pronunciation review.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
@@ -5394,10 +5704,19 @@
         "en": "Compound temporal and path preposition formed from comitative ma' + noun tul. Does not fuse with the definite article.",
         "mt": "Prepożizzjoni komposta temporali u spazjali mibnija minn ma' u tul. Ma tingħaqadx mal-artiklu ddeterminat."
       },
-      "source_rank_mappings": [
+      "source_rank_mappings": [],
+      "source_rank_review": [
         {
-          "source_form": "matul",
-          "rank": 456
+          "previous_rank": 529,
+          "previous_source_form": "matul",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/matul",
+          "note": "Maltese sense and available inflection data reviewed."
         }
       ]
     },
@@ -5519,17 +5838,22 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 530,
-      "source_frequency_rank": 530,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Compound preposition phrase formed by noun permezz and genitive preposition ta'. When followed by the definite article, ta' fuses as tal-, tat-, tad-, etc. (e.g. permezz tal-internet).",
         "mt": "Frażi prepożizzjonali komposta mibnija min-nom permezz u l-prepożizzjoni ta'. Quddiem l-artiklu ddeterminat, ta' tingħaqad bħala tal-, tat-, eċċ."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 530,
+          "previous_source_form": "permezz ta'",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adv-l-fuq",
@@ -5666,27 +5990,39 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 531,
-      "source_frequency_rank": 531,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Fixed directional adverbial and quantifier phrase composed of proclitic preposition 'l and spatial relator fuq.",
         "mt": "Frażi avverbjali direzzjonali u kwantifikatur fissa mibnija mill-prepożizzjoni 'l u r-relatur spazjali fuq."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 531,
+          "previous_source_form": "'l fuq",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "NLA mathematics glossary",
+          "url": "https://nla.gov.mt/wp-content/uploads/2023/12/A-Bilingual-Glossary-of-Mathematics-Terms-The-Early-and-Junior-Years.pdf#page=45",
+          "note": "Source for the recorded Maltese form or usage."
+        }
+      ]
     },
     {
-      "id": "pron-fuqiex",
+      "id": "adv-fuqiex",
       "headword": "fuqiex",
-      "pos": "pronoun",
+      "pos": "adverb",
       "gender": null,
       "root_consonants": "f-w-q",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1û3iex",
+      "morph_pattern": "C1ûC3iex",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -5802,17 +6138,29 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 532,
-      "source_frequency_rank": 532,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal review: Wiktionary classifies fuqiex as an interrogative adverb. Retained its connection to fuq in the usage note.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Fused interrogative prepositional form combining spatial preposition fuq with the interrogative enclitic suffix -x (with glide epenthesis -ie-). Used in direct and indirect questions.",
         "mt": "Għamla interrogattiva magħquda tal-prepożizzjoni 'fuq' mal-partiċella interrogattiva mehmuża '-x'. Tintuża f'mistoqsijiet diretti u indiretti."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: fuqiex",
+          "url": "https://en.wiktionary.org/wiki/fuqiex",
+          "note": "Interrogative adverb."
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 532,
+          "previous_source_form": "fuqiex",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adv-minn-taħt",
@@ -5943,36 +6291,41 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 533,
-      "source_frequency_rank": 533,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Compound locative and idiomatic adverbial phrase composed of ablative minn and spatial relator taħt.",
         "mt": "Frażi avverbjali spazjali u idjomatika mibnija mill-prepożizzjoni ablattiva minn u r-relatur taħt."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 533,
+          "previous_source_form": "minn taħt",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
-      "id": "pron-taħtiex",
+      "id": "adv-taħtiex",
       "headword": "taħtiex",
-      "pos": "pronoun",
+      "pos": "adverb",
       "gender": null,
       "root_consonants": "t-ħ-t",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23iex",
+      "morph_pattern": "C1vC2C3iex",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
       "source_language": "Arabic",
       "source_id": "src-crowd",
-      "source_citation": "Wiktionary: taħtiex",
-      "source_title": "Wiktionary",
+      "source_citation": "Wiktionary: fuqiex (interrogative adverb), and taħt (base preposition). POS assigned by human review by analogy.",
+      "source_title": "Wiktionary, comparative evidence",
       "source_year": null,
-      "source_page": "https://en.wiktionary.org/wiki/taħtiex",
+      "source_page": "https://en.wiktionary.org/wiki/fuqiex",
       "source_publisher": "Wiktionary",
       "sources": null,
       "etymology_chain": [
@@ -6074,17 +6427,34 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 534,
-      "source_frequency_rank": 534,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "approved",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nImport hold. Independent interrogative lemma and POS remain unverified.\nHuman review: classify taħtiex as an interrogative adverb, matching fuqiex. The classification is by analogy.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Fused interrogative prepositional form combining spatial preposition taħt with the interrogative enclitic suffix -x (with glide epenthesis -ie-). Used in direct and indirect questions.",
         "mt": "Għamla interrogattiva tal-prepożizzjoni 'taħt' mal-partiċella interrogattiva mehmuża '-x'. Tintuża f'mistoqsijiet diretti u indiretti."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 534,
+          "previous_source_form": "taħtiex",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: fuqiex",
+          "url": "https://en.wiktionary.org/wiki/fuqiex",
+          "note": "Classifies the analogous interrogative as an adverb. This is comparative evidence for POS."
+        },
+        {
+          "title": "Wiktionary: taħt",
+          "url": "https://en.wiktionary.org/wiki/ta%C4%A7t",
+          "note": "Base preposition."
+        }
+      ]
     },
     {
       "id": "adv-l-quddiem",
@@ -6221,17 +6591,29 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 535,
-      "source_frequency_rank": 535,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Fixed directional and prospective temporal adverbial phrase composed of proclitic 'l and spatial relator quddiem.",
         "mt": "Frażi avverbjali direzzjonali u temporali mibnija mill-prepożizzjoni 'l u r-relatur spazjali quddiem."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 535,
+          "previous_source_form": "'l quddiem",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "NLA mathematics glossary",
+          "url": "https://nla.gov.mt/wp-content/uploads/2023/12/A-Bilingual-Glossary-of-Mathematics-Terms-The-Early-and-Junior-Years.pdf#page=45",
+          "note": "Source for the recorded Maltese form or usage."
+        }
+      ]
     },
     {
       "id": "adv-minn-quddiem",
@@ -6352,17 +6734,22 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 536,
-      "source_frequency_rank": 536,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Compound locative trajectory phrase composed of ablative minn and spatial relator quddiem.",
         "mt": "Frażi spazjali u ta' trajettorja mibnija mill-prepożizzjoni minn u r-relatur quddiem."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 536,
+          "previous_source_form": "minn quddiem",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adv-minn-wara",
@@ -6493,17 +6880,22 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 537,
-      "source_frequency_rank": 537,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Compound locative and idiomatic phrase composed of ablative minn and spatial relator wara.",
         "mt": "Frażi spazjali u idjomatika mibnija mill-prepożizzjoni minn u r-relatur wara."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 537,
+          "previous_source_form": "minn wara",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adv-minn-fost",
@@ -6619,17 +7011,22 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 538,
-      "source_frequency_rank": 538,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Compound partitive phrase composed of ablative minn and collective relator fost.",
         "mt": "Frażi partittiva komposta mibnija mill-prepożizzjoni minn u r-relatur fost."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 538,
+          "previous_source_form": "minn fost",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "prep-bejniet",
@@ -6638,8 +7035,8 @@
       "gender": null,
       "root_consonants": "b-j-n",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23iet",
+      "morph_pattern": "C1vC2C3iet",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -6748,10 +7145,8 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 539,
-      "source_frequency_rank": 539,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": {
@@ -6762,7 +7157,14 @@
       "usage_notes": {
         "en": "Construct plural base form of preposition bejn, exclusively used when attaching plural pronominal suffix clitics: bejnietna, bejnietkom, bejniethom.",
         "mt": "Għamla bażika plurali tal-prepożizzjoni 'bejn' li tintuża esklussivament mal-pronomi mehmuża plurali: bejnietna, bejnietkom, bejniethom."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 539,
+          "previous_source_form": "bejniet",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adv-fil-qrib",
@@ -6887,17 +7289,22 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 541,
-      "source_frequency_rank": 541,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Fixed locative adverbial phrase composed of articulated preposition fil- and noun qrib.",
         "mt": "Frażi avverbjali spazjali fissa mibnija mill-prepożizzjoni artikolata fil- u n-nom qrib."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 541,
+          "previous_source_form": "fil-qrib",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adv-mill-qrib",
@@ -7018,17 +7425,22 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 542,
-      "source_frequency_rank": 542,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Fixed adverbial phrase of attention or close quarters composed of articulated preposition mill- and noun qrib.",
         "mt": "Frażi avverbjali ta' attenzjoni jew distanza qasira mibnija mill-prepożizzjoni artikolata mill- u n-nom qrib."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 542,
+          "previous_source_form": "mill-qrib",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "prep-tat",
@@ -7140,17 +7552,22 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 543,
-      "source_frequency_rank": 543,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Assimilated variant of articulated preposition tal- occurring before coronal consonant t (e.g. tat-tfal, tat-tuffieħ).",
         "mt": "Għamla assimilata tal-prepożizzjoni artikolata 'tal-' quddiem il-konsonanti xemxija t (eż. tat-tfal, tat-tuffieħ)."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 543,
+          "previous_source_form": "tat-",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "prep-tad",
@@ -7258,17 +7675,22 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 544,
-      "source_frequency_rank": 544,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Assimilated variant of articulated preposition tal- occurring before coronal consonant d (e.g. tad-dar, tad-deheb).",
         "mt": "Għamla assimilata tal-prepożizzjoni artikolata 'tal-' quddiem il-konsonanti xemxija d (eż. tad-dar, tad-deheb)."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 544,
+          "previous_source_form": "tad-",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "prep-tas",
@@ -7376,17 +7798,22 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 545,
-      "source_frequency_rank": 545,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Assimilated variant of articulated preposition tal- occurring before coronal consonant s (e.g. tas-sodda, tas-suq).",
         "mt": "Għamla assimilata tal-prepożizzjoni artikolata 'tal-' quddiem il-konsonanti xemxija s (eż. tas-sodda, tas-suq)."
-      }
+      },
+      "source_rank_review": [
+        {
+          "previous_rank": 545,
+          "previous_source_form": "tas-",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "prep-fit",
@@ -7494,17 +7921,29 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 546,
-      "source_frequency_rank": 546,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "Root/stem pass, batch 8 (2026-12-14): Assimilated form of fil- before t; it inherits null root and stem from the preposition + article contraction.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Assimilated variant of articulated preposition fil- occurring before coronal consonant t (e.g. fit-triq, fit-tmienja).",
         "mt": "Għamla assimilata tal-prepożizzjoni artikolata 'fil-' quddiem il-konsonanti xemxija t (eż. fit-triq, fit-tmienja)."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: fit-",
+          "url": "https://en.wiktionary.org/wiki/fit-",
+          "note": "Attests the assimilated form before t; analyzed with the fil- family."
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 546,
+          "previous_source_form": "fit-",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "prep-fid",
@@ -7612,17 +8051,29 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 547,
-      "source_frequency_rank": 547,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "Root/stem pass, batch 8 (2026-12-14): Assimilated form of fil- before d; it inherits null root and stem from the preposition + article contraction.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Assimilated variant of articulated preposition fil- occurring before coronal consonant d (e.g. fid-dar, fid-dlam).",
         "mt": "Għamla assimilata tal-prepożizzjoni artikolata 'fil-' quddiem il-konsonanti xemxija d (eż. fid-dar, fid-dlam)."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: fid-",
+          "url": "https://en.wiktionary.org/wiki/fid-",
+          "note": "Attests the assimilated form before d; analyzed with the fil- family."
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 547,
+          "previous_source_form": "fid-",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "prep-fis",
@@ -7730,17 +8181,29 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 548,
-      "source_frequency_rank": 548,
-      "audit_status": "pending",
-      "audit_notes": null,
+      "audit_status": "audited",
+      "audit_notes": "Root/stem pass, batch 8 (2026-12-14): Assimilated form of fil- before s; it inherits null root and stem from the preposition + article contraction.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": null,
       "usage_notes": {
         "en": "Assimilated variant of articulated preposition fil- occurring before coronal consonant s (e.g. fis-sajf, fis-sodda, fis-sema).",
         "mt": "Għamla assimilata tal-prepożizzjoni artikolata 'fil-' quddiem il-konsonanti xemxija s (eż. fis-sajf, fis-sodda, fis-sema)."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: fis-",
+          "url": "https://en.wiktionary.org/wiki/fis-",
+          "note": "Attests the assimilated form before s; analyzed with the fil- family."
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 548,
+          "previous_source_form": "fis-",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "prep-maġenb",
@@ -7749,8 +8212,8 @@
       "gender": null,
       "root_consonants": "ġ-n-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv1v23",
+      "morph_pattern": "mvC1vC2C3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -7873,7 +8336,7 @@
       "pos": "preposition",
       "gender": null,
       "root_consonants": null,
-      "stem": null,
+      "stem": "-lok-",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
@@ -7886,8 +8349,33 @@
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/; https://en.wiktionary.org/wiki/minflok; https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Afro-Asiatic/Semitic/Maltese%2C%20Teach%20Yourself%20%28Aquilina%29.pdf#page=54",
       "source_publisher": "1000mostcommonwords.com; Wiktionary; Aquilina",
-      "etymology_chain": [],
-      "etymology_notes": "Wiktionary analyzes minflok as a univerbation of minn + flok. It functions as a preposition meaning “instead of” and takes pronominal suffixes.",
+      "etymology_chain": [
+        {
+          "relationship": "Compound of",
+          "language": "Maltese",
+          "term": "minn + flok",
+          "definition": "from + in place of"
+        },
+        {
+          "relationship": "Compound of",
+          "language": "Maltese",
+          "term": "f’ + lok",
+          "definition": "in + place"
+        },
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "locu",
+          "definition": "place"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "locus",
+          "definition": "place"
+        }
+      ],
+      "etymology_notes": "Maltese minn + flok, with flok from f’ + lok. Only lok continues Sicilian locu, from Latin locus.",
       "definitions": [
         {
           "text_en": "instead of, in place of",
@@ -7903,7 +8391,8 @@
       ],
       "usage_examples": [],
       "related_entries": [
-        "prep-minn"
+        "prep-minn",
+        "n-lok"
       ],
       "alternative_forms": [],
       "phonetics": [
@@ -7959,8 +8448,8 @@
       "numeral_distributive": null,
       "rank": 376,
       "source_frequency_rank": 376,
-      "audit_status": "needs_review",
-      "audit_notes": "Reclassified from noun to preposition: minfloku is the third-person masculine singular pronominal form of minflok, not a noun. The raw source form and rank 376 are preserved. Wiktionary lists the full pronominal paradigm, and Aquilina describes minflok/flok with pronominal suffixes. The present DONE record consolidates the ranked form under the canonical lemma; the complete suffix set is recorded in pronominal_forms.",
+      "audit_status": "audited",
+      "audit_notes": "Reclassified from noun to preposition: minfloku is the third-person masculine singular pronominal form of minflok, not a noun. The raw source form and rank 376 are preserved. Wiktionary lists the full pronominal paradigm, and Aquilina describes minflok/flok with pronominal suffixes. The present DONE record consolidates the ranked form under the canonical lemma; the complete suffix set is recorded in pronominal_forms.\n\nHuman root/stem review 7/55 (2026-12-14), approved. Family stem -lok- with fused prepositions min- and f- indexed for search.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Prepositions & Spatial Relators",
       "theme_id": "prepositions",
       "pronominal_forms": {
@@ -7980,24 +8469,36 @@
         {
           "title": "Wiktionary: minflok",
           "url": "https://en.wiktionary.org/wiki/minflok",
-          "note": "Lists minflok as a preposition meaning “instead of” and gives the pronominal paradigm including minfloku."
+          "note": "Analyzes minflok as univerbation of minn + flok."
         },
         {
           "title": "Aquilina, Teach Yourself Maltese, p. 54",
           "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Afro-Asiatic/Semitic/Maltese%2C%20Teach%20Yourself%20%28Aquilina%29.pdf#page=54",
           "note": "Identifies minflok/flok as a preposition that combines with pronominal suffixes."
+        },
+        {
+          "title": "Wiktionary: flok",
+          "url": "https://en.wiktionary.org/wiki/flok",
+          "note": "Analyzes flok as univerbation of f’ + lok and traces lok to Sicilian locu, from Latin locus."
         }
       ],
       "source_form": "minfloku",
-      "source_rank_mappings": [
+      "source_rank_mappings": [],
+      "stem_affixes": [
         {
-          "rank": 376,
-          "source_form": "minfloku",
-          "source_file": "nouns_abstract_cognition.json",
-          "source_pos": "noun",
-          "note": "Raw source POS was noun; source form is the third-person masculine singular pronominal form of minflok."
+          "affix": "min-",
+          "position": "prefix",
+          "source_form": "minflok",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "f-",
+          "position": "prefix",
+          "source_form": "minflok",
+          "analysis_status": "human_review"
         }
-      ]
+      ],
+      "stem_affix_review": "human_review"
     },
     {
       "rank": 613,
@@ -8006,10 +8507,10 @@
       "headword": "ħlief",
       "pos": "preposition",
       "gender": null,
-      "root_consonants": null,
+      "root_consonants": "ħ-l-f",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12ie3",
+      "morph_pattern": "C1C2ieC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -8041,7 +8542,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Reclassified from noun to preposition. Aquilina lists ħlief under Maltese prepositions with the meaning “except; save that”. Rank 613 and source form are preserved.",
+      "audit_notes": "Reclassified from noun to preposition. Aquilina lists ħlief under Maltese prepositions with the meaning “except; save that”. Rank 613 and source form are preserved.\n\nRoot/stem pass, batch 8 (2026-12-14): Assigned root ħ-l-f, as explicitly listed for ħlief in Wiktionary; stem remains null under the Semitic-versus-Zokk rule.",
       "theme": "Prepositions",
       "theme_id": "prepositions",
       "source_form": "ħlief",
@@ -8052,6 +8553,11 @@
           "title": "Aquilina, Maltese: Teach Yourself, “Maltese — Prepositions”",
           "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Afro-Asiatic/Semitic/Maltese%2C%20Teach%20Yourself%20%28Aquilina%29.pdf#page=58",
           "note": "Lists għajr or ħlief as prepositions meaning “except” and “save that”."
+        },
+        {
+          "title": "Wiktionary: ħlief",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7lief",
+          "note": "Lists the root ħ-l-f and inheritance from Arabic خِلاف (ḵilāf)."
         }
       ]
     },

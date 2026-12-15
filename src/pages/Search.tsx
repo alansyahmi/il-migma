@@ -61,6 +61,7 @@ interface Filters {
     pos: string;
     rootType: string;
     source: string;
+    pluralType: '' | 'broken' | 'sound' | 'both';
     searchLemma: boolean;
     searchWordForms: boolean;
     searchEnglishGloss: boolean;
@@ -73,6 +74,7 @@ const DEFAULT_FILTERS: Filters = {
     pos: '',
     rootType: '',
     source: '',
+    pluralType: '',
     searchLemma: false,
     searchWordForms: false,
     searchEnglishGloss: false,
@@ -477,7 +479,7 @@ export function Search() {
         ...getOptions('verb_class', mode, language)
     ], [getOptions, mode, language, term]);
 
-    const isSearchPerformed = searchParams.has('q') || searchParams.has('pos') || searchParams.has('type') || searchParams.has('noun_type') || searchParams.has('source') || searchParams.has('source_language') || searchParams.has('suffix') || searchParams.has('gender') || searchParams.has('form') || searchParams.has('pattern');
+    const isSearchPerformed = searchParams.has('q') || searchParams.has('pos') || searchParams.has('type') || searchParams.has('noun_type') || searchParams.has('source') || searchParams.has('source_language') || searchParams.has('suffix') || searchParams.has('gender') || searchParams.has('form') || searchParams.has('pattern') || searchParams.has('plural_type');
     const submitted = searchParams.get('q') ?? '';
     const suggestionQuery = query.trim();
 
@@ -498,9 +500,13 @@ export function Search() {
             const suffix = searchParams.get('suffix') || undefined;
             const suffixKind = searchParams.get('suffix_kind') || undefined;
             const gender = searchParams.get('gender') || undefined;
+            const pluralType = (searchParams.get('plural_type') || undefined) as 'broken' | 'sound' | 'both' | undefined;
             const v = searchParams.get('v') || undefined;
             const pattern = searchParams.get('pattern') || undefined;
             const forms = readMultiValueParams(searchParams, 'form');
+            const searchLemma = searchParams.get('lemma') === 'true';
+            const searchWordForms = searchParams.get('word_forms') === 'true';
+            const searchEnglishGloss = searchParams.get('gloss') === 'true';
             const pending = searchParams.get('pending') === 'true' || searchParams.get('pending') === null; // default to true if not present to match DEFAULT_FILTERS
             const suggested = searchParams.get('suggested') === 'true';
             const limit = Number(searchParams.get('limit') ?? DEFAULT_FILTERS.maxResults);
@@ -517,12 +523,16 @@ export function Search() {
                     suffix,
                     suffix_kind: suffixKind as 'nominal' | 'derivational' | undefined,
                     gender,
+                    pluralType,
                     limit,
                     offset,
                     random,
                     v,
                     pattern,
                     forms: forms.length > 0 ? forms : undefined,
+                    searchLemma,
+                    searchWordForms,
+                    searchEnglishGloss,
                     includePending: pending,
                     includeSuggested: suggested,
                     signal: controller.signal,
@@ -737,9 +747,27 @@ export function Search() {
         if (searchParams.has('pos')) f.pos = searchParams.get('pos')!;
         if (searchParams.has('type')) f.rootType = searchParams.get('type')!;
         if (searchParams.has('source')) f.source = searchParams.get('source')!;
+        if (searchParams.has('plural_type')) f.pluralType = searchParams.get('plural_type') as Filters['pluralType'];
         if (searchParams.has('limit')) f.maxResults = searchParams.get('limit')!;
+        f.searchLemma = searchParams.get('lemma') === 'true';
+        f.searchWordForms = searchParams.get('word_forms') === 'true';
+        f.searchEnglishGloss = searchParams.get('gloss') === 'true';
+        f.includeSuggested = searchParams.get('suggested') === 'true';
+        f.includePending = searchParams.get('pending') !== 'false';
         return f;
     });
+
+    useEffect(() => {
+        setFilters(f => ({
+            ...f,
+            pluralType: (searchParams.get('plural_type') || '') as Filters['pluralType'],
+            searchLemma: searchParams.get('lemma') === 'true',
+            searchWordForms: searchParams.get('word_forms') === 'true',
+            searchEnglishGloss: searchParams.get('gloss') === 'true',
+            includeSuggested: searchParams.get('suggested') === 'true',
+            includePending: searchParams.get('pending') !== 'false',
+        }));
+    }, [searchParams]);
 
     useEffect(() => {
         const q = searchParams.get('q') ?? '';
@@ -759,6 +787,12 @@ export function Search() {
         if (filters.pos) params.pos = filters.pos;
         if (filters.rootType) params.type = filters.rootType;
         if (filters.source) params.source = filters.source;
+        if (filters.pluralType) params.plural_type = filters.pluralType;
+        if (filters.searchLemma) params.lemma = 'true';
+        if (filters.searchWordForms) params.word_forms = 'true';
+        if (filters.searchEnglishGloss) params.gloss = 'true';
+        if (filters.includeSuggested) params.suggested = 'true';
+        params.pending = filters.includePending ? 'true' : 'false';
         const sourceLanguage = searchParams.get('source_language') || '';
         if (sourceLanguage) params.source_language = sourceLanguage;
         const suffix = searchParams.get('suffix') || '';
@@ -797,8 +831,12 @@ export function Search() {
                 const suffix = searchParams.get('suffix') || undefined;
                 const suffixKind = searchParams.get('suffix_kind') || undefined;
                 const gender = searchParams.get('gender') || undefined;
+                const pluralType = (searchParams.get('plural_type') || undefined) as 'broken' | 'sound' | 'both' | undefined;
                 const v = searchParams.get('v') || undefined;
                 const forms = readMultiValueParams(searchParams, 'form');
+                const searchLemma = searchParams.get('lemma') === 'true';
+                const searchWordForms = searchParams.get('word_forms') === 'true';
+                const searchEnglishGloss = searchParams.get('gloss') === 'true';
                 const pending = searchParams.get('pending') === 'true' || searchParams.get('pending') === null;
                 const suggested = searchParams.get('suggested') === 'true';
 
@@ -811,10 +849,14 @@ export function Search() {
                     suffix,
                     suffix_kind: suffixKind as 'nominal' | 'derivational' | undefined,
                     gender,
+                    pluralType,
                     limit: 3,
                     offset: 0,
                     v,
                     forms: forms.length > 0 ? forms : undefined,
+                    searchLemma,
+                    searchWordForms,
+                    searchEnglishGloss,
                     includePending: pending,
                     includeSuggested: suggested,
                     signal: controller.signal,
@@ -1089,6 +1131,18 @@ export function Search() {
                                     { value: 'mayer2013', label: 'Mayer (2013)' },
                                     { value: 'borg1997', label: 'Borg & Azzopardi-Alexander (1997)' },
                                     { value: 'maltese-academy', label: term('maltese-academy') },
+                                ]}
+                            />
+
+                            <FilterSelect
+                                label={term('plural-type')}
+                                value={filters.pluralType}
+                                onChange={v => setFilter('pluralType', v as Filters['pluralType'])}
+                                options={[
+                                    { value: '', label: term('all') },
+                                    { value: 'broken', label: term('plural-type-broken') },
+                                    { value: 'sound', label: term('plural-type-sound') },
+                                    { value: 'both', label: term('plural-type-both') },
                                 ]}
                             />
 

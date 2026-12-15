@@ -10,8 +10,8 @@
       "gender": null,
       "root_consonants": "d-q-q",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -76,12 +76,7 @@
       "audit_status": "verified",
       "theme": "Miscellaneous Remnants",
       "theme_id": "misc_remnants",
-      "source_rank_mappings": [
-        {
-          "source_form": "daqqa",
-          "rank": 625
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 625,
       "source_frequency_rank": 625,
       "source_form": "daqqa",
@@ -167,8 +162,8 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
-        "vowel_set_pl": null,
+        "vowel_set_sg": "a--",
+        "vowel_set_pl": "a-ie",
         "form_plural_pattern": "-iet",
         "morph_pattern": "C1vC2C2a"
       },
@@ -248,7 +243,7 @@
         ],
         "is_collective": 0,
         "is_singulative": 0,
-        "vowel_set_sg": null,
+        "vowel_set_sg": "i-ie",
         "vowel_set_pl": null,
         "form_plural_pattern": "-at",
         "morph_pattern": "C1vC2C2ieC3a"
@@ -261,38 +256,34 @@
       "audit_status": "verified",
       "theme": "Miscellaneous Remnants",
       "theme_id": "misc_remnants",
-      "source_rank_mappings": [
-        {
-          "source_form": "nixxiegħa",
-          "rank": 822
-        }
-      ],
+      "source_rank_mappings": [],
       "rank": 822,
       "source_frequency_rank": 822,
       "source_form": "nixxiegħa",
-      "audit_notes": "Raw nouns_time_calendar rank 822 (nixxiegħa) mapped here. Raw spring/stream sense maps to the existing canonical noun.",
+      "audit_notes": "Raw nouns_time_calendar rank 822 (nixxiegħa) mapped here. Raw spring/stream sense maps to the existing canonical noun.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=i-i-a. Sets are inferred from the recorded forms.",
       "plural_forms": [
         {
           "form": "nixxigħat",
           "pattern": "-at"
         }
       ],
-      "plural_form": null
+      "plural_form": null,
+      "vowel_set_pl": "i-i-a"
     },
     {
-      "id": "v-bered",
-      "headword": "bered",
+      "id": "v-bired",
+      "headword": "bired",
       "pos": "verb",
       "gender": null,
       "root_consonants": "b-r-d",
       "stem": null,
-      "cv_pattern": "1e2e3",
-      "morph_pattern": "C1eC2eC3",
+      "cv_pattern": "1i2e3",
+      "morph_pattern": "C1iC2eC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
       "source_id": "src-wiktionary",
-      "source_citation": "Wiktionary: bered",
+      "source_citation": "Wiktionary: bired (https://en.wiktionary.org/wiki/bired); P. P. Saydon, “The Vocalization of the Verb in Maltese,” Orbis VII (1958), pp. 168–82.",
       "source_title": "Wiktionary",
       "source_year": null,
       "source_page": null,
@@ -324,13 +315,13 @@
         }
       ],
       "usage_notes": {
-        "mt": "Verb qawwi tat-Tieni Koniugazzjoni (imperattiv: 'ibred', imperfett: 'jibred').",
+        "mt": "Verb qawwi tal-Forma I (imperfett: 'jibred', imperattiv: 'ibred').",
         "en": "Strong Form I verb (imperfect 'jibred', imperative 'ibred')."
       },
       "phonetics": [
         {
           "dialect": "Standard",
-          "ipa": "/ˈbɛ.rɛt/",
+          "ipa": "/ˈbɪ.rɛt/",
           "notes": null
         }
       ],
@@ -339,19 +330,25 @@
         "class": "strong",
         "weak_class": null,
         "transitivity": "intransitive",
-        "perfective_3sgm": "bered",
+        "perfective_3sgm": "bired",
         "imperfective_3sgm": "jibred",
         "verbal_noun": "bard",
-        "vowel_set_perf": "e-e",
+        "vowel_set_perf": "i-e",
         "vowel_set_impf": "i-e",
-        "vowel_set_impv": "i-e"
+        "vowel_set_impv": "i-e",
+        "imperative_sg": "ibred"
       },
       "alternative_forms": [],
       "related_entries": [],
       "tags": [],
       "audit_status": "verified",
       "theme": "Miscellaneous Remnants",
-      "theme_id": "misc_remnants"
+      "theme_id": "misc_remnants",
+      "audit_notes": "Corrected the mistaken lemma spelling bered to attested bired. Wiktionary and Saydon (1958) record bired, jibred; updated the Form I pattern, IPA, and perfective vowel set accordingly.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
+      "rank": 684,
+      "source_frequency_rank": 684,
+      "source_form": "jibred",
+      "source_rank_mappings": []
     }
   ]
 }

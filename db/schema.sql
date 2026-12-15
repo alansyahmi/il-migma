@@ -107,6 +107,7 @@ CREATE TABLE IF NOT EXISTS entries (
   pos                   TEXT NOT NULL,
   gender                TEXT CHECK(gender IN ('masculine','feminine','common','neutral')),
   root_consonants       TEXT,
+  root_id               TEXT REFERENCES roots(id) ON UPDATE CASCADE ON DELETE RESTRICT,
   stem                  TEXT,
   is_loanword           BOOLEAN NOT NULL DEFAULT false,
   is_inflectable        BOOLEAN NOT NULL DEFAULT false,
@@ -121,6 +122,9 @@ CREATE TABLE IF NOT EXISTS entries (
   etymology_notes       TEXT,
   usage_notes           TEXT, -- JSON object { en, mt } or string
   morphological_form_metadata TEXT, -- JSON array of per-derived-form tags and nuance
+  stem_affixes          TEXT, -- JSON array of searchable stem affixes
+  stem_affix_review     TEXT,
+  refinement_metadata  TEXT, -- JSON source mappings, attestations and audit history
   definitions           TEXT NOT NULL DEFAULT '[]', -- JSON array of sense objects
   usage_examples        TEXT NOT NULL DEFAULT '[]', -- JSON array of entry-level examples
   created_at            TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now')),
@@ -131,6 +135,7 @@ CREATE INDEX IF NOT EXISTS idx_entries_headword ON entries(headword);
 CREATE INDEX IF NOT EXISTS idx_entries_pos ON entries(pos);
 CREATE INDEX IF NOT EXISTS idx_entries_gender ON entries(gender);
 CREATE INDEX IF NOT EXISTS idx_entries_root ON entries(root_consonants);
+CREATE INDEX IF NOT EXISTS idx_entries_root_id ON entries(root_id);
 CREATE INDEX IF NOT EXISTS idx_entries_created_at ON entries(created_at DESC);
 CREATE INDEX IF NOT EXISTS idx_entries_source_created ON entries(source_language, created_at DESC);
 
@@ -158,7 +163,7 @@ CREATE TABLE IF NOT EXISTS entry_relationships (
   id                TEXT PRIMARY KEY,
   entry_id          TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
   target_entry_id   TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
-  relationship_type TEXT NOT NULL CHECK(relationship_type IN ('synonym', 'antonym', 'related')),
+  relationship_type TEXT NOT NULL CHECK(relationship_type IN ('synonym', 'antonym', 'related', 'verbal_noun', 'active_participle', 'passive_participle')),
   sort_order        INTEGER NOT NULL DEFAULT 0,
   created_at        TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now')),
   UNIQUE(entry_id, target_entry_id, relationship_type)
@@ -166,6 +171,15 @@ CREATE TABLE IF NOT EXISTS entry_relationships (
 
 CREATE INDEX IF NOT EXISTS idx_relationships_entry ON entry_relationships(entry_id);
 CREATE INDEX IF NOT EXISTS idx_relationships_target ON entry_relationships(target_entry_id);
+
+-- Previous IDs remain resolvable after reviewed entry ID migrations.
+CREATE TABLE IF NOT EXISTS entry_id_aliases (
+  old_id          TEXT PRIMARY KEY,
+  entry_id        TEXT NOT NULL REFERENCES entries(id) ON UPDATE CASCADE ON DELETE RESTRICT,
+  legacy_snapshot TEXT NOT NULL,
+  created_at      TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now'))
+);
+CREATE INDEX IF NOT EXISTS idx_entry_id_aliases_entry ON entry_id_aliases(entry_id);
 
 -- ─── Alternative Forms ────────────────────────────────────────────────────
 CREATE TABLE IF NOT EXISTS alternative_forms (

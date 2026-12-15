@@ -1,4 +1,5 @@
 import { Badge } from '@/components/ui/Badge';
+import { Link } from 'react-router-dom';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { currentMorphologicalFormMetadata, getMorphologicalFormLabel, getMorphologicalFormLabelMaltese } from '@/lib/morphologicalFormMetadata';
 import type { Entry } from '@/types';
@@ -18,6 +19,13 @@ export function MorphologicalFormMetadata({ entry }: { entry: Entry }) {
                     <div key={`${row.field}-${row.form}-${index}`} className="text-xs">
                         <span className="font-medium text-black">{language === 'en' ? getMorphologicalFormLabel(row.field) : getMorphologicalFormLabelMaltese(row.field)}: </span>
                         <span className="font-serif text-sm text-[#1034A6]">{row.form}</span>
+                        {row.linked_entry_id && <Link className="ml-2 underline" to={`/entry/${encodeURIComponent(row.linked_entry_id)}`}>{t('Entry', 'Entrata')}</Link>}
+                        {row.pattern && <p>{t('Pattern', 'Wiżen')}: {row.pattern}</p>}
+                        {row.vowel_set && <p>{t('Vowel set', 'Sett tal-vokali')}: {row.vowel_set}</p>}
+                        {row.sources?.map((source, i) => <p key={i} className="text-black/60">
+                            {/^https?:\/\//i.test(source.url) ? <a href={source.url} target="_blank" rel="noreferrer" className="underline">{source.title || source.url}</a> : source.title}
+                            {source.note && ` · ${source.note}`}
+                        </p>)}
                         {row.tags.length > 0 && (
                             <span className="ml-2 inline-flex flex-wrap gap-1 align-middle">
                                 {row.tags.map(tag => <Badge key={tag} variant="tag">{tag}</Badge>)}

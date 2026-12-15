@@ -1,0 +1,2 @@
+ALTER TABLE entries ADD COLUMN root_id TEXT REFERENCES roots(id) ON UPDATE CASCADE ON DELETE RESTRICT;
+CREATE INDEX IF NOT EXISTS idx_entries_root_id ON entries(root_id);

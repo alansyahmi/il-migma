@@ -2772,7 +2772,7 @@ function NounEntryView({ entry, onRefetch }: { entry: Entry; onRefetch?: () => v
                             <div className="w-full md:w-52 shrink-0 grid grid-cols-1 min-[380px]:grid-cols-2 md:grid-cols-1 gap-y-4 gap-x-8 max-w-[340px] mb-12 md:mb-0 mx-auto md:mx-0">
                                 {rootConsonants && (
                                     <PropRow label={term('root')}>
-                                        <Link to={`/root/${rootConsonants}`} style={{ color: BLUE }} className="font-sans font-regular hover:underline">
+                                        <Link to={`/root/${entry.root_pattern_form?.root?.id || rootConsonants}`} style={{ color: BLUE }} className="font-sans font-regular hover:underline">
                                             {rootConsonants}
                                         </Link>
                                     </PropRow>
@@ -3363,11 +3363,11 @@ function VerbEntryView({ entry, onRefetch }: { entry: Entry; onRefetch?: () => v
                                     <MorphologyProvenanceRows
                                         source={entry.zokk_morphology}
                                         rootDisplayValue={rootConsonants || entry.zokk_morphology?.root || null}
-                                        rootHref={rootConsonants ? `/root/${rootConsonants}` : undefined}
+                                        rootHref={rootConsonants ? `/root/${entry.root_pattern_form?.root?.id || rootConsonants}` : undefined}
                                     />
                                 ) : rootConsonants && (
                                     <PropRow label={term('root')}>
-                                        <Link to={`/root/${rootConsonants}`} style={{ color: BLUE }} className="font-sans font-regular hover:underline">
+                                        <Link to={`/root/${entry.root_pattern_form?.root?.id || rootConsonants}`} style={{ color: BLUE }} className="font-sans font-regular hover:underline">
                                             {rootConsonants}
                                         </Link>
                                     </PropRow>
@@ -4003,7 +4003,7 @@ export function ZokkEntryView({
                                 <MorphologyProvenanceRows
                                     source={entry.zokk_morphology}
                                     rootDisplayValue={entry.root_pattern_form?.root?.consonants || entry.zokk_morphology?.root || (entry.zokk_morphology as any)?.root_consonants || null}
-                                    rootHref={entry.root_pattern_form?.root?.consonants ? `/root/${entry.root_pattern_form.root.consonants}` : undefined}
+                                    rootHref={entry.root_pattern_form?.root?.consonants ? `/root/${entry.root_pattern_form.root.id || entry.root_pattern_form.root.consonants}` : undefined}
                                     showClass
                                     showHybrid
                                 />
@@ -4699,7 +4699,7 @@ function NumeralEntryView({ entry, onRefetch }: { entry: Entry; onRefetch?: () =
                                     <MorphologyProvenanceRows
                                         source={entry.zokk_morphology}
                                         rootDisplayValue={isRomance ? null : (rootConsonants || null)}
-                                        rootHref={!isRomance && rootConsonants ? `/root/${rootConsonants}` : undefined}
+                                        rootHref={!isRomance && rootConsonants ? `/root/${entry.root_pattern_form?.root?.id || rootConsonants}` : undefined}
                                     />
                                 ) : (isRomance || stemValue) ? (
                                     <PropRow label={term('stem')}>
@@ -4709,7 +4709,7 @@ function NumeralEntryView({ entry, onRefetch }: { entry: Entry; onRefetch?: () =
                                     </PropRow>
                                 ) : rootConsonants ? (
                                     <PropRow label={term('root')}>
-                                        <Link to={`/root/${rootConsonants}`} style={{ color: BLUE }} className="font-sans font-regular hover:underline">
+                                        <Link to={`/root/${entry.root_pattern_form?.root?.id || rootConsonants}`} style={{ color: BLUE }} className="font-sans font-regular hover:underline">
                                             {rootConsonants}
                                         </Link>
                                     </PropRow>
@@ -5029,7 +5029,7 @@ function AdjectiveEntryView({ entry, onRefetch }: { entry: Entry; onRefetch?: ()
                             <div className="w-full md:w-52 shrink-0 grid grid-cols-1 min-[380px]:grid-cols-2 md:grid-cols-1 gap-y-4 gap-x-8 max-w-[340px] mx-auto md:mx-0 mb-12 md:mb-0">
                                 {rootConsonants && (
                                     <PropRow label={term('root')}>
-                                        <Link to={`/root/${rootConsonants}`} style={{ color: BLUE }} className="font-sans font-regular hover:underline">
+                                        <Link to={`/root/${entry.root_pattern_form?.root?.id || rootConsonants}`} style={{ color: BLUE }} className="font-sans font-regular hover:underline">
                                             {rootConsonants}
                                         </Link>
                                     </PropRow>
@@ -5498,7 +5498,7 @@ function ParticipleEntryView({ entry, onRefetch }: { entry: Entry; onRefetch?: (
                             <div className="w-full md:w-52 shrink-0 grid grid-cols-1 min-[380px]:grid-cols-2 md:grid-cols-1 gap-y-4 gap-x-8 max-w-[340px] mx-auto md:mx-0 md:max-w-none mb-12 md:mb-0">
                                 {rootConsonants && (
                                     <PropRow label={term('root')}>
-                                        <Link to={`/root/${rootConsonants}`} style={{ color: BLUE }} className="font-sans font-regular hover:underline">
+                                        <Link to={`/root/${entry.root_pattern_form?.root?.id || rootConsonants}`} style={{ color: BLUE }} className="font-sans font-regular hover:underline">
                                             {rootConsonants}
                                         </Link>
                                     </PropRow>
@@ -6310,7 +6310,7 @@ export function FunctionWordEntryView({
                                 )}
                                 {!stemMetadataSource && displayRoot && (
                                     <PropRow label={term('root')}>
-                                        <Link to={`/root/${displayRoot}`} style={{ color: BLUE }} className="font-sans font-regular hover:underline">
+                                        <Link to={`/root/${entry.root_pattern_form?.root?.id || displayRoot}`} style={{ color: BLUE }} className="font-sans font-regular hover:underline">
                                             {displayRoot}
                                         </Link>
                                     </PropRow>
@@ -6848,7 +6848,7 @@ export function EntryPage() {
                     onRefetch={refetch}
                     stemDisplayValue={zokk?.stem_string}
                     rootDisplayValue={rootDisplayValue}
-                    rootHref={rootDisplayValue ? `/root/${rootDisplayValue}` : undefined}
+                    rootHref={rootDisplayValue ? `/root/${entry.root_pattern_form?.root?.id || rootDisplayValue}` : undefined}
                     classType={zokk?.class_type}
                     isHybrid={zokk?.is_hybrid}
                 />

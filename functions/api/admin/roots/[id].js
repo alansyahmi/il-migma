@@ -186,30 +186,33 @@ export async function onRequestPut({ request, env, params }) {
                 return json({ error: 'No fields to update' }, 400);
             }
 
+            const updates = [];
             if (isRenaming) {
-                try {
-                    const colNames = allColumns.filter(name => name !== 'id');
-
-                    await client.execute({
+                const colNames = allColumns.filter(name => name !== 'id');
+                updates.push(
+                    {
                         sql: `INSERT INTO roots (id, ${colNames.join(', ')}) SELECT ?, ${colNames.join(', ')} FROM roots WHERE id = ?`,
-                        args: [newId, oldId]
-                    });
-
-                    // Update child tables
-                    await client.execute({ sql: `UPDATE root_pattern_forms SET root_id = ? WHERE root_id = ?`, args: [newId, oldId] });
-                    await client.execute({ sql: `DELETE FROM roots WHERE id = ?`, args: [oldId] });
-                    targetId = newId;
-                } catch (e) {
-                    return json({ error: 'Failed to rename ID: ' + e.message }, 400);
-                }
+                        args: [newId, oldId],
+                    },
+                    { sql: 'UPDATE root_pattern_forms SET root_id = ? WHERE root_id = ?', args: [newId, oldId] },
+                    { sql: 'UPDATE entries SET root_id = ? WHERE root_id = ?', args: [newId, oldId] },
+                    { sql: 'DELETE FROM roots WHERE id = ?', args: [oldId] },
+                );
+                targetId = newId;
             }
-
             if (setClauses.length > 1) {
-                await client.execute({
+                updates.push({
                     sql: `UPDATE roots SET ${setClauses.join(', ')} WHERE id = ?`,
                     args: [...args, targetId],
                 });
             }
+            if (typeof body.consonants === 'string' && body.consonants.trim().toLowerCase().normalize('NFC') !== existingRes.rows[0].consonants) {
+                updates.push({
+                    sql: 'UPDATE entries SET root_consonants = (SELECT consonants FROM roots WHERE id = ?) WHERE root_id = ?',
+                    args: [targetId, targetId],
+                });
+            }
+            await client.batch(updates, 'write');
         } else {
             // Virtual root promotion: insert new root record into roots table
             const consonantsVal = String(body.consonants || decodedId).trim().toLowerCase().normalize('NFC');
@@ -295,12 +298,12 @@ export async function onRequestPut({ request, env, params }) {
                 const targetData = targetRes.rows[0];
                 let targetList = targetData[relType] ? (typeof targetData[relType] === 'string' ? JSON.parse(targetData[relType]) : targetData[relType]) : [];
 
-                const exists = targetList.some(item => item.id === currentId || item.id === currentConsonants || item.headword === currentConsonants);
+                const exists = targetList.some(item => (item.id || item.headword) === currentId);
 
                 if (isAdding && !exists) {
                     targetList.push({ id: currentId || currentConsonants, headword: currentConsonants, pos: 'ROOT', gloss_en: currentGloss.en, gloss_mt: currentGloss.mt });
                 } else if (!isAdding && exists) {
-                    targetList = targetList.filter(item => item.id !== currentId && item.id !== currentConsonants && item.headword !== currentConsonants);
+                    targetList = targetList.filter(item => (item.id || item.headword) !== currentId);
                 } else {
                     return; // No change needed
                 }

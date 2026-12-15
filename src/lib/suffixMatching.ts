@@ -292,6 +292,20 @@ export function resolveSuffixEntryMatch(
     const normalizedSuffix = normalizeSuffixKey(suffix);
     if (!normalizedSuffix) return null;
 
+    if (kind === 'derivational') {
+        const affixes = entry.stem_affixes;
+        if (Array.isArray(affixes)) {
+            const match = affixes.find(item => item && typeof item === 'object'
+                && item.position === 'suffix' && normalizeSuffixKey(item.affix) === normalizedSuffix);
+            if (match) return {
+                role: 'derivational',
+                displayValue: String(match.affix),
+                sourceField: 'stem_affixes',
+                matchedSuffix: normalizedSuffix,
+            };
+        }
+    }
+
     const matchers = kind === 'derivational' ? DERIVATIONAL_MATCHERS : NOMINAL_MATCHERS;
 
     for (const matcher of matchers) {

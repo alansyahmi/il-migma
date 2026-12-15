@@ -1,0 +1,1615 @@
+diff --git a/scripts/push-done-entries.mjs b/scripts/push-done-entries.mjs
+index c6a67cc..a564046 100644
+--- a/scripts/push-done-entries.mjs
++++ b/scripts/push-done-entries.mjs
+@@ -2,6 +2,11 @@ import fs from 'node:fs';
+ import path from 'node:path';
+ import { execSync } from 'node:child_process';
+ import { createClient } from '@libsql/client';
++import { resolvePushAdjectiveMorphology } from './push-adjective-morphology.mjs';
++import { REQUIRED_REFINEMENT_COLUMNS, REFINED_ROOTS } from './push-refinement-metadata.mjs';
++import { buildPushEntryRecord } from './push-entry-record.mjs';
++import { mergePhonetic, mergeAlternative, mergeRelationship } from './push-merge-collections.mjs';
++import { findEntryReferences, migrateReviewedEntryIds, validateEntryIdMigration } from './migrate-reviewed-entry-ids.mjs';
+ 
+ /**
+  * scripts/push-done-entries.mjs
+@@ -60,9 +65,17 @@ const idsArgValues = args
+ const filterIdsSet = idsArgValues.length > 0 ? new Set(idsArgValues) : null;
+ const isChangedOnly = args.includes('--changed');
+ const isVerbose = args.includes('--verbose') || args.includes('-v');
++const idMigrations = JSON.parse(fs.readFileSync(new URL('./entry-id-migrations.json', import.meta.url), 'utf8'));
++const relationshipRemovals = JSON.parse(fs.readFileSync(new URL('./reviewed-relationship-removals.json', import.meta.url), 'utf8'));
+ 
+ // ── 3. Load Target Category JSON Files ────────────────────────────────────────
+ const CATEGORY_FILES = [
++    ...[
++        'adj_dimensions_physical', 'adj_quality_evaluation',
++        'nouns_abstract_cognition', 'nouns_body_anatomy', 'nouns_built_environment',
++        'nouns_fauna_flora', 'nouns_food_agriculture', 'nouns_nature_geography',
++        'nouns_objects_materials', 'nouns_people_society', 'nouns_time_calendar'
++    ].map(id => ({ id, path: `docs/1000-words-categories/DONE_${id}.json` })),
+     { id: 'pronouns_determiners', path: 'docs/1000-words-categories/DONE_pronouns_determiners.json' },
+     { id: 'prepositions', path: 'docs/1000-words-categories/DONE_prepositions.json' },
+     { id: 'conjunctions', path: 'docs/1000-words-categories/DONE_conjunctions.json' },
+@@ -91,6 +104,7 @@ if (selectedFiles.length === 0) {
+ }
+ 
+ const allEntries = [];
++const heldEntries = [];
+ for (const fileCfg of selectedFiles) {
+     const fullPath = path.resolve(process.cwd(), fileCfg.path);
+     if (!fs.existsSync(fullPath)) {
+@@ -122,6 +136,10 @@ for (const fileCfg of selectedFiles) {
+     if (entries.length === 0) continue;
+ 
+     for (const e of entries) {
++        if (e.import_hold) {
++            heldEntries.push({ id: e.id, reason: e.import_hold_reason || 'Pending review' });
++            continue;
++        }
+         allEntries.push({ ...e, _sourceCategory: fileCfg.id });
+     }
+     console.log(`📁 Loaded ${entries.length} entries from ${fileCfg.path}`);
+@@ -141,6 +159,9 @@ if (allEntries.length === 0) {
+ }
+ 
+ console.log(`\n📊 Total entries queued for sync: ${allEntries.length}`);
++if (heldEntries.length) {
++    console.log(`   • Held for review: ${heldEntries.map(e => `${e.id} (${e.reason})`).join('; ')}`);
++}
+ 
+ // ── 4. Main Minimal-Read Push Execution ───────────────────────────────────────
+ async function run() {
+@@ -156,6 +177,7 @@ async function run() {
+     console.log(`\n🔌 Connected to Turso endpoint: ${TURSO_URL.replace(/:[^:]*@/, ':***@').slice(0, 35)}...`);
+ 
+     const allEntryIds = new Set(allEntries.map(e => e.id));
++    const selectedRelationshipRemovals = relationshipRemovals.filter(r => allEntryIds.has(r.entry_id));
+ 
+     // ── STEP 1: Verify live schema & column sets ─────────────────────────────
+     console.log('\n🔎 Step 1: Introspecting live table constraints & columns...');
+@@ -163,7 +185,7 @@ async function run() {
+     totalReadQueries++;
+     totalRowsRead += schemaRes.rows.length;
+     const tableSql = String(schemaRes.rows[0]?.sql || '');
+-    const allowsCommonGender = tableSql.includes('common');
++    const allowsCommonGender = !/CHECK\s*\([^)]*gender\s+IN\s*\(/i.test(tableSql) || tableSql.includes("'common'");
+     const relationshipSchemaRes = await client.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name='entry_relationships'");
+     totalReadQueries++;
+     totalRowsRead += relationshipSchemaRes.rows.length;
+@@ -184,7 +206,7 @@ async function run() {
+         || hasLegacyRelationshipTypeCheck
+         || !['id', 'entry_id', 'target_entry_id', 'relationship_type', 'sort_order', 'created_at'].every(column => relationshipCols.has(column));
+ 
+-    const entryCols = await getTableColumns('entries');
++    let entryCols = await getTableColumns('entries');
+     const verbCols = await getTableColumns('verb_morphology');
+     const nounCols = await getTableColumns('noun_morphology');
+     const adjCols = await getTableColumns('adj_morphology');
+@@ -244,7 +266,6 @@ async function run() {
+ 
+     const allLookupIds = Array.from(new Set([...candidateIds, ...allTargetIds]));
+     const existingById = new Map();
+-    const existingByHeadwordPos = new Map();
+ 
+     // Chunk lookups into chunks of 100 to stay well under SQLite parameter limits
+     const CHUNK_SIZE = 90;
+@@ -260,16 +281,37 @@ async function run() {
+ 
+         for (const row of prefetchRes.rows) {
+             existingById.set(row.id, row.id);
+-            if (row.headword && row.pos) {
+-                const key = `${String(row.headword).toLowerCase().trim()}::${String(row.pos).toLowerCase().trim()}`;
+-                existingByHeadwordPos.set(key, row.id);
+-            }
+         }
+     }
+ 
+     console.log(`   ✓ Prefetched lookups in ${Math.ceil(allLookupIds.length / CHUNK_SIZE)} queries.`);
+     console.log(`   ✓ Matched ${existingById.size} existing entry/target records.`);
+ 
++    const selectedMigrations = idMigrations.filter(m => allEntryIds.has(m.new_id));
++    const plannedMigrations = [];
++    const migrationConflicts = [];
++    for (let i = 0; i < selectedMigrations.length; i += 80) {
++        const chunk = selectedMigrations.slice(i, i + 80);
++        const ids = chunk.flatMap(m => [m.old_id, m.new_id]);
++        const result = await client.execute({
++            sql: `SELECT id, headword, pos, definitions FROM entries WHERE id IN (${ids.map(() => '?').join(',')})`,
++            args: ids,
++        });
++        totalReadQueries++;
++        totalRowsRead += result.rows.length;
++        const rows = new Map(result.rows.map(row => [row.id, row]));
++        for (const m of chunk) {
++            if (!rows.has(m.old_id) && rows.has(m.new_id)) continue;
++            try {
++                validateEntryIdMigration(m, rows.get(m.old_id), rows.get(m.new_id));
++                plannedMigrations.push(m);
++                existingById.set(m.new_id, m.new_id);
++            } catch {
++                migrationConflicts.push(m);
++            }
++        }
++    }
++
+     const unresolvedRelationshipTargets = [];
+     for (const entry of allEntries) {
+         for (const relation of Array.isArray(entry.related_entries) ? entry.related_entries : []) {
+@@ -302,8 +344,8 @@ async function run() {
+ 
+     for (const entry of allEntries) {
+         const normPos = String(entry.pos || '').toLowerCase().trim();
+-        const headwordKey = `${String(entry.headword).toLowerCase().trim()}::${normPos}`;
+-        const existingId = existingById.get(entry.id) || existingByHeadwordPos.get(headwordKey) || null;
++        // IDs distinguish homographs and dedicated participle and verbal-noun entries.
++        const existingId = existingById.get(entry.id) || null;
+         const action = existingId ? 'UPDATE' : 'INSERT';
+         if (action === 'INSERT') insertCount++;
+         else updateCount++;
+@@ -322,7 +364,35 @@ async function run() {
+     console.log(`   • Total Entries: ${allEntries.length}`);
+     console.log(`   • Existing to UPDATE: ${updateCount}`);
+     console.log(`   • New to INSERT: ${insertCount}`);
++    console.log(`   • Legacy IDs to migrate with aliases: ${plannedMigrations.length}`);
++    console.log(`   • Legacy ID conflicts: ${migrationConflicts.length}`);
++    const missingColumns = REQUIRED_REFINEMENT_COLUMNS.filter(column => !entryCols.has(column));
++    const rootRows = await client.execute('SELECT id FROM roots');
++    totalReadQueries++;
++    totalRowsRead += rootRows.rows.length;
++    const existingRoots = new Set(rootRows.rows.map(row => String(row.id)));
++    const requiredRoots = new Set(allEntries.map(entry => entry.root_id).filter(Boolean));
++    const missingRoots = [...requiredRoots].filter(id => !existingRoots.has(id));
++    const unseededRoots = missingRoots.filter(id => !REFINED_ROOTS[id]);
++    console.log(`   • Missing refinement columns: ${missingColumns.join(', ') || 'none'}`);
++    console.log(`   • Missing explicit roots: ${missingRoots.join(', ') || 'none'}`);
+     console.log(`   • Total Read Queries Used: ${totalReadQueries} (${totalRowsRead} rows read total!)`);
++    for (const removal of selectedRelationshipRemovals) {
++        if (!relationshipTableExists) continue;
++        if (!['id', 'entry_id', 'target_entry_id', 'relationship_type'].every(column => relationshipCols.has(column))) {
++            throw new Error('The relationship schema needs review before applying a recorded removal.');
++        }
++        const result = await client.execute({
++            sql: 'SELECT id, entry_id, target_entry_id, relationship_type FROM entry_relationships WHERE id = ? OR (entry_id = ? AND target_entry_id = ? AND relationship_type = ?)',
++            args: [removal.id, removal.entry_id, removal.target_entry_id, removal.relationship_type],
++        });
++        if (result.rows.some(row => row.id !== removal.id || row.entry_id !== removal.entry_id ||
++            row.target_entry_id !== removal.target_entry_id || row.relationship_type !== removal.relationship_type)) {
++            throw new Error(`Reviewed relationship changed: ${removal.id}`);
++        }
++        removal.present = result.rows.length > 0;
++    }
++    console.log(`   • Reviewed relationships to remove: ${selectedRelationshipRemovals.filter(r => r.present).length}`);
+ 
+     if (isDryRun) {
+         console.log('\n🟡 DRY RUN MODE (No changes written to database)');
+@@ -341,6 +411,38 @@ async function run() {
+     if (unresolvedRelationshipTargets.length > 0) {
+         throw new Error('Refusing to push entries while relationship targets are unresolved. Add the target entries or correct the IDs first.');
+     }
++    if (migrationConflicts.length) {
++        throw new Error(`Legacy ID migrations need review: ${migrationConflicts.map(m => m.old_id).join(', ')}`);
++    }
++    if (unseededRoots.length > 0) {
++        throw new Error(`Missing root records without reviewed seeds: ${unseededRoots.join(', ')}`);
++    }
++
++    // Additive schema changes retain existing data and are only made during an explicit execute.
++    if (missingColumns.length || missingRoots.length) {
++        const schemaTx = await client.transaction('write');
++        try {
++            for (const column of missingColumns) {
++                const type = column === 'root_id' ? 'TEXT REFERENCES roots(id) ON UPDATE CASCADE ON DELETE RESTRICT' : 'TEXT';
++                await schemaTx.execute(`ALTER TABLE entries ADD COLUMN ${column} ${type}`);
++            }
++            if (missingColumns.includes('root_id')) {
++                await schemaTx.execute('CREATE INDEX IF NOT EXISTS idx_entries_root_id ON entries(root_id)');
++            }
++            for (const id of missingRoots) {
++                const root = REFINED_ROOTS[id];
++                await schemaTx.execute({
++                    sql: 'INSERT INTO roots (id, consonants, consonant_array, strength, weak_class, gloss, source, notes) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
++                    args: [id, root.consonants, JSON.stringify(root.radicals), root.strength, root.weakClass, JSON.stringify(root.gloss), root.source, root.notes],
++                });
++            }
++            await schemaTx.commit();
++            entryCols = await getTableColumns('entries');
++        } catch (error) {
++            await schemaTx.rollback();
++            throw error;
++        }
++    }
+ 
+     if (requiresMorphologyRelationshipMigration) {
+         const idExpr = relationshipCols.has('id')
+@@ -365,7 +467,7 @@ async function run() {
+             `);
+             if (relationshipTableExists) {
+                 await migrationTx.execute(`
+-                    INSERT OR IGNORE INTO entry_relationships_morphology_migration
++                INSERT INTO entry_relationships_morphology_migration
+                         (id, entry_id, target_entry_id, relationship_type, sort_order, created_at)
+                     SELECT ${idExpr}, entry_id, target_entry_id, relationship_type, ${orderExpr}, ${createdExpr}
+                     FROM entry_relationships
+@@ -373,6 +475,8 @@ async function run() {
+                 await migrationTx.execute('DROP TABLE entry_relationships');
+             }
+             await migrationTx.execute('ALTER TABLE entry_relationships_morphology_migration RENAME TO entry_relationships');
++            await migrationTx.execute('CREATE INDEX IF NOT EXISTS idx_relationships_entry ON entry_relationships(entry_id)');
++            await migrationTx.execute('CREATE INDEX IF NOT EXISTS idx_relationships_target ON entry_relationships(target_entry_id)');
+             await migrationTx.commit();
+             totalWriteQueries += relationshipTableExists ? 4 : 2;
+             console.log('   ✓ Migrated entry_relationships to preserve morphology relationship types.');
+@@ -383,6 +487,18 @@ async function run() {
+     }
+ 
+     // ── STEP 4: Apply Writes in Efficient Transactions ────────────────────────
++    if (plannedMigrations.length) {
++        const references = await findEntryReferences(client);
++        const migrationTx = await client.transaction('write');
++        try {
++            await migrateReviewedEntryIds(migrationTx, plannedMigrations, references);
++            await migrationTx.commit();
++        } catch (error) {
++            await migrationTx.rollback();
++            throw error;
++        }
++    }
++
+     console.log('\n🚀 Step 4: Applying writes to Turso database in batches of 50...');
+     const startTime = Date.now();
+     let appliedCount = 0;
+@@ -421,19 +537,10 @@ async function run() {
+                     existingSourceIds.add(sourceId);
+                 }
+ 
+-                // Serialize JSON fields
+-                const defsJson = JSON.stringify(e.definitions || []);
+-                const etymJson = e.etymology_chain ? JSON.stringify(e.etymology_chain) : null;
+-                const exJson = JSON.stringify(e.usage_examples || []);
+-                const usageNotesJson = e.usage_notes ? (typeof e.usage_notes === 'object' ? JSON.stringify(e.usage_notes) : String(e.usage_notes)) : null;
+-                const morphologicalFormMetadataJson = e.morphological_form_metadata?.length
+-                    ? JSON.stringify(e.morphological_form_metadata)
+-                    : null;
+-                const zokkMorphJson = e.zokk_morphology ? (typeof e.zokk_morphology === 'object' ? JSON.stringify(e.zokk_morphology) : String(e.zokk_morphology)) : null;
+-                const zokkClass = e.zokk_class || e.zokk_morphology?.class_type || e.zokk_morphology?.zokk_class || null;
+-                const rawZokkHybrid = e.zokk_is_hybrid !== undefined ? e.zokk_is_hybrid : e.zokk_morphology?.is_hybrid;
+-                const zokkIsHybrid = rawZokkHybrid === null || rawZokkHybrid === undefined ? null : (rawZokkHybrid ? 1 : 0);
+-                const zokkAgentiveSuffix = e.zokk_agentive_suffix || e.zokk_morphology?.agentive_suffix || e.zokk_morphology?.zokk_agentive_suffix || null;
++                const pushRecord = buildPushEntryRecord(e, { entryId, pos: item.pos, gender, sourceId });
++                const zokkClass = pushRecord.zokk_class;
++                const zokkIsHybrid = pushRecord.zokk_is_hybrid;
++                const zokkAgentiveSuffix = pushRecord.zokk_agentive_suffix;
+ 
+                 const filterByCols = (record, tableCols) => {
+                     if (!tableCols || tableCols.size === 0) return record;
+@@ -467,50 +574,18 @@ async function run() {
+                     totalWriteQueries++;
+                 };
+ 
++                if (e.root_id && !entryCols.has('root_id')) {
++                    throw new Error('Apply the entry root ID migration before importing explicit root assignments.');
++                }
++
+                 // 1. Upsert entries table
+-                await runUpsert('entries', 'id', {
+-                    id: entryId,
+-                    headword: e.headword,
+-                    pos: item.pos,
+-                    gender,
+-                    root_consonants: e.root_consonants || null,
+-                    stem: e.stem || null,
+-                    cv_pattern: e.cv_pattern || null,
+-                    morph_pattern: e.morph_pattern || null,
+-                    zokk_morphology: zokkMorphJson,
+-                    zokk_class: zokkClass,
+-                    zokk_is_hybrid: zokkIsHybrid,
+-                    zokk_agentive_suffix: zokkAgentiveSuffix,
+-                    is_loanword: e.is_loanword ? 1 : 0,
+-                    is_inflectable: e.is_inflectable !== undefined ? (e.is_inflectable ? 1 : 0) : (['verb', 'participle'].includes(e.pos) ? 1 : 0),
+-                    source_language: e.source_language || null,
+-                    source_id: sourceId,
+-                    source_citation: e.source_citation || null,
+-                    source_title: e.source_title || null,
+-                    source_year: e.source_year ? String(e.source_year) : null,
+-                    source_page: e.source_page || null,
+-                    source_publisher: e.source_publisher || null,
+-                    etymology_chain: etymJson,
+-                    etymology_notes: e.etymology_notes || null,
+-                    usage_notes: usageNotesJson,
+-                    morphological_form_metadata: morphologicalFormMetadataJson,
+-                    definitions: defsJson,
+-                    usage_examples: exJson,
+-                }, entryCols, true);
++                await runUpsert('entries', 'id', pushRecord, entryCols, true);
+ 
+                 // 1b. Sync Phonetics (if present)
+                 if (phoneticsCols.size > 0 && Array.isArray(e.phonetics)) {
+-                    await tx.execute({ sql: "DELETE FROM phonetics WHERE entry_id = ?", args: [entryId] });
+-                    totalWriteQueries++;
+-
+-                    for (let idx = 0; idx < e.phonetics.length; idx++) {
+-                        const ph = e.phonetics[idx];
++                    for (const ph of e.phonetics) {
+                         if (!ph?.ipa) continue;
+-                        const phId = `ph_${entryId}::${idx}`;
+-                        await tx.execute({
+-                            sql: `INSERT INTO phonetics (id, entry_id, ipa, dialect, notes) VALUES (?, ?, ?, ?, ?)`,
+-                            args: [phId, entryId, ph.ipa, ph.dialect || 'Standard', ph.notes || null]
+-                        });
++                        await mergePhonetic(tx, entryId, ph);
+                         totalWriteQueries++;
+                     }
+                 }
+@@ -527,11 +602,8 @@ async function run() {
+                     }, stemsCols, true);
+                 }
+ 
+-                // 2. Sync Alternative Forms (if present, or full replace for time_calendar)
+-                if (Array.isArray(e.alternative_forms) && (e.alternative_forms.length > 0 || e._sourceCategory === 'time_calendar')) {
+-                    await tx.execute({ sql: "DELETE FROM alternative_forms WHERE entry_id = ?", args: [entryId] });
+-                    totalWriteQueries++;
+-
++                // 2. Merge alternative forms, preserving other recorded attestations.
++                if (Array.isArray(e.alternative_forms)) {
+                     for (let idx = 0; idx < e.alternative_forms.length; idx++) {
+                         const alt = e.alternative_forms[idx];
+                         const altHeadword = typeof alt === 'object' ? alt.headword : String(alt);
+@@ -543,22 +615,13 @@ async function run() {
+                             targetEntryId = null;
+                         }
+ 
+-                        const altId = `alt_${entryId}::${targetEntryId || idx}`;
+-                        await tx.execute({
+-                            sql: `INSERT INTO alternative_forms (id, entry_id, headword, type, notes, target_entry_id, sort_order)
+-                                  VALUES (?, ?, ?, ?, ?, ?, ?)
+-                                  ON CONFLICT(id) DO UPDATE SET headword = excluded.headword, type = excluded.type, notes = excluded.notes, target_entry_id = excluded.target_entry_id, sort_order = excluded.sort_order`,
+-                            args: [altId, entryId, altHeadword, altType, altNotes, targetEntryId, idx]
+-                        });
+-                        totalWriteQueries++;
++                        await mergeAlternative(tx, entryId, { headword: altHeadword, type: altType, notes: altNotes, targetEntryId, sortOrder: idx });
++                        totalWriteQueries += 2;
+                     }
+                 }
+ 
+                 // 2b. Sync Tags (tags + entry_tags)
+                 if (Array.isArray(e.tags)) {
+-                    await tx.execute({ sql: "DELETE FROM entry_tags WHERE entry_id = ?", args: [entryId] });
+-                    totalWriteQueries++;
+-
+                     for (const rawTag of e.tags) {
+                         const tagName = String(rawTag || '').trim();
+                         if (!tagName) continue;
+@@ -680,37 +743,50 @@ async function run() {
+                     }, verbCols, true);
+                 }
+ 
+-                // 6. Sync Noun Morphology (if pos is noun and noun_morphology exists)
+-                if ((item.pos === 'noun' || e.pos === 'noun') && e.noun_morphology) {
+-                    const nm = e.noun_morphology;
+-                    const pluralFormsJson = nm.plural_forms ? (typeof nm.plural_forms === 'object' ? JSON.stringify(nm.plural_forms) : String(nm.plural_forms)) : null;
++                // 6. Sync Noun Morphology. Older DONE files store plural_forms
++                // at the entry level; copy those fields into noun_morphology so
++                // search filters can index them consistently.
++                const isNounEntry = item.pos === 'noun' || e.pos === 'noun';
++                const nm = e.noun_morphology || {};
++                const topLevelNounMorphologyExists = [
++                    'plural_forms', 'sound_plural', 'dual_form', 'diminutive_form',
++                    'collective_form', 'singulative_form', 'paucal_form',
++                ].some(key => e[key] !== undefined && e[key] !== null);
++                if (isNounEntry && (e.noun_morphology || topLevelNounMorphologyExists)) {
++                    const pluralForms = nm.plural_forms ?? e.plural_forms ?? null;
++                    const pluralFormsJson = pluralForms ? (typeof pluralForms === 'object' ? JSON.stringify(pluralForms) : String(pluralForms)) : null;
+                     await runUpsert('noun_morphology', 'entry_id', {
+                         entry_id: entryId,
+-                        gender: nm.gender || gender,
++                        gender: nm.gender || e.gender || gender,
+                         noun_type: nm.noun_type || null,
+                         singular_form: nm.singular_form || e.headword,
+-                        dual_form: nm.dual_form || null,
++                        dual_form: nm.dual_form ?? e.dual_form ?? null,
+                         plural_forms: pluralFormsJson,
+-                        feminine_form: nm.feminine_form || null,
+-                        masculine_form: nm.masculine_form || null,
+-                        is_collective: nm.is_collective ? 1 : 0,
+-                        is_singulative: nm.is_singulative ? 1 : 0,
+-                        vowel_set_sg: nm.vowel_set_sg || null,
+-                        vowel_set_pl: nm.vowel_set_pl || null,
+-                        form_plural_pattern: nm.form_plural_pattern || null,
+-                        morph_pattern: nm.morph_pattern || null,
++                        sound_plural: nm.sound_plural ?? e.sound_plural ?? null,
++                        feminine_form: nm.feminine_form ?? e.feminine_form ?? null,
++                        masculine_form: nm.masculine_form ?? e.masculine_form ?? null,
++                        collective_form: nm.collective_form ?? e.collective_form ?? null,
++                        singulative_form: nm.singulative_form ?? e.singulative_form ?? null,
++                        paucal_form: nm.paucal_form ?? e.paucal_form ?? null,
++                        is_collective: nm.is_collective ? 1 : (e.is_collective ? 1 : 0),
++                        is_singulative: nm.is_singulative ? 1 : (e.is_singulative ? 1 : 0),
++                        vowel_set_sg: nm.vowel_set_sg ?? e.vowel_set_sg ?? null,
++                        vowel_set_pl: nm.vowel_set_pl ?? e.vowel_set_pl ?? null,
++                        vowel_set_opp: nm.vowel_set_opp ?? e.vowel_set_opp ?? null,
++                        form_plural_pattern: nm.form_plural_pattern ?? e.form_plural_pattern ?? null,
++                        morph_pattern: nm.morph_pattern ?? e.morph_pattern ?? null,
+                     }, nounCols, true);
+                 }
+ 
+-                // 7. Sync Adjective Morphology (if pos is adjective and adjective_morphology exists)
+-                if ((item.pos === 'adjective' || e.pos === 'adjective') && e.adjective_morphology) {
+-                    const am = e.adjective_morphology;
++                // 7. Sync nested and top-level adjective morphology.
++                if (item.pos === 'adjective' || e.pos === 'adjective') {
++                    const am = resolvePushAdjectiveMorphology(e);
+                     const rawPlural = am.plural_form ?? e.plural_forms ?? am.plural ?? null;
+                     let pluralFormStr = null;
+                     if (Array.isArray(rawPlural)) {
+                         const normalizedRows = rawPlural.map(row =>
+                             typeof row === 'object' && row !== null
+-                                ? { form: row.form, pattern: row.pattern ?? am.form_plural_pattern ?? null }
++                                ? { ...row, form: row.form, pattern: row.pattern ?? am.form_plural_pattern ?? null }
+                                 : { form: String(row), pattern: am.form_plural_pattern ?? null }
+                         );
+                         pluralFormStr = JSON.stringify(normalizedRows);
+@@ -740,8 +816,9 @@ async function run() {
+                         elative_pattern: am.elative_pattern || null,
+                         has_elative: hasElativeVal,
+                         is_inflectable: isInflectableVal,
+-                        vowel_set_sg: am.vowel_set_sg || null,
+-                        vowel_set_pl: am.vowel_set_pl || null,
++                        vowel_set_sg: am.vowel_set_sg ?? null,
++                        vowel_set_pl: am.vowel_set_pl ?? null,
++                        vowel_set_opp: am.vowel_set_opp ?? null,
+                         pattern: am.pattern || am.morph_pattern || null,
+                     }, adjCols, true);
+                 }
+@@ -781,24 +858,24 @@ async function run() {
+     }
+ 
+     // Sync all queued relationships after all entries across all batches exist
+-    if (allRelationships.length > 0) {
++    if (allRelationships.length > 0 || selectedRelationshipRemovals.length > 0) {
+         const relTx = await client.transaction('write');
+         try {
+-            for (const { entryId, related_entries } of allRelationships) {
+-                await relTx.execute({ sql: "DELETE FROM entry_relationships WHERE entry_id = ?", args: [entryId] });
++            for (const removal of selectedRelationshipRemovals.filter(r => r.present)) {
++                await relTx.execute({
++                    sql: 'DELETE FROM entry_relationships WHERE id = ? AND entry_id = ? AND target_entry_id = ? AND relationship_type = ?',
++                    args: [removal.id, removal.entry_id, removal.target_entry_id, removal.relationship_type],
++                });
+                 totalWriteQueries++;
+-
++            }
++            for (const { entryId, related_entries } of allRelationships) {
+                 let relOrder = 0;
+                 for (const rel of related_entries) {
+                     const targetId = typeof rel === 'string' ? rel : (rel?.target_entry_id || rel?.id || rel?.target_id);
+                     const relTypeRaw = typeof rel === 'object' ? (rel?.relationship_type || rel?.type || 'related') : 'related';
+                     const relType = ['synonym', 'antonym', 'related', 'verbal_noun', 'active_participle', 'passive_participle'].includes(relTypeRaw) ? relTypeRaw : 'related';
+                     if (targetId && (existingById.has(targetId) || allEntryIds.has(targetId))) {
+-                        const relId = `rel_${entryId}_${targetId}_${relType}`;
+-                        await relTx.execute({
+-                            sql: `INSERT OR REPLACE INTO entry_relationships (id, entry_id, target_entry_id, relationship_type, sort_order) VALUES (?, ?, ?, ?, ?)`,
+-                            args: [relId, entryId, targetId, relType, relOrder++]
+-                        });
++                        await mergeRelationship(relTx, entryId, targetId, relType, relOrder++);
+                         totalWriteQueries++;
+                     }
+                 }
+diff --git a/scripts/push-refinement-metadata.mjs b/scripts/push-refinement-metadata.mjs
+new file mode 100644
+index 0000000..724e492
+--- /dev/null
++++ b/scripts/push-refinement-metadata.mjs
+@@ -0,0 +1,40 @@
++// Stable IDs preserve distinct homographic roots and their reviewed analyses.
++export const REFINED_ROOTS = {
++    's-j-b': {
++        consonants: 's-j-b', radicals: ['s', 'j', 'b'], strength: 'weak', weakClass: 'hollow',
++        gloss: [{ en: 'finding', mt: 'sejbien' }],
++        source: 'Wiktionary: sab; VerbMT: sab',
++        notes: 'Reviewed root 1, represented by sab. Sejjieb is linked to this root by human review.',
++    },
++    's-j-b-2': {
++        consonants: 's-j-b', radicals: ['s', 'j', 'b'], strength: 'weak', weakClass: null,
++        gloss: [{ en: 'selling cheaply', mt: 'bejgħ bl-irħis' }],
++        source: 'VerbMT: sejjeb',
++        notes: 'Distinct homographic root 2, represented by sejjeb, as assigned in the root review.',
++    },
++    's-j-r': {
++        consonants: 's-j-r', radicals: ['s', 'j', 'r'], strength: 'weak', weakClass: 'hollow',
++        gloss: [{ en: 'becoming', mt: 'bidla' }],
++        source: 'Wiktionary: sar',
++        notes: 'Reviewed root represented by sar, to become.',
++    },
++    's-j-r-2': {
++        consonants: 's-j-r', radicals: ['s', 'j', 'r'], strength: 'weak', weakClass: 'hollow',
++        gloss: [{ en: 'going', mt: 'mixi' }],
++        source: 'VerbMT: mar; active participle sejjer',
++        notes: 'Separate root ID retained for the reviewed sejjer analysis.',
++    },
++};
++
++export const REQUIRED_REFINEMENT_COLUMNS = [
++    'root_id', 'morphological_form_metadata', 'stem_affixes', 'stem_affix_review', 'refinement_metadata',
++];
++
++export function buildRefinementMetadata(entry) {
++    const fields = [
++        'rank', 'source_frequency_rank', 'source_row_number', 'source_form', 'source_rank_mappings',
++        'attestation_sources', 'related_entry_suggestions', 'source_rank_review', 'legacy_local_id',
++        'legacy_local_entries', 'audit_status', 'audit_notes',
++    ];
++    return Object.fromEntries(fields.filter(key => Object.hasOwn(entry, key)).map(key => [key, entry[key]]));
++}
+diff --git a/scripts/push-entry-record.mjs b/scripts/push-entry-record.mjs
+new file mode 100644
+index 0000000..9edd410
+--- /dev/null
++++ b/scripts/push-entry-record.mjs
+@@ -0,0 +1,51 @@
++import { buildRefinementMetadata } from './push-refinement-metadata.mjs';
++
++export function buildPushEntryRecord(e, { entryId = e.id, pos = e.pos, gender = e.gender ?? null, sourceId = e.source_id || null } = {}) {
++    // Serialize JSON fields
++    const defsJson = JSON.stringify(e.definitions || []);
++    const etymJson = e.etymology_chain ? JSON.stringify(e.etymology_chain) : null;
++    const exJson = JSON.stringify(e.usage_examples || []);
++    const usageNotesJson = e.usage_notes ? (typeof e.usage_notes === 'object' ? JSON.stringify(e.usage_notes) : String(e.usage_notes)) : null;
++    const morphologicalFormMetadataJson = e.morphological_form_metadata?.length
++        ? JSON.stringify(e.morphological_form_metadata)
++        : null;
++    const zokkMorphJson = e.zokk_morphology ? (typeof e.zokk_morphology === 'object' ? JSON.stringify(e.zokk_morphology) : String(e.zokk_morphology)) : null;
++    const zokkClass = e.zokk_class || e.zokk_morphology?.class_type || e.zokk_morphology?.zokk_class || null;
++    const rawZokkHybrid = e.zokk_is_hybrid !== undefined ? e.zokk_is_hybrid : e.zokk_morphology?.is_hybrid;
++    const zokkIsHybrid = rawZokkHybrid === null || rawZokkHybrid === undefined ? null : (rawZokkHybrid ? 1 : 0);
++    const zokkAgentiveSuffix = e.zokk_agentive_suffix || e.zokk_morphology?.agentive_suffix || e.zokk_morphology?.zokk_agentive_suffix || null;
++
++    return {
++        id: entryId,
++        headword: e.headword,
++        pos,
++        gender,
++        root_consonants: e.root_consonants || null,
++        ...(Object.hasOwn(e, 'root_id') ? { root_id: e.root_id || null } : {}),
++        stem: e.stem || null,
++        cv_pattern: e.cv_pattern || null,
++        morph_pattern: e.morph_pattern || null,
++        zokk_morphology: zokkMorphJson,
++        zokk_class: zokkClass,
++        zokk_is_hybrid: zokkIsHybrid,
++        zokk_agentive_suffix: zokkAgentiveSuffix,
++        is_loanword: e.is_loanword ? 1 : 0,
++        is_inflectable: e.is_inflectable !== undefined ? (e.is_inflectable ? 1 : 0) : (['verb', 'participle'].includes(e.pos) ? 1 : 0),
++        source_language: e.source_language || null,
++        source_id: sourceId,
++        source_citation: e.source_citation || null,
++        source_title: e.source_title || null,
++        source_year: e.source_year ? String(e.source_year) : null,
++        source_page: e.source_page || null,
++        source_publisher: e.source_publisher || null,
++        etymology_chain: etymJson,
++        etymology_notes: e.etymology_notes || null,
++        usage_notes: usageNotesJson,
++        morphological_form_metadata: morphologicalFormMetadataJson,
++        stem_affixes: Array.isArray(e.stem_affixes) ? JSON.stringify(e.stem_affixes) : null,
++        stem_affix_review: e.stem_affix_review || null,
++        refinement_metadata: JSON.stringify(buildRefinementMetadata(e)),
++        definitions: defsJson,
++        usage_examples: exJson,
++    };
++}
+diff --git a/scripts/push-merge-collections.mjs b/scripts/push-merge-collections.mjs
+new file mode 100644
+index 0000000..a39faee
+--- /dev/null
++++ b/scripts/push-merge-collections.mjs
+@@ -0,0 +1,48 @@
++import { createHash } from 'node:crypto';
++
++function collectionId(kind, parts) {
++    return `${kind}_review_${createHash('sha256').update(JSON.stringify(parts)).digest('hex')}`;
++}
++
++// Merge reviewed forms without deleting other attestations already in the dictionary.
++export async function mergePhonetic(tx, entryId, phonetic) {
++    if (!phonetic?.ipa) return;
++    const dialect = phonetic.dialect || 'Standard';
++    const id = collectionId('ph', [entryId, phonetic.ipa, dialect]);
++    await tx.execute({
++        sql: `INSERT INTO phonetics (id, entry_id, ipa, dialect, notes)
++              SELECT ?, ?, ?, ?, ? WHERE NOT EXISTS (
++                  SELECT 1 FROM phonetics WHERE entry_id = ? AND ipa = ? AND COALESCE(dialect, 'Standard') = ?
++              )`,
++        args: [id, entryId, phonetic.ipa, dialect, phonetic.notes || null, entryId, phonetic.ipa, dialect],
++    });
++}
++
++export async function mergeAlternative(tx, entryId, { headword, type, notes, targetEntryId, sortOrder }) {
++    if (!headword) return;
++    type ||= 'orthographic';
++    const id = collectionId('alt', [entryId, headword, type]);
++    await tx.execute({
++        sql: `INSERT INTO alternative_forms (id, entry_id, headword, type, notes, target_entry_id, sort_order)
++              SELECT ?, ?, ?, ?, ?, ?, ? WHERE NOT EXISTS (
++                  SELECT 1 FROM alternative_forms WHERE entry_id = ? AND headword = ? AND COALESCE(type, 'orthographic') = ?
++              )`,
++        args: [id, entryId, headword, type, notes || null, targetEntryId || null, sortOrder ?? 0, entryId, headword, type],
++    });
++    await tx.execute({
++        sql: `UPDATE alternative_forms SET notes = COALESCE(?, notes), target_entry_id = COALESCE(?, target_entry_id)
++              WHERE entry_id = ? AND headword = ? AND COALESCE(type, 'orthographic') = ?`,
++        args: [notes || null, targetEntryId || null, entryId, headword, type],
++    });
++}
++
++export async function mergeRelationship(tx, entryId, targetId, type, sortOrder) {
++    const id = collectionId('rel', [entryId, targetId, type]);
++    await tx.execute({
++        sql: `INSERT INTO entry_relationships (id, entry_id, target_entry_id, relationship_type, sort_order)
++              SELECT ?, ?, ?, ?, ? WHERE NOT EXISTS (
++                  SELECT 1 FROM entry_relationships WHERE entry_id = ? AND target_entry_id = ? AND relationship_type = ?
++              )`,
++        args: [id, entryId, targetId, type, sortOrder, entryId, targetId, type],
++    });
++}
+diff --git a/scripts/migrate-reviewed-entry-ids.mjs b/scripts/migrate-reviewed-entry-ids.mjs
+new file mode 100644
+index 0000000..5e633b9
+--- /dev/null
++++ b/scripts/migrate-reviewed-entry-ids.mjs
+@@ -0,0 +1,67 @@
++import { createHash } from 'node:crypto';
++
++const identifier = value => {
++    if (!/^[A-Za-z_][A-Za-z_0-9]*$/.test(value)) throw new Error('Invalid database identifier');
++    return `"${value}"`;
++};
++const hash = value => createHash('sha256').update(String(value)).digest('hex');
++
++export function validateEntryIdMigration(migration, oldRow, newRow) {
++    if (newRow || !oldRow || oldRow.headword !== migration.expected_headword ||
++        oldRow.pos !== migration.expected_pos || hash(oldRow.definitions) !== migration.definitions_sha256) {
++        throw new Error(`Legacy entry changed or destination exists for ${migration.old_id} → ${migration.new_id}`);
++    }
++}
++
++export async function findEntryReferences(db) {
++    const tables = await db.execute("SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%'");
++    const refs = [];
++    for (const row of tables.rows) {
++        const table = String(row.name);
++        const foreignKeys = await db.execute(`PRAGMA foreign_key_list(${identifier(table)})`);
++        for (const fk of foreignKeys.rows) {
++            if (fk.table === 'entries' && fk.to === 'id') refs.push({ table, column: String(fk.from) });
++        }
++    }
++    return refs;
++}
++
++export async function migrateReviewedEntryIds(tx, migrations, references) {
++    if (!migrations.length) return;
++    await tx.execute('PRAGMA defer_foreign_keys = ON');
++    await tx.execute(`CREATE TABLE IF NOT EXISTS entry_id_aliases (
++        old_id TEXT PRIMARY KEY,
++        entry_id TEXT NOT NULL REFERENCES entries(id) ON UPDATE CASCADE ON DELETE RESTRICT,
++        legacy_snapshot TEXT NOT NULL,
++        created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now'))
++    )`);
++    const ids = migrations.flatMap(m => [m.old_id, m.new_id]);
++    const placeholders = ids.map(() => '?').join(',');
++    const rows = await tx.execute({ sql: `SELECT * FROM entries WHERE id IN (${placeholders})`, args: ids });
++    const byId = new Map(rows.rows.map(row => [row.id, Object.fromEntries(Object.entries(row))]));
++    const snapshots = new Map();
++    for (const m of migrations) {
++        validateEntryIdMigration(m, byId.get(m.old_id), byId.get(m.new_id));
++        snapshots.set(m.old_id, { entries: byId.get(m.old_id) });
++    }
++    const oldIds = migrations.map(m => m.old_id);
++    for (const table of ['noun_morphology', 'verb_morphology', 'adj_morphology', 'participle_morphology', 'numeral_morphology']) {
++        const result = await tx.execute({ sql: `SELECT * FROM ${identifier(table)} WHERE entry_id IN (${oldIds.map(() => '?').join(',')})`, args: oldIds });
++        for (const m of migrations) snapshots.get(m.old_id)[table] = [];
++        for (const row of result.rows) snapshots.get(row.entry_id)[table].push(Object.fromEntries(Object.entries(row)));
++    }
++    const cases = migrations.map(() => 'WHEN ? THEN ?').join(' ');
++    const pairs = migrations.flatMap(m => [m.old_id, m.new_id]);
++    for (const ref of [...references, { table: 'entries', column: 'id' }]) {
++        const column = identifier(ref.column);
++        await tx.execute({
++            sql: `UPDATE ${identifier(ref.table)} SET ${column} = CASE ${column} ${cases} ELSE ${column} END
++                  WHERE ${column} IN (${oldIds.map(() => '?').join(',')})`,
++            args: [...pairs, ...oldIds],
++        });
++    }
++    await tx.execute({
++        sql: `INSERT INTO entry_id_aliases (old_id, entry_id, legacy_snapshot) VALUES ${migrations.map(() => '(?,?,?)').join(',')}`,
++        args: migrations.flatMap(m => [m.old_id, m.new_id, JSON.stringify(snapshots.get(m.old_id))]),
++    });
++}
+diff --git a/scripts/entry-id-migrations.json b/scripts/entry-id-migrations.json
+new file mode 100644
+index 0000000..edc33b3
+--- /dev/null
++++ b/scripts/entry-id-migrations.json
+@@ -0,0 +1,874 @@
++[
++  {
++    "old_id": "n-dija",
++    "new_id": "vn-dija",
++    "expected_headword": "dija",
++    "expected_pos": "noun",
++    "definitions_sha256": "2c733c9b10a53243a5ec8420203aba0b15ec80363f97c0dae264b74d8fd89271",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-mawra",
++    "new_id": "vn-mawra",
++    "expected_headword": "mawra",
++    "expected_pos": "noun",
++    "definitions_sha256": "35fe71cabc29d4d9a250a87610adea6f87103bf8c8d4bdd0491fd623e153b22d",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-mawrien",
++    "new_id": "vn-mawrien",
++    "expected_headword": "mawrien",
++    "expected_pos": "noun",
++    "definitions_sha256": "9b8fa1f066b63e4381958c68d8d83ead113919aec2030f248a978525cbc19bb5",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-miġi",
++    "new_id": "vn-miġi",
++    "expected_headword": "miġi",
++    "expected_pos": "noun",
++    "definitions_sha256": "c262e79699c46ef4cfa61e6cf0e134f729a86b376a39dce6372f603f3ec4fc6e",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-sewqan",
++    "new_id": "vn-sewqan",
++    "expected_headword": "sewqan",
++    "expected_pos": "noun",
++    "definitions_sha256": "c2ff9bf98837979b15a70d99eda2ced4b8c08cb37420c48a927662a99ac085b5",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-sawqan",
++    "new_id": "vn-sawqan",
++    "expected_headword": "sawqan",
++    "expected_pos": "noun",
++    "definitions_sha256": "d3da37fa996b4f42fb4dcc6a6c78865dcfe02c04ab53eb6fd3c1558c8ed7b256",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-għajat",
++    "new_id": "vn-għajat",
++    "expected_headword": "għajat",
++    "expected_pos": "noun",
++    "definitions_sha256": "a7f661c46e139ab7349916379e4a0128222a29f50665fae25bce9d62b48a3337",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tajran",
++    "new_id": "vn-tajran",
++    "expected_headword": "tajran",
++    "expected_pos": "noun",
++    "definitions_sha256": "aa1b5c85b5e566ec194ac41f5f279807de87fa2672f7badf4efffad2e7cc93b6",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-żliq",
++    "new_id": "vn-żliq",
++    "expected_headword": "żliq",
++    "expected_pos": "noun",
++    "definitions_sha256": "b0ee5373f4288fd08a74e5f9850b215037842e3c1730a85ab6f34897b04f30dc",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-rebħ",
++    "new_id": "vn-rebħ",
++    "expected_headword": "rebħ",
++    "expected_pos": "noun",
++    "definitions_sha256": "93cd9f21642c63b3c8e151ba9ba600a87c29e55af93606a7259248a62a539093",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-ġbid",
++    "new_id": "vn-ġbid",
++    "expected_headword": "ġbid",
++    "expected_pos": "noun",
++    "definitions_sha256": "9d6f427a1ead14db98118c9d5f383ee84ddfa8c92633456683a00af229fcc7d6",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-żelaq",
++    "new_id": "vn-żelaq",
++    "expected_headword": "żelaq",
++    "expected_pos": "noun",
++    "definitions_sha256": "b0ee5373f4288fd08a74e5f9850b215037842e3c1730a85ab6f34897b04f30dc",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-dawran",
++    "new_id": "vn-dawran",
++    "expected_headword": "dawran",
++    "expected_pos": "noun",
++    "definitions_sha256": "03d8dc00b0a6c63db7fa3197ce9bd5517912d47fd699f454cc6eaaad6e8e9a8e",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tfittxija",
++    "new_id": "vn-tfittxija",
++    "expected_headword": "tfittxija",
++    "expected_pos": "noun",
++    "definitions_sha256": "3a242aa5df20485e9c1748901dfa61061efa3428ed950a2201b857e71bf27343",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-ktib",
++    "new_id": "vn-ktib",
++    "expected_headword": "ktib",
++    "expected_pos": "noun",
++    "definitions_sha256": "ab040aa89fa0f0435f6a84dd1256e4801fbe327d5900cd8e3dfe3ba652c2c514",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-wirja",
++    "new_id": "vn-wirja",
++    "expected_headword": "wirja",
++    "expected_pos": "noun",
++    "definitions_sha256": "d153f09955334ce7aa1b7d03aeb7a5620d2ba635f8fd2f26b995f03d3b8f9428",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-qsim",
++    "new_id": "vn-qsim",
++    "expected_headword": "qsim",
++    "expected_pos": "noun",
++    "definitions_sha256": "ec5586215cd8822f1359aa5fbf1fd562648665b0fb5d244136d2d4d17868efdc",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tqegħid",
++    "new_id": "vn-tqegħid",
++    "expected_headword": "tqegħid",
++    "expected_pos": "noun",
++    "definitions_sha256": "c50e49af0ce5b89e61815d0bf613fe27d5659da0f33a526e25eb5963bf9870d2",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-stennija",
++    "new_id": "vn-stennija",
++    "expected_headword": "stennija",
++    "expected_pos": "noun",
++    "definitions_sha256": "b7bd9db99fbb5d3bf80cddcd03d11f83d5a3fcf900ef7f0bb2cb44fb4d1b0baf",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-waqfien",
++    "new_id": "vn-waqfien",
++    "expected_headword": "waqfien",
++    "expected_pos": "noun",
++    "definitions_sha256": "5025d94687ef8f30be25d2bf64523c4d2e9def72852ab291d8e5a68b6d9da567",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-uqif",
++    "new_id": "vn-uqif",
++    "expected_headword": "uqif",
++    "expected_pos": "noun",
++    "definitions_sha256": "b376c1ba88bc7d96b8831b3e8db5e9d8002b979b278fcd5b89d212e5f6a77e1a",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tuqif",
++    "new_id": "vn-tuqif",
++    "expected_headword": "tuqif",
++    "expected_pos": "noun",
++    "definitions_sha256": "06e1d3750c6fc6b0d6b3c5880a0413664f3f39aa8d477dccad62caa2ebe82084",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-twaqqif",
++    "new_id": "vn-twaqqif",
++    "expected_headword": "twaqqif",
++    "expected_pos": "noun",
++    "definitions_sha256": "88e8b8e59c810116dbb88dbb25c1c419f2f391b1dade91bc04abe0bf1ac6133a",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-ftuħ",
++    "new_id": "vn-ftuħ",
++    "expected_headword": "ftuħ",
++    "expected_pos": "noun",
++    "definitions_sha256": "a40523ec14572cc731025b209c6ae951fabe0a527a5d193e97ecce1786dc54da",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-ftiħ",
++    "new_id": "vn-ftiħ",
++    "expected_headword": "ftiħ",
++    "expected_pos": "noun",
++    "definitions_sha256": "676e62f081430c8867320bac0c965f068051f7a57db8156582527da068abd129",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-ġiri",
++    "new_id": "vn-ġiri",
++    "expected_headword": "ġiri",
++    "expected_pos": "noun",
++    "definitions_sha256": "4bcc4beab127581edc80cf1baf26914d778d338b0001a92355197cc089fec851",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-ġejbien",
++    "new_id": "vn-ġejbien",
++    "expected_headword": "ġejbien",
++    "expected_pos": "noun",
++    "definitions_sha256": "19cb4ed1b716a8f45f7343fe2c3867b2dd4183049a85429a56f8407960a23507",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-ġbir",
++    "new_id": "vn-ġbir",
++    "expected_headword": "ġbir",
++    "expected_pos": "noun",
++    "definitions_sha256": "6dece3cabae302a9a1f6c5a61694cea292e5f9cb1f447776e34e5f0bae2198c4",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-qtil",
++    "new_id": "vn-qtil",
++    "expected_headword": "qtil",
++    "expected_pos": "noun",
++    "definitions_sha256": "aab83624e38ab1ce5c8b4bc9671bcd47aa9fa525489723f45228ed58528bb3b5",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-operar",
++    "new_id": "vn-operar",
++    "expected_headword": "operar",
++    "expected_pos": "noun",
++    "definitions_sha256": "aa85cb01b8ea9399cbe63eeff58ace96460791c6214f971a07bc153d465bf52d",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-qbil",
++    "new_id": "vn-qbil",
++    "expected_headword": "qbil",
++    "expected_pos": "noun",
++    "definitions_sha256": "c9e5adb3d940c5260861a185cf5f3692454d733017a343d9969eaacc1237d379",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-nfiq",
++    "new_id": "vn-nfiq",
++    "expected_headword": "nfiq",
++    "expected_pos": "noun",
++    "definitions_sha256": "fe3cd1d1dd7260cdd4d84c7e007446ea26307aba8f6348d0e7d9870eb3814aab",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-biża",
++    "new_id": "vn-biża",
++    "expected_headword": "biża'",
++    "expected_pos": "noun",
++    "definitions_sha256": "dfd1140cc474f8ddaf48ac8a4b435ef867d2c4e89e3df62e9df6efd9fc3d6621",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-bżigħ",
++    "new_id": "vn-bżigħ",
++    "expected_headword": "bżigħ",
++    "expected_pos": "noun",
++    "definitions_sha256": "dfd1140cc474f8ddaf48ac8a4b435ef867d2c4e89e3df62e9df6efd9fc3d6621",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tbeżżigħ",
++    "new_id": "vn-tbeżżigħ",
++    "expected_headword": "tbeżżigħ",
++    "expected_pos": "noun",
++    "definitions_sha256": "8b52672d4c6b41f98993cf62688dfcf19d26afe83f70600f4d1f8832f62ab2fd",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tpoġġija",
++    "new_id": "vn-tpoġġija",
++    "expected_headword": "tpoġġija",
++    "expected_pos": "noun",
++    "definitions_sha256": "411c094018c4e95746f9eccc0a4853ea735f3651b14696da983c1ea9f89b86a6",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-żamm",
++    "new_id": "vn-żamm",
++    "expected_headword": "żamm",
++    "expected_pos": "noun",
++    "definitions_sha256": "4d692d75830ae2d57df4ea34dceccd6d6f2f7e641043af9b09e85ada279f18e3",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-mess",
++    "new_id": "vn-mess",
++    "expected_headword": "mess",
++    "expected_pos": "noun",
++    "definitions_sha256": "9e8eab287af59c5e40f417985028d6ef9f6daaea2aeafddd52a372998195a360",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-ksir",
++    "new_id": "vn-ksir",
++    "expected_headword": "ksir",
++    "expected_pos": "noun",
++    "definitions_sha256": "9485d4ecd2ba9969e75b94b3f4ba01abe9f5fc4c8089075de8eb47c4a058e5ee",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-qbid",
++    "new_id": "vn-qbid",
++    "expected_headword": "qbid",
++    "expected_pos": "noun",
++    "definitions_sha256": "e7f4442d1632e9301e6b52ba3e2eb01bd283387251ed6815af44735532e93655",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-rimi",
++    "new_id": "vn-rimi",
++    "expected_headword": "rimi",
++    "expected_pos": "noun",
++    "definitions_sha256": "b589159ce0e78ccd23ae912389b1c756bfb92db58893c7b0fdd53f729cc5ccac",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-qari",
++    "new_id": "vn-qari",
++    "expected_headword": "qari",
++    "expected_pos": "noun",
++    "definitions_sha256": "207267d4baf9bfcf1086ffffbdc3e14575b11c96db4ab861afc3f79ff7573dcd",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tagħlim",
++    "new_id": "vn-tagħlim",
++    "expected_headword": "tagħlim",
++    "expected_pos": "noun",
++    "definitions_sha256": "66ea0d75d0e5f070776346726a072ced5c9fe410473d2466262e9b3215667fac",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-smigħ",
++    "new_id": "vn-smigħ",
++    "expected_headword": "smigħ",
++    "expected_pos": "noun",
++    "definitions_sha256": "9f433e37f8814bdd81e14b3e5dd717fb0c41a2b55c4ad76ece0163a34687e4e9",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tħassib",
++    "new_id": "vn-tħassib",
++    "expected_headword": "tħassib",
++    "expected_pos": "noun",
++    "definitions_sha256": "1473171dd64b529f3adc880abb06d32d1b5f40a242ef573788ebc5ca9eedce84",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-twemmin",
++    "new_id": "vn-twemmin",
++    "expected_headword": "twemmin",
++    "expected_pos": "noun",
++    "definitions_sha256": "d37d01f9758c4b8a9c0593b1dbd47d00c2606b5ced7d3f36984be71bf397581a",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-ftakir",
++    "new_id": "vn-ftakir",
++    "expected_headword": "ftakir",
++    "expected_pos": "noun",
++    "definitions_sha256": "5080b2e4e31f1082adf66092ab012c0b25117296b5c71455bed411f3ec829a6b",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tifsir",
++    "new_id": "vn-tifsir",
++    "expected_headword": "tifsir",
++    "expected_pos": "noun",
++    "definitions_sha256": "3eaef90ab3f09f243121bcfef692be9bf931ae2777ad05155f8f3e74c037ba83",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tfissir",
++    "new_id": "vn-tfissir",
++    "expected_headword": "tfissir",
++    "expected_pos": "noun",
++    "definitions_sha256": "1955263e053243c2b2af32f00b38f67b4bd320cdf02e5ef8b52cd600e020d148",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tifkir",
++    "new_id": "vn-tifkir",
++    "expected_headword": "tifkir",
++    "expected_pos": "noun",
++    "definitions_sha256": "698eeb560563644c30107ec201801f6db7c3d39ed71aa3ba39c423640e421026",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-għajnuna",
++    "new_id": "vn-għajnuna",
++    "expected_headword": "għajnuna",
++    "expected_pos": "noun",
++    "definitions_sha256": "d6d78fa51eaf2f6d34b41298fbce31a4edf7f1af92f1862cb83416bc985d4c5c",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-telf",
++    "new_id": "vn-telf",
++    "expected_headword": "telf",
++    "expected_pos": "noun",
++    "definitions_sha256": "630b9dd571dc0052e6b8eacd5d6c693811f1231b42253660cd3b6a48171e21b5",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-telfien",
++    "new_id": "vn-telfien",
++    "expected_headword": "telfien",
++    "expected_pos": "noun",
++    "definitions_sha256": "e25daf507d11ebdb81dbbc3e3bd9ed010c491b4e5ff999fab21eb0d834ff5fdd",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-xiri",
++    "new_id": "vn-xiri",
++    "expected_headword": "xiri",
++    "expected_pos": "noun",
++    "definitions_sha256": "62624fc61820a14b15f2aba04fa13097fe7aa62dfeedd3c64ad06ecadeea7087",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-bejgħ",
++    "new_id": "vn-bejgħ",
++    "expected_headword": "bejgħ",
++    "expected_pos": "noun",
++    "definitions_sha256": "48d266d9490d32d4a4c1c91a5e5aca5ed338ca3cfa22115ff092bec1f1f442b4",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-għajxien",
++    "new_id": "vn-għajxien",
++    "expected_headword": "għajxien",
++    "expected_pos": "noun",
++    "definitions_sha256": "40961965e68dca780a9035956b3b1061a60e7687f41962d7ec70643c14f76c50",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-titlif",
++    "new_id": "vn-titlif",
++    "expected_headword": "titlif",
++    "expected_pos": "noun",
++    "definitions_sha256": "6306d1e52e7650103571156e32c32e1e034ffd18e6ea11d95cfa220b7e298b74",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-daħk",
++    "new_id": "vn-daħk",
++    "expected_headword": "daħk",
++    "expected_pos": "noun",
++    "definitions_sha256": "d9c6daa7e9ed470f8b8fc0539d3ff64cb8a3236edf0ced80c58392013512b46c",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-rieda",
++    "new_id": "vn-rieda",
++    "expected_headword": "rieda",
++    "expected_pos": "noun",
++    "definitions_sha256": "f9608e6850dff5c82534503eaf71538654d043884e2d1f896e126986f9cdfaf7",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-għarfien",
++    "new_id": "vn-għarfien",
++    "expected_headword": "għarfien",
++    "expected_pos": "noun",
++    "definitions_sha256": "0e4677f40c422be7b1a13ed716dde31956100ef8ddb5c549cb0a72aff751b7fc",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-għajdut",
++    "new_id": "vn-għajdut",
++    "expected_headword": "għajdut",
++    "expected_pos": "noun",
++    "definitions_sha256": "d015a1ad05ffa0e1d6c6c31b8530688a11cd4864885d40f90dc284fcd48805a6",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-għajduna",
++    "new_id": "vn-għajduna",
++    "expected_headword": "għajduna",
++    "expected_pos": "noun",
++    "definitions_sha256": "d015a1ad05ffa0e1d6c6c31b8530688a11cd4864885d40f90dc284fcd48805a6",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-dħul",
++    "new_id": "vn-dħul",
++    "expected_headword": "dħul",
++    "expected_pos": "noun",
++    "definitions_sha256": "84bb7ee7cb0671b7523809672258c14cbc6268033cea8a384c67fcefefdadfef",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "participle-dieħel",
++    "new_id": "ap-dieħel",
++    "expected_headword": "dieħel",
++    "expected_pos": "participle",
++    "definitions_sha256": "588467f01d4e7d2fdf82cdb7c31d58fe21bc98733aa93fba51723aa10502f255",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "participle-midħul",
++    "new_id": "pp-midħul",
++    "expected_headword": "midħul",
++    "expected_pos": "participle",
++    "definitions_sha256": "a3c5d4fab780276010c120ee0b9018665279ebb5880c383a2c543e36fc9bf956",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-twassil",
++    "new_id": "vn-twassil",
++    "expected_headword": "twassil",
++    "expected_pos": "noun",
++    "definitions_sha256": "b5e440c90fb7924cdede7f2865ac8f28e8743af1a0d4c32f85220ed1b0dd25b9",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "participle-mwassal",
++    "new_id": "pp-mwassal",
++    "expected_headword": "mwassal",
++    "expected_pos": "participle",
++    "definitions_sha256": "5f44cc292b2654f656559f72d3c623b012bba492608871478be7db0a9555d9f9",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-mixi",
++    "new_id": "vn-mixi",
++    "expected_headword": "mixi",
++    "expected_pos": "noun",
++    "definitions_sha256": "c4da9cebe0cf4df3a16ad172c1cf124884b12b3f5dae77e3759e3c373533a94a",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "participle-miexi",
++    "new_id": "ap-miexi",
++    "expected_headword": "miexi",
++    "expected_pos": "participle",
++    "definitions_sha256": "43fe143eb35fc4fee8d5541c194fb573a87729997adee9a6bcf47b321b21ed0c",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "participle-mimxi",
++    "new_id": "pp-mimxi",
++    "expected_headword": "mimxi",
++    "expected_pos": "participle",
++    "definitions_sha256": "8124f8c294a3d704d0f866627aed2613eaa11113fd7aaab56bbbab801a492e10",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tgħaddija",
++    "new_id": "vn-tgħaddija",
++    "expected_headword": "tgħaddija",
++    "expected_pos": "noun",
++    "definitions_sha256": "c63e43d5dba0e80d04cd5decb278881b964cc9e537823e2d1face355906f0377",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-waqgħa",
++    "new_id": "vn-waqgħa",
++    "expected_headword": "waqgħa",
++    "expected_pos": "noun",
++    "definitions_sha256": "01f1105de62cdf7f1f71b546c0f467eeaf8d98bffd393343022113d2e15937d5",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-lħiq",
++    "new_id": "vn-lħiq",
++    "expected_headword": "lħiq",
++    "expected_pos": "noun",
++    "definitions_sha256": "47bc453b2b759d945412bfca8b017c102ee5d22324a734404fcd3721aaad2598",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "participle-milħuq",
++    "new_id": "pp-milħuq",
++    "expected_headword": "milħuq",
++    "expected_pos": "participle",
++    "definitions_sha256": "192834bf7764397399bef169149ed71147df2c6ee35be0bca5f49585ff75df85",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "participle-segwit",
++    "new_id": "pp-segwit",
++    "expected_headword": "segwit",
++    "expected_pos": "participle",
++    "definitions_sha256": "1aecf0eb57b48d9dc7cd7735e2ea1ef52613dd791fd7c2d6c69b9b2ebfc43dc2",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "participle-rregolat",
++    "new_id": "pp-rregolat",
++    "expected_headword": "rregolat",
++    "expected_pos": "participle",
++    "definitions_sha256": "f087ee4a09d0a13a8fcfa6579da4dce185907c91f65d006dcc467b3b3374b8b7",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "participle-mdaħħal",
++    "new_id": "pp-mdaħħal",
++    "expected_headword": "mdaħħal",
++    "expected_pos": "participle",
++    "definitions_sha256": "797f18d2b29b3300d277fd1e59c6b10dd984177da17b08f7805720ff4a973f4c",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-ndħil",
++    "new_id": "vn-ndħil",
++    "expected_headword": "ndħil",
++    "expected_pos": "noun",
++    "definitions_sha256": "5c85b1872a7e50bd7e78ea0611f84a4fc5e01e420da604619cf123bd7d273f77",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tmexxija",
++    "new_id": "vn-tmexxija",
++    "expected_headword": "tmexxija",
++    "expected_pos": "noun",
++    "definitions_sha256": "b42eba046867186763b9c36f54f88f25a60a1fbcef92dc0b557517eadabd6408",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "participle-mmexxi",
++    "new_id": "pp-mmexxi",
++    "expected_headword": "mmexxi",
++    "expected_pos": "participle",
++    "definitions_sha256": "8e222dd7032817e30518f56d122f0678797f2816f48c7424f978971527625cfc",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-twaqqigħ",
++    "new_id": "vn-twaqqigħ",
++    "expected_headword": "twaqqigħ",
++    "expected_pos": "noun",
++    "definitions_sha256": "b1e36a4ffead20aa3631aa228c05018589b8d8b4eab39feaa6c56e2feb185012",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "participle-mwaqqa",
++    "new_id": "pp-mwaqqa",
++    "expected_headword": "mwaqqa'",
++    "expected_pos": "participle",
++    "definitions_sha256": "2882c77aa42290daa83ec3d177916ae4f10bfb7935987122916023db385afc70",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tlaħħiq",
++    "new_id": "vn-tlaħħiq",
++    "expected_headword": "tlaħħiq",
++    "expected_pos": "noun",
++    "definitions_sha256": "96b45569ce772408c5991d0dfd0aaa205169bf3bf9abd6d985d7ae299df007a7",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "participle-mlaħħaq",
++    "new_id": "pp-mlaħħaq",
++    "expected_headword": "mlaħħaq",
++    "expected_pos": "participle",
++    "definitions_sha256": "bc25f7a4139a41ef6696ddee021b0bb8e1a720559221a2e5b2e8dcb8a4756952",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-rregolar",
++    "new_id": "vn-rregolar",
++    "expected_headword": "rregolar",
++    "expected_pos": "noun",
++    "definitions_sha256": "af1a5041c4d4517cc2506bd1bbb8619b78adcf780e30f35a5d9b0e4005e7e2cf",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-usil",
++    "new_id": "vn-usil",
++    "expected_headword": "usil",
++    "expected_pos": "noun",
++    "definitions_sha256": "e7b4eae7b3dd2facef9f4482e5b682f7bc52e4c85d41205699f710ac8161353a",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tlugħ",
++    "new_id": "vn-tlugħ",
++    "expected_headword": "tlugħ",
++    "expected_pos": "noun",
++    "definitions_sha256": "1484c77f95ce694fac72908363c92540ee180da84f8df7a3b62851752eb11b24",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tligħ",
++    "new_id": "vn-tligħ",
++    "expected_headword": "tligħ",
++    "expected_pos": "noun",
++    "definitions_sha256": "b5933fa3535cc9c50519557ef06f0b4caa38ecac4c7acadd47d7efd80d5bc5c0",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-ġarr",
++    "new_id": "vn-ġarr",
++    "expected_headword": "ġarr",
++    "expected_pos": "noun",
++    "definitions_sha256": "27d873876557a88f831700aa2ace0e9161b73ee301cfd2e0a9d7b440e4c0d54a",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-kewn",
++    "new_id": "vn-kewn",
++    "expected_headword": "kewn",
++    "expected_pos": "noun",
++    "definitions_sha256": "5b419f75d64703187c63f32ba97988b15c16e89f4bfc64c8cc55dc839a027bf9",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-kjien",
++    "new_id": "vn-kjien",
++    "expected_headword": "kjien",
++    "expected_pos": "noun",
++    "definitions_sha256": "3e3c97de61214a4fe83a67946edfdb0a20828ec64efa126cf58ddd1f58509475",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-bedu",
++    "new_id": "vn-bedu",
++    "expected_headword": "bedu",
++    "expected_pos": "noun",
++    "definitions_sha256": "4b60d02ecdb14e2b388bb964a4159bd94c2b724cfd715a926e4420ac42678a10",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-bidi",
++    "new_id": "vn-bidi",
++    "expected_headword": "bidi",
++    "expected_pos": "noun",
++    "definitions_sha256": "cea930121b2baa99a28c2293939cd5f9550f3e141066df008df87f6f95de49ff",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-twettiq",
++    "new_id": "vn-twettiq",
++    "expected_headword": "twettiq",
++    "expected_pos": "noun",
++    "definitions_sha256": "49e3ed3516233cfe6a770606f31e78601e287f89f9b9ef66cec4dbdfa8c4c875",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tħallis",
++    "new_id": "vn-tħallis",
++    "expected_headword": "tħallis",
++    "expected_pos": "noun",
++    "definitions_sha256": "f0be1d2c67dc09a7c26cebc932b6fab10a5c7bbba41d7d9a07bbd9767098484f",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-teħlis",
++    "new_id": "vn-teħlis",
++    "expected_headword": "teħlis",
++    "expected_pos": "noun",
++    "definitions_sha256": "5286a9aa3f95c6d4ae747ec409869e7aa7c721984407f7f0ca6978697d1fa4eb",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-tħellis",
++    "new_id": "vn-tħellis",
++    "expected_headword": "tħellis",
++    "expected_pos": "noun",
++    "definitions_sha256": "d4f6062998481fed31df6edcb55ef96e2c01f6def0492e03093b85856a130dee",
++    "reason": "Legacy ID for the same reviewed verbal noun or participle. Retain the old ID as an alias."
++  },
++  {
++    "old_id": "n-bidu",
++    "new_id": "vn-bidu",
++    "expected_headword": "bidu",
++    "expected_pos": "noun",
++    "definitions_sha256": "59b2db6e09e9c68658c99a431dd1f06ba7f3fc0b8dc0e6bf522a0a01c34af592",
++    "reason": "Reviewed verbal noun uses the dedicated ID. Preserve the legacy ID as an alias."
++  },
++  {
++    "old_id": "n-mewt",
++    "new_id": "vn-mewt",
++    "expected_headword": "mewt",
++    "expected_pos": "noun",
++    "definitions_sha256": "a4eac1b3ebb1026540d893cddc67cb56264fac39be0fdabbd64879778d26d858",
++    "reason": "Reviewed verbal noun uses the dedicated ID. Preserve the legacy ID as an alias."
++  },
++  {
++    "old_id": "n-logħob",
++    "new_id": "vn-logħob",
++    "expected_headword": "logħob",
++    "expected_pos": "noun",
++    "definitions_sha256": "038b72b17da3f948ea521cc715c54cc5f40ecced10be3e9835d52a43095c6f6a",
++    "reason": "Reviewed verbal noun uses the dedicated ID. Preserve the legacy ID as an alias."
++  },
++  {
++    "old_id": "n-żfin",
++    "new_id": "vn-żfin",
++    "expected_headword": "żfin",
++    "expected_pos": "noun",
++    "definitions_sha256": "87ae6468a6792eb9135494172a3dba340d30f3dae42f6f2e2f3f9dba3d067796",
++    "reason": "Reviewed verbal noun uses the dedicated ID. Preserve the legacy ID as an alias."
++  },
++  {
++    "old_id": "n-tluq",
++    "new_id": "vn-tluq",
++    "expected_headword": "tluq",
++    "expected_pos": "noun",
++    "definitions_sha256": "87aa457b7e232435dc49bd51176dd3d314d367c95cdaca6c94aa9cf8a54e9f45",
++    "reason": "Reviewed verbal noun uses the dedicated ID. Preserve the legacy ID as an alias."
++  },
++  {
++    "old_id": "n-setgħa",
++    "new_id": "vn-setgħa",
++    "expected_headword": "setgħa",
++    "expected_pos": "noun",
++    "definitions_sha256": "7813e7e173deb6a43fc915e67e4302d19a6c2c4a84cf7299241bff2cb06160a8",
++    "reason": "Reviewed verbal noun uses the dedicated ID. Preserve the legacy ID as an alias."
++  },
++  {
++    "old_id": "n-għażil",
++    "new_id": "vn-għażil-2",
++    "expected_headword": "għażil",
++    "expected_pos": "noun",
++    "definitions_sha256": "756d95e75c565f17ee6ffaea14537d0dfbcda952ee2d37f9b0359f1b3002f04f",
++    "reason": "Reviewed lexical identity and verbal-noun ID. Preserve the legacy ID as an alias."
++  },
++  {
++    "old_id": "n-għażil-2",
++    "new_id": "vn-għażil",
++    "expected_headword": "għażil",
++    "expected_pos": "noun",
++    "definitions_sha256": "d7b1828199f0cecf572553e6d41568f84d5ab20ea897e2191b017f0403cce963",
++    "reason": "Reviewed lexical identity and verbal-noun ID. Preserve the legacy ID as an alias."
++  },
++  {
++    "old_id": "n-titjir",
++    "new_id": "vn-titjir",
++    "expected_headword": "titjir",
++    "expected_pos": "noun",
++    "definitions_sha256": "3e9383bb4d1220ec9f9b5f449b091ce8c3ee8a65f4a55c9d061bb654b508e5d8",
++    "reason": "Reviewed lexical identity and verbal-noun ID. Preserve the legacy ID as an alias."
++  },
++  {
++    "old_id": "n-mili",
++    "new_id": "vn-mili",
++    "expected_headword": "mili",
++    "expected_pos": "noun",
++    "definitions_sha256": "4f8feb3d0abfb2491d6bfed0c2bf7ebdcc47f62e8ca6c9156ded21b99cc20ca9",
++    "reason": "Reviewed lexical identity and verbal-noun ID. Preserve the legacy ID as an alias."
++  },
++  {
++    "old_id": "n-dhur",
++    "new_id": "vn-dhur",
++    "expected_headword": "dhur",
++    "expected_pos": "noun",
++    "definitions_sha256": "3eac1a42042e362821b98c1bfd7d49d3cf8a66b0ee4525e7b83add5191cc6c23",
++    "reason": "Reviewed lexical identity and verbal-noun ID. Preserve the legacy ID as an alias."
++  },
++  {
++    "old_id": "pron-taħtiex",
++    "new_id": "adv-taħtiex",
++    "expected_headword": "taħtiex",
++    "expected_pos": "pronoun",
++    "definitions_sha256": "93bdc00be6f6f2e8218959c7f4e3c25ca10f297f80ca17e2dd08c2e6735cbc49",
++    "reason": "Human review classified the interrogative as an adverb, matching fuqiex. Preserve the previous ID as an alias."
++  }
++]
+diff --git a/scripts/reviewed-relationship-removals.json b/scripts/reviewed-relationship-removals.json
+new file mode 100644
+index 0000000..fe51488
+--- /dev/null
++++ b/scripts/reviewed-relationship-removals.json
+@@ -0,0 +1 @@
++[]

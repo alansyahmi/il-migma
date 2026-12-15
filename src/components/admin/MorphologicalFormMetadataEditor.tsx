@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import {
     collectMorphologicalFormCandidates,
     getMorphologicalFormLabel,
@@ -14,6 +15,31 @@ interface MorphologicalFormMetadataEditorProps {
     t: (en: string, mt: string) => string;
     labelClassName: string;
     inputClassName: string;
+}
+
+function FormSourcesEditor({ value, onChange, inputClassName, t }: {
+    value: NonNullable<MorphologicalFormMetadata['sources']>;
+    onChange: (sources: NonNullable<MorphologicalFormMetadata['sources']>) => void;
+    inputClassName: string;
+    t: (en: string, mt: string) => string;
+}) {
+    const [rows, setRows] = useState(value);
+    const change = (next: typeof rows) => {
+        setRows(next);
+        onChange(next);
+    };
+    return <div className="space-y-2">
+        <div className="text-xs font-medium">{t('Attestation sources', 'Sorsi tal-attestazzjoni')}</div>
+        {rows.map((source, index) => <div key={index} className="space-y-1">
+            {(['title', 'url', 'note'] as const).map(key => <input key={key}
+                className={inputClassName} aria-label={key} placeholder={key}
+                value={source[key] || ''}
+                onChange={event => change(rows.map((row, i) => i === index ? { ...row, [key]: event.target.value } : row))}
+            />)}
+            <button type="button" onClick={() => change(rows.filter((_, i) => i !== index))}>{t('Remove source', 'Neħħi s-sors')}</button>
+        </div>)}
+        <button type="button" onClick={() => change([...rows, { title: '', url: '' }])}>{t('Add source', 'Żid sors')}</button>
+    </div>;
 }
 
 export function MorphologicalFormMetadataEditor({
@@ -35,17 +61,18 @@ export function MorphologicalFormMetadataEditor({
         const current = byKey.get(key) || { field, form: surface, tags: [], nuance: '' };
         const nextItem = { ...current, ...patch };
         const next = metadata.filter(item => morphologicalFormMetadataKey(item.field, item.form) !== key);
-        if (nextItem.tags.length > 0 || nextItem.nuance.trim()) next.push(nextItem);
+        if (nextItem.tags.length > 0 || nextItem.nuance.trim() || nextItem.pattern?.trim() ||
+            nextItem.vowel_set?.trim() || nextItem.linked_entry_id?.trim() || nextItem.sources?.length) next.push(nextItem);
         onChange(next);
     };
 
     return (
         <fieldset className="border border-border-light rounded-lg p-4 space-y-3">
             <legend className="text-xs font-semibold text-black uppercase tracking-tight px-1">
-                {t('Derived-form nuance and tags', 'Sfumaturi u tags tal-forom derivati')}
+                {t('Derived-form metadata', 'Metadati tal-forom derivati')}
             </legend>
             <p className="px-1 -mt-2 text-[10px] text-black/40">
-                {t('Attach tags or a note to each derived form. These apply to the form only, not the whole entry.', 'Waħħal tags jew nota ma’ kull forma derivata. Dawn japplikaw għall-forma biss, mhux għall-entrata kollha.')}
+                    {t('Record metadata for each form separately.', 'Irreġistra l-metadati għal kull forma separatament.')}
             </p>
             <div className="space-y-3">
                 {candidates.map(candidate => {
@@ -57,6 +84,15 @@ export function MorphologicalFormMetadataEditor({
                                 {t(getMorphologicalFormLabel(candidate.field), getMorphologicalFormLabelMaltese(candidate.field))}: <span className="font-serif">{candidate.form}</span>
                             </div>
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                {([
+                                    ['pattern', t('Pattern (wazan)', 'Wiżen')],
+                                    ['vowel_set', t('Vowel set', 'Sett tal-vokali')],
+                                    ['linked_entry_id', t('Linked entry ID', 'ID tal-entrata marbuta')],
+                                ] as const).map(([field, label]) => <div key={field}>
+                                    <label className={labelClassName}>{label}</label>
+                                    <input className={inputClassName} defaultValue={current[field] || ''}
+                                        onBlur={event => update(candidate.field, candidate.form, { [field]: event.target.value.trim() })} />
+                                </div>)}
                                 <div>
                                     <label className={labelClassName}>{t('Tags (comma-separated)', 'Tags (separati b’virgola)')}</label>
                                     <input
@@ -78,6 +114,8 @@ export function MorphologicalFormMetadataEditor({
                                     />
                                 </div>
                             </div>
+                            <FormSourcesEditor value={current.sources || []} inputClassName={inputClassName} t={t}
+                                onChange={sources => update(candidate.field, candidate.form, { sources })} />
                         </div>
                     );
                 })}

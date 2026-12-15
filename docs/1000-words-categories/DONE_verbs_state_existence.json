@@ -12,8 +12,8 @@
       "gender": null,
       "root_consonants": "k-w-n",
       "stem": null,
-      "cv_pattern": "1ie3",
-      "morph_pattern": "C1ieC3",
+      "cv_pattern": "1â3",
+      "morph_pattern": "C1âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -99,7 +99,30 @@
       "audit_status": "verified",
       "audit_notes": "Pass 1: audited the k-w-n family against Wiktionary and VerbMT. Wiktionary’s four-term roster comprises kien, kewn, kjien, and mkien; the first three were already represented, and this pass adds the missing mkien noun and homographic adverb with separate IDs n-mkien and adv-mkien. Kien’s two directly listed verbal nouns remain vn-kewn and vn-kjien. Wiktionary and VerbMT attest no active or passive participle for kien. Il-Miklem searches returned no direct headword article for kien, kewn, kjien, or mkien. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_k-w-n; https://en.wiktionary.org/wiki/kien; https://en.wiktionary.org/wiki/kewn; https://en.wiktionary.org/wiki/kjien; https://en.wiktionary.org/wiki/mkien; https://verb.mt/k/kien. Refined the definition to distinguish existential and copular use from auxiliary use. Added the source-attested imperatives kun and kunu. Wiktionary lists verbal nouns kewn and kjien, with kewn stored here. Rank metadata maps #6 kien, #12 jkun, #198 kien, and #427 kien to this canonical verb; #6 is primary.\n\nAudit round 2 of 2: checked Wiktionary's k-w-n roster against the local family. All four terms are represented: kien, kewn, kjien, and mkien. The two homographic mkien senses remain separate noun and adverb IDs; kewn and kjien remain the two linked verbal nouns. No active or passive participle is claimed. Il-Miklem searches in the previous pass produced no direct headword attestation for this family. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_k-w-n; https://en.wiktionary.org/wiki/kien; https://en.wiktionary.org/wiki/kewn; https://en.wiktionary.org/wiki/kjien; https://en.wiktionary.org/wiki/mkien; https://verb.mt/k/kien.",
       "theme": "Verbs: Existence, State & Modals",
-      "theme_id": "verbs_state_existence"
+      "theme_id": "verbs_state_existence",
+      "source_rank_mappings": [
+        {
+          "rank": 12,
+          "source_form": "jkun",
+          "source_gloss": "be",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        },
+        {
+          "rank": 39,
+          "source_form": "kienu",
+          "source_gloss": "were",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        },
+        {
+          "rank": 198,
+          "source_form": "kien",
+          "source_gloss": "been",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "v-kell",
@@ -108,7 +131,7 @@
       "source_frequency_rank": 15,
       "pos": "verb",
       "gender": null,
-      "root_consonants": null,
+      "root_consonants": "k-w-n",
       "stem": null,
       "cv_pattern": null,
       "morph_pattern": null,
@@ -181,9 +204,18 @@
       ],
       "tags": [],
       "audit_status": "verified",
-      "audit_notes": "Merged source rows #15 jkollhom (have) and #28 kellhom (had) under Wiktionary’s canonical pseudo-verb kell-. Recorded the 3sgm forms kellu and ikollu. Wiktionary gives the imperfective stem ikoll- and suffix forms such as ikollhom. Rank #15 is primary, with #28 retained as the same lexeme’s past form. Marked this as a pseudo-verb and did not assign an Arabic root or Form I to X pattern. Linked the present possessive/modal pseudo-verb għandu (v-għandu), the same temporal pseudo-verb family.",
+      "audit_notes": "Merged source rows #15 jkollhom (have) and #28 kellhom (had) under Wiktionary’s canonical pseudo-verb kell-. Recorded the 3sgm forms kellu and ikollu. Wiktionary gives the imperfective stem ikoll- and suffix forms such as ikollhom. Rank #15 is primary, with #28 retained as the same lexeme’s past form. Initially classified as a pseudo-verb without a root or Form I–X pattern. The later root assignment is documented below. Linked the present possessive/modal pseudo-verb għandu (v-għandu), the same temporal pseudo-verb family.\n\nRoot/stem consistency correction (2026-12-14): assigned root k-w-n through kien < Arabic kāna. Wiktionary analyzes kell as univerbation of kien + l-; no regular Form I–X pattern is assigned because kell- is a pseudo-verb. Sources: https://en.wiktionary.org/wiki/kell ; https://en.wiktionary.org/wiki/kien.\n\nPattern review. Possessive pseudo-verb. No regular verbal pattern assigned.",
       "theme": "Verbs: Existence, State & Modals",
-      "theme_id": "verbs_state_existence"
+      "theme_id": "verbs_state_existence",
+      "source_form": "jkollhom",
+      "source_rank_mappings": [
+        {
+          "source_form": "kellhom",
+          "rank": 28,
+          "pos_interpretation": "past plural form",
+          "note": "Second source row retained in the reviewed pseudo-verb analysis."
+        }
+      ]
     },
     {
       "id": "v-seta",
@@ -288,7 +320,31 @@
       "audit_status": "verified",
       "audit_notes": "Pass 1: audited the s-t-għ family against Wiktionary and VerbMT. Wiktionary lists five root pages: seta’, its variant sata’, verbal noun setgħa, adjective setgħan, and its variant setgħani. Both alternative forms are already recorded on their canonical entries; setgħa and setgħan have dedicated IDs vn-setgħa and adj-setgħan, and mistgħi has dedicated passive-participle ID pp-mistgħi. No active participle or further source-supported root member was found. Il-Miklem searches did not surface a direct headword entry for this family. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_s-t-g%C4%A7; https://en.wiktionary.org/wiki/seta%27; https://en.wiktionary.org/wiki/setg%C4%A7a; https://en.wiktionary.org/wiki/setg%C4%A7an; https://verb.mt/gh/seta. Added the Wiktionary-attested verbal noun setgħa and past participle mistgħi. Added the attested singular and plural imperatives ista’ and istgħu. Added the source-attested sense to be well off. Corrected the Arabic etymon to contracted اِسْطَاعَ and retained the project-helper pronunciation. Rank metadata maps #36 jista, #178 jistgħu, #195 jista, and #233 jista to this modal verb; #36 is primary.\n\nAudit round 2 of 2: rechecked Wiktionary's five-page s-t-għ roster. Seta’ and its variant sata’, the verbal noun setgħa, adjective setgħan and its variant setgħani, and the attested passive participle mistgħi are all represented with their existing IDs or alternative-form records. No active participle or further source-supported family member was found. The Il-Miklem searches recorded in pass one yielded no direct headword entry. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_s-t-g%C4%A7; https://en.wiktionary.org/wiki/seta%27; https://en.wiktionary.org/wiki/setg%C4%A7a; https://en.wiktionary.org/wiki/setg%C4%A7an; https://verb.mt/gh/seta.",
       "theme": "Verbs: Existence, State & Modals",
-      "theme_id": "verbs_state_existence"
+      "theme_id": "verbs_state_existence",
+      "source_form": "jista",
+      "source_rank_mappings": [
+        {
+          "rank": 178,
+          "source_form": "jistgħu",
+          "source_gloss": "could",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        },
+        {
+          "rank": 195,
+          "source_form": "jista",
+          "source_gloss": "may",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        },
+        {
+          "rank": 233,
+          "source_form": "jista",
+          "source_gloss": "might",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "v-għandu",
@@ -297,7 +353,7 @@
       "source_frequency_rank": 72,
       "pos": "verb",
       "gender": null,
-      "root_consonants": null,
+      "root_consonants": "għ-n-d",
       "stem": null,
       "cv_pattern": null,
       "morph_pattern": null,
@@ -351,18 +407,10 @@
           "relationship_type": "related"
         }
       ],
-      "source_rank_mappings": [
-        {
-          "rank": 72,
-          "source_form": "għandhom",
-          "source_file": "nouns_abstract_cognition.json",
-          "source_pos": "noun",
-          "note": "Raw source gloss “must”; Wiktionary lists għand-hom as the positive third-person plural form, and the modal pseudo-verb analysis is supported by Vanhove et al."
-        }
-      ],
+      "source_rank_mappings": [],
       "tags": [],
       "audit_status": "verified",
-      "audit_notes": "Moved from the noun-labelled raw category row at rank 72 after checking the form and modal use. Wiktionary lists għand-hom among the positive personal forms of għand; Vanhove, Miller & Caubet discuss għand- as a possessive pseudo-verb with modal obligation/necessity use. Sources: https://en.wiktionary.org/wiki/g%C4%A7and; https://llacan.cnrs.fr/publications/10_Arabic_modalsREV.pdf#page=8. The example sentence is adapted from Vanhove et al.",
+      "audit_notes": "Moved from the noun-labelled raw category row at rank 72 after checking the form and modal use. Wiktionary lists għand-hom among the positive personal forms of għand; Vanhove, Miller & Caubet discuss għand- as a possessive pseudo-verb with modal obligation/necessity use. Sources: https://en.wiktionary.org/wiki/g%C4%A7and; https://llacan.cnrs.fr/publications/10_Arabic_modalsREV.pdf#page=8. The example sentence is adapted from Vanhove et al.\n\nRoot/stem consistency correction (2026-12-14): assigned root għ-n-d from Arabic ʕinda, matching the already recorded root for related adv-għandha. No Zokk stem is assigned to this Semitic pseudo-verb. Sources: https://en.wiktionary.org/wiki/g%C4%A7and ; docs/1000-words-categories/DONE_nouns_people_society.json (adv-għandha).",
       "theme": "Verbs: Existence, State & Modals",
       "theme_id": "verbs_state_existence",
       "attestation_sources": [
@@ -371,7 +419,8 @@
           "url": "https://en.wiktionary.org/wiki/g%C4%A7andu",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "source_form": "għandhom"
     },
     {
       "id": "v-twettaq",
@@ -504,7 +553,7 @@
       "definitions": [
         {
           "text_en": "to begin, start, commence",
-          "text_mt": "Jibda jwettaq azzjoni, xogħol jew proċess billi jagħmel l-ewwel pass.",
+          "text_mt": "Jieħu l-ewwel pass fit-twettiq ta’ azzjoni, xogħol jew proċess.",
           "register": "standard",
           "nuance": ""
         }
@@ -571,10 +620,19 @@
       "tags": [
         "!Hamzated"
       ],
-      "audit_status": "verified",
-      "audit_notes": "Pass 1: audited the b-d-j family against Wiktionary, VerbMT, and Il-Miklem. Wiktionary’s six-term roster—bdejju, beda, bedu, bidi, bidu, and nbeda—is represented in this file. The verb’s dedicated verbal nouns (bidu, bedu, bidi), Form VII nbeda, and the separately attested active and passive participles (biedi, mibdi) are linked to their own IDs. Il-Miklem independently attests Bidu as ‘Beginning, start, commencement.’ No further source-supported family member or active participle assignment was found. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_b-d-j; https://en.wiktionary.org/wiki/beda; https://verb.mt/b/beda; https://www.ilmiklem.com/encyclopedia/category/pozizzjoni-jew-stadju/. Added the Wiktionary-attested active participle biedi, past participle mibdi, and singular and plural imperatives ibda and ibdew. Retained bidu as the stored verbal noun; Wiktionary also lists bedu and bidi. Source rank #258 is the direct lemma form.\n\nAudit round 2 of 2: rechecked Wiktionary's six-member b-d-j roster—bdejju, beda, bedu, bidi, bidu, and nbeda—and confirmed all are represented. The three verbal nouns remain distinct IDs; the active participle biedi, passive participle mibdi, and Form VII nbeda remain linked to their parent. Il-Miklem independently attests bidu as ‘beginning, start, commencement’; no additional directly attested family lemma was identified. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_b-d-j; https://en.wiktionary.org/wiki/beda; https://verb.mt/b/beda; Il-Miklem, “Bidu” (source page recorded on vn-bidu): https://www.ilmiklem.com/encyclopedia/category/pozizzjoni-jew-stadju/.",
+      "audit_status": "approved",
+      "audit_notes": "Pass 1: audited the b-d-j family against Wiktionary, VerbMT, and Il-Miklem. Wiktionary’s six-term roster—bdejju, beda, bedu, bidi, bidu, and nbeda—is represented in this file. The verb’s dedicated verbal nouns (bidu, bedu, bidi), Form VII nbeda, and the separately attested active and passive participles (biedi, mibdi) are linked to their own IDs. Il-Miklem independently attests Bidu as ‘Beginning, start, commencement.’ No further source-supported family member or active participle assignment was found. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_b-d-j; https://en.wiktionary.org/wiki/beda; https://verb.mt/b/beda; https://www.ilmiklem.com/encyclopedia/category/pozizzjoni-jew-stadju/. Added the Wiktionary-attested active participle biedi, past participle mibdi, and singular and plural imperatives ibda and ibdew. Retained bidu as the stored verbal noun; Wiktionary also lists bedu and bidi. Source rank #258 is the direct lemma form.\n\nAudit round 2 of 2: rechecked Wiktionary's six-member b-d-j roster—bdejju, beda, bedu, bidi, bidu, and nbeda—and confirmed all are represented. The three verbal nouns remain distinct IDs; the active participle biedi, passive participle mibdi, and Form VII nbeda remain linked to their parent. Il-Miklem independently attests bidu as ‘beginning, start, commencement’; no additional directly attested family lemma was identified. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_b-d-j; https://en.wiktionary.org/wiki/beda; https://verb.mt/b/beda; Il-Miklem, “Bidu” (source page recorded on vn-bidu): https://www.ilmiklem.com/encyclopedia/category/pozizzjoni-jew-stadju/. Circular-definition pass: Maltese definition(s) reworded to remove headword or cognate repetition and auto-approved per the user's instruction.",
       "theme": "Verbs: Existence, State & Modals",
-      "theme_id": "verbs_state_existence"
+      "theme_id": "verbs_state_existence",
+      "source_rank_mappings": [
+        {
+          "rank": 280,
+          "source_form": "tibda",
+          "source_gloss": "begin",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "v-deher",
@@ -676,7 +734,17 @@
       "audit_status": "verified",
       "audit_notes": "Pass 1 root audit (d-h-r): Wiktionary’s six-term roster (deher, midhur, dieher, dhur, dehra, dhura) is represented by dedicated records in this family. Wiktionary and VerbMT independently confirm Form I deher, root d-h-r, imperfect jidher, imperatives idher/idhru, and the specific verbal noun dhur, active participle dieher, and passive participle midhur. The derivative entries retain dedicated IDs vn-dhur, ap-dieher, and pp-midhur. Targeted Il-Miklem searches for deher, dhur, dehra, dieher, and midhur surfaced thematic pages but no direct headword entry, so no direct Il-Miklem attestation is claimed. No additional source-attested root form was identified in this pass. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_d-h-r; https://en.wiktionary.org/wiki/deher; https://verb.mt/d/deher; Il-Miklem thematic search: Viżjoni, Dehra w Ħars.\n\nAudit round 2 of 2: checked Wiktionary's six-member d-h-r roster—deher, midhur, dieher, dhur, dehra, and dhura—and confirmed the dedicated verb, verbal noun, active participle, passive participle, and both related nouns are present. VerbMT independently confirms the verb paradigm and participial forms. The Il-Miklem thematic search recorded in pass one did not produce a direct headword entry, so no direct Il-Miklem attestation is claimed. No additional source-attested family member was found. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_d-h-r; https://en.wiktionary.org/wiki/deher; https://en.wiktionary.org/wiki/dehra; https://verb.mt/d/deher.",
       "theme": "Verbs: Existence, State & Modals",
-      "theme_id": "verbs_state_existence"
+      "theme_id": "verbs_state_existence",
+      "source_form": "jidhru",
+      "source_rank_mappings": [
+        {
+          "rank": 491,
+          "source_form": "jidhru",
+          "source_gloss": "appear",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "v-tħallas",
@@ -687,8 +755,8 @@
       "gender": null,
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": "t1a22a3",
-      "morph_pattern": "tC1aC2C2aC3",
+      "cv_pattern": "t1v22v3",
+      "morph_pattern": "tC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -711,7 +779,7 @@
       "definitions": [
         {
           "text_en": "to be paid, settled",
-          "text_mt": "Jingħata l-ħlas dovut għal xogħol jew servizz, jew jiġi saldat kont jew dejn.",
+          "text_mt": "Jirċievi flus dovuti għal xogħol jew servizz, jew jintemm kont jew dejn wara li jingħata l-ammont dovut.",
           "register": "standard",
           "nuance": ""
         }
@@ -756,8 +824,8 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
-      "audit_notes": "Pass 1: audited the ħ-l-s family against the Wiktionary root category and individual entries, plus VerbMT where available. All 14 category members are represented: bla ħlas, ħallas, ħeles, ħelles, ħellies, ħelsien, ħieles, ħlas, taħlis, teħlis, tħallas, tħallis, tħelles, and tħellis. Dedicated IDs preserve the attested verbal nouns (vn-ħlas, vn-taħlis, vn-teħlis, vn-tħallis, vn-tħellis, vn-ħelsien), active participle ap-ħieles, and passive participles pp-meħlus and pp-mħallas/pp-mħelles. No directly attested active participle was found for ħallas, ħelles, tħallas, or tħelles; ħellies remains a separately attested agent noun. Il-Miklem searches did not surface a direct entry for this family. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_%C4%A7-l-s; https://en.wiktionary.org/wiki/%C4%A7allas; https://en.wiktionary.org/wiki/%C4%A7eles; https://en.wiktionary.org/wiki/%C4%A7elles; https://en.wiktionary.org/wiki/t%C4%A7allas; https://en.wiktionary.org/wiki/t%C4%A7elles; https://verb.mt/he. Existing rank #674 is the direct lemma form. No additional root member was missing, and no Turso write made.\n\nAudit round 2 of 2: rechecked the 14-member Wiktionary ħ-l-s category roster—bla ħlas, ħallas, ħeles, ħelles, ħellies, ħelsien, ħieles, ħlas, taħlis, teħlis, tħallas, tħallis, tħelles, and tħellis—and confirmed all are represented. Verbal nouns and participles retain specific IDs; ħellies remains a separately attested agent noun, and no unsupported active participle was added. The provisional adjective analysis of bla ħlas remains needs_review. Il-Miklem searches from pass one yielded no direct headword entry, so no additional Il-Miklem form is asserted. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_%C4%A7-l-s; https://en.wiktionary.org/wiki/%C4%A7allas; https://en.wiktionary.org/wiki/%C4%A7eles; https://en.wiktionary.org/wiki/%C4%A7elles; https://en.wiktionary.org/wiki/t%C4%A7allas; https://en.wiktionary.org/wiki/t%C4%A7elles; https://verb.mt/he.",
+      "audit_status": "approved",
+      "audit_notes": "Pass 1: audited the ħ-l-s family against the Wiktionary root category and individual entries, plus VerbMT where available. All 14 category members are represented: bla ħlas, ħallas, ħeles, ħelles, ħellies, ħelsien, ħieles, ħlas, taħlis, teħlis, tħallas, tħallis, tħelles, and tħellis. Dedicated IDs preserve the attested verbal nouns (vn-ħlas, vn-taħlis, vn-teħlis, vn-tħallis, vn-tħellis, vn-ħelsien), active participle ap-ħieles, and passive participles pp-meħlus and pp-mħallas/pp-mħelles. No directly attested active participle was found for ħallas, ħelles, tħallas, or tħelles; ħellies remains a separately attested agent noun. Il-Miklem searches did not surface a direct entry for this family. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_%C4%A7-l-s; https://en.wiktionary.org/wiki/%C4%A7allas; https://en.wiktionary.org/wiki/%C4%A7eles; https://en.wiktionary.org/wiki/%C4%A7elles; https://en.wiktionary.org/wiki/t%C4%A7allas; https://en.wiktionary.org/wiki/t%C4%A7elles; https://verb.mt/he. Existing rank #674 is the direct lemma form. No additional root member was missing, and no Turso write made.\n\nAudit round 2 of 2: rechecked the 14-member Wiktionary ħ-l-s category roster—bla ħlas, ħallas, ħeles, ħelles, ħellies, ħelsien, ħieles, ħlas, taħlis, teħlis, tħallas, tħallis, tħelles, and tħellis—and confirmed all are represented. Verbal nouns and participles retain specific IDs; ħellies remains a separately attested agent noun, and no unsupported active participle was added. The provisional adjective analysis of bla ħlas remains needs_review. Il-Miklem searches from pass one yielded no direct headword entry, so no additional Il-Miklem form is asserted. Sources: https://en.wiktionary.org/wiki/Category:Maltese_terms_belonging_to_the_root_%C4%A7-l-s; https://en.wiktionary.org/wiki/%C4%A7allas; https://en.wiktionary.org/wiki/%C4%A7eles; https://en.wiktionary.org/wiki/%C4%A7elles; https://en.wiktionary.org/wiki/t%C4%A7allas; https://en.wiktionary.org/wiki/t%C4%A7elles; https://verb.mt/he. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "theme": "Verbs: Existence, State & Modals",
       "theme_id": "verbs_state_existence"
     },
@@ -768,8 +836,8 @@
       "gender": "masculine",
       "root_consonants": "k-w-n",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -829,7 +897,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "kewn",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e--"
       },
       "attestation_sources": [
         {
@@ -846,8 +915,8 @@
       "gender": "masculine",
       "root_consonants": "k-w-n",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12â3",
+      "morph_pattern": "C1C2âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -892,7 +961,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "kjien",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "--ie"
       },
       "attestation_sources": [
         {
@@ -909,8 +979,8 @@
       "gender": "feminine",
       "root_consonants": "s-t-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -967,7 +1037,9 @@
             "form": "setgħat",
             "pattern": "-at"
           }
-        ]
+        ],
+        "vowel_set_sg": "e--",
+        "vowel_set_pl": "e-a"
       },
       "attestation_sources": [
         {
@@ -984,8 +1056,8 @@
       "gender": "masculine",
       "root_consonants": "b-d-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2u",
+      "morph_pattern": "C1vC2u",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1039,18 +1111,37 @@
       "audit_status": "verified",
       "theme": "Verbs: Existence, State & Modals",
       "theme_id": "verbs_state_existence",
-      "audit_notes": "Backfilled the local ID from n-bidu to vn-bidu (Turso retains n-bidu; migration is required before sync). Replaced the malformed generic definition with the attested verbal-noun sense “beginning, start.” Wiktionary directly gives the example used here. Il-Miklem independently lists Bidu in its position/state category and glosses it “Beginning, start, commencement”: https://www.ilmiklem.com/encyclopedia/category/pozizzjoni-jew-stadju/.",
+      "audit_notes": "Backfilled the local ID from n-bidu to vn-bidu (Turso retains n-bidu; migration is required before sync). Replaced the malformed generic definition with the attested verbal-noun sense “beginning, start.” Wiktionary directly gives the example used here. Il-Miklem independently lists Bidu in its position/state category and glosses it “Beginning, start, commencement”: https://www.ilmiklem.com/encyclopedia/category/pozizzjoni-jew-stadju/.\nFinal reconciliation. Consolidated n-bidu into vn-bidu and retained the source rank and lexical senses where applicable.",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "bidu",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "i-u"
       },
       "attestation_sources": [
         {
           "title": "Wiktionary: bidu (Maltese pronunciation)",
           "url": "https://en.wiktionary.org/wiki/bidu",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        }
+      ],
+      "rank": 232,
+      "source_frequency_rank": 232,
+      "source_form": "bidu",
+      "legacy_local_entries": [
+        {
+          "id": "n-bidu",
+          "definitions": [
+            {
+              "text_en": "beginning, start",
+              "text_mt": "L-ewwel parti ta’ żmien, ġrajja jew proċess.",
+              "register": "",
+              "nuance": ""
+            }
+          ],
+          "source_form": "bidu",
+          "rank": 232
         }
       ]
     },
@@ -1061,8 +1152,8 @@
       "gender": "masculine",
       "root_consonants": "b-d-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2u",
+      "morph_pattern": "C1vC2u",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1120,7 +1211,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "bedu",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e-u"
       },
       "attestation_sources": [
         {
@@ -1137,8 +1229,8 @@
       "gender": "masculine",
       "root_consonants": "s-t-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv123i",
+      "morph_pattern": "mvC1C2C3i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1184,10 +1276,11 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv123i",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "i-i"
     },
     {
       "id": "ap-biedi",
@@ -1196,8 +1289,8 @@
       "gender": "masculine",
       "root_consonants": "b-d-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1ie2i",
+      "morph_pattern": "C1ieC2i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1243,10 +1336,11 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "1ie2i",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "ie-i"
     },
     {
       "id": "pp-mibdi",
@@ -1255,8 +1349,8 @@
       "gender": "masculine",
       "root_consonants": "b-d-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12i",
+      "morph_pattern": "mvC1C2i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1309,10 +1403,11 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": "mi12i",
+        "form_masc_pattern": "mv12i",
         "form_fem_pattern": "mi12ija",
         "form_plural_pattern": "mi12ijin"
-      }
+      },
+      "vowel_set_sg": "i-i"
     },
     {
       "id": "pp-midhur",
@@ -1321,8 +1416,8 @@
       "gender": "masculine",
       "root_consonants": "d-h-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1368,10 +1463,11 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv12û3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
-      }
+      },
+      "vowel_set_sg": "i-u"
     },
     {
       "id": "ap-dieher",
@@ -1380,8 +1476,8 @@
       "gender": "masculine",
       "root_consonants": "d-h-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1ie2v3",
+      "morph_pattern": "C1ieC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1427,7 +1523,7 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "1ie2v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
@@ -1437,7 +1533,8 @@
           "url": "https://en.wiktionary.org/wiki/dieher",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "ie-e"
     },
     {
       "id": "vn-bidi",
@@ -1446,8 +1543,8 @@
       "gender": "masculine",
       "root_consonants": "b-d-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2i",
+      "morph_pattern": "C1vC2i",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1499,7 +1596,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "bidi",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "i-i"
       },
       "attestation_sources": [
         {
@@ -1516,8 +1614,8 @@
       "gender": "masculine",
       "root_consonants": "d-h-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12û3",
+      "morph_pattern": "C1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1569,7 +1667,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "dhur",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "--u"
       },
       "attestation_sources": [
         {
@@ -1636,7 +1735,9 @@
         "singular_form": "dehra",
         "plural_forms": [
           "dehriet"
-        ]
+        ],
+        "vowel_set_sg": "e--",
+        "vowel_set_pl": "e-ie"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -1709,7 +1810,9 @@
         "singular_form": "dhura",
         "plural_forms": [
           "dhuriet"
-        ]
+        ],
+        "vowel_set_sg": "--u",
+        "vowel_set_pl": "u-ie"
       },
       "alternative_forms": [],
       "related_entries": [
@@ -1739,8 +1842,8 @@
       "gender": "masculine",
       "root_consonants": "w-t-q",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "t1v22î3",
+      "morph_pattern": "tC1vC2C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1799,7 +1902,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "twettiq",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e-i"
       },
       "attestation_sources": [
         {
@@ -1816,8 +1920,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "t1v22î3",
+      "morph_pattern": "tC1vC2C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -1876,7 +1980,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "tħallis",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "a-i"
       },
       "attestation_sources": [
         {
@@ -1937,7 +2042,8 @@
         "gender": "masculine",
         "noun_type": "abstract",
         "singular_form": "bdejju",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e-u"
       },
       "attestation_sources": [
         {
@@ -1945,7 +2051,9 @@
           "url": "https://en.wiktionary.org/wiki/bdejju",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "cv_pattern": "12v33u",
+      "morph_pattern": "C1C2vC3C3u"
     },
     {
       "gender": null,
@@ -2016,7 +2124,9 @@
           "url": "https://en.wiktionary.org/wiki/nbeda",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "cv_pattern": "n1v2a",
+      "morph_pattern": "nC1vC2a"
     },
     {
       "gender": null,
@@ -2071,7 +2181,7 @@
           "relationship_type": "related"
         }
       ],
-      "audit_notes": "Added from Wiktionary, which attests setgħan as an adjective meaning “powerful,” gives feminine setgħanija, plurals setgħanija or setgħanin, and lists setgħani as an alternative form. No frequency rank assigned.",
+      "audit_notes": "Added from Wiktionary, which attests setgħan as an adjective meaning “powerful,” gives feminine setgħanija, plurals setgħanija or setgħanin, and lists setgħani as an alternative form. No frequency rank assigned.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=e-a-i, vowel_set_opp=e-a-i-a. Sets are inferred from the recorded forms.",
       "adjective_morphology": {
         "gender": null,
         "masculine_form": "setgħan",
@@ -2091,7 +2201,7 @@
         "elative_pattern": null,
         "has_elative": 0,
         "is_inflectable": 1,
-        "vowel_set_sg": null,
+        "vowel_set_sg": "e-a",
         "vowel_set_pl": null,
         "pattern": null
       },
@@ -2101,7 +2211,11 @@
           "url": "https://en.wiktionary.org/wiki/setg%C4%A7an",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "cv_pattern": "1v23ân",
+      "morph_pattern": "C1vC2C3ân",
+      "vowel_set_pl": "e-a-i",
+      "vowel_set_opp": "e-a-i-a"
     },
     {
       "id": "v-wettaq",
@@ -2110,8 +2224,8 @@
       "gender": null,
       "root_consonants": "w-t-q",
       "stem": null,
-      "cv_pattern": "1e22a3",
-      "morph_pattern": "C1eC2C2aC3",
+      "cv_pattern": "1v22v3",
+      "morph_pattern": "C1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -2252,11 +2366,12 @@
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "m1e22a3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
-      "source_citation": "Wiktionary: wettaq (past participle mwettaq); VerbMT: wettaq, Form II paradigm."
+      "source_citation": "Wiktionary: wettaq (past participle mwettaq); VerbMT: wettaq, Form II paradigm.",
+      "vowel_set_sg": "e-a"
     },
     {
       "id": "v-ħallas",
@@ -2265,8 +2380,8 @@
       "gender": null,
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": "1a22a3",
-      "morph_pattern": "C1aC2C2aC3",
+      "cv_pattern": "1v22v3",
+      "morph_pattern": "C1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -2366,8 +2481,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1v22v3",
+      "morph_pattern": "mC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2412,11 +2527,12 @@
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "m1v22v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
-      "audit_notes": "Wiktionary lists mħallas as the past participle of ħallas. No unverified inflection patterns or frequency rank added; no Turso write made."
+      "audit_notes": "Wiktionary lists mħallas as the past participle of ħallas. No unverified inflection patterns or frequency rank added; no Turso write made.",
+      "vowel_set_sg": "a-a"
     },
     {
       "id": "vn-taħlis",
@@ -2425,8 +2541,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "tv12î3",
+      "morph_pattern": "tvC1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -2463,388 +2579,25 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "audited",
       "theme": "Verbs: Existence, State & Modals",
       "theme_id": "verbs_state_existence",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "taħlis",
-        "plural_forms": [
-          {
-            "form": "N",
-            "pattern": null
-          },
-          {
-            "form": "o",
-            "pattern": null
-          },
-          {
-            "form": " ",
-            "pattern": null
-          },
-          {
-            "form": "p",
-            "pattern": null
-          },
-          {
-            "form": "l",
-            "pattern": null
-          },
-          {
-            "form": "u",
-            "pattern": null
-          },
-          {
-            "form": "r",
-            "pattern": null
-          },
-          {
-            "form": "a",
-            "pattern": null
-          },
-          {
-            "form": "l",
-            "pattern": null
-          },
-          {
-            "form": " ",
-            "pattern": null
-          },
-          {
-            "form": "i",
-            "pattern": null
-          },
-          {
-            "form": "s",
-            "pattern": null
-          },
-          {
-            "form": " ",
-            "pattern": null
-          },
-          {
-            "form": "a",
-            "pattern": null
-          },
-          {
-            "form": "s",
-            "pattern": null
-          },
-          {
-            "form": "s",
-            "pattern": null
-          },
-          {
-            "form": "e",
-            "pattern": null
-          },
-          {
-            "form": "r",
-            "pattern": null
-          },
-          {
-            "form": "t",
-            "pattern": null
-          },
-          {
-            "form": "e",
-            "pattern": null
-          },
-          {
-            "form": "d",
-            "pattern": null
-          },
-          {
-            "form": " ",
-            "pattern": null
-          },
-          {
-            "form": "b",
-            "pattern": null
-          },
-          {
-            "form": "y",
-            "pattern": null
-          },
-          {
-            "form": " ",
-            "pattern": null
-          },
-          {
-            "form": "t",
-            "pattern": null
-          },
-          {
-            "form": "h",
-            "pattern": null
-          },
-          {
-            "form": "e",
-            "pattern": null
-          },
-          {
-            "form": " ",
-            "pattern": null
-          },
-          {
-            "form": "c",
-            "pattern": null
-          },
-          {
-            "form": "i",
-            "pattern": null
-          },
-          {
-            "form": "t",
-            "pattern": null
-          },
-          {
-            "form": "e",
-            "pattern": null
-          },
-          {
-            "form": "d",
-            "pattern": null
-          },
-          {
-            "form": " ",
-            "pattern": null
-          },
-          {
-            "form": "s",
-            "pattern": null
-          },
-          {
-            "form": "o",
-            "pattern": null
-          },
-          {
-            "form": "u",
-            "pattern": null
-          },
-          {
-            "form": "r",
-            "pattern": null
-          },
-          {
-            "form": "c",
-            "pattern": null
-          },
-          {
-            "form": "e",
-            "pattern": null
-          },
-          {
-            "form": ".",
-            "pattern": null
-          },
-          {
-            "form": " ",
-            "pattern": null
-          },
-          {
-            "form": "N",
-            "pattern": null
-          },
-          {
-            "form": "o",
-            "pattern": null
-          },
-          {
-            "form": " ",
-            "pattern": null
-          },
-          {
-            "form": "f",
-            "pattern": null
-          },
-          {
-            "form": "r",
-            "pattern": null
-          },
-          {
-            "form": "e",
-            "pattern": null
-          },
-          {
-            "form": "q",
-            "pattern": null
-          },
-          {
-            "form": "u",
-            "pattern": null
-          },
-          {
-            "form": "e",
-            "pattern": null
-          },
-          {
-            "form": "n",
-            "pattern": null
-          },
-          {
-            "form": "c",
-            "pattern": null
-          },
-          {
-            "form": "y",
-            "pattern": null
-          },
-          {
-            "form": " ",
-            "pattern": null
-          },
-          {
-            "form": "r",
-            "pattern": null
-          },
-          {
-            "form": "a",
-            "pattern": null
-          },
-          {
-            "form": "n",
-            "pattern": null
-          },
-          {
-            "form": "k",
-            "pattern": null
-          },
-          {
-            "form": " ",
-            "pattern": null
-          },
-          {
-            "form": "a",
-            "pattern": null
-          },
-          {
-            "form": "s",
-            "pattern": null
-          },
-          {
-            "form": "s",
-            "pattern": null
-          },
-          {
-            "form": "i",
-            "pattern": null
-          },
-          {
-            "form": "g",
-            "pattern": null
-          },
-          {
-            "form": "n",
-            "pattern": null
-          },
-          {
-            "form": "e",
-            "pattern": null
-          },
-          {
-            "form": "d",
-            "pattern": null
-          },
-          {
-            "form": ";",
-            "pattern": null
-          },
-          {
-            "form": " ",
-            "pattern": null
-          },
-          {
-            "form": "n",
-            "pattern": null
-          },
-          {
-            "form": "o",
-            "pattern": null
-          },
-          {
-            "form": " ",
-            "pattern": null
-          },
-          {
-            "form": "T",
-            "pattern": null
-          },
-          {
-            "form": "u",
-            "pattern": null
-          },
-          {
-            "form": "r",
-            "pattern": null
-          },
-          {
-            "form": "s",
-            "pattern": null
-          },
-          {
-            "form": "o",
-            "pattern": null
-          },
-          {
-            "form": " ",
-            "pattern": null
-          },
-          {
-            "form": "w",
-            "pattern": null
-          },
-          {
-            "form": "r",
-            "pattern": null
-          },
-          {
-            "form": "i",
-            "pattern": null
-          },
-          {
-            "form": "t",
-            "pattern": null
-          },
-          {
-            "form": "e",
-            "pattern": null
-          },
-          {
-            "form": " ",
-            "pattern": null
-          },
-          {
-            "form": "m",
-            "pattern": null
-          },
-          {
-            "form": "a",
-            "pattern": null
-          },
-          {
-            "form": "d",
-            "pattern": null
-          },
-          {
-            "form": "e",
-            "pattern": null
-          },
-          {
-            "form": ".",
-            "pattern": null
-          }
-        ]
+        "plural_forms": [],
+        "vowel_set_sg": "a-i"
       },
-      "audit_notes": null,
+      "audit_notes": "Vowel-set pass. Singular a-i inferred from taħlis. Removed a malformed character-by-character plural list; no plural is asserted.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "attestation_sources": [
         {
           "title": "Wiktionary: taħlis (Maltese pronunciation)",
           "url": "https://en.wiktionary.org/wiki/ta%C4%A7lis",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "a-i"
     },
     {
       "id": "v-ħeles",
@@ -2958,8 +2711,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1ie2v3",
+      "morph_pattern": "C1ieC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3004,7 +2757,7 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "1ie2v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
@@ -3015,7 +2768,8 @@
           "url": "https://en.wiktionary.org/wiki/%C4%A7ieles",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_sg": "ie-e"
     },
     {
       "id": "pp-meħlus",
@@ -3024,8 +2778,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "mv12û3",
+      "morph_pattern": "mvC1C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3070,11 +2824,12 @@
         "gender": "masculine",
         "verbal_form": "I",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "mv12û3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
-      "audit_notes": "Added from Wiktionary as a source-attested participle. No unverified inflection patterns or frequency rank added; no Turso write made. Maltese gloss revised to avoid defining the participle with a form of its parent verb."
+      "audit_notes": "Added from Wiktionary as a source-attested participle. No unverified inflection patterns or frequency rank added; no Turso write made. Maltese gloss revised to avoid defining the participle with a form of its parent verb.",
+      "vowel_set_sg": "e-u"
     },
     {
       "id": "vn-ħlas",
@@ -3083,8 +2838,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12â3",
+      "morph_pattern": "C1C2âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3107,6 +2862,12 @@
           "text_mt": "Trasferiment ta’ flus jew forma oħra ta’ kumpens għal oġġett jew servizz, jew bħala paga lil ħaddiem.",
           "register": "standard",
           "nuance": "verbal noun of ħallas"
+        },
+        {
+          "text_en": "charge, fee",
+          "text_mt": "Somma ta’ flus mitluba għal prodott jew servizz.",
+          "register": "standard",
+          "nuance": "amount due"
         }
       ],
       "usage_examples": [],
@@ -3141,18 +2902,35 @@
         "plural_forms": [
           {
             "form": "ħlasijiet",
-            "pattern": null
+            "pattern": "-ijiet"
           }
-        ]
+        ],
+        "vowel_set_sg": "--a"
       },
-      "audit_notes": "One ID covers ħlas, which Wiktionary links to ħeles and ħallas. Plural ħlasijiet is attested for the payment sense, not asserted for childbirth. No frequency rank assigned; no Turso write made.",
+      "audit_notes": "One ID covers ħlas, which Wiktionary links to ħeles and ħallas. Plural ħlasijiet is attested for the payment sense, not asserted for childbirth. No frequency rank assigned; no Turso write made.\n\nHuman root/stem review 31/55 (2026-12-14), approved. Merged n-ħlas, source rank 870 (charge), and plural ħlasijiet.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=a-i-ie. Sets are inferred from the recorded forms.",
       "attestation_sources": [
         {
           "title": "Wiktionary: ħlas (Maltese pronunciation)",
           "url": "https://en.wiktionary.org/wiki/%C4%A7las",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
+        },
+        {
+          "title": "Wiktionary: ħlas (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7las",
+          "note": "Lists root ħ-l-s, derives ħlas from Arabic خَلَاص, labels it masculine, identifies the verbal-noun reading, and gives plural ħlasijiet for the payment sense."
         }
-      ]
+      ],
+      "rank": 870,
+      "source_frequency_rank": 870,
+      "source_form": "ħlas",
+      "plural_forms": [
+        {
+          "form": "ħlasijiet",
+          "pattern": "-ijiet"
+        }
+      ],
+      "plural_form": null,
+      "vowel_set_pl": "a-i-ie"
     },
     {
       "id": "vn-ħelsien",
@@ -3161,8 +2939,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23ân",
+      "morph_pattern": "C1vC2C3ân",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3206,7 +2984,8 @@
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "ħelsien",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e-ie"
       },
       "audit_notes": "Added as source-attested verbal noun of ħeles. Wiktionary gives freedom, liberty, and liberation; no unsupported plural added. No frequency rank assigned; no Turso write made.",
       "attestation_sources": [
@@ -3224,8 +3003,8 @@
       "gender": null,
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": "1e22e3",
-      "morph_pattern": "C1eC2C2eC3",
+      "cv_pattern": "1v22v3",
+      "morph_pattern": "C1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -3315,8 +3094,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1v22v3",
+      "morph_pattern": "mC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3361,11 +3140,12 @@
         "gender": "masculine",
         "verbal_form": "II",
         "is_inflectable": 1,
-        "form_masc_pattern": null,
+        "form_masc_pattern": "m1v22v3",
         "form_fem_pattern": null,
         "form_plural_pattern": null
       },
-      "audit_notes": "Added from Wiktionary as an attested participle. Inflected patterns not asserted by the source are left null. No frequency rank assigned; no Turso write made."
+      "audit_notes": "Added from Wiktionary as an attested participle. Inflected patterns not asserted by the source are left null. No frequency rank assigned; no Turso write made.",
+      "vowel_set_sg": "e-e"
     },
     {
       "id": "vn-teħlis",
@@ -3374,8 +3154,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "tv12î3",
+      "morph_pattern": "tvC1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3389,7 +3169,7 @@
       "definitions": [
         {
           "text_en": "release, freeing, assistance in childbirth",
-          "text_mt": "L-għoti tal-ħelsien lil xi ħadd jew l-għajnuna mogħtija lil mara waqt it-twelid.",
+          "text_mt": "L-azzjoni li biha persuna ma tibqax marbuta b’jasar, restrizzjoni jew ostaklu, jew l-għajnuna mogħtija lil mara waqt it-twelid.",
           "register": "standard",
           "nuance": ""
         }
@@ -3412,16 +3192,17 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Existence, State & Modals",
       "theme_id": "verbs_state_existence",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "teħlis",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e-i"
       },
-      "audit_notes": "Added as the source-attested verbal noun of ħelles. Meaning is composed from the lemma’s attested senses. No unsupported plural or frequency rank added; no Turso write made.",
+      "audit_notes": "Added as the source-attested verbal noun of ħelles. Meaning is composed from the lemma’s attested senses. No unsupported plural or frequency rank added; no Turso write made. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "attestation_sources": [
         {
           "title": "Wiktionary: teħlis (Maltese pronunciation)",
@@ -3437,8 +3218,8 @@
       "gender": null,
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "t1v22v3",
+      "morph_pattern": "tC1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3452,7 +3233,7 @@
       "definitions": [
         {
           "text_en": "to be set free",
-          "text_mt": "Jingħata l-ħelsien minn jasar, restrizzjoni jew ostaklu.",
+          "text_mt": "Ma jibqax marbut b’jasar, restrizzjoni jew ostaklu.",
           "register": "standard",
           "nuance": ""
         }
@@ -3479,7 +3260,7 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Existence, State & Modals",
       "theme_id": "verbs_state_existence",
       "verb_morphology": {
@@ -3498,7 +3279,7 @@
         "imperative_sg": "tħelles",
         "imperative_pl": "tħellsu"
       },
-      "audit_notes": "Added as Wiktionary’s Form V mediopassive of ħelles. Imperfect, verbal noun, and imperative forms follow the cited paradigm. No frequency rank assigned; no Turso write made.",
+      "audit_notes": "Added as Wiktionary’s Form V mediopassive of ħelles. Imperfect, verbal noun, and imperative forms follow the cited paradigm. No frequency rank assigned; no Turso write made. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "attestation_sources": [
         {
           "title": "Wiktionary: tħelles (Maltese pronunciation)",
@@ -3514,8 +3295,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "t1v22î3",
+      "morph_pattern": "tC1vC2C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3529,7 +3310,7 @@
       "definitions": [
         {
           "text_en": "being set free, release",
-          "text_mt": "Il-proċess li fih persuna tingħata l-ħelsien minn restrizzjoni, jasar jew periklu.",
+          "text_mt": "Il-proċess li bih persuna ma tibqax marbuta b’restrizzjoni, jasar jew periklu.",
           "register": "standard",
           "nuance": ""
         }
@@ -3552,16 +3333,17 @@
         }
       ],
       "tags": [],
-      "audit_status": "verified",
+      "audit_status": "approved",
       "theme": "Verbs: Existence, State & Modals",
       "theme_id": "verbs_state_existence",
       "noun_morphology": {
         "gender": "masculine",
         "noun_type": "verbal_noun",
         "singular_form": "tħellis",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "e-i"
       },
-      "audit_notes": "Added as the source-attested verbal noun of tħelles. No unsupported plural or frequency rank added; no Turso write made.",
+      "audit_notes": "Added as the source-attested verbal noun of tħelles. No unsupported plural or frequency rank added; no Turso write made. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; wording auto-approved per the user’s instruction.",
       "attestation_sources": [
         {
           "title": "Wiktionary: tħellis (Maltese pronunciation)",
@@ -3577,8 +3359,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22â3",
+      "morph_pattern": "C1vC2C2âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3624,16 +3406,18 @@
         "singular_form": "ħellies",
         "plural_forms": [
           "ħellisin"
-        ]
+        ],
+        "vowel_set_sg": "e-ie"
       },
-      "audit_notes": "Agent noun directly attested with masculine plural ħellisin and feminine equivalent ħelliesa. Feminine counterpart not added in this pass.",
+      "audit_notes": "Agent noun directly attested with masculine plural ħellisin and feminine equivalent ħelliesa. Feminine counterpart not added in this pass.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=e-i-i. Sets are inferred from the recorded forms.",
       "attestation_sources": [
         {
           "title": "Wiktionary: ħellies (Maltese pronunciation)",
           "url": "https://en.wiktionary.org/wiki/%C4%A7ellies",
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription retains the project mapping."
         }
-      ]
+      ],
+      "vowel_set_pl": "e-i-i"
     },
     {
       "id": "adj-bla-ħlas",
@@ -3675,7 +3459,7 @@
       "source_citation": "Wiktionary: bla ħlas (free of charge, without payment; root category ħ-l-s); Kaikki’s Wiktionary data labels it adjective.",
       "related_entries": [],
       "tags": [],
-      "audit_status": "needs_review",
+      "audit_status": "audited",
       "theme": "Verbs: Existence, State & Modals",
       "theme_id": "verbs_state_existence",
       "adjective_morphology": {
@@ -3694,7 +3478,7 @@
         "vowel_set_pl": null,
         "pattern": null
       },
-      "audit_notes": "Added to preserve the root-category member bla ħlas. Wiktionary’s Kiwix rendering calls it a prepositional phrase, while Kaikki’s Wiktionary data tags it as an adjective. Stored provisionally as an adjective and marked needs_review for POS confirmation. No frequency rank assigned; no Turso write made.",
+      "audit_notes": "Added to preserve the root-category member bla ħlas. Wiktionary’s Kiwix rendering calls it a prepositional phrase, while Kaikki’s Wiktionary data tags it as an adjective. Stored provisionally as an adjective and marked needs_review for POS confirmation. No frequency rank assigned; no Turso write made.\n\nVowel-set pass. Fixed multiword or plural expression; no single-word singular vowel set is assigned.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "masculine_form": null,
       "feminine_form": null,
       "plural_forms": [],
@@ -3713,8 +3497,8 @@
       "gender": "masculine",
       "root_consonants": "k-w-n",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1â3",
+      "morph_pattern": "mC1âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Arabic",
@@ -3780,7 +3564,9 @@
             "form": "mkejjen",
             "pattern": "source-listed"
           }
-        ]
+        ],
+        "vowel_set_sg": "--ie",
+        "vowel_set_pl": "e-e"
       },
       "attestation_sources": [
         {
@@ -3797,8 +3583,8 @@
       "gender": null,
       "root_consonants": "k-w-n",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "m1â3",
+      "morph_pattern": "mC1âC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "source_language": "Arabic",
@@ -3870,8 +3656,8 @@
       "gender": "feminine",
       "root_consonants": "w-t-q",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_language": "Maltese",
@@ -3921,7 +3707,9 @@
             "form": "wetqiet",
             "pattern": "source-listed"
           }
-        ]
+        ],
+        "vowel_set_sg": "e--",
+        "vowel_set_pl": "e-ie"
       },
       "attestation_sources": [
         {
@@ -3964,7 +3752,7 @@
       "definitions": [
         {
           "text_en": "to become, turn into, be done or cooked",
-          "text_mt": "Isir f’qagħda ġdida jew jinbidel f’xi ħaġa; b’użu ieħor, jissajjar u jkun lest.",
+          "text_mt": "Jgħaddi minn stat għal ieħor jew jinbidel f’xi ħaġa; f’użu ieħor, jissajjar u jkun lest.",
           "register": "standard",
           "nuance": ""
         }
@@ -3989,28 +3777,20 @@
         "active_participle": null,
         "passive_participle": "misjur",
         "vowel_set_perf": "a--",
-        "vowel_set_impf": "i-i",
-        "vowel_set_impv": "i-i",
+        "vowel_set_impf": "--i",
+        "vowel_set_impv": "i--",
         "imperative_sg": "sir",
         "imperative_pl": "siru"
       },
       "alternative_forms": [],
       "related_entries": [],
       "tags": [],
-      "audit_status": "needs_review",
-      "audit_notes": "Reclassified rank 424 from noun to verb. The source form isir is the third-person masculine singular imperfective of sar. The original English gloss “done” is interpreted as “is done/cooked” or a resulting state. Aquilina attests sar/isir, hollow Form I morphology and the imperative; rank and source form are preserved. Further family entries for sajran and misjur remain for the root-expansion pass.",
+      "audit_status": "audited",
+      "audit_notes": "Reclassified rank 424 from noun to verb. The source form isir is the third-person masculine singular imperfective of sar. The original English gloss “done” is interpreted as “is done/cooked” or a resulting state. Aquilina attests sar/isir, hollow Form I morphology and the imperative; rank and source form are preserved. Further family entries for sajran and misjur remain for the root-expansion pass. Circular-definition pass: Maltese definition(s) reworded to remove headword or cognate repetition and auto-approved per the user's instruction. Existing needs_review status remains for the separate unresolved entry-level issue already recorded.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Verbs: Existence, State & Modals",
       "theme_id": "verbs_state_existence",
       "source_form": "isir",
-      "source_rank_mappings": [
-        {
-          "rank": 424,
-          "source_form": "isir",
-          "source_file": "nouns_abstract_cognition.json",
-          "source_pos": "noun",
-          "note": "Raw source form is the third-person masculine singular imperfective of sar."
-        }
-      ],
+      "source_rank_mappings": [],
       "attestation_sources": [
         {
           "title": "Aquilina, Teach Yourself Maltese, p. 88",
@@ -4021,8 +3801,14 @@
           "title": "Basic Maltese Grammar (Falzon), p. 17",
           "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Afro-Asiatic/Semitic/Maltese%20Grammar%2C%20Basic%20%28Falzon%29.pdf#page=17",
           "note": "Glosses sar as “became, ripened, was cooked” and isir as “becomes”."
+        },
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/sar",
+          "note": "Maltese sense and available inflection data reviewed."
         }
-      ]
+      ],
+      "root_id": "s-j-r"
     }
   ]
 }

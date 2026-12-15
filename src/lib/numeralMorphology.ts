@@ -1,5 +1,6 @@
 import { generateNumeralForms, type NumeralAutoForms } from './maltesePhonology.ts';
 import { stripTheoreticalPrefix } from './theoreticalForms.ts';
+import { executeSqlStatementsBestEffort } from './dbBatch.ts';
 
 // Numeral morphology logic
 export interface NumeralDerivedFieldState {
@@ -1943,15 +1944,13 @@ export async function ensureNumeralMorphologyTable(client: any, options: { backf
             ['plural_forms', 'TEXT'],
         ];
 
-        for (const [col, type] of requiredColumns) {
-            if (!existingColumns.has(col)) {
-                try {
-                    await client.execute(`ALTER TABLE numeral_morphology ADD COLUMN ${col} ${type}`);
-                } catch (e: unknown) {
-                    console.warn(`Could not add column ${col} to numeral_morphology:`, e instanceof Error ? e.message : String(e));
-                }
-            }
-        }
+        const missingColumnStatements = requiredColumns
+            .filter(([col]) => !existingColumns.has(col))
+            .map(([col, type]) => `ALTER TABLE numeral_morphology ADD COLUMN ${col} ${type}`);
+        await executeSqlStatementsBestEffort(client, missingColumnStatements, (error, sql) => {
+            const column = sql.match(/ADD COLUMN (\w+)/)?.[1] || 'unknown';
+            console.warn(`Could not add column ${column} to numeral_morphology:`, error instanceof Error ? error.message : String(error));
+        });
     }
 
 

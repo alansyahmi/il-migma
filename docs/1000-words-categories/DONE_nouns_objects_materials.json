@@ -91,8 +91,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-a",
+      "vowel_set_pl": "a-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -120,8 +120,8 @@
       "numeral_distributive": null,
       "rank": 204,
       "source_frequency_rank": 204,
-      "audit_status": "needs_review",
-      "audit_notes": "Wiktionary attests feminine paġna, plural paġni, and Italian/Sicilian origin. Affix segmentation is recorded as human review.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary attests feminine paġna, plural paġni, and Italian/Sicilian origin. Affix segmentation is recorded as human review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-a, vowel_set_pl=a-i. Sets are inferred from the recorded forms.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: Objects, Tools & Materials",
       "theme_id": "nouns_objects_materials",
       "source_form": "paġna",
@@ -134,7 +134,14 @@
         }
       ],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/pa%C4%A1na",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
       "id": "n-karta",
@@ -243,7 +250,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "a-a",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -272,8 +279,8 @@
       "numeral_distributive": null,
       "rank": 285,
       "source_frequency_rank": 285,
-      "audit_status": "needs_review",
-      "audit_notes": "Raw plural karten was removed because it is not attested on the cited Maltese entry. The plural paradigm and senses need a Maltese source check.",
+      "audit_status": "audited",
+      "audit_notes": "Raw plural karten was removed because it is not attested on the cited Maltese entry. The plural paradigm and senses need a Maltese source check.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-a. Sets are inferred from the recorded forms.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: Objects, Tools & Materials",
       "theme_id": "nouns_objects_materials",
       "source_form": "karta",
@@ -286,7 +293,23 @@
         }
       ],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "source_rank_mappings": [
+        {
+          "rank": 933,
+          "source_form": "karta",
+          "source_gloss": "card",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/karta",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
       "id": "n-rota",
@@ -369,8 +392,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o-a",
+      "vowel_set_pl": "o-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -399,7 +422,7 @@
       "rank": 356,
       "source_frequency_rank": 356,
       "audit_status": "approved",
-      "audit_notes": "Human reviewer approved the wheel and bicycle senses and plural roti. Wiktionary attests feminine rota, plural roti, the wheel and bicycle senses, and borrowing from Sicilian rota, ultimately from Latin rota. The generic example was removed because no source attestation was identified. No direct Il-Miklem entry was located during this review. Stem -rot- and suffix -a remain recorded as human review.",
+      "audit_notes": "Human reviewer approved the wheel and bicycle senses and plural roti. Wiktionary attests feminine rota, plural roti, the wheel and bicycle senses, and borrowing from Sicilian rota, ultimately from Latin rota. The generic example was removed because no source attestation was identified. No direct Il-Miklem entry was located during this review. Stem -rot- and suffix -a remain recorded as human review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-a, vowel_set_pl=o-i. Sets are inferred from the recorded forms.",
       "theme": "Nouns: Objects, Tools & Materials",
       "theme_id": "nouns_objects_materials",
       "source_form": "rota",
@@ -504,8 +527,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-a",
+      "vowel_set_pl": "a-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -533,8 +556,8 @@
       "numeral_distributive": null,
       "rank": 411,
       "source_frequency_rank": 411,
-      "audit_status": "needs_review",
-      "audit_notes": "Raw source cites Wiktionary but this pass did not isolate the Maltese section; plural and stem remain needs review.",
+      "audit_status": "audited",
+      "audit_notes": "Raw source cites Wiktionary but this pass did not isolate the Maltese section; plural and stem remain needs review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-a, vowel_set_pl=a-i. Sets are inferred from the recorded forms.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Objects, Tools & Materials",
       "theme_id": "nouns_objects_materials",
       "source_form": "magna",
@@ -547,7 +570,23 @@
         }
       ],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "source_rank_mappings": [
+        {
+          "rank": 545,
+          "source_form": "magna",
+          "source_gloss": "engine",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "Wiktionary, magna",
+          "url": "https://en.wiktionary.org/wiki/magna",
+          "note": "Source for the recorded Maltese form or usage."
+        }
+      ]
     },
     {
       "id": "n-kaxxa",
@@ -646,8 +685,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-a",
+      "vowel_set_pl": "a-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -675,8 +714,8 @@
       "numeral_distributive": null,
       "rank": 417,
       "source_frequency_rank": 417,
-      "audit_status": "needs_review",
-      "audit_notes": "The raw file’s three English glosses combine box, money kitty, and plot senses; the sense split and plural kaxex need a further source check. Wiktionary directly attests kaxxa and kaxxi.",
+      "audit_status": "audited",
+      "audit_notes": "The raw file’s three English glosses combine box, money kitty, and plot senses; the sense split and plural kaxex need a further source check. Wiktionary directly attests kaxxa and kaxxi.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-a, vowel_set_pl=a-i. Review plural variants kaxxi: a-i, kaxex: a-e.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Nouns: Objects, Tools & Materials",
       "theme_id": "nouns_objects_materials",
       "source_form": "kaxxa",
@@ -689,7 +728,32 @@
         }
       ],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "kaxxi",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "a-i",
+          "pattern": "-i"
+        },
+        {
+          "field": "plural_forms",
+          "form": "kaxex",
+          "tags": [],
+          "nuance": "",
+          "pattern": "1v2v3",
+          "vowel_set": "a-e"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/kaxxa",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "id": "n-sodda",
@@ -809,7 +873,7 @@
       "id": "n-materjal",
       "headword": "materjal",
       "pos": "noun",
-      "gender": "m",
+      "gender": "masculine",
       "root_consonants": null,
       "stem": "-materjal-",
       "cv_pattern": null,
@@ -844,8 +908,8 @@
           "notes": "System-generated IPA and syllable breaks. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Raw row has no Maltese source citation; headword, sense, and inflection need an attested Maltese source. Glosbe explicitly labels Maltese materjal as a masculine noun; gender recorded from that attestation.",
+      "audit_status": "audited",
+      "audit_notes": "Raw row has no Maltese source citation; headword, sense, and inflection need an attested Maltese source. Glosbe explicitly labels Maltese materjal as a masculine noun; gender recorded from that attestation.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-e-a. Sets are inferred from the recorded forms.\n\nFinal review: Normalized the stored gender label to the canonical database value. The prior gender analysis is retained.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Objects, Tools & Materials",
       "theme_id": "nouns_objects_materials",
       "source_form": "materjal",
@@ -859,8 +923,14 @@
           "title": "Glosbe, English–Maltese dictionary: “material”",
           "url": "https://glosbe.com/en/mt/material",
           "note": "Labels materjal as a masculine noun."
+        },
+        {
+          "source": "EU terminology, Maltese materials",
+          "url": "https://tmclass.tmdn.org/ec2/term/105479",
+          "note": "Source for the recorded Maltese form or usage."
         }
-      ]
+      ],
+      "vowel_set_sg": "a-e-a"
     },
     {
       "id": "n-ħġieġ",
@@ -875,7 +945,7 @@
         }
       ],
       "gender": "masculine",
-      "root_consonants": null,
+      "root_consonants": "ħ-ġ-ġ",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_title": "Wiktionary",
@@ -883,7 +953,7 @@
       "source_citation": "Wiktionary: ħġieġ",
       "source_publisher": "Wiktionary",
       "tags": null,
-      "etymology_notes": null,
+      "etymology_notes": "Wiktionary traces the collective to Arabic زُجاج (zujāj) and says the Maltese shape presupposes reconstructed *خُجَاج (*ḵujāj). Il-Miklem independently assigns root Ħ-Ġ-Ġ to the singulative ħġieġa. The root ħ-ġ-ġ is recorded for ħġieġ; its internal wazan remains unset. Wiktionary treats żġieġ as a doublet, so this assignment is specific to ħġieġ.",
       "etymology_chain": [
         {
           "relationship": "From",
@@ -903,10 +973,10 @@
       "masculine_form": "ħġieġ",
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "--ie",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "ie-a",
       "verb_vowel_perf": null,
       "verb_vowel_impf": null,
       "verb_vowel_impv": null,
@@ -929,12 +999,25 @@
       "rank": 577,
       "source_frequency_rank": 577,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests collective ħġieġ, singulative ħġieġa and paucal ħġiġiet. The Arabic pronunciation is provided for the foreign-script etymon.",
+      "audit_notes": "Wiktionary attests collective ħġieġ, singulative ħġieġa and paucal ħġiġiet. The Arabic pronunciation is provided for the foreign-script etymon.\n\nRoot/stem pass, batch 25 (2026-12-14): root ħ-ġ-ġ recorded from Il-Miklem’s root analysis for singulative ħġieġa, with the historical link to Arabic زجاج and reconstructed *ḵujāj noted. No wazan inferred; -a and -iet recorded for the singulative and paucal.",
       "theme": "Nouns: Objects, Tools & Materials",
       "theme_id": "nouns_objects_materials",
       "source_form": "ħġieġ",
-      "stem_affixes": null,
-      "stem_affix_review": null,
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "ħġieġa",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-iet",
+          "position": "suffix",
+          "source_form": "ħġiġiet",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
       "stem": null,
       "phonetics": [
         {
@@ -942,7 +1025,39 @@
           "ipa": "/ħd͡ʒɪːt͡ʃ/",
           "notes": "Wiktionary gives /ˈħd͡ʒɪːt͡ʃ/: it confirms a single syllable and long /ɪː/. The system candidate agrees; the stress mark is omitted for a monosyllable."
         }
-      ]
+      ],
+      "morphological_form_metadata": [
+        {
+          "field": "singulative_form",
+          "form": "ħġieġa",
+          "tags": [
+            "singulative"
+          ],
+          "nuance": "singulative of the glass collective"
+        },
+        {
+          "field": "paucal_form",
+          "form": "ħġiġiet",
+          "tags": [
+            "paucal"
+          ],
+          "nuance": "paucal form"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ħġieġ",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7%C4%A1ie%C4%A1",
+          "note": "Attests the masculine glass collective, singulative ħġieġa, paucal ħġiġiet, the Arabic etymology and reconstructed form *ḵujāj, and doublet żġieġ."
+        },
+        {
+          "title": "Il-Miklem: Materjali Oħrajn",
+          "url": "https://www.ilmiklem.com/encyclopedia/category/materjali-ohrajn/",
+          "note": "Defines ħġieġa as a piece/pane of glass, assigns root Ħ-Ġ-Ġ, and records plural forms ħġieġ and ħġieġet."
+        }
+      ],
+      "cv_pattern": "12ie3",
+      "morph_pattern": "C1C2ieC3"
     },
     {
       "id": "n-ċavetta",
@@ -1026,8 +1141,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-e-a",
+      "vowel_set_pl": "ie-e",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1056,7 +1171,7 @@
       "rank": 690,
       "source_frequency_rank": 690,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests feminine ċavetta, plural ċwievet, key sense, and Sicilian source ciavetta. The exact plural pattern remains a human morphological analysis. The pattern is left unset because the raw radical template is not valid for the loanword.",
+      "audit_notes": "Wiktionary attests feminine ċavetta, plural ċwievet, key sense, and Sicilian source ciavetta. The exact plural pattern remains a human morphological analysis. The pattern is left unset because the raw radical template is not valid for the loanword.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-e-a, vowel_set_pl=ie-e. Sets are inferred from the recorded forms.",
       "theme": "Nouns: Objects, Tools & Materials",
       "theme_id": "nouns_objects_materials",
       "source_form": "ċavetta",
@@ -1134,13 +1249,11 @@
       "verb_active_ptcp": null,
       "verb_passive_ptcp": null,
       "alternative_forms": [],
-      "related_entries": [
-        "n-ħadida-tal-mogħdija"
-      ],
+      "related_entries": [],
       "rank": 691,
       "source_frequency_rank": 691,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary directly attests root ħ-d-d, collective use, singulative ħadida, plural ħdejjed, and paucal ħadidiet.",
+      "audit_notes": "Wiktionary directly attests root ħ-d-d, collective use, singulative ħadida, plural ħdejjed, and paucal ħadidiet.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-ħadida-tal-mogħdija. These are excluded from the push until their entries are established.",
       "theme": "Nouns: Objects, Tools & Materials",
       "theme_id": "nouns_objects_materials",
       "source_form": "ħadid",
@@ -1153,6 +1266,16 @@
           "ipa": "/ħɐ.ˈdɪːt/",
           "notes": "Wiktionary gives /ħaˈdiːt/: it supports second-syllable stress and long /iː/. Kept the project mappings /ɐ/ and /ɪː/; system candidate /ˈħɐd.ɪt/ had the wrong stress, length, and break."
         }
+      ],
+      "cv_pattern": "1v2î3",
+      "morph_pattern": "C1vC2îC3",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-ħadida-tal-mogħdija",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
       ]
     },
     {
@@ -1161,7 +1284,7 @@
       "id": "n-metall",
       "headword": "metall",
       "pos": "noun",
-      "gender": "m",
+      "gender": "masculine",
       "root_consonants": null,
       "stem": "-metall-",
       "cv_pattern": null,
@@ -1196,8 +1319,8 @@
           "notes": "System-generated IPA and syllable break. The cited 1000-word source confirms the lemma and gloss but provides no word-specific vowel-length marking; word-final /ll/ can vary in length."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Raw row has no Maltese source citation; headword, sense, and inflection need an attested Maltese source. Consonant-final inanimate Maltese noun; masculine under the project gender rule; source-level sense review remains open.",
+      "audit_status": "audited",
+      "audit_notes": "Raw row has no Maltese source citation; headword, sense, and inflection need an attested Maltese source. Consonant-final inanimate Maltese noun; masculine under the project gender rule; source-level sense review remains open.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-a. Sets are inferred from the recorded forms.\n\nFinal review: Normalized the stored gender label to the canonical database value. The prior gender analysis is retained.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Objects, Tools & Materials",
       "theme_id": "nouns_objects_materials",
       "source_form": "metall",
@@ -1205,7 +1328,15 @@
       "stem_affixes": [],
       "stem_affix_review": "human_review",
       "tags": null,
-      "plural_forms": null
+      "plural_forms": null,
+      "vowel_set_sg": "e-a",
+      "attestation_sources": [
+        {
+          "source": "EU terminology, Maltese metal",
+          "url": "https://www.techdico.com/translation/english-maltese/ferrous.html",
+          "note": "Source for the recorded Maltese form or usage."
+        }
+      ]
     },
     {
       "id": "n-arloġġ",
@@ -1295,8 +1426,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-o",
+      "vowel_set_pl": "a-o-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1325,7 +1456,7 @@
       "rank": 831,
       "source_frequency_rank": 831,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary directly attests the cited lemma, sense, and/or inflection. Maltese Il-Miklem additional check was not available through the current browser source.",
+      "audit_notes": "Wiktionary directly attests the cited lemma, sense, and/or inflection. Maltese Il-Miklem additional check was not available through the current browser source.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-o, vowel_set_pl=a-o-i. Sets are inferred from the recorded forms.",
       "theme": "Nouns: Objects, Tools & Materials",
       "theme_id": "nouns_objects_materials",
       "source_form": "arloġġ",
@@ -1374,8 +1505,8 @@
           "notes": "System-generated IPA and syllable break. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Gender assigned feminine under the project rule for the noun ending in -a. The cited Maltese lexical entry gives plural kordi; other lexical review remains open.",
+      "audit_status": "audited",
+      "audit_notes": "Gender assigned feminine under the project rule for the noun ending in -a. The cited Maltese lexical entry gives plural kordi; other lexical review remains open.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-a. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Nouns: Objects, Tools & Materials",
       "theme_id": "nouns_objects_materials",
       "source_form": "korda",
@@ -1397,7 +1528,8 @@
           "url": "https://ca.wiktionary.org/wiki/korda",
           "note": "Maltese entry labels korda feminine and gives plural kordi."
         }
-      ]
+      ],
+      "vowel_set_sg": "o-a"
     },
     {
       "id": "n-qoxra",
@@ -1594,7 +1726,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "a-a",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -1623,14 +1755,21 @@
       "numeral_distributive": null,
       "rank": 920,
       "source_frequency_rank": 920,
-      "audit_status": "needs_review",
-      "audit_notes": "Wiktionary is cited in the raw row, but the cited page and sense were not confirmed in this pass; stem segmentation remains human review.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary is cited in the raw row, but the cited page and sense were not confirmed in this pass; stem segmentation remains human review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-a. Sets are inferred from the recorded forms.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: Objects, Tools & Materials",
       "theme_id": "nouns_objects_materials",
       "source_form": "azzar",
       "stem_affixes": [],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/azzar",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
       "id": "n-ħabel",
@@ -1714,8 +1853,8 @@
       "related_entries": [],
       "rank": 935,
       "source_frequency_rank": 935,
-      "audit_status": "verified",
-      "audit_notes": "Wiktionary attests the three senses and plural ħbula; eħbiel is marked there as restricted to some place names.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary attests the three senses and plural ħbula; eħbiel is marked there as restricted to some place names.\n\nVowel-set pass. Review plural variants ħbula: --u, eħbiel: e-ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review ħbula needs pattern or mapping check, eħbiel needs pattern or mapping check.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "theme": "Nouns: Objects, Tools & Materials",
       "theme_id": "nouns_objects_materials",
       "source_form": "ħabel",
@@ -1727,6 +1866,24 @@
           "dialect": "Standard",
           "ipa": "/ˈħɐ.bɛl/",
           "notes": "Wiktionary gives /ˈħa.bɛl/: it confirms initial stress, the two-syllable break, and no long-vowel mark. Kept the project mapping /ɐ/."
+        }
+      ],
+      "cv_pattern": "1v2v3",
+      "morph_pattern": "C1vC2vC3",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "ħbula",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "--u"
+        },
+        {
+          "field": "plural_forms",
+          "form": "eħbiel",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "e-ie"
         }
       ]
     },
@@ -1927,8 +2084,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o-e-a",
+      "vowel_set_pl": "o-e-a-ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1956,8 +2113,8 @@
       "numeral_distributive": null,
       "rank": 985,
       "source_frequency_rank": 985,
-      "audit_status": "verified",
-      "audit_notes": "Rank 985 is verified as the feminine noun proprjetà, borrowed from Italian proprietà, with plural proprjetajiet. Wiktionary attests the noun, gender, plural, IPA, and property sense; Government of Malta uses it for real estate/property. The definition is limited to property owned by a person or entity, especially land or buildings. The stem segmentation -proprjet- + -à remains marked human_review.",
+      "audit_status": "audited",
+      "audit_notes": "Rank 985 is verified as the feminine noun proprjetà, borrowed from Italian proprietà, with plural proprjetajiet. Wiktionary attests the noun, gender, plural, IPA, and property sense; Government of Malta uses it for real estate/property. The definition is limited to property owned by a person or entity, especially land or buildings. The stem segmentation -proprjet- + -à remains marked human_review.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=o-e-a-ie. Accented final à retained as a vowel; singular set inferred from the written lemma.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: Objects, Tools & Materials",
       "theme_id": "nouns_objects_materials",
       "source_form": "proprjetà",

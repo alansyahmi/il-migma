@@ -1,3 +1,4 @@
+import { ENTRY_ROOT_JOIN } from '../../lib/entryRoot.js';
 
 import { createClient } from '@libsql/client/web';
 
@@ -147,7 +148,7 @@ export async function onRequestGet({ request, env }) {
             }
 
             const entrySql = `
-                SELECT e.id, e.headword, e.pos, e.root_consonants, e.source_citation, e.is_imala_blocked,
+                SELECT e.id, e.headword, e.pos, e.root_consonants, r.id AS resolved_root_id, e.source_citation, e.is_imala_blocked,
                        COALESCE((
                            SELECT json_group_array(t.name)
                            FROM entry_tags et
@@ -160,6 +161,7 @@ export async function onRequestGet({ request, env }) {
                        pm.type AS pm_type, pm.verbal_form AS pm_verbal_form,
                        nm.noun_type AS nm_noun_type, nm.verbal_form AS nm_verbal_form
                 FROM entries e
+                ${ENTRY_ROOT_JOIN}
                 LEFT JOIN verb_morphology vm ON vm.entry_id = e.id
                 LEFT JOIN participle_morphology pm ON pm.entry_id = e.id
                 LEFT JOIN noun_morphology nm ON nm.entry_id = e.id
@@ -219,15 +221,16 @@ export async function onRequestGet({ request, env }) {
                     noun_type: row.nm_noun_type || undefined,
                 };
 
-                const bucket = entriesByRoot.get(consKey) || [];
+                const rootKey = row.resolved_root_id || consKey;
+                const bucket = entriesByRoot.get(rootKey) || [];
                 bucket.push(hydratedEntry);
-                entriesByRoot.set(consKey, bucket);
+                entriesByRoot.set(rootKey, bucket);
             }
         }
 
         const seenConsonants = new Set();
         const roots = dbRoots.map((r) => {
-            const consKey = String(r.consonants || '').trim().toLowerCase().normalize('NFC');
+            const consKey = r.id;
             seenConsonants.add(consKey);
             return {
                 ...r,

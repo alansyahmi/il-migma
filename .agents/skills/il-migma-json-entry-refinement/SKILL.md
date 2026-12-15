@@ -25,6 +25,7 @@ Use this workflow when refining category entries from the 1000 Most Common Malte
 
 ## Maltese morphology decisions
 
+- In entry patterns, `â` represents lengthened `a` and `ie`; words ending in `-ien` that take `1v23ien` are grouped under `1v23ân` (`C1vC2C3ân`). Use a circumflexed vowel such as `î` when that vowel can be lengthened beyond the `â` class.
 - Use distinct, specific IDs for verbs, verbal nouns, active participles, and passive participles. Link each derivative to its parent verb with the correct relationship type.
 - Keep `kittieb` as the active participle of `kitteb`, not `kiteb`. Since `ap-kittieb` and `n-kittieb` are the same lexical item, use `ap-kittieb` and record its noun nuance there.
 - Treat `bejjiegħ` as the active participle of `bejjegħ`. Do not assign an unattested active participle to `biegħ`.

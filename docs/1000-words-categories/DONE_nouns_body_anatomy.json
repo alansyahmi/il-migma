@@ -1,7 +1,7 @@
 {
   "category_id": "nouns_body_anatomy",
   "category_title": "Nouns: Body & Anatomy",
-  "total_entries": 28,
+  "total_entries": 27,
   "entries": [
     {
       "rank": 64,
@@ -10,22 +10,37 @@
       "headword": "id",
       "pos": "noun",
       "gender": "feminine",
-      "root_consonants": null,
+      "root_consonants": "j-d-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
-      "is_loanword": 0,
+      "cv_pattern": "î2",
+      "morph_pattern": "îC2",
+      "is_loanword": 1,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Arabic",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic dialectal",
+          "term": "ايد",
+          "definition": "hand",
+          "pronunciation": "ʔīd"
+        },
+        {
+          "relationship": "Variant of",
+          "language": "Classical Arabic",
+          "term": "يَد",
+          "definition": "hand",
+          "pronunciation": "yad"
+        }
+      ],
+      "etymology_notes": "Wiktionary derives Maltese id from dialectal Arabic ʔīd, a variant of classical yad, and identifies it as a doublet of jedd. The corresponding Semitic root is j-d-j. The source form idejn is the paired dual form and is also used as the plural.",
       "definitions": [
         {
           "text_en": "hands",
@@ -44,17 +59,12 @@
           "notes": "System-generated. The cited lexical sources attest the lemma and forms but provide no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests feminine noun id and plural idejn.",
+      "audit_status": "audited",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests feminine noun id and plural idejn.\n\nRoot/stem pass, batch 20 (2026-12-14): assigned root j-d-j from Arabic yad/ʔīd. Recorded idejn as both the dual and the plural form, with a dual tag.\n\nHuman root/stem review 49/55 (2026-12-14), approved. Human-approved root j-d-j; reduced surface pattern î2.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
       "source_form": "idejn",
-      "source_rank_mappings": [
-        {
-          "source_form": "idejn",
-          "rank": 64
-        }
-      ],
+      "source_rank_mappings": [],
       "plural_forms": [
         {
           "form": "idejn",
@@ -64,12 +74,40 @@
       "plural_form": null,
       "attestation_sources": [
         {
-          "title": "Wiktionary: id",
+          "title": "Wiktionary: id (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/id#Maltese",
+          "note": "Attests feminine id, the plural idejn, dialectal Arabic ايد (ʔīd), its relation to classical يَد (yad), and the doublet jedd."
+        },
+        {
+          "title": "Kunsill tal-Malti, Maltese Style Guide: plural formation",
+          "url": "https://download.microsoft.com/download/104fe89c-9bc2-4b89-bc44-996cfb6279ad/mlt-mlt-styleguide.pdf#page=38",
+          "note": "Lists id → idejn as a dual for a pair of hands."
+        },
+        {
+          "title": "Quranic Arabic Corpus: root ي د ي",
+          "url": "https://corpus.quran.com/qurandictionary.jsp?q=ydy",
+          "note": "Documents the Arabic root y-d-y and hand-related forms; supports the root identification."
+        },
+        {
+          "source": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/id",
-          "note": "Attests feminine noun id and plural idejn."
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
         }
       ],
-      "dual_form": "idejn"
+      "dual_form": "idejn",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "idejn",
+          "tags": [
+            "dual"
+          ],
+          "nuance": "paired dual form; also used as the plural"
+        }
+      ],
+      "vowel_set_sg": "i--",
+      "vowel_set_pl": "i-e",
+      "vowel_set_dual": "i-e"
     },
     {
       "id": "n-art",
@@ -78,8 +116,8 @@
       "gender": "feminine",
       "root_consonants": "'-r-d",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "v23",
+      "morph_pattern": "vC2C3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -154,8 +192,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "a-i-ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -183,8 +221,8 @@
       "numeral_distributive": null,
       "rank": 70,
       "source_frequency_rank": 70,
-      "audit_status": "verified",
-      "audit_notes": "Reviewed against Wiktionary: attests artijiet and obsolete iradi. Both are retained with their status recorded.",
+      "audit_status": "audited",
+      "audit_notes": "Reviewed against Wiktionary: attests artijiet and obsolete iradi. Both are retained with their status recorded.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=a-i-ie. Review plural variants artijiet: a-i-ie, iradi: i-a-i.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
       "source_form": "art",
@@ -193,6 +231,33 @@
           "title": "Wiktionary: art",
           "url": "https://en.wiktionary.org/wiki/art",
           "note": "Attests feminine noun art, plural artijiet, and obsolete plural iradi; inherited from Arabic أَرْض (ʔarḍ)."
+        }
+      ],
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "artijiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "a-i-ie",
+          "pattern": "-ijiet"
+        },
+        {
+          "field": "plural_forms",
+          "form": "iradi",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-a-i",
+          "pattern": "-i"
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 464,
+          "source_form": "art",
+          "source_gloss": "ground",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
         }
       ]
     },
@@ -324,8 +389,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": "---",
-      "vowel_set_pl": "---",
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "--u",
       "vowel_set_dual": "--a",
       "vowel_set_opp": null,
       "verb_form": null,
@@ -451,7 +516,7 @@
       "plural_form": null,
       "vowel_set_sg": "a--",
       "vowel_set_pl": "a--",
-      "vowel_set_dual": null,
+      "vowel_set_dual": "a-e",
       "vowel_set_opp": null,
       "verb_form": null,
       "verb_type": "triliteral",
@@ -556,19 +621,25 @@
       "verb_passive_ptcp": null,
       "alternative_forms": [],
       "related_entries": [],
-      "rank": 253,
-      "source_frequency_rank": 253,
-      "audit_status": "needs_review",
-      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.",
+      "audit_status": "audited",
+      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
-      "source_form": "ħa",
       "stem": null,
       "phonetics": [
         {
           "dialect": "Standard",
           "ipa": "/ħɐː/",
           "notes": "Wiktionary gives /ħaː/; retained the project vowel mapping /ɐː/. The source indicates a long vowel and a single syllable."
+        }
+      ],
+      "cv_pattern": "2a",
+      "morph_pattern": "C2a",
+      "source_rank_review": [
+        {
+          "previous_rank": 253,
+          "previous_source_form": "ħa",
+          "decision": "Previous assignment removed after checking the original source row."
         }
       ]
     },
@@ -615,13 +686,7 @@
           "en": "He cleaned his face with water after rest."
         }
       ],
-      "related_entries": [
-        "n-twiċċeċ",
-        "n-twiċċiċ",
-        "n-weċċa",
-        "n-wiċċeċ",
-        "n-wiċċieni"
-      ],
+      "related_entries": [],
       "alternative_forms": [],
       "phonetics": [
         {
@@ -653,7 +718,7 @@
       ],
       "plural_form": null,
       "vowel_set_sg": "i--",
-      "vowel_set_pl": "---",
+      "vowel_set_pl": "--u",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -682,7 +747,7 @@
       "rank": 271,
       "source_frequency_rank": 271,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests masculine noun wiċċ, face sense, plural wċuħ, root w-ċ-ċ, and Arabic etymology.",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests masculine noun wiċċ, face sense, plural wċuħ, root w-ċ-ċ, and Arabic etymology.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-twiċċeċ, n-twiċċiċ, n-weċċa, n-wiċċeċ, n-wiċċieni. These are excluded from the push until their entries are established.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
       "source_form": "wiċċ",
@@ -691,6 +756,47 @@
           "title": "Wiktionary: wiċċ",
           "url": "https://en.wiktionary.org/wiki/wi%C4%8B%C4%8B",
           "note": "Attests masculine noun wiċċ, face sense, plural wċuħ, root w-ċ-ċ, and Arabic etymology."
+        }
+      ],
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-twiċċeċ",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-twiċċiċ",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-weċċa",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-wiċċeċ",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-wiċċieni",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 362,
+          "source_form": "wiċċ",
+          "source_gloss": "surface",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
         }
       ]
     },
@@ -702,21 +808,34 @@
       "pos": "noun",
       "gender": "masculine",
       "root_consonants": null,
-      "stem": null,
+      "stem": "-korp-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
-      "is_inflectable": 0,
+      "is_loanword": 1,
+      "is_inflectable": 1,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Italian (possible)",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Possibly from",
+          "language": "Italian",
+          "term": "corpo",
+          "definition": "body"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "corpus",
+          "definition": "body"
+        }
+      ],
+      "etymology_notes": "Kliem u Storja attests the Maltese torso/body sense. Italian corpo is a close form and sense match and derives from Latin corpus; the exact borrowing route into Maltese has not been established. The full searchable loan stem is -korp-.",
       "definitions": [
         {
           "text_en": "body",
@@ -735,8 +854,8 @@
           "notes": "System-generated monosyllabic IPA. The cited 1000-word source provides no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "The torso sense is attested in Kliem u Storja under KORP, distinct from the separate clothing sense bodice. Gender, plural, and full morphology still need direct lexicographic verification before database sync. Gender review: masculine by the regular Maltese rule for nouns ending in a consonant. J. Aquilina, Teach Yourself Maltese (1965), p. 52.",
+      "audit_status": "audited",
+      "audit_notes": "The torso sense is attested in Kliem u Storja under KORP, distinct from the separate clothing sense bodice. Gender, plural, and full morphology still need direct lexicographic verification before database sync. Gender review: masculine by the regular Maltese rule for nouns ending in a consonant. J. Aquilina, Teach Yourself Maltese (1965), p. 52.\n\nRoot/stem pass, batch 20 (2026-12-14): assigned full loan stem -korp-; no Maltese affix is segmented. Plural korpi is attested for the same masculine noun by Malti.mt, though its cited sense there is “bodice”.\n\nHuman root/stem review 50/55 (2026-12-14), approved. Human-approved stem -korp-; Italian corpo retained and plural korpi remains sense-specific.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o--, vowel_set_pl=o-i. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
       "source_form": "korp",
@@ -745,9 +864,29 @@
         {
           "title": "Kliem u Storja: KORP",
           "url": "https://kliemustorja.com/k/",
-          "note": "Defines korp as the trunk of the body, and separately as a woman's bodice. This entry uses the trunk/body sense."
+          "note": "Attests korp with the torso/body sense used by this ranked entry."
+        },
+        {
+          "title": "Malti.mt: korp",
+          "url": "https://malti.mt/glossarji/korp/",
+          "note": "Labels korp masculine and gives plural korpi; the entry’s displayed sense is clothing, so same-sense usage remains to be checked."
+        },
+        {
+          "title": "Treccani, Vocabolario: corpo",
+          "url": "https://www.treccani.it/vocabolario/corpo/",
+          "note": "Attests Italian corpo with the body sense and Latin etymology."
         }
-      ]
+      ],
+      "plural_forms": [
+        {
+          "form": "korpi",
+          "pattern": "-i"
+        }
+      ],
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "o--",
+      "vowel_set_pl": "o-i"
     },
     {
       "id": "n-blat",
@@ -756,8 +895,8 @@
       "gender": "masculine",
       "root_consonants": "b-l-t",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12â3",
+      "morph_pattern": "C1C2âC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -827,17 +966,13 @@
         {
           "form": "blajjet",
           "pattern": "12vjjv3"
-        },
-        {
-          "form": "blejjet",
-          "pattern": "12vjjv3"
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "--a",
+      "vowel_set_pl": "a-e",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "a-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -863,11 +998,29 @@
       "numeral_distributive": null,
       "rank": 337,
       "source_frequency_rank": 337,
-      "audit_status": "needs_review",
-      "audit_notes": "Wiktionary page lookup did not resolve the Maltese entry in this pass. A Maltese dictionary source supports blat and blajjet; the competing plural blejjet remains unverified.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary page lookup did not resolve the Maltese entry in this pass. A Maltese dictionary source supports blat and blajjet; the competing plural blejjet remains unverified.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=a-e. Review plural variants blajjet: a-e, blejjet: e-e.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\nThe unconfirmed blejjet was removed from the asserted plurals.\nFinal review. The retained senses and forms are supported as documented. Any unconfirmed pattern remains unset.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
-      "source_form": "blat"
+      "source_form": "blat",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "blajjet",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12vjjv3",
+          "vowel_set": "a-e"
+        },
+        {
+          "field": "plural_forms",
+          "form": "blejjet",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12vjjv3",
+          "vowel_set": "e-e"
+        }
+      ]
     },
     {
       "id": "n-sieq",
@@ -876,8 +1029,8 @@
       "gender": "feminine",
       "root_consonants": "s-w-q",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1ie3",
+      "morph_pattern": "C1ieC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -912,9 +1065,7 @@
           "en": "He broke his leg when he fell from the ladder and went to the hospital."
         }
       ],
-      "related_entries": [
-        "n-qasba-tas-sieq"
-      ],
+      "related_entries": [],
       "alternative_forms": [],
       "phonetics": [
         {
@@ -950,8 +1101,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "ie--",
+      "vowel_set_pl": "a-a",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -980,7 +1131,7 @@
       "rank": 366,
       "source_frequency_rank": 366,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests feminine noun sieq, plural saqajn, foot/leg sense, and Arabic etymology.",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests feminine noun sieq, plural saqajn, foot/leg sense, and Arabic etymology.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-qasba-tas-sieq. These are excluded from the push until their entries are established.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
       "source_form": "sieq",
@@ -989,6 +1140,23 @@
           "title": "Wiktionary: sieq",
           "url": "https://en.wiktionary.org/wiki/sieq",
           "note": "Attests feminine noun sieq, plural saqajn, foot/leg sense, and Arabic etymology."
+        }
+      ],
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-qasba-tas-sieq",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 298,
+          "source_form": "saqajn",
+          "source_gloss": "feet",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
         }
       ]
     },
@@ -1082,8 +1250,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "i-a",
+      "vowel_set_pl": "i-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1111,8 +1279,8 @@
       "numeral_distributive": null,
       "rank": 399,
       "source_frequency_rank": 399,
-      "audit_status": "needs_review",
-      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.",
+      "audit_status": "audited",
+      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-a, vowel_set_pl=i-i. Sets are inferred from the recorded forms.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
       "source_form": "lingwa",
@@ -1124,7 +1292,14 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/lingwa",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "rank": 446,
@@ -1134,21 +1309,34 @@
       "pos": "adjective",
       "gender": null,
       "root_consonants": null,
-      "stem": null,
+      "stem": "-ċar-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Sicilian",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "chiaru / ciaru",
+          "definition": "clear, pure"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "clārus",
+          "definition": "clear, bright"
+        }
+      ],
+      "etymology_notes": "Wiktionary derives Maltese ċar from Sicilian chiaru/ciaru, ultimately Latin clārus. The full searchable adjective stem is -ċar-.",
       "definitions": [
         {
           "text_en": "clear (feminine adjective form)",
@@ -1167,17 +1355,36 @@
           "notes": "Wiktionary gives /t͡ʃaːr/; retained the project vowel mapping /ɐː/. The source confirms a long vowel and a single syllable."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "The source form ċara is feminine singular of ċar; it is mapped to the adjective lemma and should be reconciled with the adjective batch.",
+      "audit_status": "audited",
+      "audit_notes": "The source form ċara is feminine singular of ċar; it is mapped to the adjective lemma and should be reconciled with the adjective batch.\n\nRoot/stem pass, batch 20 (2026-12-14): recorded the complete loan stem -ċar- with no segmented affix. Wiktionary attests feminine ċara and plural ċari.\n\nHuman root/stem review 48/55 (2026-12-14), approved. Human-approved adjective lemma ċar; ranked source form ċara retained.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a--, vowel_set_pl=a-i, vowel_set_opp=a-a. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
       "source_form": "ċara",
-      "source_rank_mappings": [
+      "source_rank_mappings": [],
+      "feminine_form": "ċara",
+      "plural_forms": [
         {
-          "source_form": "ċara",
-          "rank": 446
+          "form": "ċari",
+          "pattern": "-i"
         }
-      ]
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ċar",
+          "url": "https://en.wiktionary.org/wiki/%C4%8Bar",
+          "note": "Attests Sicilian chiaru/ciaru as the source, Latin clarus as the etymon, and adjective forms ċara and ċari."
+        },
+        {
+          "title": "University of Malta, The Origin and Development of Nonconcatenative Morphology, p. 86",
+          "url": "https://escholarship.org/content/qt7t18f7jw/qt7t18f7jw_noSplash_5bebe56c4a03c1c7d1a0e978e4db79cd.pdf#page=96",
+          "note": "Lists Maltese ċar alongside Sicilian chiaru and Italian chiaro, glossed “clear, pure”."
+        }
+      ],
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "a-i",
+      "vowel_set_opp": "a-a"
     },
     {
       "id": "n-qalb",
@@ -1186,8 +1393,8 @@
       "gender": "feminine",
       "root_consonants": "q-l-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -1265,8 +1472,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "--u",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1294,11 +1501,18 @@
       "numeral_distributive": null,
       "rank": 540,
       "source_frequency_rank": 540,
-      "audit_status": "needs_review",
-      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.",
+      "audit_status": "audited",
+      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
-      "source_form": "qalb"
+      "source_form": "qalb",
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/qalb",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
       "id": "n-driegħ",
@@ -1307,8 +1521,8 @@
       "gender": "masculine",
       "root_consonants": "d-r-għ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12ie3",
+      "morph_pattern": "C1C2ieC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -1378,9 +1592,9 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
-      "vowel_set_dual": null,
+      "vowel_set_sg": "--ie",
+      "vowel_set_pl": "i-a",
+      "vowel_set_dual": "i-a",
       "vowel_set_opp": null,
       "verb_form": null,
       "verb_type": null,
@@ -1407,8 +1621,8 @@
       "numeral_distributive": null,
       "rank": 547,
       "source_frequency_rank": 547,
-      "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests masculine noun driegħ, dual dirgħajn, and plural dirgħajn or idirgħa.",
+      "audit_status": "audited",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests masculine noun driegħ, dual dirgħajn, and plural dirgħajn or idirgħa.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=i-a. Review plural variants dirgħajn: i-a, idirgħa: i-i.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review dirgħajn needs pattern or mapping check, idirgħa needs pattern or mapping check.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
       "source_form": "driegħ",
@@ -1417,6 +1631,22 @@
           "title": "Wiktionary: driegħ",
           "url": "https://en.wiktionary.org/wiki/drieg%C4%A7",
           "note": "Attests masculine noun driegħ, dual dirgħajn, and plural dirgħajn or idirgħa."
+        }
+      ],
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "dirgħajn",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-a"
+        },
+        {
+          "field": "plural_forms",
+          "form": "idirgħa",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-i"
         }
       ]
     },
@@ -1656,62 +1886,16 @@
       "numeral_distributive": null,
       "rank": 565,
       "source_frequency_rank": 565,
-      "audit_status": "needs_review",
-      "audit_notes": "The form qbadi is retained with pattern 12a3i; the plural and root need confirmation from a direct Maltese dictionary.",
+      "audit_status": "audited",
+      "audit_notes": "The form qbadi is retained with pattern 12a3i; the plural and root need confirmation from a direct Maltese dictionary.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
-      "source_form": "qabda"
-    },
-    {
-      "rank": 592,
-      "source_frequency_rank": 592,
-      "id": "v-ġorr",
-      "headword": "ġorr",
-      "pos": "verb",
-      "gender": null,
-      "root_consonants": null,
-      "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
-      "is_loanword": 0,
-      "is_inflectable": 0,
-      "is_imala_blocked": 0,
-      "source_language": "Maltese",
-      "source_id": "src-1000mcw",
-      "source_citation": "1000 Most Common Maltese Words",
-      "source_title": "1000 Most Common Maltese Words",
-      "source_year": null,
-      "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
-      "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
-      "definitions": [
+      "source_form": "qabda",
+      "attestation_sources": [
         {
-          "text_en": "carry (verb form)",
-          "text_mt": "Forma plural tal-verb ġarr, li tfisser iġġorr jew iġorru xi ħaġa.",
-          "register": "",
-          "nuance": ""
-        }
-      ],
-      "usage_examples": [],
-      "related_entries": [],
-      "alternative_forms": [],
-      "phonetics": [
-        {
-          "dialect": "Standard",
-          "ipa": "/d͡ʒɔrr/",
-          "notes": "System-generated monosyllabic IPA. The cited lexical source provides no word-specific IPA or vowel-length marking; final /r/ length is not marked in the system output."
-        }
-      ],
-      "audit_status": "needs_review",
-      "audit_notes": "The source form iġorru is an inflected verb form. It is mapped to ġorr pending cross-file rank mapping.",
-      "theme": "Nouns: Body & Anatomy",
-      "theme_id": "nouns_body_anatomy",
-      "source_form": "iġorru",
-      "source_rank_mappings": [
-        {
-          "source_form": "iġorru",
-          "rank": 592
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/qabda",
+          "note": "Maltese sense and available inflection data reviewed."
         }
       ]
     },
@@ -1773,8 +1957,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "--u",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_vowel_perf": null,
@@ -1793,8 +1977,8 @@
       "related_entries": [],
       "rank": 606,
       "source_frequency_rank": 606,
-      "audit_status": "needs_review",
-      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.",
+      "audit_status": "audited",
+      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
       "source_form": "ħalq",
@@ -1804,6 +1988,15 @@
           "dialect": "Standard",
           "ipa": "/ħɐlʔ/",
           "notes": "Wiktionary gives /ħalʔ/; retained the project vowel mapping /ɐ/. The source confirms a single syllable and no long-vowel mark."
+        }
+      ],
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7alq",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
         }
       ]
     },
@@ -1906,7 +2099,7 @@
       ],
       "plural_form": null,
       "vowel_set_sg": "e--",
-      "vowel_set_pl": "---",
+      "vowel_set_pl": "--i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1934,11 +2127,44 @@
       "numeral_distributive": null,
       "rank": 627,
       "source_frequency_rank": 627,
-      "audit_status": "needs_review",
-      "audit_notes": "The supplied plural variants are retained. Only dmum is patterned as 12u3; dmiem remains unpatterned pending direct lexicographic verification.",
+      "audit_status": "audited",
+      "audit_notes": "The supplied plural variants are retained. Only dmum is patterned as 12u3; dmiem remains unpatterned pending direct lexicographic verification.\n\nVowel-set pass. Review plural variants dmija: --i, dmum: --u, dmiem: --ie, dmijiet: i-ie.\n\nPlural vowel-set pass: --i represents the first recorded plural dmija. Other recorded plural variants retain their own written forms.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review dmiem needs pattern or mapping check.\nFinal review. The retained senses and forms are supported as documented. Any unconfirmed pattern remains unset.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
-      "source_form": "demm"
+      "source_form": "demm",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "dmija",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12ija",
+          "vowel_set": "--i"
+        },
+        {
+          "field": "plural_forms",
+          "form": "dmum",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12u3",
+          "vowel_set": "--u"
+        },
+        {
+          "field": "plural_forms",
+          "form": "dmiem",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "--ie"
+        },
+        {
+          "field": "plural_forms",
+          "form": "dmijiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-ie",
+          "pattern": "-ijiet"
+        }
+      ]
     },
     {
       "id": "n-widna",
@@ -1989,9 +2215,7 @@
           "en": "The cup's handle broke during washing."
         }
       ],
-      "related_entries": [
-        "n-qarquċa-tal-widna"
-      ],
+      "related_entries": [],
       "alternative_forms": [],
       "phonetics": [
         {
@@ -2052,7 +2276,7 @@
       "rank": 651,
       "source_frequency_rank": 651,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests root ’-d-n, feminine noun widna, dual widintejn, and plural widnejn.",
+      "audit_notes": "Reviewed against the cited Wiktionary entry for the confirmed lemma and morphology. Attests root ’-d-n, feminine noun widna, dual widintejn, and plural widnejn.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-qarquċa-tal-widna. These are excluded from the push until their entries are established.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
       "source_form": "widna",
@@ -2061,6 +2285,14 @@
           "title": "Wiktionary: widna",
           "url": "https://en.wiktionary.org/wiki/widna",
           "note": "Attests root ’-d-n, feminine noun widna, dual widintejn, and plural widnejn."
+        }
+      ],
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-qarquċa-tal-widna",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
         }
       ]
     },
@@ -2318,7 +2550,7 @@
         }
       ],
       "gender": "feminine",
-      "root_consonants": null,
+      "root_consonants": "ħ-m-r",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_title": "Wiktionary",
@@ -2326,14 +2558,26 @@
       "source_citation": "Wiktionary: ħamrija",
       "source_publisher": "Wiktionary",
       "tags": null,
-      "etymology_notes": null,
+      "etymology_notes": "Wiktionary assigns root ħ-m-r and describes ħamrija as pertaining to aħmar, probably an extended form of Arabic ḥumar/ḥumra, which can refer to soil; compare Moroccan Arabic ḥamri “red earth”. The ending -ija is included in 1v23îja.",
       "etymology_chain": [
         {
-          "relationship": "Of",
+          "relationship": "Pertaining to",
+          "language": "Maltese",
+          "term": "aħmar",
+          "definition": "red"
+        },
+        {
+          "relationship": "Probably extended from",
           "language": "Arabic",
-          "term": "حُمَر",
-          "definition": "asphalt, bitumen, pitch",
-          "pronunciation": "ħumar"
+          "term": "حُمَر / حُمْرة",
+          "definition": "red earth; redness/soil"
+        },
+        {
+          "relationship": "Compare",
+          "language": "Moroccan Arabic",
+          "term": "حمري",
+          "definition": "red earth",
+          "pronunciation": "ḥamri"
         }
       ],
       "is_collective": 0,
@@ -2347,7 +2591,7 @@
       "plural_forms": [
         {
           "form": "ħamrijiet",
-          "pattern": null
+          "pattern": "-iet"
         }
       ],
       "plural_form": null,
@@ -2371,8 +2615,8 @@
       "related_entries": [],
       "rank": 738,
       "source_frequency_rank": 738,
-      "audit_status": "needs_review",
-      "audit_notes": "The raw root and etymology attribution are not established by the sources checked. Retain the headword, gloss and plural, with root unset pending a direct dictionary source.",
+      "audit_status": "audited",
+      "audit_notes": "The raw root and etymology attribution are not established by the sources checked. Retain the headword, gloss and plural, with root unset pending a direct dictionary source.\n\nRoot/stem pass, batch 20 (2026-12-14): assigned root ħ-m-r and provisional stem -ħamr- plus -ija; added Wiktionary-attested plural ħamrijiet.\n\nHuman root/stem review 52/55 (2026-12-14), approved. Human-approved root ħ-m-r and derivational pattern 1v23îja; no Romance stem assigned.\nFinal review. The retained senses and forms are supported as documented. Any unconfirmed pattern remains unset.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
       "source_form": "ħamrija",
@@ -2382,6 +2626,21 @@
           "dialect": "Standard",
           "ipa": "/ħɐm.ˈrɪː.jɐ/",
           "notes": "Wiktionary gives /ħamˈriːja/: it supports stress on the second syllable and long /iː/. Kept the project mappings /ɐ/ and /ɪː/ and split the final sequence into syllables."
+        }
+      ],
+      "cv_pattern": "1v23îja",
+      "morph_pattern": "C1vC2C3îja",
+      "source_language": "Arabic-derived Maltese",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ħamrija",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7amrija",
+          "note": "Assigns root ħ-m-r, derives the noun as pertaining to aħmar and probably extended from Arabic ḥumar/ḥumra; gives plural ħamrijiet."
+        },
+        {
+          "title": "Kunsill tal-Malti: Tifsir il-kliem",
+          "url": "https://kunsilltalmalti.gov.mt/wp-content/uploads/2023/03/glossarjushih.pdf#page=17",
+          "note": "Attests ħamrija in the environmental glossary."
         }
       ]
     },
@@ -2393,21 +2652,46 @@
       "pos": "noun",
       "gender": "masculine",
       "root_consonants": null,
-      "stem": null,
+      "stem": "-president-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "English or Italian",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Possibly from",
+          "language": "English",
+          "term": "president",
+          "definition": "chair, presiding officer"
+        },
+        {
+          "relationship": "or",
+          "language": "Italian",
+          "term": "presidente",
+          "definition": "chair, presiding officer"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "praesidēns",
+          "definition": "presiding; one who presides"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "praesidēre",
+          "definition": "to preside"
+        }
+      ],
+      "etymology_notes": "The English and Italian forms both match Maltese president; the direct donor is not established. Italian presidente and the corresponding international form derive from Latin praesidēns, present participle of praesidēre. The complete searchable loan stem is -president-.",
       "definitions": [
         {
           "text_en": "chair, presiding officer",
@@ -2426,19 +2710,49 @@
           "notes": "System-generated. The cited 1000-word source confirms the spelling and sense but provides no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "verified",
-      "audit_notes": "Wiktionary labels Maltese president as masculine. Grammatical gender remains masculine when the officeholder is a woman; no unsupported feminine noun form is added.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary labels Maltese president as masculine. Grammatical gender remains masculine when the officeholder is a woman; no unsupported feminine noun form is added.\n\nRoot/stem pass, batch 20 (2026-12-14): assigned full searchable stem -president- with no segmented Maltese suffix. Plural presidenti is directly attested for presiding officers and heads of state.\n\nHuman root/stem review 51/55 (2026-12-14), approved. Human-approved full stem -president-; plural presidenti attested; donor remains unresolved.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-i-e, vowel_set_pl=e-i-e-i. Sets are inferred from the recorded forms.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
       "source_form": "president",
       "plural_form": null,
       "attestation_sources": [
         {
-          "title": "Wiktionary: president (Maltese)",
+          "title": "Wiktionary: president (Maltese translation)",
           "url": "https://en.wiktionary.org/wiki/president",
-          "note": "Labels Maltese president as a masculine noun."
+          "note": "Lists Maltese president as masculine for “president/presiding officer”."
+        },
+        {
+          "title": "Treccani, Vocabolario: presidente",
+          "url": "https://www.treccani.it/vocabolario/presidente/",
+          "note": "Attests Italian presidente with the matching presiding-officer sense and derives it from Latin praesidēns, from praesidēre."
+        },
+        {
+          "title": "Etymonline: president",
+          "url": "https://www.etymonline.com/word/president",
+          "note": "Provides the English word’s history from French/Latin; cited as an alternate donor pathway, not proof of the Maltese route."
+        },
+        {
+          "title": "Malta Government Gazette, 4 April 2025, p. 17",
+          "url": "https://www.gov.mt/en/Government/DOI/Government%20Gazette/Documents/2025/04/Government%20Gazette%20-%204th%20April.pdf#page=17",
+          "note": "Maltese plural attestation in context (“Presidenti tar-Repubblika”)."
+        },
+        {
+          "title": "EUR-Lex 02022Q0531(01), Rules of Procedure",
+          "url": "https://eur-lex.europa.eu/legal-content/MT/TXT/?uri=CELEX%3A02022Q0531%2801%29-20241022",
+          "note": "Uses presidenti for officers presiding over groups and sections."
         }
-      ]
+      ],
+      "plural_forms": [
+        {
+          "form": "presidenti",
+          "pattern": "-i"
+        }
+      ],
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "e-i-e",
+      "vowel_set_pl": "e-i-e-i"
     },
     {
       "id": "n-għadam",
@@ -2560,12 +2874,12 @@
     {
       "id": "vn-tfittxija",
       "headword": "tfittxija",
-      "pos": "verbal_noun",
+      "pos": "noun",
       "gender": "feminine",
       "root_consonants": "f-t-x",
       "stem": null,
-      "cv_pattern": "t1v223ija",
-      "morph_pattern": "tC1vC2C2C3ija",
+      "cv_pattern": "t1v223îja",
+      "morph_pattern": "tC1vC2C2C3îja",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -2657,17 +2971,17 @@
       "numeral_distributive": null,
       "rank": 837,
       "source_frequency_rank": 837,
-      "audit_status": "needs_review",
-      "audit_notes": "The form appears to be a verbal noun; verify its parent verb and record the cross-file link after that verb is located.",
+      "audit_status": "audited",
+      "audit_notes": "The form appears to be a verbal noun; verify its parent verb and record the cross-file link after that verb is located.\nFinal import review. Stored as a noun with verbal_noun morphology and the existing vn- ID.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
       "source_form": "tfittxija",
-      "source_rank_mappings": [
-        {
-          "source_form": "tfittxija",
-          "rank": 837
-        }
-      ]
+      "source_rank_mappings": [],
+      "noun_morphology": {
+        "noun_type": "verbal_noun",
+        "singular_form": "tfittxija",
+        "plural_forms": []
+      }
     },
     {
       "id": "n-xarba",
@@ -2865,8 +3179,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "e-i",
+      "vowel_set_pl": "e-i-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -2894,8 +3208,8 @@
       "numeral_distributive": null,
       "rank": 949,
       "source_frequency_rank": 949,
-      "audit_status": "needs_review",
-      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.",
+      "audit_status": "audited",
+      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-i, vowel_set_pl=e-i-i. Sets are inferred from the recorded forms.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
       "source_form": "sedil",
@@ -2907,11 +3221,18 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/sedil",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
-      "id": "n-ispalla",
-      "headword": "ispalla",
+      "id": "n-spalla",
+      "headword": "spalla",
       "pos": "noun",
       "gender": "feminine",
       "root_consonants": null,
@@ -2963,8 +3284,9 @@
       ],
       "alternative_forms": [
         {
-          "headword": "spalla",
-          "type": "orthographic"
+          "headword": "ispalla",
+          "type": "contextual",
+          "notes": "Form with the supporting initial vowel."
         }
       ],
       "phonetics": [
@@ -2985,13 +3307,18 @@
       "is_singulative": 0,
       "collective_form": null,
       "singulative_form": null,
-      "dual_form": null,
+      "dual_form": "spallejn",
       "paucal_form": null,
       "feminine_form": null,
       "masculine_form": null,
-      "plural_forms": null,
+      "plural_forms": [
+        {
+          "form": "spalel",
+          "pattern": null
+        }
+      ],
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "i-a-a",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -3020,26 +3347,28 @@
       "numeral_distributive": null,
       "rank": 966,
       "source_frequency_rank": 966,
-      "audit_status": "needs_review",
-      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.",
+      "audit_status": "audited",
+      "audit_notes": "Source record retained. Lemma/POS or full morphology still needs direct lexicographic verification before database sync.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-a-a. Sets are inferred from the recorded forms.\nFinal spelling review. Canonicalized the form without the supporting initial vowel, retaining the source spelling as an alternative.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Body & Anatomy",
       "theme_id": "nouns_body_anatomy",
       "source_form": "ispalla",
       "stem_affixes": [
         {
-          "affix": "i-",
-          "position": "prefix",
-          "source_form": "ispalla",
-          "analysis_status": "human_review"
-        },
-        {
           "affix": "-a",
           "position": "suffix",
-          "source_form": "ispalla",
+          "source_form": "spalla",
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "legacy_local_id": "n-ispalla",
+      "attestation_sources": [
+        {
+          "source": "Malti.mt, spalla",
+          "url": "https://malti.mt/glossarji/spalla/",
+          "note": "Source for the recorded Maltese form or usage."
+        }
+      ]
     }
   ],
   "source_row_mappings": [
@@ -3072,6 +3401,13 @@
       "rank": 898,
       "target_entry_id": "n-sinna",
       "note": "Ranked form snien is the broken plural of feminine singular sinna; canonical entry n-sinna already exists."
+    },
+    {
+      "source_form": "iġorru",
+      "rank": 592,
+      "target_entry_id": "v-ġarr",
+      "target_file": "DONE_verbs_motion_travel.json",
+      "note": "Ranked imperfective source form normalized to canonical verb ġarr."
     }
   ]
 }

@@ -1,0 +1,755 @@
+{
+  "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+  "note": "Rows without a reviewed lexical mapping. Some contain English forms or ambiguous glosses. No entry is invented for them.",
+  "rows": [
+    {
+      "row": 2,
+      "printed_number": "2",
+      "source_form": "I",
+      "source_gloss": "I",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 25,
+      "printed_number": "25",
+      "source_form": "dan",
+      "source_gloss": "it",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 31,
+      "printed_number": "31",
+      "source_form": "li",
+      "source_gloss": "to",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 33,
+      "printed_number": "33",
+      "source_form": "a",
+      "source_gloss": "a",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 37,
+      "printed_number": "37",
+      "source_form": "out",
+      "source_gloss": "out",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 41,
+      "printed_number": "41",
+      "source_form": "do",
+      "source_gloss": "do",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 42,
+      "printed_number": "42",
+      "source_form": "tagħhom",
+      "source_gloss": "their",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 48,
+      "printed_number": "48",
+      "source_form": "l",
+      "source_gloss": "an",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 50,
+      "printed_number": "50",
+      "source_form": "tell",
+      "source_gloss": "tell",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 51,
+      "printed_number": "51",
+      "source_form": "ma",
+      "source_gloss": "does",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 67,
+      "printed_number": "67",
+      "source_form": "jespliċitaw",
+      "source_gloss": "spell",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 73,
+      "printed_number": "73",
+      "source_form": "big",
+      "source_gloss": "big",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 87,
+      "printed_number": "87",
+      "source_form": "house",
+      "source_gloss": "house",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 90,
+      "printed_number": "90",
+      "source_form": "us",
+      "source_gloss": "us",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 99,
+      "printed_number": "99",
+      "source_form": "earth",
+      "source_gloss": "earth",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 112,
+      "printed_number": "112",
+      "source_form": "back",
+      "source_gloss": "back",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 122,
+      "printed_number": "122",
+      "source_form": "me",
+      "source_gloss": "me",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 124,
+      "printed_number": "124",
+      "source_form": "tagħna",
+      "source_gloss": "our",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 137,
+      "printed_number": "137",
+      "source_form": "line",
+      "source_gloss": "line",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 154,
+      "printed_number": "154",
+      "source_form": "up",
+      "source_gloss": "up",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 156,
+      "printed_number": "156",
+      "source_form": "tiegħek",
+      "source_gloss": "your",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 179,
+      "printed_number": "179",
+      "source_form": "go",
+      "source_gloss": "go",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 180,
+      "printed_number": "180",
+      "source_form": "come",
+      "source_gloss": "come",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 191,
+      "printed_number": "191",
+      "source_form": "minn",
+      "source_gloss": "than",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 205,
+      "printed_number": "205",
+      "source_form": "għandhom",
+      "source_gloss": "should",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 221,
+      "printed_number": "221",
+      "source_form": "iżommu",
+      "source_gloss": "keep",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 225,
+      "printed_number": "225",
+      "source_form": "let",
+      "source_gloss": "let",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 230,
+      "printed_number": "230",
+      "source_form": "farm",
+      "source_gloss": "farm",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 236,
+      "printed_number": "236",
+      "source_form": "ferm",
+      "source_gloss": "far",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 242,
+      "printed_number": "242",
+      "source_form": "ma",
+      "source_gloss": "don’t",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 269,
+      "printed_number": "269",
+      "source_form": "watch",
+      "source_gloss": "watch",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 295,
+      "printed_number": "295",
+      "source_form": "mile",
+      "source_gloss": "mile",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 302,
+      "printed_number": "302",
+      "source_form": "plain",
+      "source_gloss": "plain",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 303,
+      "printed_number": "303",
+      "source_form": "girl",
+      "source_gloss": "girl",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 313,
+      "printed_number": "313",
+      "source_form": "talk",
+      "source_gloss": "talk",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 343,
+      "printed_number": "343",
+      "source_form": "told",
+      "source_gloss": "told",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 347,
+      "printed_number": "347",
+      "source_form": "top",
+      "source_gloss": "top",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 348,
+      "printed_number": "348",
+      "source_form": "kollu",
+      "source_gloss": "whole",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 349,
+      "printed_number": "349",
+      "source_form": "king",
+      "source_gloss": "king",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 369,
+      "printed_number": "369",
+      "source_form": "tal",
+      "source_gloss": "test",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 378,
+      "printed_number": "378",
+      "source_form": "wonder",
+      "source_gloss": "wonder",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 382,
+      "printed_number": "382",
+      "source_form": "dam",
+      "source_gloss": "ran",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 393,
+      "printed_number": "393",
+      "source_form": "iġibu",
+      "source_gloss": "bring",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 406,
+      "printed_number": "406",
+      "source_form": "fly",
+      "source_gloss": "fly",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 409,
+      "printed_number": "409",
+      "source_form": "cry",
+      "source_gloss": "cry",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 426,
+      "printed_number": "426",
+      "source_form": "drive",
+      "source_gloss": "drive",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 427,
+      "printed_number": "427",
+      "source_form": "kien",
+      "source_gloss": "stood",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 435,
+      "printed_number": "435",
+      "source_form": "oh",
+      "source_gloss": "oh",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 444,
+      "printed_number": "444",
+      "source_form": "mind",
+      "source_gloss": "mind",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 462,
+      "printed_number": "462",
+      "source_form": "istiva",
+      "source_gloss": "hold",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 467,
+      "printed_number": "467",
+      "source_form": "fast",
+      "source_gloss": "fast",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 468,
+      "printed_number": "468",
+      "source_form": "li",
+      "source_gloss": "verb",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 469,
+      "printed_number": "469",
+      "source_form": "nijet",
+      "source_gloss": "sing",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 535,
+      "printed_number": "535",
+      "source_form": "grand",
+      "source_gloss": "grand",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 541,
+      "printed_number": "541",
+      "source_form": "am",
+      "source_gloss": "am",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 566,
+      "printed_number": "566",
+      "source_form": "impunjazzjoni",
+      "source_gloss": "mount",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 576,
+      "printed_number": "576",
+      "source_form": "miżmuma",
+      "source_gloss": "kept",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 585,
+      "printed_number": "585",
+      "source_form": "soft",
+      "source_gloss": "soft",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 587,
+      "printed_number": "587",
+      "source_form": "bright",
+      "source_gloss": "bright",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 597,
+      "printed_number": "597",
+      "source_form": "b’saqaf",
+      "source_gloss": "clothe",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 611,
+      "printed_number": "611",
+      "source_form": "trouble",
+      "source_gloss": "trouble",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 612,
+      "printed_number": "612",
+      "source_form": "shout",
+      "source_gloss": "shout",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 623,
+      "printed_number": "623",
+      "source_form": "lok",
+      "source_gloss": "rise",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 643,
+      "printed_number": "643",
+      "source_form": "tajbin",
+      "source_gloss": "fit",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 650,
+      "printed_number": "650",
+      "source_form": "informazzjoni",
+      "source_gloss": "decimal",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 683,
+      "printed_number": "683",
+      "source_form": "tluq",
+      "source_gloss": "climb",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 693,
+      "printed_number": "693",
+      "source_form": "stick",
+      "source_gloss": "stick",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 701,
+      "printed_number": "701",
+      "source_form": "baby",
+      "source_gloss": "baby",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 708,
+      "printed_number": "708",
+      "source_form": "isolvu",
+      "source_gloss": "solve",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 715,
+      "printed_number": "715",
+      "source_form": "għandhom",
+      "source_gloss": "shall",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 720,
+      "printed_number": "720",
+      "source_form": "art",
+      "source_gloss": "floor",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 723,
+      "printed_number": "723",
+      "source_form": "burn",
+      "source_gloss": "burn",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 724,
+      "printed_number": "724",
+      "source_form": "hill",
+      "source_gloss": "hill",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 736,
+      "printed_number": "736",
+      "source_form": "tall",
+      "source_gloss": "tall",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 741,
+      "printed_number": "741",
+      "source_form": "finger",
+      "source_gloss": "finger",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 762,
+      "printed_number": "762",
+      "source_form": "separata",
+      "source_gloss": "separate",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 771,
+      "printed_number": "771",
+      "source_form": "hit",
+      "source_gloss": "hit",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 774,
+      "printed_number": "774",
+      "source_form": "parti",
+      "source_gloss": "party",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 776,
+      "printed_number": "776",
+      "source_form": "li",
+      "source_gloss": "whose",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 778,
+      "printed_number": "778",
+      "source_form": "ring",
+      "source_gloss": "ring",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 801,
+      "printed_number": "801",
+      "source_form": "raden",
+      "source_gloss": "guess",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 803,
+      "printed_number": "803",
+      "source_form": "sharp",
+      "source_gloss": "sharp",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 808,
+      "printed_number": "808",
+      "source_form": "maġina",
+      "source_gloss": "bat",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 819,
+      "printed_number": "819",
+      "source_form": "tubu",
+      "source_gloss": "tube",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 826,
+      "printed_number": "826",
+      "source_form": "trijanglu",
+      "source_gloss": "triangle",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 828,
+      "printed_number": "828",
+      "source_form": "hurry",
+      "source_gloss": "hurry",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 833,
+      "printed_number": "833",
+      "source_form": "tie",
+      "source_gloss": "tie",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 840,
+      "printed_number": "840",
+      "source_form": "gun",
+      "source_gloss": "gun",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 848,
+      "printed_number": "848",
+      "source_form": "lift",
+      "source_gloss": "lift",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 854,
+      "printed_number": "854",
+      "source_form": "shore",
+      "source_gloss": "shore",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 868,
+      "printed_number": "868",
+      "source_form": "dad",
+      "source_gloss": "dad",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 875,
+      "printed_number": "875",
+      "source_form": "slave",
+      "source_gloss": "slave",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 877,
+      "printed_number": "877",
+      "source_form": "instant",
+      "source_gloss": "instant",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 895,
+      "printed_number": "895",
+      "source_form": "log",
+      "source_gloss": "log",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 898,
+      "printed_number": "898",
+      "source_form": "snien",
+      "source_gloss": "teeth",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 904,
+      "printed_number": "904",
+      "source_form": "pretty",
+      "source_gloss": "pretty",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 916,
+      "printed_number": "916",
+      "source_form": "fig",
+      "source_gloss": "fig",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 919,
+      "printed_number": "919",
+      "source_form": "sister",
+      "source_gloss": "sister",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 922,
+      "printed_number": "922",
+      "source_form": "quddiem",
+      "source_gloss": "forward",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 926,
+      "printed_number": "926",
+      "source_form": "F’ħin",
+      "source_gloss": "score",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 934,
+      "printed_number": "934",
+      "source_form": "band",
+      "source_gloss": "band",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 936,
+      "printed_number": "936",
+      "source_form": "slip",
+      "source_gloss": "slip",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 937,
+      "printed_number": "937",
+      "source_form": "win",
+      "source_gloss": "win",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 948,
+      "printed_number": "948",
+      "source_form": "double",
+      "source_gloss": "double",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 962,
+      "printed_number": "962",
+      "source_form": "tul",
+      "source_gloss": "term",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 974,
+      "printed_number": "974",
+      "source_form": "quart",
+      "source_gloss": "quart",
+      "status": "no reviewed mapping"
+    },
+    {
+      "row": 982,
+      "printed_number": "982",
+      "source_form": "stretch",
+      "source_gloss": "stretch",
+      "status": "no reviewed mapping"
+    }
+  ]
+}

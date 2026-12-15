@@ -1,4 +1,5 @@
 import { normalizeEntryPos } from './entryId.ts';
+import { executeSqlStatementsBestEffort } from './dbBatch.ts';
 
 export const PARTICIPLE_MORPHOLOGY_DB_FIELD_KEYS = [
     'type', 'gender', 'verbal_form', 'is_inflectable', 'form_fem_pattern', 'form_masc_pattern', 'form_plural_pattern'
@@ -95,15 +96,13 @@ export async function ensureParticipleMorphologyTable(client: any, options: any 
             ['is_inflectable', 'BOOLEAN DEFAULT false'],
         ];
 
-        for (const [col, type] of requiredColumns) {
-            if (!existingColumns.has(col)) {
-                try {
-                    await client.execute(`ALTER TABLE participle_morphology ADD COLUMN ${col} ${type}`);
-                } catch (e: unknown) {
-                    console.warn(`Could not add column ${col} to participle_morphology:`, e instanceof Error ? e.message : String(e));
-                }
-            }
-        }
+        const missingColumnStatements = requiredColumns
+            .filter(([col]) => !existingColumns.has(col))
+            .map(([col, type]) => `ALTER TABLE participle_morphology ADD COLUMN ${col} ${type}`);
+        await executeSqlStatementsBestEffort(client, missingColumnStatements, (error, sql) => {
+            const column = sql.match(/ADD COLUMN (\w+)/)?.[1] || 'unknown';
+            console.warn(`Could not add column ${column} to participle_morphology:`, error instanceof Error ? error.message : String(error));
+        });
     }
 
 

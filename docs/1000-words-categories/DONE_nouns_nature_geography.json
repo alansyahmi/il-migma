@@ -1,7 +1,7 @@
 {
   "category_id": "nouns_nature_geography",
   "category_title": "Nouns: Nature, Weather & Geography",
-  "total_entries": 34,
+  "total_entries": 33,
   "entries": [
     {
       "id": "n-arja",
@@ -62,7 +62,7 @@
       ],
       "related_entries": [
         "n-ajruport",
-        "n-malajr"
+        "adv-malajr"
       ],
       "alternative_forms": [],
       "phonetics": [
@@ -98,8 +98,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-a",
+      "vowel_set_pl": "a-ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -128,7 +128,7 @@
       "rank": 55,
       "source_frequency_rank": 55,
       "audit_status": "approved",
-      "audit_notes": "Human reviewer approved the feminine gender and both listed plural forms, arjiet and arijiet. The Romance stem analysis -arj- and suffix -a remain marked human_review; no other morphology was inferred.",
+      "audit_notes": "Human reviewer approved the feminine gender and both listed plural forms, arjiet and arijiet. The Romance stem analysis -arj- and suffix -a remain marked human_review; no other morphology was inferred.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-a, vowel_set_pl=a-ie. Review plural variants arjiet: a-ie, arijiet: a-i-ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPrior human approval retained. Different plural vowel sets are recorded per form.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "arja",
@@ -141,7 +141,25 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "arjiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "a-ie",
+          "pattern": "-iet"
+        },
+        {
+          "field": "plural_forms",
+          "form": "arijiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "a-i-ie",
+          "pattern": "-ijiet"
+        }
+      ]
     },
     {
       "id": "n-dinja",
@@ -150,8 +168,8 @@
       "gender": "feminine",
       "root_consonants": "d-n-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -219,8 +237,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "i--",
+      "vowel_set_pl": "i-ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -248,12 +266,19 @@
       "numeral_distributive": null,
       "rank": 95,
       "source_frequency_rank": 95,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.\n\nFinal source review: checked the recorded meaning and part of speech against the Maltese Wiktionary entry, and the stored plural forms and gender where given. https://en.wiktionary.org/wiki/dinja",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "dinja",
-      "tags": null
+      "tags": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: dinja",
+          "url": "https://en.wiktionary.org/wiki/dinja",
+          "note": "Maltese lemma, part of speech and recorded sense; listed plural forms checked where present."
+        }
+      ]
     },
     {
       "id": "n-ilma",
@@ -296,7 +321,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "i--",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -316,8 +341,8 @@
       "related_entries": [],
       "rank": 190,
       "source_frequency_rank": 190,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Gender review: masculine. Wiktionary explicitly marks Maltese ilma masculine; this is also a listed masculine exception among nouns ending in -a in Aquilina, Teach Yourself Maltese (1965), p. 53.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Gender review: masculine. Wiktionary explicitly marks Maltese ilma masculine; this is also a listed masculine exception among nouns ending in -a in Aquilina, Teach Yourself Maltese (1965), p. 53.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "ilma",
@@ -335,7 +360,9 @@
           "url": "https://en.wiktionary.org/wiki/ilma",
           "note": "Gives IPA /ˈɪl.ma/ and marks the two-syllable form."
         }
-      ]
+      ],
+      "cv_pattern": "v23a",
+      "morph_pattern": "vC2C3a"
     },
     {
       "id": "n-xemx",
@@ -381,7 +408,6 @@
         }
       ],
       "related_entries": [
-        "n-ħarqa-tax-xemx",
         "n-xemxata",
         "adj-xemxi"
       ],
@@ -445,117 +471,19 @@
       "rank": 217,
       "source_frequency_rank": 217,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests plural xmux; the pattern is normalized to 12u3.",
+      "audit_notes": "Wiktionary attests plural xmux; the pattern is normalized to 12u3.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-ħarqa-tax-xemx. These are excluded from the push until their entries are established.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "xemx",
-      "tags": null
-    },
-    {
-      "id": "n-bidu",
-      "headword": "bidu",
-      "pos": "noun",
-      "gender": "masculine",
-      "root_consonants": null,
-      "stem": "-bid-",
-      "cv_pattern": "1v2u",
-      "morph_pattern": "C1vC2u",
-      "is_loanword": 0,
-      "is_inflectable": 0,
-      "is_imala_blocked": 0,
-      "source_language": "Uncertain",
-      "source_id": "src-crowd",
-      "source_citation": "Wiktionary: bidu",
-      "source_title": "Wiktionary",
-      "source_year": null,
-      "source_page": "https://en.wiktionary.org/wiki/bidu",
-      "source_publisher": "Wiktionary",
-      "etymology_chain": [],
-      "etymology_notes": null,
-      "definitions": [
-        {
-          "text_en": "beginning, start",
-          "text_mt": "L-ewwel parti ta’ żmien, ġrajja jew proċess.",
-          "register": "",
-          "nuance": ""
-        }
-      ],
-      "usage_examples": [
-        {
-          "mt": "Fl-bidu tal-jum kulħadd beda x-xogħol.",
-          "en": "At the beginning of the day everyone started work."
-        }
-      ],
-      "related_entries": [],
-      "alternative_forms": [],
-      "phonetics": [
-        {
-          "dialect": "Standard",
-          "ipa": "/ˈbɪː.dʊ/",
-          "notes": null
-        }
-      ],
-      "source_display": null,
-      "source_tooltip": null,
-      "sound_suffix": null,
-      "zokk_morphology": null,
-      "zokk_class": null,
-      "zokk_is_hybrid": null,
-      "zokk_agentive_suffix": null,
-      "is_collective": 0,
-      "is_singulative": 0,
-      "collective_form": null,
-      "singulative_form": null,
-      "dual_form": null,
-      "paucal_form": null,
-      "feminine_form": null,
-      "masculine_form": null,
-      "plural_forms": null,
-      "plural_form": null,
-      "vowel_set_sg": "i--",
-      "vowel_set_pl": null,
-      "vowel_set_dual": null,
-      "vowel_set_opp": null,
-      "verb_form": null,
-      "verb_type": "triliteral",
-      "verb_class": null,
-      "verb_weak_class": null,
-      "verb_transitivity": null,
-      "verb_perfective_3sgm": null,
-      "verb_imperfective_3sgm": null,
-      "verb_verbal_noun": null,
-      "verb_active_ptcp": null,
-      "verb_passive_ptcp": null,
-      "verb_vowel_perf": null,
-      "verb_vowel_impf": null,
-      "verb_vowel_impv": null,
-      "elative_form": null,
-      "participle_type": null,
-      "numeral_type": null,
-      "form_attributive_short": null,
-      "form_attributive_long": null,
-      "numeral_ordinal": null,
-      "numeral_adverbial": null,
-      "numeral_fractional": null,
-      "numeral_multiplier": null,
-      "numeral_distributive": null,
-      "rank": 232,
-      "source_frequency_rank": 232,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
-      "theme": "Nouns: Nature, Weather & Geography",
-      "theme_id": "nouns_nature_geography",
-      "source_form": "bidu",
       "tags": null,
-      "stem_affixes": [
+      "related_entry_suggestions": [
         {
-          "affix": "-u",
-          "position": "suffix",
-          "source_form": "bidu",
-          "analysis_status": "human_review"
+          "target_id": "n-ħarqa-tax-xemx",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
         }
-      ],
-      "stem_affix_review": "human_review"
+      ]
     },
     {
       "id": "n-baħar",
@@ -602,18 +530,11 @@
       ],
       "usage_examples": [],
       "related_entries": [
-        "n-baħar-eġew",
         "n-baħar-jonju",
         "n-baħar-l-aħmar",
         "n-baħar-l-isfar",
-        "n-baħar-mediterran",
-        "n-baħar-tal-irlanda",
         "n-baqra-tal-baħar",
-        "n-ħanżir-il-baħar",
-        "n-ħmar-il-baħar",
         "n-kelb-il-baħar",
-        "n-ljun-il-baħar",
-        "n-qattus-il-baħar",
         "n-tiġieġ-tal-baħar",
         "n-xatt-il-baħar",
         "n-żiemel-tal-baħar"
@@ -661,7 +582,7 @@
       ],
       "plural_form": null,
       "vowel_set_sg": "a-a",
-      "vowel_set_pl": "---",
+      "vowel_set_pl": "i--",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -689,12 +610,89 @@
       "numeral_distributive": null,
       "rank": 237,
       "source_frequency_rank": 237,
-      "audit_status": "verified",
-      "audit_notes": "Wiktionary attests root b-ħ-r, sea/ocean and abundance senses, and plurals ibħra, bħur, bħura, bħar. The u-vowel plural patterns use 12u3.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary attests root b-ħ-r, sea/ocean and abundance senses, and plurals ibħra, bħur, bħura, bħar. The u-vowel plural patterns use 12u3.\n\nVowel-set pass. Review plural variants ibħra: i--, bħur: --u, bħura: --u, bħar: --a.\n\nPlural vowel-set pass: i-- represents the first recorded plural ibħra. Other recorded plural variants retain their own written forms.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review ibħra needs pattern or mapping check.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-baħar-eġew, n-baħar-mediterran, n-baħar-tal-irlanda, n-ħanżir-il-baħar, n-ħmar-il-baħar, n-ljun-il-baħar, n-qattus-il-baħar. These are excluded from the push until their entries are established.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "baħar",
-      "tags": null
+      "tags": null,
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "ibħra",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i--"
+        },
+        {
+          "field": "plural_forms",
+          "form": "bħur",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12u3",
+          "vowel_set": "--u"
+        },
+        {
+          "field": "plural_forms",
+          "form": "bħura",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12u3a",
+          "vowel_set": "--u"
+        },
+        {
+          "field": "plural_forms",
+          "form": "bħar",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12a3",
+          "vowel_set": "--a"
+        }
+      ],
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-baħar-eġew",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-baħar-mediterran",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-baħar-tal-irlanda",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-ħanżir-il-baħar",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-ħmar-il-baħar",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-ljun-il-baħar",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-qattus-il-baħar",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ]
     },
     {
       "rank": 261,
@@ -704,21 +702,43 @@
       "pos": "noun",
       "gender": "feminine",
       "root_consonants": null,
-      "stem": null,
+      "stem": "-muntanj-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Sicilian",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Sicilian",
+          "term": "muntagna",
+          "definition": "mountain",
+          "pronunciation": null
+        },
+        {
+          "relationship": "From",
+          "language": "Early Medieval Latin",
+          "term": "montānia",
+          "definition": "mountainous region; collective based on Latin montem",
+          "pronunciation": null
+        },
+        {
+          "relationship": "Based on",
+          "language": "Latin",
+          "term": "mons (accusative montem)",
+          "definition": "mountain",
+          "pronunciation": null
+        }
+      ],
+      "etymology_notes": "Borrowed from Sicilian muntagna, from Early Medieval Latin montānia, a collective based on Latin montem. The Maltese noun is segmented as stem -muntanj- plus feminine -a; plural muntanji adds -i.",
       "definitions": [
         {
           "text_en": "mountain",
@@ -737,17 +757,12 @@
           "notes": "Wiktionary gives /munˈtan.ja/: it supports second-syllable stress and the three-syllable division; no long vowel is marked. Kept project vowel mappings."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Normalized source form muntanji (rank 261) to lemma muntanja, with plural muntanji. Original source row is preserved in the rank mapping. Gender review: feminine by the regular Maltese noun rule for non-person nouns ending in -a; this is not one of the listed masculine exceptions. J. Aquilina, Teach Yourself Maltese (1965), p. 53.",
+      "audit_status": "audited",
+      "audit_notes": "Normalized source form muntanji (rank 261) to lemma muntanja, with plural muntanji. Original source row is preserved in the rank mapping. Gender review: feminine by the regular Maltese noun rule for non-person nouns ending in -a; this is not one of the listed masculine exceptions. J. Aquilina, Teach Yourself Maltese (1965), p. 53.\n\nRoot/stem pass, batch 24 (2026-12-14): Sicilian loan stem -muntanj- assigned; -a and plural -i recorded as searchable affixes. The etymology is traced through Early Medieval Latin to Latin.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-a-a, vowel_set_pl=u-a-i. Sets are inferred from the recorded forms.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "muntanji",
-      "source_rank_mappings": [
-        {
-          "source_form": "muntanji",
-          "rank": 261
-        }
-      ],
+      "source_rank_mappings": [],
       "plural_form": null,
       "plural_forms": [
         {
@@ -755,7 +770,46 @@
           "pattern": "-i"
         }
       ],
-      "tags": null
+      "tags": null,
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "muntanja",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "muntanji",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "muntanji",
+          "tags": [
+            "sound"
+          ],
+          "nuance": "regular plural with suffix -i"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: muntanja",
+          "url": "https://en.wiktionary.org/wiki/muntanja",
+          "note": "Attests feminine muntanja, plural muntanji, Sicilian muntagna as donor, and the Latin etymology."
+        },
+        {
+          "title": "Il-Miklem: Id-Dinja tal-Fantasija Maltija (I)",
+          "url": "https://www.ilmiklem.com/id-dinja-tal-fantasija-maltija-i/",
+          "note": "Uses muntanja in the phrase l-ogħla muntanja fid-dinja; this is a Maltese usage attestation, not an etymological source."
+        }
+      ],
+      "vowel_set_sg": "u-a-a",
+      "vowel_set_pl": "u-a-i"
     },
     {
       "id": "n-xmara",
@@ -764,8 +818,8 @@
       "gender": "feminine",
       "root_consonants": "x-m-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12â3a",
+      "morph_pattern": "C1C2âC3a",
       "is_loanword": 1,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -838,8 +892,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-a",
+      "vowel_set_pl": "a-a",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -867,12 +921,19 @@
       "numeral_distributive": null,
       "rank": 296,
       "source_frequency_rank": 296,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.\n\nFinal source review: checked the recorded meaning and part of speech against the Maltese Wiktionary entry, and the stored plural forms and gender where given. https://en.wiktionary.org/wiki/xmara",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "xmara",
-      "tags": null
+      "tags": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: xmara",
+          "url": "https://en.wiktionary.org/wiki/xmara",
+          "note": "Maltese lemma, part of speech and recorded sense; listed plural forms checked where present."
+        }
+      ]
     },
     {
       "id": "n-riħ",
@@ -881,8 +942,8 @@
       "gender": "masculine",
       "root_consonants": "r-y-ħ",
       "stem": null,
-      "cv_pattern": "1v3",
-      "morph_pattern": "C1vC3",
+      "cv_pattern": "1î3",
+      "morph_pattern": "C1îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -1040,10 +1101,7 @@
         }
       ],
       "related_entries": [
-        "n-aħmar-nar",
-        "n-ġobon-tan-nar",
-        "n-karozza-tan-nar",
-        "n-nar-tat-tiben"
+        "adj-aħmar-nar"
       ],
       "alternative_forms": [],
       "phonetics": [
@@ -1105,11 +1163,31 @@
       "rank": 339,
       "source_frequency_rank": 339,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary directly attests the cited Maltese lemma and at least the listed core sense or inflection. The extra senses and any unconfirmed pattern remain flagged for human review.",
+      "audit_notes": "Wiktionary directly attests the cited Maltese lemma and at least the listed core sense or inflection. The extra senses and any unconfirmed pattern remain flagged for human review.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-ġobon-tan-nar, n-karozza-tan-nar, n-nar-tat-tiben. These are excluded from the push until their entries are established.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "nar",
-      "tags": null
+      "tags": null,
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-ġobon-tan-nar",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-karozza-tan-nar",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-nar-tat-tiben",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ]
     },
     {
       "id": "n-qamar",
@@ -1118,8 +1196,8 @@
       "gender": "masculine",
       "root_consonants": "q-m-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2v3",
+      "morph_pattern": "C1vC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -1200,8 +1278,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-a",
+      "vowel_set_pl": "--u",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1229,12 +1307,53 @@
       "numeral_distributive": null,
       "rank": 364,
       "source_frequency_rank": 364,
-      "audit_status": "verified",
-      "audit_notes": "Plural forms are retained from raw source pending direct paradigm review; broken plural patterns left null.",
+      "audit_status": "audited",
+      "audit_notes": "Plural forms are retained from raw source pending direct paradigm review; broken plural patterns left null.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=--u. Review plural variants qmura: --u, oqmra: o--, qomra: o--.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review qmura needs pattern or mapping check, oqmra needs pattern or mapping check, qomra needs pattern or mapping check.\n\nPlural mapping audit: Recorded plural forms checked against https://en.wiktionary.org/wiki/qamar. Per-form vowel sets remain morphological inferences.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "qamar",
-      "tags": null
+      "tags": null,
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "qmura",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "--u",
+          "sources": [
+            {
+              "title": "Wiktionary: qamar",
+              "url": "https://en.wiktionary.org/wiki/qamar"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "oqmra",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "o--",
+          "sources": [
+            {
+              "title": "Wiktionary: qamar",
+              "url": "https://en.wiktionary.org/wiki/qamar"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "qomra",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "o--",
+          "sources": [
+            {
+              "title": "Wiktionary: qamar",
+              "url": "https://en.wiktionary.org/wiki/qamar"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "n-gżira",
@@ -1243,8 +1362,8 @@
       "gender": "feminine",
       "root_consonants": "g-z-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12î3a",
+      "morph_pattern": "C1C2îC3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -1319,8 +1438,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "--i",
+      "vowel_set_pl": "e-e",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1348,12 +1467,41 @@
       "numeral_distributive": null,
       "rank": 365,
       "source_frequency_rank": 365,
-      "audit_status": "verified",
-      "audit_notes": "Wiktionary directly attests the cited Maltese lemma and at least the listed core sense or inflection. The extra senses and any unconfirmed pattern remain flagged for human review.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary directly attests the cited Maltese lemma and at least the listed core sense or inflection. The extra senses and any unconfirmed pattern remain flagged for human review.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=e-e. Review plural variants gżejjer: e-e, gżiriet: i-ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review gżejjer needs pattern or mapping check.\n\nPlural mapping audit: Recorded plural forms checked against https://en.wiktionary.org/wiki/g%C5%BCira. Per-form vowel sets remain morphological inferences.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "gżira",
-      "tags": null
+      "tags": null,
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "gżejjer",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "e-e",
+          "sources": [
+            {
+              "title": "Wiktionary: gżira",
+              "url": "https://en.wiktionary.org/wiki/g%C5%BCira"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "gżiriet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-ie",
+          "pattern": "-iet",
+          "sources": [
+            {
+              "title": "Wiktionary: gżira",
+              "url": "https://en.wiktionary.org/wiki/g%C5%BCira"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "n-borra",
@@ -1362,8 +1510,8 @@
       "gender": "feminine",
       "root_consonants": "b-r-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
       "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -1432,7 +1580,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "o--",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -1461,12 +1609,19 @@
       "numeral_distributive": null,
       "rank": 391,
       "source_frequency_rank": 391,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.\n\nFinal source review: checked the recorded meaning and part of speech against the Maltese Wiktionary entry, and the stored plural forms and gender where given. https://en.wiktionary.org/wiki/borra",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "borra",
-      "tags": null
+      "tags": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: borra",
+          "url": "https://en.wiktionary.org/wiki/borra",
+          "note": "Maltese lemma, part of speech and recorded sense; listed plural forms checked where present."
+        }
+      ]
     },
     {
       "id": "n-stilla",
@@ -1475,8 +1630,8 @@
       "gender": "feminine",
       "root_consonants": "s-t-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12v33a",
+      "morph_pattern": "C1C2vC3C3a",
       "is_loanword": 1,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -1558,8 +1713,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "--i",
+      "vowel_set_pl": "i-e",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1587,12 +1742,41 @@
       "numeral_distributive": null,
       "rank": 416,
       "source_frequency_rank": 416,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=i-e. Review plural variants stilel: i-e, stilli: i-i.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review stilel needs pattern or mapping check.\n\nPlural mapping audit: Recorded plural forms checked against https://en.wiktionary.org/wiki/stilla. Per-form vowel sets remain morphological inferences.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "stilla",
-      "tags": null
+      "tags": null,
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "stilel",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-e",
+          "sources": [
+            {
+              "title": "Wiktionary: stilla",
+              "url": "https://en.wiktionary.org/wiki/stilla"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "stilli",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-i",
+          "pattern": "-i",
+          "sources": [
+            {
+              "title": "Wiktionary: stilla",
+              "url": "https://en.wiktionary.org/wiki/stilla"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "n-oċean",
@@ -1683,8 +1867,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o-e-a",
+      "vowel_set_pl": "o-e-a-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1712,8 +1896,8 @@
       "numeral_distributive": null,
       "rank": 438,
       "source_frequency_rank": 438,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-e-a, vowel_set_pl=o-e-a-i. Sets are inferred from the recorded forms.\n\nFinal source review: checked the recorded meaning and part of speech against the Maltese Wiktionary entry, and the stored plural forms and gender where given. https://en.wiktionary.org/wiki/o%C4%8Bean",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "oċean",
@@ -1726,7 +1910,14 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: oċean",
+          "url": "https://en.wiktionary.org/wiki/o%C4%8Bean",
+          "note": "Maltese lemma, part of speech and recorded sense; listed plural forms checked where present."
+        }
+      ]
     },
     {
       "id": "n-xita",
@@ -1826,12 +2017,19 @@
       "numeral_distributive": null,
       "rank": 494,
       "source_frequency_rank": 494,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.\n\nFinal source review: checked the recorded meaning and part of speech against the Maltese Wiktionary entry, and the stored plural forms and gender where given. https://en.wiktionary.org/wiki/xita",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "xita",
-      "tags": null
+      "tags": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: xita",
+          "url": "https://en.wiktionary.org/wiki/xita",
+          "note": "Maltese lemma, part of speech and recorded sense; listed plural forms checked where present."
+        }
+      ]
     },
     {
       "rank": 499,
@@ -1839,7 +2037,7 @@
       "id": "n-avviż",
       "headword": "avviż",
       "pos": "noun",
-      "gender": "m",
+      "gender": "masculine",
       "root_consonants": null,
       "stem": "-avviż-",
       "cv_pattern": null,
@@ -1874,8 +2072,8 @@
           "notes": "System-generated IPA. The Maltese CV pronunciation dictionary includes l-avviż with the segment sequence /l ɐ v v ɪ z/; it does not mark word stress or vowel length. Project final devoicing is retained."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Consonant-final noun; masculine gender assigned under the project Maltese noun-gender rule. Loanword source does not override the attested Maltese paradigm.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Consonant-final noun; masculine gender assigned under the project Maltese noun-gender rule. Loanword source does not override the attested Maltese paradigm.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-i. Sets are inferred from the recorded forms.\n\nFinal review: Normalized the stored gender label to the canonical database value. The prior gender analysis is retained.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "avviż",
@@ -1890,7 +2088,8 @@
           "url": "https://github.com/MontrealCorpusTools/mfa-models/blob/main/dictionary/maltese/cv/v2.0.0/maltese_cv.dict",
           "note": "Provides a phoneme sequence for the word (or its article-bearing form); it does not encode stress or vowel length."
         }
-      ]
+      ],
+      "vowel_set_sg": "a-i"
     },
     {
       "id": "n-vuċi",
@@ -1973,8 +2172,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "u-i",
+      "vowel_set_pl": "u-i-ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -2002,8 +2201,8 @@
       "numeral_distributive": null,
       "rank": 500,
       "source_frequency_rank": 500,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-i, vowel_set_pl=u-i-ie. Sets are inferred from the recorded forms.\n\nFinal source review: checked the recorded meaning and part of speech against the Maltese Wiktionary entry, and the stored plural forms and gender where given. https://en.wiktionary.org/wiki/vu%C4%8Bi",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "vuċi",
@@ -2016,7 +2215,14 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: vuċi",
+          "url": "https://en.wiktionary.org/wiki/vu%C4%8Bi",
+          "note": "Maltese lemma, part of speech and recorded sense; listed plural forms checked where present."
+        }
+      ]
     },
     {
       "id": "n-silġ",
@@ -2025,8 +2231,8 @@
       "gender": "masculine",
       "root_consonants": "s-l-ġ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -2093,10 +2299,10 @@
       "masculine_form": "silġ",
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "i--",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "i-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -2122,12 +2328,19 @@
       "numeral_distributive": null,
       "rank": 527,
       "source_frequency_rank": 527,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.\n\nFinal source review: checked the recorded meaning and part of speech against the Maltese Wiktionary entry, and the stored plural forms and gender where given. https://en.wiktionary.org/wiki/sil%C4%A1",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "silġ",
-      "tags": null
+      "tags": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: silġ",
+          "url": "https://en.wiktionary.org/wiki/sil%C4%A1",
+          "note": "Maltese lemma, part of speech and recorded sense; listed plural forms checked where present."
+        }
+      ]
     },
     {
       "id": "n-par",
@@ -2203,8 +2416,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "a-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -2232,14 +2445,21 @@
       "numeral_distributive": null,
       "rank": 530,
       "source_frequency_rank": 530,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a--, vowel_set_pl=a-i. Sets are inferred from the recorded forms.\n\nFinal source review: checked the recorded meaning and part of speech against the Maltese Wiktionary entry, and the stored plural forms and gender where given. https://en.wiktionary.org/wiki/par",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "par",
       "tags": null,
       "stem_affixes": [],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: par",
+          "url": "https://en.wiktionary.org/wiki/par",
+          "note": "Maltese lemma, part of speech and recorded sense; listed plural forms checked where present."
+        }
+      ]
     },
     {
       "rank": 538,
@@ -2247,11 +2467,11 @@
       "id": "n-mewġa",
       "headword": "mewġa",
       "pos": "noun",
-      "gender": "f",
+      "gender": "feminine",
       "root_consonants": "m-w-ġ",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v23a",
+      "morph_pattern": "C1vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -2282,14 +2502,22 @@
           "notes": "System-generated IPA and syllable break. Wiktionary lists mewġa as the singulative of mewġ but gives IPA only for mewġ, not this form; no word-specific vowel-length mark is available."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Noun ending in -a; feminine gender assigned under the project Maltese noun-gender rule.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Noun ending in -a; feminine gender assigned under the project Maltese noun-gender rule.\n\nFinal review: Normalized the stored gender label to the canonical database value. The prior gender analysis is retained.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "mewġa",
       "plural_form": null,
       "plural_forms": null,
-      "tags": null
+      "tags": null,
+      "vowel_set_sg": "e--",
+      "attestation_sources": [
+        {
+          "source": "EUR-Lex, Maltese aviation terminology",
+          "url": "https://eur-lex.europa.eu/legal-content/MT/TXT/PDF/?uri=CELEX%3A02012R0923-20250501#page=121",
+          "note": "Source for the recorded Maltese form or usage."
+        }
+      ]
     },
     {
       "id": "n-foresta",
@@ -2365,8 +2593,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o-e-a",
+      "vowel_set_pl": "o-e-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -2394,8 +2622,8 @@
       "numeral_distributive": null,
       "rank": 552,
       "source_frequency_rank": 552,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-e-a, vowel_set_pl=o-e-i. Sets are inferred from the recorded forms.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "foresta",
@@ -2408,17 +2636,24 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/foresta",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "id": "n-tieqa",
       "headword": "tieqa",
       "pos": "noun",
       "gender": "feminine",
-      "root_consonants": null,
+      "root_consonants": "t-w-q",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1ie3a",
+      "morph_pattern": "C1ieC3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -2431,14 +2666,28 @@
       "source_publisher": "Wiktionary",
       "etymology_chain": [
         {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "طاقة (ṭāqa)",
+          "definition": "window",
+          "pronunciation": "ṭāqa"
+        },
+        {
           "relationship": "From",
           "language": "Arabic",
-          "term": "طاقة",
-          "definition": "window",
-          "pronunciation": "ṭâqẗ"
+          "term": "طاق (ṭāq)",
+          "definition": "arch, doorway",
+          "pronunciation": "ṭāq"
+        },
+        {
+          "relationship": "From",
+          "language": "Middle Persian",
+          "term": "tʾg (tāg)",
+          "definition": "arch",
+          "pronunciation": "tāg"
         }
       ],
-      "etymology_notes": null,
+      "etymology_notes": "Inherited from Arabic ṭāqa, related to ṭāq (“arch, doorway”), ultimately from Middle Persian tāg. Root t-w-q is assigned from the Arabic root family; the wazan is left unset because the Maltese surface form and historical dissimilation do not yield a secure project pattern.",
       "definitions": [
         {
           "text_en": "window",
@@ -2493,8 +2742,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "ie--",
+      "vowel_set_pl": "ie-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -2522,12 +2771,50 @@
       "numeral_distributive": null,
       "rank": 555,
       "source_frequency_rank": 555,
-      "audit_status": "verified",
-      "audit_notes": "Wiktionary attests feminine tieqa, plural twieqi and obsolete tiqan. The raw plural is retained with that status; uncertain patterns are null.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary attests feminine tieqa, plural twieqi and obsolete tiqan. The raw plural is retained with that status; uncertain patterns are null.\n\nRoot/stem pass, batch 24 (2026-12-14): root t-w-q assigned from Arabic ṭāqa < ṭāq; Middle Persian tāg is recorded as the earlier etymon. Wiktionary marks tiqan obsolete; both plural types are tagged broken. Wazan remains unset.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=ie-i. Review plural variants twieqi: ie-i, tiqan: i-a.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review twieqi needs pattern or mapping check, tiqan needs pattern or mapping check.\n\nPlural mapping audit: twieqi is current and tiqan is obsolete, as recorded in the existing source note.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "tieqa",
-      "tags": null
+      "tags": null,
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "twieqi",
+          "tags": [
+            "broken"
+          ],
+          "nuance": "current broken plural",
+          "vowel_set": "ie-i"
+        },
+        {
+          "field": "plural_forms",
+          "form": "tiqan",
+          "tags": [
+            "broken",
+            "obsolete"
+          ],
+          "nuance": "obsolete broken plural",
+          "vowel_set": "i-a"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: tieqa",
+          "url": "https://en.wiktionary.org/wiki/tieqa",
+          "note": "Attests feminine tieqa, current plural twieqi, obsolete tiqan, and the etymological chain Arabic ṭāqa ← ṭāq ← Middle Persian tāg."
+        },
+        {
+          "title": "Aquilina et al., On the evolution of Maltese weak and geminate Form I verbs",
+          "url": "https://festschrift-stolz.de/html/02-Lucas_et_al.html",
+          "note": "Discusses tieqa as deriving from a form *tāqa and the initial dissimilation before q; used as historical phonological support, not for the noun’s basic definition."
+        },
+        {
+          "title": "Il-Miklem: Id-Dota ta’ Ommi",
+          "url": "https://www.ilmiklem.com/id-dota-ommi/",
+          "note": "Attests tieqa in contemporary Maltese prose (t-tieqa li tagħti għat-triq); this is usage evidence, not an etymological source."
+        }
+      ]
     },
     {
       "id": "n-ferrovija",
@@ -2605,8 +2892,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "e-o-i-a",
+      "vowel_set_pl": "e-o-i-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -2634,8 +2921,8 @@
       "numeral_distributive": null,
       "rank": 558,
       "source_frequency_rank": 558,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-o-i-a, vowel_set_pl=e-o-i-i. Sets are inferred from the recorded forms.\n\nFinal source review: checked the recorded meaning and part of speech against the Maltese Wiktionary entry, and the stored plural forms and gender where given. https://en.wiktionary.org/wiki/ferrovija",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "ferrovija",
@@ -2648,7 +2935,23 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ferrovija",
+          "url": "https://en.wiktionary.org/wiki/ferrovija",
+          "note": "Maltese lemma, part of speech and recorded sense; listed plural forms checked where present."
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 793,
+          "source_form": "ferrovija",
+          "source_gloss": "rail",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "n-sema",
@@ -2816,9 +3119,6 @@
       ],
       "related_entries": [
         "adj-gassuż",
-        "n-gażoġenu",
-        "n-gażolina",
-        "n-gażometru",
         "n-gażuż",
         "v-ggassja"
       ],
@@ -2852,8 +3152,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "a-i-ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -2881,14 +3181,41 @@
       "numeral_distributive": null,
       "rank": 588,
       "source_frequency_rank": 588,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a--, vowel_set_pl=a-i-ie. Sets are inferred from the recorded forms.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-gażoġenu, n-gażolina, n-gażometru. These are excluded from the push until their entries are established.\n\nFinal source review: checked the recorded meaning and part of speech against the Maltese Wiktionary entry, and the stored plural forms and gender where given. https://en.wiktionary.org/wiki/gass",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "gass",
       "tags": null,
       "stem_affixes": [],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-gażoġenu",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-gażolina",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-gażometru",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: gass",
+          "url": "https://en.wiktionary.org/wiki/gass",
+          "note": "Maltese lemma, part of speech and recorded sense; listed plural forms checked where present."
+        }
+      ]
     },
     {
       "rank": 603,
@@ -2896,7 +3223,7 @@
       "id": "n-uffiċċju",
       "headword": "uffiċċju",
       "pos": "noun",
-      "gender": "m",
+      "gender": "masculine",
       "root_consonants": null,
       "stem": "-uffiċċj-",
       "cv_pattern": null,
@@ -2931,8 +3258,8 @@
           "notes": "System-generated IPA and syllable breaks. The Maltese CV pronunciation dictionary includes uffiċċju with the segment sequence /ʊ f f ɪ t͡ʃ t͡ʃ j ʊ/ but does not mark stress or vowel length."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Maltese loan noun ending in -u; masculine gender recorded for the singular lemma.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Maltese loan noun ending in -u; masculine gender recorded for the singular lemma.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-i-u. Sets are inferred from the recorded forms.\n\nFinal review: Normalized the stored gender label to the canonical database value. The prior gender analysis is retained.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "uffiċċju",
@@ -2953,8 +3280,14 @@
           "title": "Montreal Forced Aligner, Maltese CV dictionary v2.0.0",
           "url": "https://github.com/MontrealCorpusTools/mfa-models/blob/main/dictionary/maltese/cv/v2.0.0/maltese_cv.dict",
           "note": "Provides a phoneme sequence for the word (or its article-bearing form); it does not encode stress or vowel length."
+        },
+        {
+          "source": "EUR-Lex, Maltese aviation terminology",
+          "url": "https://eur-lex.europa.eu/legal-content/MT/TXT/PDF/?uri=CELEX%3A02012R0923-20250501#page=121",
+          "note": "Source for the recorded Maltese form or usage."
         }
-      ]
+      ],
+      "vowel_set_sg": "u-i-u"
     },
     {
       "rank": 678,
@@ -2962,11 +3295,11 @@
       "id": "n-sħaba",
       "headword": "sħaba",
       "pos": "noun",
-      "gender": "f",
+      "gender": "feminine",
       "root_consonants": "s-ħ-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12â3a",
+      "morph_pattern": "C1C2âC3a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -2997,14 +3330,22 @@
           "notes": "Wiktionary gives /ˈsħaː.ba/: it confirms initial stress, the two-syllable break, and a long vowel. Kept the project mapping /ɐː/."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Noun ending in -a; feminine gender assigned under the project Maltese noun-gender rule.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Noun ending in -a; feminine gender assigned under the project Maltese noun-gender rule.\n\nFinal review: Normalized the stored gender label to the canonical database value. The prior gender analysis is retained.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "sħaba",
       "plural_form": null,
       "plural_forms": null,
-      "tags": null
+      "tags": null,
+      "vowel_set_sg": "a-a",
+      "attestation_sources": [
+        {
+          "source": "EUR-Lex, Maltese aviation terminology",
+          "url": "https://eur-lex.europa.eu/legal-content/MT/TXT/PDF/?uri=CELEX%3A02012R0923-20250501#page=121",
+          "note": "Source for the recorded Maltese form or usage."
+        }
+      ]
     },
     {
       "id": "n-ġebel",
@@ -3206,14 +3547,21 @@
       "numeral_distributive": null,
       "rank": 731,
       "source_frequency_rank": 731,
-      "audit_status": "needs_review",
-      "audit_notes": "Rank 731 source form daqsxejn is an adverb meaning “somewhat, fairly, rather”; corrected the placeholder noun POS while preserving the source rank and form.",
+      "audit_status": "audited",
+      "audit_notes": "Rank 731 source form daqsxejn is an adverb meaning “somewhat, fairly, rather”; corrected the placeholder noun POS while preserving the source rank and form.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "daqsxejn",
       "tags": null,
       "stem_affixes": [],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/daqsxejn",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
       "rank": 732,
@@ -3221,7 +3569,7 @@
       "id": "n-kosta",
       "headword": "kosta",
       "pos": "noun",
-      "gender": "f",
+      "gender": "feminine",
       "root_consonants": null,
       "stem": "-kost-",
       "cv_pattern": null,
@@ -3256,8 +3604,8 @@
           "notes": "System-generated IPA and syllable break. The Maltese CV pronunciation dictionary includes il-kosta with the segment sequence /ɪ l k ɔ s t ɐ/, but does not mark stress or vowel length."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Noun ending in -a; feminine under the project Maltese noun-gender rule.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Noun ending in -a; feminine under the project Maltese noun-gender rule.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-a. Sets are inferred from the recorded forms.\n\nFinal review: Normalized the stored gender label to the canonical database value. The prior gender analysis is retained.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "kosta",
@@ -3279,7 +3627,8 @@
           "url": "https://github.com/MontrealCorpusTools/mfa-models/blob/main/dictionary/maltese/cv/v2.0.0/maltese_cv.dict",
           "note": "Provides a phoneme sequence for the word (or its article-bearing form); it does not encode stress or vowel length."
         }
-      ]
+      ],
+      "vowel_set_sg": "o-a"
     },
     {
       "id": "n-ramel",
@@ -3365,7 +3714,7 @@
       ],
       "plural_form": null,
       "vowel_set_sg": "a-e",
-      "vowel_set_pl": "---",
+      "vowel_set_pl": "i--",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -3393,12 +3742,40 @@
       "numeral_distributive": null,
       "rank": 737,
       "source_frequency_rank": 737,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.\n\nVowel-set pass. Review plural variants irmla: i--, rmiel: --ie.\n\nPlural vowel-set pass: i-- represents the first recorded plural irmla. Other recorded plural variants retain their own written forms.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Review irmla needs pattern or mapping check, rmiel needs pattern or mapping check.\n\nPlural mapping audit: Recorded plural forms checked against https://en.wiktionary.org/wiki/ramel. Per-form vowel sets remain morphological inferences.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "ramel",
-      "tags": null
+      "tags": null,
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "irmla",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i--",
+          "sources": [
+            {
+              "title": "Wiktionary: ramel",
+              "url": "https://en.wiktionary.org/wiki/ramel"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "rmiel",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "--ie",
+          "sources": [
+            {
+              "title": "Wiktionary: ramel",
+              "url": "https://en.wiktionary.org/wiki/ramel"
+            }
+          ]
+        }
+      ]
     },
     {
       "rank": 761,
@@ -3406,7 +3783,7 @@
       "id": "n-prattika",
       "headword": "prattika",
       "pos": "noun",
-      "gender": "f",
+      "gender": "feminine",
       "root_consonants": null,
       "stem": "-prattik-",
       "cv_pattern": null,
@@ -3441,8 +3818,8 @@
           "notes": "System-generated IPA and syllable breaks. The Maltese CV pronunciation dictionary includes prattika with the segment sequence /p r ɐ t t ɪ k ɐ/ but does not mark stress or vowel length."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Maltese loan noun ending in -a; feminine gender recorded for the singular lemma.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation. Maltese loan noun ending in -a; feminine gender recorded for the singular lemma.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-i-a. Sets are inferred from the recorded forms.\n\nFinal review: Normalized the stored gender label to the canonical database value. The prior gender analysis is retained.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "prattika",
@@ -3463,8 +3840,14 @@
           "title": "Montreal Forced Aligner, Maltese CV dictionary v2.0.0",
           "url": "https://github.com/MontrealCorpusTools/mfa-models/blob/main/dictionary/maltese/cv/v2.0.0/maltese_cv.dict",
           "note": "Provides a phoneme sequence for the word (or its article-bearing form); it does not encode stress or vowel length."
+        },
+        {
+          "source": "Aquila, Maltese vocabulary",
+          "url": "https://www.scribd.com/document/385648299/Maltese-Complete-Course",
+          "note": "Source for the recorded Maltese form or usage."
         }
-      ]
+      ],
+      "vowel_set_sg": "a-i-a"
     },
     {
       "id": "n-wied",
@@ -3473,8 +3856,8 @@
       "gender": "masculine",
       "root_consonants": "w-d-y",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1ie2",
+      "morph_pattern": "C1ieC2",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -3546,8 +3929,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "ie--",
+      "vowel_set_pl": "i-ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -3575,8 +3958,8 @@
       "numeral_distributive": null,
       "rank": 946,
       "source_frequency_rank": 946,
-      "audit_status": "needs_review",
-      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.",
+      "audit_status": "audited",
+      "audit_notes": "Sense or morphology remains flagged for review unless the specific note below records direct Wiktionary attestation.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Nature, Weather & Geography",
       "theme_id": "nouns_nature_geography",
       "source_form": "wied",

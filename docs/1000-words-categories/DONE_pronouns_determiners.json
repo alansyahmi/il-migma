@@ -1,7 +1,7 @@
 {
   "category_id": "pronouns_determiners",
   "category_title": "Pronouns & Determiners",
-  "total_entries": 38,
+  "total_entries": 39,
   "entries": [
     {
       "id": "pron-hu",
@@ -76,7 +76,7 @@
       "rank": 5,
       "source_frequency_rank": 5,
       "audit_status": "approved",
-      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.",
+      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.\n\nRoot/stem pass, batch 9 (2026-12-14): root_consonants and stem remain null; Spoken apocope of huwa, a personal pronoun; it is not a root-derived form and takes no Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "gender": "masculine",
@@ -132,6 +132,15 @@
           "dialect": "Standard",
           "ipa": "/uː/",
           "notes": "Realized as [huː] utterance-initially"
+        }
+      ],
+      "root_consonants": null,
+      "stem": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: hu",
+          "url": "https://en.wiktionary.org/wiki/hu",
+          "note": "Attests Maltese hu as a personal pronoun; the DONE record analyzes it as a spoken reduction of huwa."
         }
       ]
     },
@@ -221,7 +230,7 @@
         }
       ],
       "audit_status": "approved",
-      "audit_notes": "Refined to Oxford and Miklem standards; bilingual usage notes, authentic examples, and verified phonetics added.",
+      "audit_notes": "Refined to Oxford and Miklem standards; bilingual usage notes, authentic examples, and verified phonetics added.\n\nRoot/stem pass, batch 9 (2026-12-14): root_consonants and stem remain null; Inherited personal pronoun; pronominal forms are not assigned a consonantal lexical root or Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "sources": [
@@ -262,6 +271,22 @@
       },
       "tags": [
         "personal-pronoun"
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: huma",
+          "url": "https://en.wiktionary.org/wiki/huma",
+          "note": "Attests Maltese huma as the third-person plural pronoun and records its Arabic pronominal source."
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 11,
+          "source_form": "huma",
+          "source_gloss": "they",
+          "note": "Reviewed source inflection or contextual form mapped to its lexical entry.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
       ]
     },
     {
@@ -447,13 +472,25 @@
       "rank": 16,
       "source_frequency_rank": 16,
       "audit_status": "approved",
-      "audit_notes": "Lexicographically reviewed; Oxford-aligned senses and authentic Maltese and English usage examples added. Deduplicated against former #25.",
+      "audit_notes": "Lexicographically reviewed; Oxford-aligned senses and authentic Maltese and English usage examples added. Deduplicated against former #25.\n\nRoot/stem pass, batch 9 (2026-12-14): root_consonants and stem remain null; Demonstrative base with analogical final -n, not a root-derived lexical form; stem remains null under the Semitic-versus-Zokk rule.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
         "en": "Proximal masculine singular demonstrative. In attributive use, it precedes a noun which must carry the definite article (dan il-ktieb 'this book'). Precedes demonstrative hedan in common usage.",
         "mt": "Determinant dimostrattiv maskil tal-qrib. Qabel nom jitlob l-artiklu ddeterminat (dan il-ktieb). Jintuża b'mod komuni u wiesa' meta mqabbel mal-għamla oratorja hedan."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: dan",
+          "url": "https://en.wiktionary.org/wiki/dan",
+          "note": "Attests dan as the Maltese demonstrative determiner."
+        },
+        {
+          "title": "The Demonstrative in Maltese, Journal of Maltese Studies 7 (1971), pp. 77–91",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/26223/1/The%20Demonstrative%20in%20Maltese%20by%20E.%20Mifsud.%20Journal%20of%20Maltese%20Studies.%207%281971%29%2877-91%29.pdf#page=2",
+          "note": "Documents the Maltese near-demonstrative paradigms and distinguishes their personal-pronoun and attributive uses."
+        }
+      ]
     },
     {
       "id": "det-din",
@@ -638,13 +675,25 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "approved",
-      "audit_notes": "Added as companion feminine demonstrative entry to primary lemma 'dan'.",
+      "audit_notes": "Added as companion feminine demonstrative entry to primary lemma 'dan'.\n\nRoot/stem pass, batch 9 (2026-12-14): root_consonants and stem remain null; Feminine demonstrative base with analogical final -n, not a root-derived lexical form; stem remains null under the Semitic-versus-Zokk rule.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
         "en": "Proximal feminine singular demonstrative. Attributively precedes a definite noun (din il-mara 'this woman').",
         "mt": "Determinant dimostrattiv femminil tal-qrib. Qabel nom jitlob l-artiklu ddeterminat (din il-mara)."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: din",
+          "url": "https://en.wiktionary.org/wiki/din",
+          "note": "Attests din as the feminine Maltese demonstrative determiner."
+        },
+        {
+          "title": "The Demonstrative in Maltese, Journal of Maltese Studies 7 (1971), pp. 77–91",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/26223/1/The%20Demonstrative%20in%20Maltese%20by%20E.%20Mifsud.%20Journal%20of%20Maltese%20Studies.%207%281971%29%2877-91%29.pdf#page=2",
+          "note": "Documents the Maltese near-demonstrative paradigms and distinguishes their personal-pronoun and attributive uses."
+        }
+      ]
     },
     {
       "id": "det-dawn",
@@ -827,13 +876,25 @@
       "rank": 166,
       "source_frequency_rank": 166,
       "audit_status": "approved",
-      "audit_notes": "Lexicographically reviewed; Oxford-aligned senses and authentic Maltese and English usage examples added. Companion plural demonstrative to primary lemma 'dan' (source frequency rank #166).",
+      "audit_notes": "Lexicographically reviewed; Oxford-aligned senses and authentic Maltese and English usage examples added. Companion plural demonstrative to primary lemma 'dan' (source frequency rank #166).\n\nRoot/stem pass, batch 9 (2026-12-14): root_consonants and stem remain null; Plural demonstrative form of dan; it is not root-derived and has no Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
         "en": "Proximal common plural demonstrative. Modifies both masculine and feminine plural nouns with the article (dawn it-tfal 'these children').",
         "mt": "Determinant dimostrattiv plural tal-qrib għall-maskil u l-femminil (dawn it-tfal)."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: dawn",
+          "url": "https://en.wiktionary.org/wiki/dawn",
+          "note": "Lists dawn as the plural of the Maltese determiner dan."
+        },
+        {
+          "title": "The Demonstrative in Maltese, Journal of Maltese Studies 7 (1971), pp. 77–91",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/26223/1/The%20Demonstrative%20in%20Maltese%20by%20E.%20Mifsud.%20Journal%20of%20Maltese%20Studies.%207%281971%29%2877-91%29.pdf#page=2",
+          "note": "Documents the Maltese near-demonstrative paradigms and distinguishes their personal-pronoun and attributive uses."
+        }
+      ]
     },
     {
       "id": "det-da",
@@ -1003,13 +1064,20 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "approved",
-      "audit_notes": "Proclitic, shortened attributive variant of primary lemma 'dan'.",
+      "audit_notes": "Proclitic, shortened attributive variant of primary lemma 'dan'.\n\nRoot/stem pass, batch 9 (2026-12-14): root_consonants and stem remain null; Bare masculine demonstrative proclitic base; it is not root-derived and has no Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
         "en": "Proclitic shortened variant of dan or dawn, attaching directly before the definite article in rapid speech (daż-żmien 'these days', dal-lejl 'tonight').",
         "mt": "Għamla proklitika mqassra ta' dan jew dawn, li teħel direttament mal-artiklu ddeterminat fid-diskors rapidu (daż-żmien, dal-lejl)."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "The Demonstrative in Maltese, Journal of Maltese Studies 7 (1971), pp. 77–91",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/26223/1/The%20Demonstrative%20in%20Maltese%20by%20E.%20Mifsud.%20Journal%20of%20Maltese%20Studies.%207%281971%29%2877-91%29.pdf#page=2",
+          "note": "Documents the Maltese near-demonstrative paradigms and distinguishes their personal-pronoun and attributive uses."
+        }
+      ]
     },
     {
       "id": "det-di",
@@ -1179,13 +1247,20 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "approved",
-      "audit_notes": "Proclitic, shortened attributive variant of companion lemma 'din'.",
+      "audit_notes": "Proclitic, shortened attributive variant of companion lemma 'din'.\n\nRoot/stem pass, batch 9 (2026-12-14): root_consonants and stem remain null; Bare feminine demonstrative proclitic base; it is not root-derived and has no Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
         "en": "Proclitic shortened feminine variant of din, attaching directly before the definite article in rapid speech (dil-ġimgħa 'this week').",
         "mt": "Għamla proklitika mqassra ta' din, li teħel direttament mal-artiklu ddeterminat fid-diskors rapidu (dil-ġimgħa)."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "The Demonstrative in Maltese, Journal of Maltese Studies 7 (1971), pp. 77–91",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/26223/1/The%20Demonstrative%20in%20Maltese%20by%20E.%20Mifsud.%20Journal%20of%20Maltese%20Studies.%207%281971%29%2877-91%29.pdf#page=2",
+          "note": "Documents the Maltese near-demonstrative paradigms and distinguishes their personal-pronoun and attributive uses."
+        }
+      ]
     },
     {
       "id": "det-daw",
@@ -1353,13 +1428,20 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "approved",
-      "audit_notes": "Proclitic, shortened attributive variant of companion lemma 'dawn'.",
+      "audit_notes": "Proclitic, shortened attributive variant of companion lemma 'dawn'.\n\nRoot/stem pass, batch 9 (2026-12-14): root_consonants and stem remain null; Bare plural demonstrative proclitic base; it is not root-derived and has no Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
         "en": "Colloquial shortened plural variant of dawn, occurring dialectally or in fast speech before consonants (daw it-tfal).",
         "mt": "Għamla mqassra kollokwjali u djalettali ta' dawn quddiem konsonanti (daw it-tfal)."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "The Demonstrative in Maltese, Journal of Maltese Studies 7 (1971), pp. 77–91",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/26223/1/The%20Demonstrative%20in%20Maltese%20by%20E.%20Mifsud.%20Journal%20of%20Maltese%20Studies.%207%281971%29%2877-91%29.pdf#page=2",
+          "note": "Documents the Maltese near-demonstrative paradigms and distinguishes their personal-pronoun and attributive uses."
+        }
+      ]
     },
     {
       "id": "det-hedan",
@@ -1529,13 +1611,25 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "approved",
-      "audit_notes": "Confined to priests' sermons for oratorical effect; variant of primary lemma 'dan'.",
+      "audit_notes": "Confined to priests' sermons for oratorical effect; variant of primary lemma 'dan'.\n\nRoot/stem pass, batch 9 (2026-12-14): root_consonants and stem remain null; Emphatic demonstrative form built on Arabic demonstrative هٰذَا; it is a grammaticalized demonstrative, not a consonantal-root derivative or Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
         "en": "Oratorical, archaic, or ecclesiastical proximal masculine demonstrative with inherited deictic prefix he- (from Arabic hā-). Preserved in formal sermons and literature.",
         "mt": "Għamla oratorja, arkajka u ekkleżjastika ta' dan, bil-prefiss deittiku he-. Ippreservata fil-priedki u fil-letteratura għolja."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: hedan",
+          "url": "https://en.wiktionary.org/wiki/hedan",
+          "note": "Identifies Arabic هٰذَا as the source, relates final -n to dan, and labels hedan an emphatic form of dan."
+        },
+        {
+          "title": "The Demonstrative in Maltese, Journal of Maltese Studies 7 (1971), pp. 77–91",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/26223/1/The%20Demonstrative%20in%20Maltese%20by%20E.%20Mifsud.%20Journal%20of%20Maltese%20Studies.%207%281971%29%2877-91%29.pdf#page=2",
+          "note": "Documents the Maltese near-demonstrative paradigms and distinguishes their personal-pronoun and attributive uses."
+        }
+      ]
     },
     {
       "id": "det-heda",
@@ -1690,13 +1784,20 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "approved",
-      "audit_notes": "Confined to priests' sermons for oratorical effect; apocopated variant of 'hedan'.",
+      "audit_notes": "Confined to priests' sermons for oratorical effect; apocopated variant of 'hedan'.\n\nRoot/stem pass, batch 9 (2026-12-14): root_consonants and stem remain null; Apocopated emphatic demonstrative based on the Arabic demonstrative series; it is not root-derived and has no Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
         "en": "Shortened oratorical variant of hedan, used in liturgical and pulpit rhetoric.",
         "mt": "Għamla oratorja mqassra ta' hedan, użata fir-retorika liturġika u sagra."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "The Demonstrative in Maltese, Journal of Maltese Studies 7 (1971), pp. 77–91",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/26223/1/The%20Demonstrative%20in%20Maltese%20by%20E.%20Mifsud.%20Journal%20of%20Maltese%20Studies.%207%281971%29%2877-91%29.pdf#page=2",
+          "note": "Documents the Maltese near-demonstrative paradigms and distinguishes their personal-pronoun and attributive uses."
+        }
+      ]
     },
     {
       "id": "det-hedin",
@@ -1866,13 +1967,25 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "approved",
-      "audit_notes": "Confined to priests' sermons for oratorical effect; variant of companion lemma 'din'.",
+      "audit_notes": "Confined to priests' sermons for oratorical effect; variant of companion lemma 'din'.\n\nRoot/stem pass, batch 10 (2026-12-14): root_consonants and stem remain null; Feminine emphatic counterpart of hedan, a grammaticalized demonstrative; no consonantal root or Zokk stem is assigned.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
         "en": "Oratorical feminine demonstrative counterpart of hedan. Rare and elevated register.",
         "mt": "Għamla oratorja u għolja femminili li tikkorrispondi għal hedan u din."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: hedan",
+          "url": "https://en.wiktionary.org/wiki/hedan",
+          "note": "Lists hedin as the feminine emphatic form of dan."
+        },
+        {
+          "title": "Mifsud, “The Demonstrative in Maltese,” Journal of Maltese Studies 7 (1971), pp. 77–91",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/26223/1/The%20Demonstrative%20in%20Maltese%20by%20E.%20Mifsud.%20Journal%20of%20Maltese%20Studies.%207%281971%29%2877-91%29.pdf#page=2",
+          "note": "Documents the archaic emphatic demonstrative paradigm."
+        }
+      ]
     },
     {
       "id": "det-hedi",
@@ -2027,13 +2140,20 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "approved",
-      "audit_notes": "Confined to priests' sermons for oratorical effect; apocopated variant of 'hedin'.",
+      "audit_notes": "Confined to priests' sermons for oratorical effect; apocopated variant of 'hedin'.\n\nRoot/stem pass, batch 11 (2026-12-14): Apocopated feminine emphatic demonstrative; it is a grammaticalized form, not a root-derived lexeme, and has no Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
         "en": "Shortened oratorical feminine demonstrative variant of hedin.",
         "mt": "Għamla oratorja mqassra femminili ta' hedin."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Mifsud, “The Demonstrative in Maltese,” Journal of Maltese Studies 7 (1971), pp. 77–91",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/26223/1/The%20Demonstrative%20in%20Maltese%20by%20E.%20Mifsud.%20Journal%20of%20Maltese%20Studies.%207%281971%29%2877-91%29.pdf#page=2",
+          "note": "Records the archaic demonstrative paradigm and its emphatic forms."
+        }
+      ]
     },
     {
       "id": "det-hedawn",
@@ -2201,13 +2321,25 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "approved",
-      "audit_notes": "Confined to priests' sermons for oratorical effect; variant of companion lemma 'dawn'.",
+      "audit_notes": "Confined to priests' sermons for oratorical effect; variant of companion lemma 'dawn'.\n\nRoot/stem pass, batch 10 (2026-12-14): root_consonants and stem remain null; Plural emphatic counterpart of hedan, a grammaticalized demonstrative; no consonantal root or Zokk stem is assigned.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
         "en": "Oratorical common plural demonstrative with inherited deictic prefix he-. Elevated register.",
         "mt": "Għamla oratorja plurali għolja ta' dawn, bil-prefiss he-."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: hedan",
+          "url": "https://en.wiktionary.org/wiki/hedan",
+          "note": "Lists hedawn as the plural emphatic form of dan."
+        },
+        {
+          "title": "Mifsud, “The Demonstrative in Maltese,” Journal of Maltese Studies 7 (1971), pp. 77–91",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/26223/1/The%20Demonstrative%20in%20Maltese%20by%20E.%20Mifsud.%20Journal%20of%20Maltese%20Studies.%207%281971%29%2877-91%29.pdf#page=2",
+          "note": "Documents the archaic emphatic demonstrative paradigm."
+        }
+      ]
     },
     {
       "id": "det-hedaw",
@@ -2360,13 +2492,20 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "approved",
-      "audit_notes": "Confined to priests' sermons for oratorical effect; apocopated variant of 'hedawn'.",
+      "audit_notes": "Confined to priests' sermons for oratorical effect; apocopated variant of 'hedawn'.\n\nRoot/stem pass, batch 11 (2026-12-14): Apocopated plural emphatic demonstrative; it is a grammaticalized form, not a root-derived lexeme, and has no Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
         "en": "Shortened oratorical plural variant of hedawn.",
         "mt": "Għamla oratorja plurali mqassra ta' hedawn."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Mifsud, “The Demonstrative in Maltese,” Journal of Maltese Studies 7 (1971), pp. 77–91",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/26223/1/The%20Demonstrative%20in%20Maltese%20by%20E.%20Mifsud.%20Journal%20of%20Maltese%20Studies.%207%281971%29%2877-91%29.pdf#page=2",
+          "note": "Records the archaic demonstrative paradigm and its emphatic forms."
+        }
+      ]
     },
     {
       "id": "det-liema",
@@ -2497,7 +2636,7 @@
       "rank": 22,
       "source_frequency_rank": 22,
       "audit_status": "approved",
-      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.",
+      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.\n\nRoot/stem pass, batch 10 (2026-12-14): root_consonants and stem remain null; Interrogative determiner formed through grammaticalization of a multi-element expression; it has no single assignable consonantal root and no Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "sources": [
@@ -2538,6 +2677,13 @@
       },
       "tags": [
         "interrogative"
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: liema",
+          "url": "https://en.wiktionary.org/wiki/liema",
+          "note": "Records liema as an interrogative determiner and surveys competing etymological analyses."
+        }
       ]
     },
     {
@@ -2545,10 +2691,10 @@
       "headword": "xi",
       "pos": "determiner",
       "gender": "common",
-      "root_consonants": null,
+      "root_consonants": "x-j-'",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1i",
+      "morph_pattern": "C1i",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -2575,7 +2721,7 @@
           "definition": "thing, entity"
         }
       ],
-      "etymology_notes": "Inherited from Arabic shayʾ ('thing'), grammaticalized into an unstressed prenominal indefinite marker and approximator.",
+      "etymology_notes": "Inherited from Arabic shayʾ ('thing'), grammaticalized into an unstressed prenominal indefinite marker and approximator. It shares the historical etymon شَيْء with xejn.",
       "definitions": [
         {
           "text_en": "some, a certain, any",
@@ -2685,7 +2831,7 @@
       "rank": 23,
       "source_frequency_rank": 23,
       "audit_status": "approved",
-      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.",
+      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.\n\nHuman root/stem review 10/55 (2026-12-14), approved. Assigned x-j-' to xi. The related xejn retains x-j-n.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "sources": [
@@ -2726,6 +2872,18 @@
       },
       "tags": [
         "indefinite"
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: xi",
+          "url": "https://en.wiktionary.org/wiki/xi",
+          "note": "Traces the Maltese determiner xi to Arabic شَيْء (šayʔ, “thing”)."
+        },
+        {
+          "title": "On Maltese Syntax, p. 170",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/126684/1/On_Maltese_Syntax.pdf#page=182",
+          "note": "Traces xi, xejn and -x to šayʔ."
+        }
       ]
     },
     {
@@ -2825,7 +2983,7 @@
       "rank": 24,
       "source_frequency_rank": 24,
       "audit_status": "approved",
-      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.",
+      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.\n\nRoot/stem pass, batch 10 (2026-12-14): root_consonants and stem remain null; Inherited personal pronoun; pronouns of this type are not assigned a consonantal lexical root or Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "is_imala_blocked": 0,
@@ -2881,6 +3039,14 @@
           "dialect": "Standard",
           "ipa": "/ˈhuː.wɐ/",
           "notes": null
+        }
+      ],
+      "stem": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: huwa",
+          "url": "https://en.wiktionary.org/wiki/huwa",
+          "note": "Attests Maltese huwa as a personal pronoun."
         }
       ]
     },
@@ -2982,7 +3148,7 @@
         }
       ],
       "audit_status": "approved",
-      "audit_notes": "Standardized ID to pron-inti and refined to Oxford and Miklem standards.",
+      "audit_notes": "Standardized ID to pron-inti and refined to Oxford and Miklem standards.\n\nRoot/stem pass, batch 10 (2026-12-14): root_consonants and stem remain null; Inherited personal pronoun; pronouns of this type are not assigned a consonantal lexical root or Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "sources": [
@@ -3023,6 +3189,13 @@
       },
       "tags": [
         "personal-pronoun"
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: inti",
+          "url": "https://en.wiktionary.org/wiki/inti",
+          "note": "Attests Maltese inti as a personal pronoun."
+        }
       ]
     },
     {
@@ -3111,7 +3284,7 @@
         }
       ],
       "audit_status": "approved",
-      "audit_notes": "Standardized ID to pron-aħna and refined to Oxford and Miklem standards.",
+      "audit_notes": "Standardized ID to pron-aħna and refined to Oxford and Miklem standards.\n\nRoot/stem pass, batch 10 (2026-12-14): root_consonants and stem remain null; Inherited personal pronoun; pronouns of this type are not assigned a consonantal lexical root or Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "sources": [
@@ -3152,6 +3325,13 @@
       },
       "tags": [
         "personal-pronoun"
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: aħna",
+          "url": "https://en.wiktionary.org/wiki/a%C4%A7na",
+          "note": "Attests Maltese aħna as a personal pronoun."
+        }
       ]
     },
     {
@@ -3161,10 +3341,10 @@
       "headword": "oħra",
       "pos": "determiner",
       "gender": "feminine",
-      "root_consonants": null,
+      "root_consonants": "'-ħ-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "v23a",
+      "morph_pattern": "vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -3238,7 +3418,7 @@
         }
       ],
       "audit_status": "approved",
-      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.",
+      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.\n\nHuman root/stem review 9/55 (2026-12-14), approved. Hamzated family root '-ħ-r for ieħor and oħra. The source notation w-ħ-r is retained in the attestation notes.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "sources": [
@@ -3282,7 +3462,19 @@
         "determiner"
       ],
       "masculine_form": "ieħor",
-      "plural_form": "oħrajn"
+      "plural_form": "oħrajn",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ieħor",
+          "url": "https://en.wiktionary.org/wiki/ie%C4%A7or",
+          "note": "Lists root w-ħ-r for ieħor, identifies Arabic آخَر (ʔāḵar) as the etymon, and gives oħra as the feminine form."
+        },
+        {
+          "title": "Wiktionary: oħra",
+          "url": "https://en.wiktionary.org/wiki/o%C4%A7ra",
+          "note": "Lists oħra as the feminine and plural form of ieħor."
+        }
+      ]
     },
     {
       "id": "det-kull",
@@ -3373,7 +3565,7 @@
       "rank": 49,
       "source_frequency_rank": 49,
       "audit_status": "approved",
-      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.",
+      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.\n\nRoot/stem pass, batch 10 (2026-12-14): root_consonants and stem remain null; Inherited quantifier; the cited etymology treats it as a lexical function word rather than a formation from an assigned Maltese consonantal root; no Zokk stem applies.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "stem": null,
@@ -3425,7 +3617,23 @@
       "usage_notes": {
         "en": "Universal distributive determiner. Strictly requires an indefinite singular noun without the article (kull ġurnata 'every day', kull bniedem 'every human'). Unlike English 'all', kull cannot modify plural nouns directly; for plural totality, use postnominal kollha.",
         "mt": "Determinant universali distributiv. Jitlob dejjem nom singulari indefinit mingħajr artiklu (kull ġurnata, kull bniedem). Ma jistax jimmodifika nom plurali direttament; għat-totalità fi plural tintuża kollha wara n-nom."
-      }
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: kull",
+          "url": "https://en.wiktionary.org/wiki/kull",
+          "note": "Traces Maltese kull to Arabic كُلّ and Proto-Semitic *kull-; no Maltese root is specified."
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 120,
+          "source_form": "kull",
+          "source_gloss": "every",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "rank": 101,
@@ -3794,7 +4002,7 @@
       "rank": 150,
       "source_frequency_rank": 150,
       "audit_status": "approved",
-      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.",
+      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.\n\nRoot/stem pass, batch 11 (2026-12-14): Spoken apocope of hija, a personal pronoun; it is not a root-derived form and takes no Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "gender": "feminine",
@@ -3851,6 +4059,15 @@
           "ipa": "/iː/",
           "notes": "Realized as [hiː] utterance-initially"
         }
+      ],
+      "root_consonants": null,
+      "stem": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: hi",
+          "url": "https://en.wiktionary.org/wiki/hi",
+          "note": "Attests Maltese hi as a personal pronoun; the DONE record analyzes it as a spoken reduction of hija."
+        }
       ]
     },
     {
@@ -3894,7 +4111,7 @@
       "definitions": [
         {
           "text_en": "all, whole, entire",
-          "text_mt": "Determinant u kwantifikatur universali li juri t-totalità sħiħa u magħquda ta' grupp, entità jew massa, kollu kemm hu, mingħajr ma jitħalla xejn barra.",
+          "text_mt": "Jindika li ma jitħalla barra ebda membru jew oġġett minn grupp jew ġabra.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -3946,7 +4163,7 @@
         }
       ],
       "audit_status": "approved",
-      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.",
+      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; auto-approved per the user's instruction.\n\nRoot/stem pass, batch 11 (2026-12-14): Pronominal form corresponding to kollu; this grammaticalized quantifier form is not assigned a consonantal root or Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "sources": [
@@ -3988,6 +4205,18 @@
       "tags": [
         "quantifier",
         "collective"
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: kollha",
+          "url": "https://en.wiktionary.org/wiki/kollha",
+          "note": "Lists kollha as the feminine singular and plural form of kollu."
+        },
+        {
+          "title": "Wiktionary: kull",
+          "url": "https://en.wiktionary.org/wiki/kull",
+          "note": "Traces the base quantifier to Arabic كُلّ; no Maltese root is specified."
+        }
       ]
     },
     {
@@ -4302,7 +4531,7 @@
       "rank": 289,
       "source_frequency_rank": 289,
       "audit_status": "approved",
-      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.",
+      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.\n\nRoot/stem pass, batch 11 (2026-12-14): Plural form of demonstrative dak; it is not root-derived and has no Zokk stem.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "sources": [
@@ -4343,6 +4572,13 @@
       },
       "tags": [
         "distal-demonstrative"
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: dawk",
+          "url": "https://en.wiktionary.org/wiki/dawk",
+          "note": "Lists Maltese dawk as the plural determiner form of dak."
+        }
       ]
     },
     {
@@ -4380,7 +4616,7 @@
           "definition": "thing, entity"
         }
       ],
-      "etymology_notes": "Inherited from the Arabic accusative adverbial shayʾan ('anything, at all'), becoming the standard negative polarity pronoun in Maltese.",
+      "etymology_notes": "Inherited from the Arabic accusative adverbial shayʾan ('anything, at all'), becoming the standard negative polarity pronoun in Maltese. Shares the historical Arabic etymon šayʔ with xi, whose assigned root is x-j-'.",
       "definitions": [
         {
           "text_en": "nothing, not anything",
@@ -4469,7 +4705,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": "---",
+      "vowel_set_sg": "e--",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -4499,7 +4735,7 @@
       "rank": 353,
       "source_frequency_rank": 353,
       "audit_status": "approved",
-      "audit_notes": "Human reviewer approved the entry and its three senses on 2026-12-08. Wiktionary directly attests the negative pronoun sense, and academic Maltese syntax research supports its adverbial-minimizer use. The courtesy response remains recorded as a formulaic usage in this entry, with ta' xejn treated as the expression. Added the related denominal Form II verb xejjen, supported by Wiktionary and academic sources. Root x-j-n, pattern 1v23, and pronunciation retained.",
+      "audit_notes": "Human reviewer approved the entry and its three senses on 2026-12-08. Wiktionary directly attests the negative pronoun sense, and academic Maltese syntax research supports its adverbial-minimizer use. The courtesy response remains recorded as a formulaic usage in this entry, with ta' xejn treated as the expression. Added the related denominal Form II verb xejjen, supported by Wiktionary and academic sources. Root x-j-n, pattern 1v23, and pronunciation retained.\n\nHuman root/stem review 55/55 (2026-12-14), approved. Human-approved root x-j-n retained; shared etymon with xi is recorded separately.",
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "sources": [
@@ -4541,6 +4777,13 @@
       "tags": [
         "indefinite-pronoun",
         "negative-polarity"
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: xejn",
+          "url": "https://en.wiktionary.org/wiki/xejn",
+          "note": "Records the Arabic shayʾan etymology; included for later root comparison with xi."
+        }
       ]
     },
     {
@@ -4678,8 +4921,6 @@
           "notes": null
         }
       ],
-      "rank": 14,
-      "source_frequency_rank": 14,
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
@@ -4690,7 +4931,21 @@
         "distal-demonstrative"
       ],
       "audit_status": "approved",
-      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added."
+      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.\n\nRoot/stem pass, batch 11 (2026-12-14): Distal demonstrative formed with a deictic suffix; it is a grammatical demonstrative, not a root-derived lexeme or Zokk stem.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: dak",
+          "url": "https://en.wiktionary.org/wiki/dak",
+          "note": "Attests dak as a Maltese determiner and gives its Arabic demonstrative etymology."
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 14,
+          "previous_source_form": "dak",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "det-dik",
@@ -4827,8 +5082,6 @@
           "notes": null
         }
       ],
-      "rank": 26,
-      "source_frequency_rank": 26,
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
@@ -4839,17 +5092,31 @@
         "distal-demonstrative"
       ],
       "audit_status": "approved",
-      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added."
+      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.\n\nRoot/stem pass, batch 11 (2026-12-14): Feminine distal demonstrative formed with a deictic suffix; it is a grammatical demonstrative, not a root-derived lexeme or Zokk stem.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: dik",
+          "url": "https://en.wiktionary.org/wiki/dik",
+          "note": "Attests dik as a Maltese determiner and gives its Arabic demonstrative etymology."
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 26,
+          "previous_source_form": "dik",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "det-ebda",
       "headword": "ebda",
       "pos": "determiner",
       "gender": "common",
-      "root_consonants": null,
+      "root_consonants": "'-b-d",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "v23a",
+      "morph_pattern": "vC2C3a",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -4957,17 +5224,29 @@
         "determiner"
       ],
       "audit_status": "approved",
-      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added."
+      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.\n\nRoot/stem pass, batch 11 (2026-12-14): Assigned root '-b-d from Arabic ʾabad, the lexical base of ʾabadan; stem remains null under the Semitic-versus-Zokk rule.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ebda",
+          "url": "https://en.wiktionary.org/wiki/ebda",
+          "note": "Attests Maltese ebda as inherited from Arabic أَبَدًا (ʔabadan)."
+        },
+        {
+          "title": "Haspelmath and Caruana, “The Data of the 40-Language Sample,” Maltese origins section",
+          "url": "https://academic.oup.com/book/27086/chapter/196447647",
+          "note": "Identifies ebda as continuing Arabic ʔabadan, the adverbial accusative of ʔabad “eternity.”"
+        }
+      ]
     },
     {
       "id": "det-ieħor",
       "headword": "ieħor",
       "pos": "determiner",
       "gender": "masculine",
-      "root_consonants": null,
+      "root_consonants": "'-ħ-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "ie2v3",
+      "morph_pattern": "ieC2vC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -5072,8 +5351,6 @@
           "notes": null
         }
       ],
-      "rank": 70,
-      "source_frequency_rank": 70,
       "theme": "Pronouns & Determiners",
       "theme_id": "pronouns_determiners",
       "usage_notes": {
@@ -5087,7 +5364,21 @@
       "feminine_form": "oħra",
       "plural_form": "oħrajn",
       "audit_status": "approved",
-      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added."
+      "audit_notes": "Refined to Oxford and Miklem standards; lean English gloss, bilingual usage notes, authentic examples, and verified phonetics added.\n\nHuman root/stem review 8/55 (2026-12-14), approved. Hamzated family root '-ħ-r for ieħor and oħra. The source notation w-ħ-r is retained in the attestation notes.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ieħor",
+          "url": "https://en.wiktionary.org/wiki/ie%C4%A7or",
+          "note": "Lists root w-ħ-r and inheritance from Arabic آخَر (ʔāḵar), and gives feminine form oħra."
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 70,
+          "previous_source_form": "ieħor",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "pron-jien",
@@ -5206,7 +5497,16 @@
         }
       ],
       "audit_status": "approved",
-      "audit_notes": "Canonical first-person singular pronoun authored to complete the pronominal inventory."
+      "audit_notes": "Canonical first-person singular pronoun authored to complete the pronominal inventory.\n\nRoot/stem pass, batch 11 (2026-12-14): Inherited first-person singular personal pronoun; it is not a root-derived lexeme and has no Zokk stem.",
+      "root_consonants": null,
+      "stem": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: jien",
+          "url": "https://en.wiktionary.org/wiki/jien",
+          "note": "Traces Maltese jien to Arabic أَنَا (ʔanā) and identifies it as a personal pronoun."
+        }
+      ]
     },
     {
       "id": "pron-hija",
@@ -5327,7 +5627,16 @@
         }
       ],
       "audit_status": "approved",
-      "audit_notes": "Canonical third-person feminine singular pronoun authored to Oxford and Miklem standards."
+      "audit_notes": "Canonical third-person feminine singular pronoun authored to Oxford and Miklem standards.\n\nRoot/stem pass, batch 11 (2026-12-14): Inherited third-person feminine personal pronoun; pronouns of this type are not assigned a consonantal lexical root or Zokk stem.",
+      "root_consonants": null,
+      "stem": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: hija",
+          "url": "https://en.wiktionary.org/wiki/hija",
+          "note": "Attests Maltese hija as a personal pronoun."
+        }
+      ]
     },
     {
       "id": "pron-intom",
@@ -5442,7 +5751,16 @@
         }
       ],
       "audit_status": "approved",
-      "audit_notes": "Authored second-person plural pronoun to complete the pronominal paradigm."
+      "audit_notes": "Authored second-person plural pronoun to complete the pronominal paradigm.\n\nRoot/stem pass, batch 12 (2026-12-14): root_consonants and stem remain null; intom is an inherited second-person plural personal pronoun, not a root-derived lexeme or Zokk stem.",
+      "root_consonants": null,
+      "stem": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: intom",
+          "url": "https://en.wiktionary.org/wiki/intom",
+          "note": "Attests Maltese intom as the second-person plural personal pronoun."
+        }
+      ]
     },
     {
       "id": "v-xejjen",
@@ -5565,7 +5883,8 @@
         "gender": null,
         "noun_type": "verbal_noun",
         "singular_form": "tixjin",
-        "plural_forms": []
+        "plural_forms": [],
+        "vowel_set_sg": "i-i"
       },
       "audit_status": "approved",
       "audit_notes": "Added as the attested verbal noun of xejjen. Wiktionary lists tixjin but provides no plural or explicit grammatical gender, so neither is added. Human reviewer approved this form and its pattern analysis on 2026-12-08. No frequency rank assigned and no Turso write made. Project grammar assignment: masculine because this verbal noun ends in a consonant; Aquilina explicitly includes verbal nouns in the consonant-final masculine class. Aquilina, Teach Yourself Maltese (1965), pp. 52–53. The cited entry lists the form but does not itself mark gender.",
@@ -5628,7 +5947,86 @@
       "audit_status": "approved",
       "audit_notes": "Added as the attested past participle of xejjen, represented as a passive-participle entry. Wiktionary does not supply feminine or plural patterns, so they remain null. Human reviewer approved this form and its pattern analysis on 2026-12-08. No frequency rank assigned and no Turso write made.",
       "theme": "Verbs: Action & Creation",
-      "theme_id": "verbs_action_creation"
+      "theme_id": "verbs_action_creation",
+      "vowel_set_sg": "e-e"
+    },
+    {
+      "id": "pron-li",
+      "headword": "li",
+      "pos": "pronoun",
+      "gender": null,
+      "root_consonants": null,
+      "stem": null,
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: li",
+      "source_title": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/li",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Maltese",
+          "term": "illi",
+          "definition": "who, that, which",
+          "pronunciation": ""
+        },
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "اَلَّذِي",
+          "definition": "who, that, which",
+          "pronunciation": ""
+        }
+      ],
+      "definitions": [
+        {
+          "text_en": "who, which, that (relative pronoun)",
+          "text_mt": "Jirreferi lura għal persuna jew ħaġa msemmija qabel u jintroduċi sentenza relattiva.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [],
+      "alternative_forms": [
+        {
+          "headword": "illi",
+          "type": "orthographic"
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/lɪ/",
+          "notes": "Wiktionary pronunciation, mapped to project IPA."
+        }
+      ],
+      "rank": 40,
+      "source_frequency_rank": 40,
+      "source_form": "li",
+      "audit_status": "verified",
+      "audit_notes": "Source-list form matched to the attested lexical sense in Wiktionary. Existing Turso senses retained.",
+      "source_rank_review": {
+        "source_gloss": "which",
+        "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: li",
+          "url": "https://en.wiktionary.org/wiki/li"
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 194,
+          "source_form": "li",
+          "source_gloss": "who",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+          "note": "Relative pronoun for people and things."
+        }
+      ]
     }
   ]
 }

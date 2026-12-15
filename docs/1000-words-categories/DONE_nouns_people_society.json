@@ -12,8 +12,8 @@
       "gender": "masculine",
       "root_consonants": "r-ġ-l",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2v3",
+      "morph_pattern": "C1vC2vC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -75,12 +75,9 @@
         }
       ],
       "plural_form": null,
-      "source_rank_mappings": [
-        {
-          "source_form": "irġiel",
-          "rank": 80
-        }
-      ]
+      "source_rank_mappings": [],
+      "vowel_set_sg": "a-e",
+      "vowel_set_pl": "--ie"
     },
     {
       "id": "n-omm",
@@ -89,8 +86,8 @@
       "gender": "feminine",
       "root_consonants": "'-m-m",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "v23",
+      "morph_pattern": "vC2C3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -156,10 +153,10 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o--",
+      "vowel_set_pl": "o-i-ie",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "i-ie",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -186,7 +183,7 @@
       "rank": 94,
       "source_frequency_rank": 94,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests feminine omm, inherited Arabic أُمّ (ʔumm), and plural ommijiet.",
+      "audit_notes": "Wiktionary attests feminine omm, inherited Arabic أُمّ (ʔumm), and plural ommijiet.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=o-i-ie. Sets are inferred from the recorded forms.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "omm",
@@ -273,10 +270,10 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "i-ie",
+      "vowel_set_pl": "i-i-i-ie",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "o--",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -302,14 +299,32 @@
       "numeral_distributive": null,
       "rank": 100,
       "source_frequency_rank": 100,
-      "audit_status": "verified",
-      "audit_notes": "Wiktionary identifies the word as borrowed from older Sicilian misseri and attests both plurals missirijiet and misserijiet.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary identifies the word as borrowed from older Sicilian misseri and attests both plurals missirijiet and misserijiet.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-ie, vowel_set_pl=i-i-i-ie, vowel_set_opp=o--. Review plural variants missirijiet: i-i-i-ie, misserijiet: i-e-i-ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "missier",
       "stem_affixes": [],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "missirijiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-i-i-ie",
+          "pattern": "-ijiet"
+        },
+        {
+          "field": "plural_forms",
+          "form": "misserijiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-e-i-ie",
+          "pattern": "-ijiet"
+        }
+      ]
     },
     {
       "id": "n-xogħol",
@@ -421,7 +436,16 @@
       "source_form": "xogħol",
       "stem_affixes": null,
       "stem_affix_review": null,
-      "tags": null
+      "tags": null,
+      "source_rank_mappings": [
+        {
+          "rank": 580,
+          "source_form": "xogħol",
+          "source_gloss": "job",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "n-bniedem",
@@ -429,7 +453,7 @@
       "pos": "noun",
       "gender": "masculine",
       "root_consonants": null,
-      "stem": null,
+      "stem": "-bniedem-",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
@@ -451,7 +475,7 @@
           "pronunciation": "abn âdam"
         }
       ],
-      "etymology_notes": null,
+      "etymology_notes": "From Arabic اِبْن آدَم (ibn ʔādam, “son of Adam”). This is a lexicalized compound, not one consonantal root; it is stored as the full searchable stem -bniedem-. Wiktionary analyzes feminine bniedma by analogy with active participles and gives broken plural bnedmin.",
       "definitions": [
         {
           "text_en": "human being, person",
@@ -467,9 +491,7 @@
         }
       ],
       "related_entries": [
-        "n-adam",
-        "n-iben",
-        "n-tadam"
+        "n-iben"
       ],
       "alternative_forms": [],
       "phonetics": [
@@ -494,12 +516,17 @@
       "paucal_form": null,
       "feminine_form": "bniedma",
       "masculine_form": null,
-      "plural_forms": null,
+      "plural_forms": [
+        {
+          "form": "bnedmin",
+          "pattern": null
+        }
+      ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "ie-e",
+      "vowel_set_pl": "e-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "ie-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -525,14 +552,55 @@
       "numeral_distributive": null,
       "rank": 116,
       "source_frequency_rank": 116,
-      "audit_status": "needs_review",
-      "audit_notes": "Semitic compound/lexicalized form. Root analysis is left unset pending review; the stem field is null.",
+      "audit_status": "audited",
+      "audit_notes": "Semitic compound/lexicalized form. Root analysis is left unset pending review; the stem field is null.\n\nRoot/stem pass, batch 26 (2026-12-14): compound root remains unset; full stem -bniedem- recorded. Added source-attested plural bnedmin and marked its type broken. Feminine -a is recorded as a tentative searchable affix because the source describes the form as analogical.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=ie-e, vowel_set_pl=e-i, vowel_set_opp=ie-a. Sets are inferred from the recorded forms.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "bniedem",
-      "stem_affixes": null,
-      "stem_affix_review": null,
-      "tags": null
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "bniedma",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null,
+      "morphological_form_metadata": [
+        {
+          "field": "feminine_form",
+          "form": "bniedma",
+          "tags": [
+            "feminine"
+          ],
+          "nuance": "female equivalent; Wiktionary notes analogical formation"
+        },
+        {
+          "field": "plural_forms",
+          "form": "bnedmin",
+          "tags": [
+            "broken"
+          ],
+          "nuance": "broken plural"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: bniedem",
+          "url": "https://en.wiktionary.org/wiki/bniedem",
+          "note": "Attests Arabic compound origin, masculine noun, plural bnedmin, female equivalent bniedma, and analogical inflection."
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 787,
+          "source_form": "bniedem",
+          "source_gloss": "human",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "n-tifel",
@@ -647,8 +715,8 @@
       "numeral_distributive": null,
       "rank": 146,
       "source_frequency_rank": 146,
-      "audit_status": "verified",
-      "audit_notes": "Wiktionary attests root t-f-l, senses boy and child, and plurals tfal and subien. The raw rank 279 tfal row is mapped to this lemma. Plural pattern notation now records the vowels in each written form explicitly.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary attests root t-f-l, senses boy and child, and plurals tfal and subien. The raw rank 279 tfal row is mapped to this lemma. Plural pattern notation now records the vowels in each written form explicitly.\n\nVowel-set pass. Review plural variants tfal: --a, subien: u-ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: Subien is specifically male. Source: https://en.wiktionary.org/wiki/subien.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "tifel",
@@ -659,6 +727,43 @@
         {
           "source_form": "tfal",
           "rank": 279
+        },
+        {
+          "rank": 665,
+          "source_form": "tfal",
+          "source_gloss": "child",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ],
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "tfal",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12a3",
+          "vowel_set": "--a",
+          "sources": [
+            {
+              "title": "Wiktionary: tfal",
+              "url": "https://en.wiktionary.org/wiki/tfal"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "subien",
+          "tags": [],
+          "nuance": "Specifically male plural.",
+          "vowel_set": "u-ie",
+          "pattern": "-ien",
+          "sources": [
+            {
+              "title": "Wiktionary: subien",
+              "url": "https://en.wiktionary.org/wiki/subien"
+            }
+          ]
         }
       ]
     },
@@ -753,8 +858,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o--",
+      "vowel_set_pl": "o-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -782,36 +887,74 @@
       "numeral_distributive": null,
       "rank": 157,
       "source_frequency_rank": 157,
-      "audit_status": "needs_review",
-      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available.",
+      "audit_status": "audited",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o--, vowel_set_pl=o-i. Review plural variants modi: o-i, modijiet: o-i-ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: Recorded plural forms checked against https://en.wiktionary.org/wiki/mod. Per-form vowel sets remain morphological inferences.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "mod",
       "stem_affixes": [],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "modi",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "o-i",
+          "pattern": "-i",
+          "sources": [
+            {
+              "title": "Wiktionary: mod",
+              "url": "https://en.wiktionary.org/wiki/mod"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "modijiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "o-i-ie",
+          "pattern": "-ijiet",
+          "sources": [
+            {
+              "title": "Wiktionary: mod",
+              "url": "https://en.wiktionary.org/wiki/mod"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "adv-għandha",
       "headword": "għandha",
       "pos": "adverb",
       "gender": null,
-      "root_consonants": null,
-      "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "root_consonants": "għ-n-d",
+      "stem": "-għand-",
+      "cv_pattern": "1v23ha",
+      "morph_pattern": "C1vC2C3ha",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Uncertain",
+      "source_language": "Arabic",
       "source_id": "src-crowd",
       "source_citation": "Wiktionary: għandha",
       "source_title": "Wiktionary",
       "source_year": null,
       "source_page": "https://en.wiktionary.org/wiki/g%C4%A7andha",
       "source_publisher": "Wiktionary",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "عِنْدَ (ʕinda)",
+          "definition": "at, with",
+          "pronunciation": "ʕinda"
+        }
+      ],
+      "etymology_notes": "Third-person feminine singular pronominal form of the preposition għand, inherited from Arabic ʕinda. The form is segmented as stem -għand- + pronoun suffix -ha; root għ-n-d records the Arabic consonants.",
       "definitions": [
         {
           "text_en": "she has, it has, at her or it, to her or it",
@@ -882,13 +1025,45 @@
       "rank": 174,
       "source_frequency_rank": 174,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary classifies għandha as the third-person feminine singular pronominal form of għand, used adverbially and in the sense she/it has.",
+      "audit_notes": "Wiktionary classifies għandha as the third-person feminine singular pronominal form of għand, used adverbially and in the sense she/it has.\n\nRoot/stem pass, batch 26 (2026-12-14): root għ-n-d and prepositional stem -għand- recorded; suffix -ha tagged as a feminine singular pronominal ending.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "għandha",
-      "stem_affixes": null,
-      "stem_affix_review": null,
-      "tags": null
+      "stem_affixes": [
+        {
+          "affix": "-ha",
+          "position": "suffix",
+          "source_form": "għandha",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null,
+      "morphological_form_metadata": [
+        {
+          "field": "source_form",
+          "form": "għandha",
+          "tags": [
+            "pronominal",
+            "third-person",
+            "feminine",
+            "singular"
+          ],
+          "nuance": "third-person feminine singular inflected form of preposition għand"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: għandha",
+          "url": "https://en.wiktionary.org/wiki/g%C4%A7andha",
+          "note": "Classifies għandha as the third-person feminine singular pronominal form of għand."
+        },
+        {
+          "title": "Wiktionary: għand",
+          "url": "https://en.wiktionary.org/wiki/g%C4%A7and",
+          "note": "Attests preposition għand, its inflection table including għandha, and Arabic عِنْدَ (ʕinda) etymology."
+        }
+      ]
     },
     {
       "id": "n-nies",
@@ -1060,13 +1235,11 @@
       "verb_active_ptcp": null,
       "verb_passive_ptcp": null,
       "alternative_forms": [],
-      "related_entries": [
-        "n-ħbiberija"
-      ],
+      "related_entries": [],
       "rank": 257,
       "source_frequency_rank": 257,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests root ħ-b-b, inherited Arabic حَبِيب (ḥabīb), plural ħbieb, and feminine ħabiba.",
+      "audit_notes": "Wiktionary attests root ħ-b-b, inherited Arabic حَبِيب (ḥabīb), plural ħbieb, and feminine ħabiba.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-ħbiberija. These are excluded from the push until their entries are established.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "ħabib",
@@ -1078,6 +1251,16 @@
           "dialect": "Standard",
           "ipa": "/ħɐ.ˈbɪːp/",
           "notes": "Wiktionary gives /ħaˈbiːp/: it supports second-syllable stress and long /iː/. Kept the project mappings /ɐ/ and /ɪː/; system candidate /ˈħɐb.ɪp/ had the wrong stress, length, and break."
+        }
+      ],
+      "cv_pattern": "1v2î3",
+      "morph_pattern": "C1vC2îC3",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-ħbiberija",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
         }
       ]
     },
@@ -1162,8 +1345,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-i-a",
+      "vowel_set_pl": "a-i-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1192,7 +1375,7 @@
       "rank": 318,
       "source_frequency_rank": 318,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests feminine familja, borrowed from Italian famiglia, and plural familji.",
+      "audit_notes": "Wiktionary attests feminine familja, borrowed from Italian famiglia, and plural familji.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-i-a, vowel_set_pl=a-i-i. Sets are inferred from the recorded forms.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "familja",
@@ -1277,7 +1460,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "o--",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -1306,14 +1489,21 @@
       "numeral_distributive": null,
       "rank": 408,
       "source_frequency_rank": 408,
-      "audit_status": "needs_review",
-      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available.",
+      "audit_status": "audited",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o--. Sets are inferred from the recorded forms.\n\nFinal source review: checked the recorded meaning and part of speech against the Maltese Wiktionary entry, and the stored plural forms and gender where given. https://en.wiktionary.org/wiki/%C4%8Bomb",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "ċomb",
       "stem_affixes": [],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ċomb",
+          "url": "https://en.wiktionary.org/wiki/%C4%8Bomb",
+          "note": "Maltese lemma, part of speech and recorded sense; listed plural forms checked where present."
+        }
+      ]
     },
     {
       "id": "n-figura",
@@ -1402,8 +1592,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "i-u-a",
+      "vowel_set_pl": "i-u-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1432,7 +1622,7 @@
       "rank": 415,
       "source_frequency_rank": 415,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests feminine figura, Italian origin, and plural figuri. The personage sense in the raw row is retained for human review.",
+      "audit_notes": "Wiktionary attests feminine figura, Italian origin, and plural figuri. The personage sense in the raw row is retained for human review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-u-a, vowel_set_pl=i-u-i. Sets are inferred from the recorded forms.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "figura",
@@ -1451,7 +1641,7 @@
       "id": "n-persuna",
       "headword": "persuna",
       "pos": "noun",
-      "gender": "f",
+      "gender": "feminine",
       "root_consonants": null,
       "stem": "-persun-",
       "cv_pattern": null,
@@ -1513,8 +1703,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "e-u-a",
+      "vowel_set_pl": "e-u-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1542,8 +1732,8 @@
       "numeral_distributive": null,
       "rank": 488,
       "source_frequency_rank": 488,
-      "audit_status": "needs_review",
-      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Noun ending in -a; feminine gender assigned under the project Maltese noun-gender rule.",
+      "audit_status": "audited",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Noun ending in -a; feminine gender assigned under the project Maltese noun-gender rule.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-u-a, vowel_set_pl=e-u-i. Sets are inferred from the recorded forms.\n\nFinal review: Normalized the stored gender label to the canonical database value. The prior gender analysis is retained.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "persuna",
@@ -1561,10 +1751,10 @@
     {
       "rank": 575,
       "source_frequency_rank": 575,
-      "id": "n-istrument",
-      "headword": "istrument",
+      "id": "n-strument",
+      "headword": "strument",
       "pos": "noun",
-      "gender": "m",
+      "gender": "masculine",
       "root_consonants": null,
       "stem": "-strument-",
       "cv_pattern": null,
@@ -1591,7 +1781,13 @@
       ],
       "usage_examples": [],
       "related_entries": [],
-      "alternative_forms": [],
+      "alternative_forms": [
+        {
+          "headword": "istrument",
+          "type": "contextual",
+          "notes": "Form with the supporting initial vowel."
+        }
+      ],
       "phonetics": [
         {
           "dialect": "Standard",
@@ -1599,8 +1795,8 @@
           "notes": "System-generated IPA and syllable breaks. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Consonant-final inanimate Maltese noun; masculine gender assigned under the project Maltese noun-gender rule.",
+      "audit_status": "audited",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Consonant-final inanimate Maltese noun; masculine gender assigned under the project Maltese noun-gender rule.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-u-e, vowel_set_pl=u-e-i. Sets are inferred from the recorded forms.\n\nFinal review: Normalized the stored gender label to the canonical database value. The prior gender analysis is retained.\nFinal spelling review. Canonicalized the form without the supporting initial vowel, retaining the source spelling as an alternative.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "istrument",
@@ -1611,16 +1807,24 @@
           "pattern": "-i"
         }
       ],
-      "stem_affixes": [
-        {
-          "affix": "i-",
-          "position": "prefix",
-          "source_form": "istrument",
-          "analysis_status": "human_review"
-        }
-      ],
+      "stem_affixes": [],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "vowel_set_sg": "i-u-e",
+      "vowel_set_pl": "u-e-i",
+      "legacy_local_id": "n-istrument",
+      "attestation_sources": [
+        {
+          "source": "Il-Miklem thematic index, Instrument",
+          "url": "https://www.ilmiklem.com/",
+          "note": "Source for the recorded Maltese form or usage."
+        },
+        {
+          "source": "Government Gazette",
+          "url": "https://www.gov.mt/en/Government/DOI/Government%20Gazette/Documents/2019/01/Government%20Gazette%20-%204th%20January.pdf#page=9",
+          "note": "Strument and strumenti in musical-instrument terminology."
+        }
+      ]
     },
     {
       "id": "n-żerriegħa",
@@ -1745,10 +1949,10 @@
       "headword": "mara",
       "pos": "noun",
       "gender": "feminine",
-      "root_consonants": null,
+      "root_consonants": "m-r-'",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2a",
+      "morph_pattern": "C1vC2a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -1768,7 +1972,7 @@
           "pronunciation": "amra'ẗ"
         }
       ],
-      "etymology_notes": null,
+      "etymology_notes": "From Arabic اِمْرَأَة (imraʔa), formally a backformation from the definite form اَلْمَرْأَة (al-marʔa). Root m-r-ʔ is recorded etymologically; the Maltese noun’s irregular singular/plural pattern is not assigned a wazan.",
       "definitions": [
         {
           "text_en": "woman",
@@ -1820,10 +2024,10 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "i-a",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "a-e",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -1850,7 +2054,7 @@
       "rank": 621,
       "source_frequency_rank": 621,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests feminine mara, meanings woman and wife, and plural nisa. The raw nisa rank 906 row is mapped here.",
+      "audit_notes": "Wiktionary attests feminine mara, meanings woman and wife, and plural nisa. The raw nisa rank 906 row is mapped here.\n\nRoot/stem pass, batch 26 (2026-12-14): etymological root m-r-ʔ recorded from the Arabic etymon. The irregular plural nisa is tagged broken; no wazan is inferred.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "mara",
@@ -1861,6 +2065,37 @@
         {
           "source_form": "nisa",
           "rank": 906
+        },
+        {
+          "rank": 799,
+          "source_form": "mara",
+          "source_gloss": "woman",
+          "note": "Reviewed source inflection or contextual form mapped to its lexical entry.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        },
+        {
+          "rank": 964,
+          "source_form": "mara",
+          "source_gloss": "wife",
+          "note": "Reviewed source inflection or contextual form mapped to its lexical entry.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ],
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "nisa",
+          "tags": [
+            "broken"
+          ],
+          "nuance": "irregular broken plural"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: mara",
+          "url": "https://en.wiktionary.org/wiki/mara",
+          "note": "Maltese section traces mara to Arabic imraʾa, identifies the backformation from al-marʾa, and attests the plural nisa."
         }
       ]
     },
@@ -1870,7 +2105,7 @@
       "id": "n-mument",
       "headword": "mument",
       "pos": "noun",
-      "gender": "m",
+      "gender": "masculine",
       "root_consonants": null,
       "stem": "-mument-",
       "cv_pattern": null,
@@ -1905,8 +2140,8 @@
           "notes": "System-generated IPA and syllable break. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Consonant-final inanimate Maltese noun; masculine gender assigned under the project Maltese noun-gender rule.",
+      "audit_status": "audited",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Consonant-final inanimate Maltese noun; masculine gender assigned under the project Maltese noun-gender rule.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-e, vowel_set_pl=u-e-i. Sets are inferred from the recorded forms.\n\nFinal review: Normalized the stored gender label to the canonical database value. The prior gender analysis is retained.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "mument",
@@ -1919,7 +2154,16 @@
       ],
       "stem_affixes": [],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "vowel_set_sg": "u-e",
+      "vowel_set_pl": "u-e-i",
+      "attestation_sources": [
+        {
+          "source": "Aquilina, Basic Maltese Grammar",
+          "url": "https://pdfcoffee.com/basic-maltese-grammar-2-pdf-free.html",
+          "note": "Source for the recorded Maltese form or usage."
+        }
+      ]
     },
     {
       "rank": 688,
@@ -1927,7 +2171,7 @@
       "id": "n-esperiment",
       "headword": "esperiment",
       "pos": "noun",
-      "gender": "m",
+      "gender": "masculine",
       "root_consonants": null,
       "stem": "-esperiment-",
       "cv_pattern": null,
@@ -1962,8 +2206,8 @@
           "notes": "System-generated IPA and syllable breaks. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Consonant-final inanimate Maltese noun; masculine gender assigned under the project Maltese noun-gender rule.",
+      "audit_status": "audited",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Consonant-final inanimate Maltese noun; masculine gender assigned under the project Maltese noun-gender rule.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-e-i-e, vowel_set_pl=e-e-i-e-i. Sets are inferred from the recorded forms.\n\nFinal review: Normalized the stored gender label to the canonical database value. The prior gender analysis is retained.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "esperiment",
@@ -1976,7 +2220,9 @@
       ],
       "stem_affixes": [],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "vowel_set_sg": "e-e-i-e",
+      "vowel_set_pl": "e-e-i-e-i"
     },
     {
       "id": "n-ġlieda",
@@ -1985,8 +2231,8 @@
       "gender": "feminine",
       "root_consonants": "ġ-l-d",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12ie3a",
+      "morph_pattern": "C1C2ieC3a",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -2064,8 +2310,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "--ie",
+      "vowel_set_pl": "i-ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -2093,14 +2339,44 @@
       "numeral_distributive": null,
       "rank": 744,
       "source_frequency_rank": 744,
-      "audit_status": "needs_review",
-      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available.",
+      "audit_status": "audited",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=i-ie. Review plural variants ġlidiet: i-ie, ġlied: --ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: Recorded plural forms checked against https://en.wiktionary.org/wiki/%C4%A1lieda. Per-form vowel sets remain morphological inferences.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "ġlieda",
       "stem_affixes": null,
       "stem_affix_review": null,
-      "tags": null
+      "tags": null,
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "ġlidiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "i-ie",
+          "pattern": "-iet",
+          "sources": [
+            {
+              "title": "Wiktionary: ġlieda",
+              "url": "https://en.wiktionary.org/wiki/%C4%A1lieda"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "ġlied",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12ie3",
+          "vowel_set": "--ie",
+          "sources": [
+            {
+              "title": "Wiktionary: ġlieda",
+              "url": "https://en.wiktionary.org/wiki/%C4%A1lieda"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "n-tabib",
@@ -2220,7 +2496,7 @@
       "id": "n-element",
       "headword": "element",
       "pos": "noun",
-      "gender": "m",
+      "gender": "masculine",
       "root_consonants": null,
       "stem": "-element-",
       "cv_pattern": null,
@@ -2255,8 +2531,8 @@
           "notes": "System-generated IPA and syllable breaks. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Consonant-final inanimate Maltese noun; masculine gender assigned under the project Maltese noun-gender rule.",
+      "audit_status": "audited",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Consonant-final inanimate Maltese noun; masculine gender assigned under the project Maltese noun-gender rule.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-e-e, vowel_set_pl=e-e-e-i. Sets are inferred from the recorded forms.\n\nFinal review: Normalized the stored gender label to the canonical database value. The prior gender analysis is retained.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "element",
@@ -2269,7 +2545,16 @@
       ],
       "stem_affixes": [],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "vowel_set_sg": "e-e-e",
+      "vowel_set_pl": "e-e-e-i",
+      "attestation_sources": [
+        {
+          "source": "University of Malta, Maltese usage",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/30118/1/Ilsienna_meta_miet_il-Malti-G%C4%A7arbi_2014.pdf#page=2",
+          "note": "Source for the recorded Maltese form or usage."
+        }
+      ]
     },
     {
       "rank": 772,
@@ -2312,8 +2597,8 @@
           "notes": "System-generated IPA and syllable break. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Masculine gender and feminine studenta recorded from Maltese Language Mechanics; plural studenti retained from Wiktionary. The raw ranked form istudent is preserved.",
+      "audit_status": "audited",
+      "audit_notes": "Masculine gender and feminine studenta recorded from Maltese Language Mechanics; plural studenti retained from Wiktionary. The raw ranked form istudent is preserved.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-u-e, vowel_set_pl=u-e-i, vowel_set_opp=u-e-a. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "istudent",
@@ -2328,7 +2613,10 @@
       "stem_affix_review": "human_review",
       "tags": null,
       "feminine_form": "studenta",
-      "masculine_form": "istudent"
+      "masculine_form": "istudent",
+      "vowel_set_sg": "i-u-e",
+      "vowel_set_pl": "u-e-i",
+      "vowel_set_opp": "u-e-a"
     },
     {
       "id": "n-kaptan",
@@ -2407,10 +2695,10 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-a",
+      "vowel_set_pl": "a-a-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "a-a-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -2436,14 +2724,30 @@
       "numeral_distributive": null,
       "rank": 800,
       "source_frequency_rank": 800,
-      "audit_status": "needs_review",
-      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available.",
+      "audit_status": "audited",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-a, vowel_set_pl=a-a-i, vowel_set_opp=a-a-a. Sets are inferred from the recorded forms.\n\nFinal source review: checked the recorded meaning and part of speech against the Maltese Wiktionary entry, and the stored plural forms and gender where given. https://en.wiktionary.org/wiki/kaptan",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "kaptan",
       "stem_affixes": [],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: kaptan",
+          "url": "https://en.wiktionary.org/wiki/kaptan",
+          "note": "Maltese lemma, part of speech and recorded sense; listed plural forms checked where present."
+        }
+      ],
+      "source_rank_mappings": [
+        {
+          "rank": 851,
+          "source_form": "kaptan",
+          "source_gloss": "master",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "n-folla",
@@ -2532,8 +2836,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o-a",
+      "vowel_set_pl": "o-o",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -2561,8 +2865,8 @@
       "numeral_distributive": null,
       "rank": 810,
       "source_frequency_rank": 810,
-      "audit_status": "needs_review",
-      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available.",
+      "audit_status": "audited",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-a, vowel_set_pl=o-o. Sets are inferred from the recorded forms.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "folla",
@@ -2575,7 +2879,14 @@
         }
       ],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/folla",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "id": "n-ġenitur",
@@ -2664,8 +2975,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "e-i-u",
+      "vowel_set_pl": "e-i-u-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -2693,14 +3004,21 @@
       "numeral_distributive": null,
       "rank": 853,
       "source_frequency_rank": 853,
-      "audit_status": "needs_review",
-      "audit_notes": "Wiktionary labels ġenitur masculine; it refers to a parent of either sex, so no sex-specific feminine form is added.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary labels ġenitur masculine; it refers to a parent of either sex, so no sex-specific feminine form is added.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-i-u, vowel_set_pl=e-i-u-i. Sets are inferred from the recorded forms.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "ġenitur",
       "stem_affixes": [],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/%C4%A1enitur",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
       "rank": 874,
@@ -2708,7 +3026,7 @@
       "id": "n-segment",
       "headword": "segment",
       "pos": "noun",
-      "gender": "m",
+      "gender": "masculine",
       "root_consonants": null,
       "stem": "-segment-",
       "cv_pattern": null,
@@ -2743,8 +3061,8 @@
           "notes": "System-generated IPA and syllable break. The cited 1000-word source confirms the lemma and gloss but provides no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Consonant-final inanimate Maltese noun; masculine gender assigned under the project Maltese noun-gender rule.",
+      "audit_status": "audited",
+      "audit_notes": "Meaning or morphology needs a source-level review; Wiktionary or the source URL is recorded where available. Consonant-final inanimate Maltese noun; masculine gender assigned under the project Maltese noun-gender rule.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-e, vowel_set_pl=e-e-i. Sets are inferred from the recorded forms.\n\nFinal review: Normalized the stored gender label to the canonical database value. The prior gender analysis is retained.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "segment",
@@ -2757,7 +3075,9 @@
       ],
       "stem_affixes": [],
       "stem_affix_review": "human_review",
-      "tags": null
+      "tags": null,
+      "vowel_set_sg": "e-e",
+      "vowel_set_pl": "e-e-i"
     },
     {
       "id": "n-zokkor",
@@ -2765,7 +3085,7 @@
       "pos": "noun",
       "gender": "masculine",
       "root_consonants": null,
-      "stem": null,
+      "stem": "-zokkor-",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
@@ -2782,12 +3102,54 @@
         {
           "relationship": "Inherited from",
           "language": "Arabic",
-          "term": "سُكَّر",
-          "definition": "diabetes, glucose, sugar",
+          "term": "سُكَّر (sukkar)",
+          "definition": "sugar",
           "pronunciation": "sukkar"
+        },
+        {
+          "relationship": "From",
+          "language": "Middle Persian",
+          "term": "𐭱𐭪𐭥 (šakar)",
+          "definition": "sugar",
+          "pronunciation": "šakar"
+        },
+        {
+          "relationship": "Borrowed from",
+          "language": "Gandhari",
+          "term": "𐨭𐨐𐨪 (śakara)",
+          "definition": "sugar",
+          "pronunciation": "śakara"
+        },
+        {
+          "relationship": "From",
+          "language": "Sanskrit",
+          "term": "शर्क॑रा (śárkarā)",
+          "definition": "gravel; sugar",
+          "pronunciation": "śárkarā"
+        },
+        {
+          "relationship": "From",
+          "language": "Proto-Indo-Aryan",
+          "term": "*śárkaraH",
+          "definition": "sugar",
+          "pronunciation": null
+        },
+        {
+          "relationship": "From",
+          "language": "Proto-Indo-Iranian",
+          "term": "*ćárkaraH",
+          "definition": "sugar",
+          "pronunciation": null
+        },
+        {
+          "relationship": "Ultimately from",
+          "language": "Proto-Indo-European",
+          "term": "*ḱorkeh₂",
+          "definition": "gravel",
+          "pronunciation": null
         }
       ],
-      "etymology_notes": null,
+      "etymology_notes": "Inherited from Arabic sukkar. Wiktionary explains the unexpected initial z- as influence from Sicilian zuccru, itself borrowed from Arabic. The lexical stem is recorded whole as -zokkor-; no Semitic root is assigned to this borrowed sugar noun. Wiktionary also records the collective, singulative zokkra, and paucal zokkriet.",
       "definitions": [
         {
           "text_en": "sugar",
@@ -2800,12 +3162,6 @@
           "text_mt": "Marda li fiha l-livell ta’ glukożju fid-demm ikun għoli.",
           "register": "",
           "nuance": ""
-        },
-        {
-          "text_en": "term of endearment",
-          "text_mt": "Kelma ta’ għożża li biha persuna tindirizza lil xi ħadd maħbub.",
-          "register": "",
-          "nuance": ""
         }
       ],
       "usage_examples": [
@@ -2814,10 +3170,7 @@
           "en": "He added sugar to the coffee in the morning."
         }
       ],
-      "related_entries": [
-        "n-zukkariera",
-        "adj-zokkri"
-      ],
+      "related_entries": [],
       "alternative_forms": [],
       "phonetics": [
         {
@@ -2843,10 +3196,10 @@
       "masculine_form": "zokkor",
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "o-o",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "o-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -2872,14 +3225,52 @@
       "numeral_distributive": null,
       "rank": 902,
       "source_frequency_rank": 902,
-      "audit_status": "needs_review",
-      "audit_notes": "Sugar sense retained. Diabetes and endearment senses from the raw gloss need a direct Maltese source check.",
+      "audit_status": "audited",
+      "audit_notes": "Sugar sense retained. Diabetes and endearment senses from the raw gloss need a direct Maltese source check.\n\nRoot/stem pass, batch 26 (2026-12-14): full stem -zokkor- recorded; no root assigned because the sugar noun is a lexical borrowing. Etymology traced through Arabic, Middle Persian, Gandhari, and Sanskrit to Proto-Indo-European. Sense status remains flagged for the later review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-o, vowel_set_opp=o-a. Sets are inferred from the recorded forms.\nRetained the directly attested sugar and diabetes senses. The endearment gloss was removed as unsupported.\nFinal review. The retained senses and forms are supported as documented. Any unconfirmed pattern remains unset.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "zokkor",
-      "stem_affixes": null,
-      "stem_affix_review": null,
-      "tags": null
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "zokkra",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-iet",
+          "position": "suffix",
+          "source_form": "zokkriet",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "tags": null,
+      "morphological_form_metadata": [
+        {
+          "field": "singulative_form",
+          "form": "zokkra",
+          "tags": [
+            "singulative"
+          ],
+          "nuance": "singulative of the collective"
+        },
+        {
+          "field": "paucal_form",
+          "form": "zokkriet",
+          "tags": [
+            "paucal"
+          ],
+          "nuance": "paucal form"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: zokkor",
+          "url": "https://en.wiktionary.org/wiki/zokkor",
+          "note": "Attests the Arabic source, Sicilian influence on initial z-, the etymology tree to Proto-Indo-European, collective status, singulative, paucal, and listed senses."
+        }
+      ]
     },
     {
       "id": "n-mużiċist",
@@ -2954,10 +3345,10 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "u-i-i",
+      "vowel_set_pl": "u-i-i-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "u-i-i-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -2984,7 +3375,7 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "verified",
-      "audit_notes": "Added as the canonical spelling for Wiktionary’s apparent related-term typo mużiċst. The exact form mużiċist is attested by the Government of Malta and University of Malta sources. Cognate Italian musicista is recorded; searchable stem and suffix segmentation remain human_review. Human reviewer approved the entry as presented on 2026-12-07. Attested feminine mużiċista and plural mużiċisti are recorded from Teatru Malta. The Maltese feminine mużiċista and plural mużiċisti are directly attested; Italian musicista provides the source-language gender and number comparison. Human reviewer approved the family entry and its proposed gender/number metadata on 2026-12-08.",
+      "audit_notes": "Added as the canonical spelling for Wiktionary’s apparent related-term typo mużiċst. The exact form mużiċist is attested by the Government of Malta and University of Malta sources. Cognate Italian musicista is recorded; searchable stem and suffix segmentation remain human_review. Human reviewer approved the entry as presented on 2026-12-07. Attested feminine mużiċista and plural mużiċisti are recorded from Teatru Malta. The Maltese feminine mużiċista and plural mużiċisti are directly attested; Italian musicista provides the source-language gender and number comparison. Human reviewer approved the family entry and its proposed gender/number metadata on 2026-12-08.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-i-i, vowel_set_pl=u-i-i-i, vowel_set_opp=u-i-i-a. Sets are inferred from the recorded forms.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "mużiċist",
@@ -3093,10 +3484,10 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "u-i-a",
+      "vowel_set_pl": "u-i-a-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "u-i-a-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -3123,7 +3514,7 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "verified",
-      "audit_notes": "Added as an attested related form of mużika. Source: University of Malta, Soċjetà Fil. Nicolò Isouard — Mosta 2004. The Romance stem and suffix segmentation are searchable human-review analyses. Human reviewer approved the entry as presented on 2026-12-08. Per user direction, feminine mużikanta and plural mużikanti are recorded as human_review adaptations of the Italian musicante pair; the Maltese forms themselves are not directly attested in the sources cited. Human reviewer approved the family entry and its proposed gender/number metadata on 2026-12-08.",
+      "audit_notes": "Added as an attested related form of mużika. Source: University of Malta, Soċjetà Fil. Nicolò Isouard — Mosta 2004. The Romance stem and suffix segmentation are searchable human-review analyses. Human reviewer approved the entry as presented on 2026-12-08. Per user direction, feminine mużikanta and plural mużikanti are recorded as human_review adaptations of the Italian musicante pair; the Maltese forms themselves are not directly attested in the sources cited. Human reviewer approved the family entry and its proposed gender/number metadata on 2026-12-08.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-i-a, vowel_set_pl=u-i-a-i, vowel_set_opp=u-i-a-a. Sets are inferred from the recorded forms.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "mużikant",
@@ -3222,10 +3613,10 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "u-i-o-o-u",
+      "vowel_set_pl": "u-i-o-o-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "u-i-o-o-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -3252,7 +3643,7 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "verified",
-      "audit_notes": "Added as an attested related form of mużika. Source: University of Malta, L-Istorja tal-Opra f’Malta. The Romance stem and suffix segmentation are searchable human-review analyses. Attested feminine form mużikologa is recorded in feminine_form. Human reviewer approved the entry, including feminine form mużikologa, on 2026-12-08. Per user direction, plural mużikologi is recorded as a human_review Maltese adaptation of Italian musicologi; feminine mużikologa has separate direct Maltese attestation. Human reviewer approved the family entry and its proposed gender/number metadata on 2026-12-08.",
+      "audit_notes": "Added as an attested related form of mużika. Source: University of Malta, L-Istorja tal-Opra f’Malta. The Romance stem and suffix segmentation are searchable human-review analyses. Attested feminine form mużikologa is recorded in feminine_form. Human reviewer approved the entry, including feminine form mużikologa, on 2026-12-08. Per user direction, plural mużikologi is recorded as a human_review Maltese adaptation of Italian musicologi; feminine mużikologa has separate direct Maltese attestation. Human reviewer approved the family entry and its proposed gender/number metadata on 2026-12-08.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-i-o-o-u, vowel_set_pl=u-i-o-o-i, vowel_set_opp=u-i-o-o-a. Sets are inferred from the recorded forms.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "mużikologu",
@@ -3291,7 +3682,7 @@
       "pos": "noun",
       "gender": "masculine",
       "root_consonants": null,
-      "stem": null,
+      "stem": "-sinjur-",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
@@ -3341,8 +3732,8 @@
           "notes": "System-generated IPA candidate; mapped system vowels and syllable breaks."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Human reviewer approved retaining the noun reading separately from the adjective. Wiktionary-derived entry gives masculine noun sinjur, plural sinjuri, feminine sinjura; lexical sense needs final editorial review.",
+      "audit_status": "audited",
+      "audit_notes": "Human reviewer approved retaining the noun reading separately from the adjective. Wiktionary-derived entry gives masculine noun sinjur, plural sinjuri, feminine sinjura; lexical sense needs final editorial review. Root/stem review: shares Sicilian loan stem -sinjur- with adj-sinjur; feminine -a and plural -i recorded.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-u, vowel_set_pl=i-u-i, vowel_set_opp=i-u-a. Sets are inferred from the recorded forms.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Nouns: People, Family & Society",
       "theme_id": "nouns_people_society",
       "source_form": "sinjur",
@@ -3355,7 +3746,32 @@
       "plural_form": null,
       "feminine_form": "sinjura",
       "masculine_form": null,
-      "source_rank_mappings": []
+      "source_rank_mappings": [],
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "sinjura",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "sinjuri",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: sinjur (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/sinjur",
+          "note": "Attests masculine noun sinjur with feminine sinjura and plural sinjuri; traces it to Sicilian signuri and Latin senior."
+        }
+      ],
+      "vowel_set_sg": "i-u",
+      "vowel_set_pl": "i-u-i",
+      "vowel_set_opp": "i-u-a"
     }
   ],
   "source_rows_total": 30,

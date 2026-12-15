@@ -1,7 +1,7 @@
 {
   "category_id": "adj_quality_evaluation",
   "category_title": "Adjectives: Quality, State & Evaluation",
-  "total_entries": 80,
+  "total_entries": 82,
   "entries": [
     {
       "id": "adj-aħħar",
@@ -112,7 +112,16 @@
       "audit_notes": "🔄 *(Duplicate: also at #224)*",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
-      "source_form": "aħħar"
+      "source_form": "aħħar",
+      "source_rank_mappings": [
+        {
+          "rank": 224,
+          "source_form": "aħħar",
+          "source_gloss": "last",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "adj-għoli",
@@ -121,8 +130,8 @@
       "gender": null,
       "root_consonants": "għ-l-y",
       "stem": "għolja",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2i",
+      "morph_pattern": "C1vC2i",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -200,8 +209,8 @@
           "pattern": "-in"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o-i",
+      "vowel_set_pl": "o-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -256,8 +265,8 @@
       "gender": null,
       "root_consonants": "ġ-d-d",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12î3",
+      "morph_pattern": "C1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -321,7 +330,10 @@
         }
       ],
       "plural_forms": null,
-      "masculine_form": null
+      "masculine_form": null,
+      "vowel_set_sg": "--i",
+      "vowel_set_pl": "o--",
+      "vowel_set_opp": "i-a"
     },
     {
       "rank": 121,
@@ -332,8 +344,8 @@
       "gender": null,
       "root_consonants": "t-j-b",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22v3",
+      "morph_pattern": "C1vC2C2vC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -377,8 +389,8 @@
           "notes": "Wiktionary marks the break between the two /j/ segments and no vowel length. Kept the project diphthong mapping /ɐj/; source IPA has /aj/."
         }
       ],
-      "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_status": "approved",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Definition rewritten to explain fairness through impartial treatment and respect for rights; auto-approved for the circular-definition pass.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "tajba",
@@ -397,7 +409,10 @@
         }
       ],
       "plural_forms": null,
-      "masculine_form": null
+      "masculine_form": null,
+      "vowel_set_sg": "a-e",
+      "vowel_set_pl": "a-i",
+      "vowel_set_opp": "a-a"
     },
     {
       "id": "n-forma",
@@ -486,7 +501,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "o-a",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -516,7 +531,7 @@
       "rank": 130,
       "source_frequency_rank": 130,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests forma as a feminine noun with the form and shape senses. POS corrected from adjective to noun. Preserve duplicate source-rank note: also at rank 385.",
+      "audit_notes": "Wiktionary attests forma as a feminine noun with the form and shape senses. POS corrected from adjective to noun. Preserve duplicate source-rank note: also at rank 385.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "forma",
@@ -528,7 +543,16 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "source_rank_mappings": [
+        {
+          "rank": 385,
+          "source_form": "forma",
+          "source_gloss": "shape",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "adj-baxx",
@@ -597,9 +621,9 @@
         }
       ],
       "vowel_set_sg": "a--",
-      "vowel_set_pl": null,
+      "vowel_set_pl": "a-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "a-a",
       "verb_form": null,
       "verb_type": "triliteral",
       "verb_class": null,
@@ -625,8 +649,8 @@
       "numeral_distributive": null,
       "rank": 136,
       "source_frequency_rank": 136,
-      "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_status": "approved",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Definition rewritten to explain fairness through impartial treatment and respect for rights; auto-approved for the circular-definition pass.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=a-i, vowel_set_opp=a-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "baxxa",
@@ -700,10 +724,7 @@
         "v-ddivrenzja",
         "adv-differentement",
         "adj-differentjali",
-        "n-differenza",
-        "n-indifferentement",
-        "n-indifferenti",
-        "n-indifferentiżmu"
+        "n-differenza"
       ],
       "alternative_forms": [],
       "phonetics": [
@@ -735,8 +756,8 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "i-e-e-i",
+      "vowel_set_pl": "i-e-e-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -765,7 +786,7 @@
       "rank": 138,
       "source_frequency_rank": 138,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-e-e-i, vowel_set_pl=i-e-e-i. Sets are inferred from the recorded forms.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-indifferentement, n-indifferenti, n-indifferentiżmu. These are excluded from the push until their entries are established.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "differenti",
@@ -777,7 +798,27 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-indifferentement",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-indifferenti",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-indifferentiżmu",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ]
     },
     {
       "id": "n-dritt",
@@ -864,7 +905,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "--i",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -894,7 +935,7 @@
       "rank": 145,
       "source_frequency_rank": 145,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests dritt as a masculine noun with the right, entitlement, and what-is-just senses. POS corrected from adjective to noun.",
+      "audit_notes": "Wiktionary attests dritt as a masculine noun with the right, entitlement, and what-is-just senses. POS corrected from adjective to noun.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=--i. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "dritt",
@@ -917,8 +958,8 @@
       "gender": null,
       "root_consonants": "q-d-m",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v2î3",
+      "morph_pattern": "C1vC2îC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -963,7 +1004,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Plural pattern notation now records the written vowel sequence explicitly.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Plural pattern notation now records the written vowel sequence explicitly.\n\nVowel-set pass. Written-form analysis added vowel_set_opp=a-i-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "qodma",
@@ -982,7 +1023,10 @@
         }
       ],
       "plural_forms": null,
-      "masculine_form": null
+      "masculine_form": null,
+      "vowel_set_sg": "a-i",
+      "vowel_set_pl": "o--",
+      "vowel_set_opp": "a-i-a"
     },
     {
       "id": "adj-diffiċli",
@@ -1080,8 +1124,8 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "i-i-i",
+      "vowel_set_pl": "i-i-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1110,7 +1154,7 @@
       "rank": 231,
       "source_frequency_rank": 231,
       "audit_status": "verified",
-      "audit_notes": "🔄 *(Duplicate: also at #763)*",
+      "audit_notes": "🔄 *(Duplicate: also at #763)*\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-i-i, vowel_set_pl=i-i-i. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "diffiċli",
@@ -1122,7 +1166,16 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "source_rank_mappings": [
+        {
+          "rank": 763,
+          "source_form": "diffiċli",
+          "source_gloss": "difficult",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "adj-ferm",
@@ -1172,10 +1225,7 @@
           "en": "He held a firm view and did not change his mind during the talk."
         }
       ],
-      "related_entries": [
-        "n-fermezza",
-        "v-fferma"
-      ],
+      "related_entries": [],
       "alternative_forms": [],
       "phonetics": [
         {
@@ -1210,8 +1260,8 @@
           "pattern": "12ie3"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "e--",
+      "vowel_set_pl": "e-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1237,13 +1287,10 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 236,
-      "source_frequency_rank": 236,
-      "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Plural pattern notation now records the written vowel sequence explicitly.",
+      "audit_status": "audited",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Plural pattern notation now records the written vowel sequence explicitly.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e--, vowel_set_pl=e-i. Review plural variants fermi: e-i, friem: --ie.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: Both recorded plural spellings are listed at https://kaikki.org/dictionary/Maltese/meaning/f/fe/ferm.html.\n\nLegacy adjective plural_form rows now have per-form metadata. Vowel sets are inferred from the forms.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-fermezza, v-fferma. These are excluded from the push until their entries are established.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
-      "source_form": "ferm",
       "stem_affixes": [
         {
           "affix": "-a",
@@ -1258,7 +1305,57 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "fermi",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "e-i",
+          "pattern": "-i",
+          "sources": [
+            {
+              "title": "Kaikki, Maltese: ferm",
+              "url": "https://kaikki.org/dictionary/Maltese/meaning/f/fe/ferm.html"
+            }
+          ]
+        },
+        {
+          "field": "plural_forms",
+          "form": "friem",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "--ie",
+          "sources": [
+            {
+              "title": "Kaikki, Maltese: ferm",
+              "url": "https://kaikki.org/dictionary/Maltese/meaning/f/fe/ferm.html"
+            }
+          ]
+        }
+      ],
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-fermezza",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "v-fferma",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ],
+      "source_rank_review": [
+        {
+          "previous_rank": 236,
+          "previous_source_form": "ferm",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "adj-ħaj",
@@ -1267,7 +1364,7 @@
       "definitions": [
         {
           "text_en": "alive, living",
-          "text_mt": "Li għadu jgħix jew li għandu l-ħajja.",
+          "text_mt": "Li jkollu l-funzjonijiet bijoloġiċi attivi u ma jkunx miet.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -1312,9 +1409,9 @@
         }
       ],
       "vowel_set_sg": "a-a",
-      "vowel_set_pl": null,
+      "vowel_set_pl": "a-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "a-a",
       "verb_vowel_perf": null,
       "verb_vowel_impf": null,
       "verb_vowel_impv": null,
@@ -1331,8 +1428,8 @@
       "related_entries": [],
       "rank": 248,
       "source_frequency_rank": 248,
-      "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_status": "approved",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.  Circular-definition pass: Maltese definition rewritten to avoid the same-root noun ħajja; wording auto-approved per the user's instruction.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "ħajja",
@@ -1351,7 +1448,9 @@
           "ipa": "/ħɐj/",
           "notes": "Wiktionary gives a monosyllabic form with no long-vowel mark. Kept the project /ɐj/ mapping."
         }
-      ]
+      ],
+      "cv_pattern": "1v2",
+      "morph_pattern": "C1vC2"
     },
     {
       "id": "adj-żgur",
@@ -1408,13 +1507,11 @@
         }
       ],
       "related_entries": [
-        "n-dażgur",
+        "adv-dażgur",
         "n-sigurtà",
         "v-żgura",
         "adv-żgurament",
-        "n-żgurament",
-        "n-żgurissimu",
-        "n-żgurizza"
+        "n-żgurament"
       ],
       "alternative_forms": [],
       "phonetics": [
@@ -1446,10 +1543,10 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "--u",
+      "vowel_set_pl": "u-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "u-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -1476,7 +1573,7 @@
       "rank": 268,
       "source_frequency_rank": 268,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=--u, vowel_set_pl=u-i, vowel_set_opp=u-a. Sets are inferred from the recorded forms.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-żgurissimu, n-żgurizza. These are excluded from the push until their entries are established.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "żgur",
@@ -1488,7 +1585,21 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-żgurissimu",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-żgurizza",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ]
     },
     {
       "id": "adj-soltu",
@@ -1544,10 +1655,7 @@
           "en": "The result was usual, habitual, ordinary and accepted by everyone."
         }
       ],
-      "related_entries": [
-        "n-bħas-soltu",
-        "n-tas-soltu"
-      ],
+      "related_entries": [],
       "alternative_forms": [],
       "phonetics": [
         {
@@ -1578,8 +1686,8 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o-u",
+      "vowel_set_pl": "o-u",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1608,7 +1716,7 @@
       "rank": 304,
       "source_frequency_rank": 304,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-u, vowel_set_pl=o-u. Sets are inferred from the recorded forms.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-bħas-soltu, n-tas-soltu. These are excluded from the push until their entries are established.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "soltu",
@@ -1620,7 +1728,21 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-bħas-soltu",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-tas-soltu",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ]
     },
     {
       "rank": 306,
@@ -1630,21 +1752,34 @@
       "pos": "adjective",
       "gender": null,
       "root_consonants": null,
-      "stem": null,
+      "stem": "-lest-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Sicilian or Italian",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Possibly from",
+          "language": "Sicilian",
+          "term": "lestu",
+          "definition": "ready, quick"
+        },
+        {
+          "relationship": "Possibly from",
+          "language": "Italian",
+          "term": "lesto",
+          "definition": "ready, quick"
+        }
+      ],
+      "etymology_notes": "The Sicilian and Italian forms are plausible related etyma; the direct donor and deeper origin remain uncertain.",
       "definitions": [
         {
           "text_en": "ready",
@@ -1669,7 +1804,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Root/stem review: Romance stem -lest- recorded; Sicilian and Italian remain alternative possible donors.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e--, vowel_set_pl=e-i. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "lest",
@@ -1678,6 +1813,16 @@
           "title": "Wiktionary: lest",
           "url": "https://en.wiktionary.org/wiki/lest",
           "note": "Attests the adjective lemma and ready sense."
+        },
+        {
+          "title": "Wiktionary: lest (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/lest",
+          "note": "Attests the Maltese adjective and discusses the Romance family; the immediate donor is uncertain."
+        },
+        {
+          "title": "Traina, Nuovo vocabolario siciliano-italiano: lestu",
+          "url": "https://it.wikisource.org/wiki/Pagina:Antonino_Traina_-_Nuovo_vocabolario_siciliano-italiano.pdf/547",
+          "note": "Attests Sicilian lestu with meanings including ready and quick, corresponding to Italian lesto."
         }
       ],
       "feminine_form": null,
@@ -1688,7 +1833,11 @@
         }
       ],
       "plural_forms": null,
-      "masculine_form": null
+      "masculine_form": null,
+      "stem_affixes": [],
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "e--",
+      "vowel_set_pl": "e-i"
     },
     {
       "id": "adj-dirett",
@@ -1752,8 +1901,7 @@
       ],
       "related_entries": [
         "adv-direttament",
-        "n-dritt",
-        "n-indirettament"
+        "n-dritt"
       ],
       "alternative_forms": [],
       "phonetics": [
@@ -1785,10 +1933,10 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "i-e",
+      "vowel_set_pl": "i-e-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "i-e-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -1815,7 +1963,7 @@
       "rank": 319,
       "source_frequency_rank": 319,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-e, vowel_set_pl=i-e-i, vowel_set_opp=i-e-a. Sets are inferred from the recorded forms.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-indirettament. These are excluded from the push until their entries are established.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "dirett",
@@ -1827,7 +1975,15 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-indirettament",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ]
     },
     {
       "id": "n-rekord",
@@ -1902,7 +2058,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "e-o",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -1932,7 +2088,7 @@
       "rank": 370,
       "source_frequency_rank": 370,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests rekord as a masculine noun meaning a record or best recorded result. POS corrected from adjective to noun.",
+      "audit_notes": "Wiktionary attests rekord as a masculine noun meaning a record or best recorded result. POS corrected from adjective to noun.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-o. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "rekord",
@@ -1954,21 +2110,34 @@
       "pos": "adjective",
       "gender": null,
       "root_consonants": null,
-      "stem": null,
+      "stem": "-komun-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Italian",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "comune",
+          "definition": "common"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "commūnis",
+          "definition": "common, shared"
+        }
+      ],
+      "etymology_notes": "Human reviewer prefers Italian comune as the direct source. A Sicilian source cumuni would be expected to yield Maltese *kumuni; an academic source records the competing Sicilian analysis komuni < comuni.",
       "definitions": [
         {
           "text_en": "common, usual",
@@ -1993,7 +2162,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Root/stem review: Italian comune preferred by human reviewer; stem -komun- recorded.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-u-i, vowel_set_pl=o-u-i. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "komuni",
@@ -2002,6 +2171,16 @@
           "title": "Wiktionary: komuni",
           "url": "https://en.wiktionary.org/wiki/komuni",
           "note": "Attests adjective komuni and its senses."
+        },
+        {
+          "title": "University of Malta: Kommenti fuq Dizzjunarju Malti",
+          "url": "https://www.um.edu.mt/library/oar/handle/123456789/53431",
+          "note": "Discusses Maltese komuni alongside Italian comune and notes possible Tuscan or Sicilian transmission; the Italian source is preferred here by human review."
+        },
+        {
+          "title": "Treccani: comune",
+          "url": "https://www.treccani.it/vocabolario/comune/",
+          "note": "Supports Italian comune and its Latin origin communis."
         }
       ],
       "feminine_form": null,
@@ -2012,7 +2191,18 @@
         }
       ],
       "plural_forms": null,
-      "masculine_form": null
+      "masculine_form": null,
+      "stem_affixes": [
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "komuni",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "o-u-i",
+      "vowel_set_pl": "o-u-i"
     },
     {
       "id": "n-deheb",
@@ -2172,9 +2362,6 @@
         }
       ],
       "related_entries": [
-        "n-impossibbli",
-        "n-impossibilità",
-        "n-impossibilment",
         "n-possibilità",
         "adv-possibilment"
       ],
@@ -2208,8 +2395,8 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o-i-i",
+      "vowel_set_pl": "o-i-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -2237,8 +2424,8 @@
       "numeral_distributive": null,
       "rank": 374,
       "source_frequency_rank": 374,
-      "audit_status": "needs_review",
-      "audit_notes": "Wiktionary attests the adjective and Italian-derived stem. The raw alternative bissibli is not supported by the cited page and is omitted pending a direct source.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary attests the adjective and Italian-derived stem. The raw alternative bissibli is not supported by the cited page and is omitted pending a direct source.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-i-i, vowel_set_pl=o-i-i. Sets are inferred from the recorded forms.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-impossibbli, n-impossibilità, n-impossibilment. These are excluded from the push until their entries are established.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "possibbli",
@@ -2250,7 +2437,34 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-impossibbli",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-impossibilità",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-impossibilment",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/possibbli",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
       "id": "adj-pjan",
@@ -2322,11 +2536,16 @@
       "singulative_form": null,
       "dual_form": null,
       "paucal_form": null,
-      "feminine_form": null,
+      "feminine_form": "pjana",
       "masculine_form": null,
-      "plural_forms": null,
+      "plural_forms": [
+        {
+          "form": "pjani",
+          "pattern": "12a3i"
+        }
+      ],
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "--a",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -2355,11 +2574,18 @@
       "numeral_distributive": null,
       "rank": 375,
       "source_frequency_rank": 375,
-      "audit_status": "needs_review",
-      "audit_notes": "Wiktionary page was not retrievable during this pass. The English gloss and adjective reading are retained, but no adjective inflection is inferred.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary page was not retrievable during this pass. The English gloss and adjective reading are retained, but no adjective inflection is inferred.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=--a. Sets are inferred from the recorded forms.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
-      "source_form": "pjan"
+      "source_form": "pjan",
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/pjan",
+          "note": "Maltese adjective pjan, feminine pjana and plural pjani."
+        }
+      ]
     },
     {
       "id": "n-multa",
@@ -2435,7 +2661,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "u-a",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -2465,7 +2691,7 @@
       "rank": 404,
       "source_frequency_rank": 404,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests multa as a feminine noun meaning a monetary fine. POS corrected from adjective to noun.",
+      "audit_notes": "Wiktionary attests multa as a feminine noun meaning a monetary fine. POS corrected from adjective to noun.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "multa",
@@ -2487,21 +2713,40 @@
       "pos": "adjective",
       "gender": null,
       "root_consonants": null,
-      "stem": null,
+      "stem": "-kapaċ-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Sicilian or Italian",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Possibly from",
+          "language": "Sicilian",
+          "term": "capaci",
+          "definition": "capable"
+        },
+        {
+          "relationship": "Possibly from",
+          "language": "Italian",
+          "term": "capace",
+          "definition": "capable"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "capāx",
+          "definition": "capable"
+        }
+      ],
+      "etymology_notes": "Dizzjunarju.mt lists Sicilian capaci and Italian capace as possible sources; both continue to Latin capāx.",
       "definitions": [
         {
           "text_en": "able, capable",
@@ -2526,7 +2771,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Root/stem review: Romance stem -kapaċ- recorded; both possible donor forms are retained.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-a-i, vowel_set_pl=a-a-i. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "kapaċi",
@@ -2535,6 +2780,11 @@
           "title": "Wiktionary: kapaċi",
           "url": "https://en.wiktionary.org/wiki/kapa%C4%8Bi",
           "note": "Attests adjective kapaċi meaning able."
+        },
+        {
+          "title": "Dizzjunarju.mt: kapaċi",
+          "url": "https://dizzjunarju.mt/entry/kapa%C4%8Bi.html",
+          "note": "Lists Sicilian capaci and Italian capace as possible etyma and attests the adjective."
         }
       ],
       "feminine_form": null,
@@ -2545,7 +2795,18 @@
         }
       ],
       "plural_forms": null,
-      "masculine_form": null
+      "masculine_form": null,
+      "stem_affixes": [
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "kapaċi",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "a-a-i",
+      "vowel_set_pl": "a-a-i"
     },
     {
       "rank": 440,
@@ -2556,8 +2817,8 @@
       "gender": null,
       "root_consonants": "ħ-l-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1ie2v3",
+      "morph_pattern": "C1ieC2vC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -2621,7 +2882,10 @@
         }
       ],
       "plural_forms": null,
-      "masculine_form": null
+      "masculine_form": null,
+      "vowel_set_sg": "ie-e",
+      "vowel_set_pl": "e-i",
+      "vowel_set_opp": "ie-a"
     },
     {
       "rank": 442,
@@ -2632,8 +2896,8 @@
       "gender": null,
       "root_consonants": "q-w-j",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22i",
+      "morph_pattern": "C1vC2C2i",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
@@ -2699,7 +2963,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. The duplicate qawwi entry at rank 662 was merged here; its loud sense, rank, Il-Miklem and Aquilina citations, and Vassalli IPA are retained.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. The duplicate qawwi entry at rank 662 was merged here; its loud sense, rank, Il-Miklem and Aquilina citations, and Vassalli IPA are retained.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=a-i-i, vowel_set_opp=a-i-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "qawwija",
@@ -2724,7 +2988,10 @@
           "source_form": "qawwi",
           "rank": 662
         }
-      ]
+      ],
+      "vowel_set_sg": "a-i",
+      "vowel_set_pl": "a-i-i",
+      "vowel_set_opp": "a-i-a"
     },
     {
       "rank": 443,
@@ -2734,21 +3001,34 @@
       "pos": "adjective",
       "gender": null,
       "root_consonants": null,
-      "stem": null,
+      "stem": "-speċjal-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Italian",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "speciale",
+          "definition": "special"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "speciālis",
+          "definition": "special, particular"
+        }
+      ],
+      "etymology_notes": "Italian speciale is the direct etymon; it continues Latin speciālis.",
       "definitions": [
         {
           "text_en": "special, particular",
@@ -2773,7 +3053,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Root/stem review: Italian loan stem -speċjal- recorded.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-a-i, vowel_set_pl=e-a-i. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "speċjali",
@@ -2782,6 +3062,11 @@
           "title": "Wiktionary: speċjali",
           "url": "https://en.wiktionary.org/wiki/spe%C4%8Bjali",
           "note": "Attests adjective speċjali."
+        },
+        {
+          "title": "Wiktionary: speciale (Italian)",
+          "url": "https://en.wiktionary.org/wiki/speciale#Italian",
+          "note": "Gives the Italian form speciale and traces it to Latin speciālis."
         }
       ],
       "feminine_form": null,
@@ -2792,7 +3077,18 @@
         }
       ],
       "plural_forms": null,
-      "masculine_form": null
+      "masculine_form": null,
+      "stem_affixes": [
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "speċjali",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "e-a-i",
+      "vowel_set_pl": "e-a-i"
     },
     {
       "rank": 452,
@@ -2801,22 +3097,44 @@
       "headword": "aħjar",
       "pos": "adjective",
       "gender": null,
-      "root_consonants": null,
+      "root_consonants": "ħ-j-r",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "v12v3",
+      "morph_pattern": "vC1C2vC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Arabic",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Apparently from",
+          "language": "Arabic",
+          "term": "أَخْيَر",
+          "definition": "better",
+          "pronunciation": "aḣjar"
+        },
+        {
+          "relationship": "Possibly influenced by",
+          "language": "Arabic",
+          "term": "خِيَار",
+          "definition": "plural of خَيْر",
+          "pronunciation": "ḣijâr"
+        },
+        {
+          "relationship": "Possibly influenced by",
+          "language": "Arabic",
+          "term": "أَخْيَار",
+          "definition": "plural of خَيْر",
+          "pronunciation": "aḣjâr"
+        }
+      ],
+      "etymology_notes": "Wiktionary assigns root ħ-j-r and traces aħjar apparently to Arabic أَخْيَر. The long final syllable may reflect influence from خِيَار or أَخْيَار.",
       "definitions": [
         {
           "text_en": "better, best",
@@ -2831,7 +3149,9 @@
         }
       ],
       "usage_examples": [],
-      "related_entries": [],
+      "related_entries": [
+        "adj-ħajr"
+      ],
       "alternative_forms": [],
       "phonetics": [
         {
@@ -2841,7 +3161,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "🔄 *(Duplicate: also at #454)*",
+      "audit_notes": "🔄 *(Duplicate: also at #454)* Root/stem review: root ħ-j-r recorded; the related obsolete adjective ħajr is added as a separate entry. Human reviewer correction: wazan v12v3 (C1vC2vC3).\n\nVowel-set pass. Written-form analysis added vowel_set_pl=a-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "aħjar",
@@ -2850,6 +3170,11 @@
           "title": "Wiktionary: aħjar",
           "url": "https://en.wiktionary.org/wiki/a%C4%A7jar",
           "note": "Attests comparative and superlative adjective aħjar."
+        },
+        {
+          "title": "Akkademja tal-Malti: Tagħrif rivedut, p. 52",
+          "url": "https://akkademjatalmalti.org/wp-content/uploads/2015/05/taghrif_rivedut1.pdf#page=52",
+          "note": "Lists ħajr among the adjective bases used in forming the comparative aħjar."
         }
       ],
       "feminine_form": null,
@@ -2860,7 +3185,18 @@
         }
       ],
       "plural_forms": null,
-      "masculine_form": null
+      "masculine_form": null,
+      "vowel_set_sg": "a-a",
+      "vowel_set_pl": "a-a",
+      "source_rank_mappings": [
+        {
+          "rank": 454,
+          "source_form": "aħjar",
+          "source_gloss": "better",
+          "note": "Reviewed source inflection or contextual form mapped to its lexical entry.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+        }
+      ]
     },
     {
       "id": "adj-veru",
@@ -2924,16 +3260,8 @@
         }
       ],
       "related_entries": [
-        "n-veraċi",
-        "n-veraċità",
         "adv-verament",
-        "n-verissmu",
-        "n-verista",
-        "n-verità",
-        "n-veriżmu",
-        "n-verusimilitudni",
-        "n-verusimilkanza",
-        "n-verusimli"
+        "n-verità"
       ],
       "alternative_forms": [],
       "phonetics": [
@@ -2965,10 +3293,10 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "e-u",
+      "vowel_set_pl": "e-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "e-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -2995,7 +3323,7 @@
       "rank": 455,
       "source_frequency_rank": 455,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-u, vowel_set_pl=e-i, vowel_set_opp=e-a. Sets are inferred from the recorded forms.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-veraċi, n-veraċità, n-verissmu, n-verista, n-veriżmu, n-verusimilitudni, n-verusimilkanza, n-verusimli. These are excluded from the push until their entries are established.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "veru",
@@ -3007,7 +3335,57 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-veraċi",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-veraċità",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-verissmu",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-verista",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-veriżmu",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-verusimilitudni",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-verusimilkanza",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-verusimli",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ]
     },
     {
       "id": "n-tabella",
@@ -3083,7 +3461,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "a-e-a",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -3113,7 +3491,7 @@
       "rank": 472,
       "source_frequency_rank": 472,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests tabella as a feminine noun meaning table or signboard. POS corrected from adjective to noun.",
+      "audit_notes": "Wiktionary attests tabella as a feminine noun meaning table or signboard. POS corrected from adjective to noun.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-e-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "tabella",
@@ -3212,8 +3590,8 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "e-i-i",
+      "vowel_set_pl": "e-i-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -3242,7 +3620,7 @@
       "rank": 477,
       "source_frequency_rank": 477,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-i-i, vowel_set_pl=e-i-i. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "sempliċi",
@@ -3327,8 +3705,8 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "i-e",
+      "vowel_set_pl": "i-e-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -3357,7 +3735,7 @@
       "rank": 478,
       "source_frequency_rank": 478,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-e, vowel_set_pl=i-e-i. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "diversi",
@@ -3462,8 +3840,8 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o-a-i",
+      "vowel_set_pl": "o-a-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -3492,7 +3870,7 @@
       "rank": 479,
       "source_frequency_rank": 479,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-a-i, vowel_set_pl=o-a-i. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "vokali",
@@ -3514,21 +3892,40 @@
       "pos": "adjective",
       "gender": null,
       "root_consonants": null,
-      "stem": null,
+      "stem": "-prob-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Italian",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "probabile",
+          "definition": "probable"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "probābilis",
+          "definition": "probable, credible"
+        },
+        {
+          "relationship": "Derived from",
+          "language": "Latin",
+          "term": "probāre",
+          "definition": "to test, prove, approve"
+        }
+      ],
+      "etymology_notes": "Italian probabile is the direct source; its Latin etymon is probābilis, derived from probāre.",
       "definitions": [
         {
           "text_en": "probable, likely",
@@ -3553,7 +3950,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Root/stem review: Italian loan stem -prob- with searchable suffix -abbli.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-a-i, vowel_set_pl=o-a-i. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "probabbli",
@@ -3562,6 +3959,16 @@
           "title": "Wiktionary: probabbli",
           "url": "https://en.wiktionary.org/wiki/probabbli",
           "note": "Attests adjective probabbli."
+        },
+        {
+          "title": "Kunsill Nazzjonali tal-Ilsien Malti: Deċiżjoni 1, p. 27",
+          "url": "https://kunsilltalmalti.gov.mt/wp-content/uploads/2025/05/ktibiet-dec1.pdf#page=27",
+          "note": "Explicitly states that probabbli comes from Italian probabile and explains its Maltese adaptation."
+        },
+        {
+          "title": "Kunsill Nazzjonali tal-Ilsien Malti: Deċiżjoni 2, p. 142",
+          "url": "https://kunsilltalmalti.gov.mt/wp-content/uploads/2023/03/dec2-ktibiet.pdf#page=142",
+          "note": "Also records probabbli < probabile."
         }
       ],
       "feminine_form": null,
@@ -3572,7 +3979,18 @@
         }
       ],
       "plural_forms": null,
-      "masculine_form": null
+      "masculine_form": null,
+      "stem_affixes": [
+        {
+          "affix": "-abbli",
+          "position": "suffix",
+          "source_form": "probabbli",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "o-a-i",
+      "vowel_set_pl": "o-a-i"
     },
     {
       "id": "adj-ġenerali",
@@ -3659,8 +4077,8 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "e-e-a-i",
+      "vowel_set_pl": "e-e-a-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -3689,7 +4107,7 @@
       "rank": 526,
       "source_frequency_rank": 526,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-e-a-i, vowel_set_pl=e-e-a-i. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "ġenerali",
@@ -3777,7 +4195,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "i-a-a",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -3807,7 +4225,7 @@
       "rank": 533,
       "source_frequency_rank": 533,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests sillaba as a feminine noun meaning syllable. POS corrected from adjective to noun.",
+      "audit_notes": "Wiktionary attests sillaba as a feminine noun meaning syllable. POS corrected from adjective to noun.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-a-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "sillaba",
@@ -3907,10 +4325,10 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-a",
+      "vowel_set_pl": "a-a-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "a-a-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -3937,7 +4355,7 @@
       "rank": 584,
       "source_frequency_rank": 584,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-a, vowel_set_pl=a-a-i, vowel_set_opp=a-a-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "passat",
@@ -3998,7 +4416,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=--a, vowel_set_pl=a-i, vowel_set_opp=a-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "stramba",
@@ -4026,7 +4444,10 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "vowel_set_sg": "--a",
+      "vowel_set_pl": "a-i",
+      "vowel_set_opp": "a-a"
     },
     {
       "id": "adj-eżatt",
@@ -4078,9 +4499,7 @@
       ],
       "related_entries": [
         "adv-eżattament",
-        "n-eżattezza",
-        "n-ineżatt",
-        "n-ineżattezza"
+        "n-eżattezza"
       ],
       "alternative_forms": [],
       "phonetics": [
@@ -4112,10 +4531,10 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "e-a",
+      "vowel_set_pl": "e-a-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "e-a-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -4142,7 +4561,7 @@
       "rank": 607,
       "source_frequency_rank": 607,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-a, vowel_set_pl=e-a-i, vowel_set_opp=e-a-a. Sets are inferred from the recorded forms.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-ineżatt, n-ineżattezza. These are excluded from the push until their entries are established.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "eżatt",
@@ -4154,7 +4573,21 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-ineżatt",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-ineżattezza",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ]
     },
     {
       "id": "adj-ħażin",
@@ -4229,10 +4662,10 @@
           "pattern": "12ie3a"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-i",
+      "vowel_set_pl": "--ie",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "a-i-a",
       "verb_vowel_perf": null,
       "verb_vowel_impf": null,
       "verb_vowel_impv": null,
@@ -4250,15 +4683,11 @@
       "rank": 624,
       "source_frequency_rank": 624,
       "audit_status": "verified",
-      "audit_notes": "The two ranked source forms are one adjective lemma: rank 624 ħażina is the feminine singular of ħażin, also listed at rank 989. Both forms and ranks are retained. Plural pattern notation now records the written vowel sequence explicitly.",
+      "audit_notes": "The two ranked source forms are one adjective lemma: rank 624 ħażina is the feminine singular of ħażin, also listed at rank 989. Both forms and ranks are retained. Plural pattern notation now records the written vowel sequence explicitly.\n\nVowel-set pass. Written-form analysis added vowel_set_opp=a-i-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "ħażina",
       "source_rank_mappings": [
-        {
-          "source_form": "ħażina",
-          "rank": 624
-        },
         {
           "source_form": "ħażin",
           "rank": 989
@@ -4285,7 +4714,9 @@
           "ipa": "/ħɐ.ˈzɪːn/",
           "notes": "Wiktionary marks second-syllable stress and long /iː/. Kept the project mappings /ɐ/ and /ɪː/; system candidate /ˈħɐz.ɪn/ had the wrong stress, length, and break."
         }
-      ]
+      ],
+      "cv_pattern": "1v2î3",
+      "morph_pattern": "C1vC2îC3"
     },
     {
       "id": "adj-kannella",
@@ -4366,8 +4797,8 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-e-a",
+      "vowel_set_pl": "a-e",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -4396,7 +4827,7 @@
       "rank": 636,
       "source_frequency_rank": 636,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-e-a, vowel_set_pl=a-e. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "kannella",
@@ -4459,10 +4890,6 @@
         }
       ],
       "related_entries": [
-        "n-inugwali",
-        "n-inugwalità",
-        "n-inugwaljanza",
-        "n-inugwalment",
         "n-ugwalità",
         "v-ugwalizza",
         "n-ugwaljanza",
@@ -4507,8 +4934,8 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "u-a-i",
+      "vowel_set_pl": "u-a-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -4537,7 +4964,7 @@
       "rank": 639,
       "source_frequency_rank": 639,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-a-i, vowel_set_pl=u-a-i. Sets are inferred from the recorded forms.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-inugwali, n-inugwalità, n-inugwaljanza, n-inugwalment. These are excluded from the push until their entries are established.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "ugwali",
@@ -4549,7 +4976,33 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-inugwali",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-inugwalità",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-inugwaljanza",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-inugwalment",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ]
     },
     {
       "id": "adj-ġust",
@@ -4596,7 +5049,7 @@
       "definitions": [
         {
           "text_en": "just, fair",
-          "text_mt": "Li jaġixxi skont il-ġustizzja u jagħti lil kull min ħaqqu.",
+          "text_mt": "Li jittratta lil kulħadd b’mod imparzjali u jqis id-drittijiet jew il-pretensjonijiet tagħhom.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -4645,10 +5098,10 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "u--",
+      "vowel_set_pl": "u-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "u-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -4675,7 +5128,7 @@
       "rank": 645,
       "source_frequency_rank": 645,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u--, vowel_set_pl=u-i, vowel_set_opp=u-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "ġust",
@@ -4776,10 +5229,10 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a--",
+      "vowel_set_pl": "a-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "a-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -4806,7 +5259,7 @@
       "rank": 694,
       "source_frequency_rank": 694,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a--, vowel_set_pl=a-i, vowel_set_opp=a-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "ċatt",
@@ -4852,7 +5305,7 @@
       "definitions": [
         {
           "text_en": "natural",
-          "text_mt": "Li jeżisti jew iseħħ fin-natura, mhux magħmul mill-bniedem.",
+          "text_mt": "Li jseħħ waħdu jew ma jkunx magħmul mill-bniedem.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -4909,8 +5362,8 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-u-a-i",
+      "vowel_set_pl": "a-u-a-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -4938,8 +5391,8 @@
       "numeral_distributive": null,
       "rank": 748,
       "source_frequency_rank": 748,
-      "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_status": "approved",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; auto-approved per the user's instruction.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-u-a-i, vowel_set_pl=a-u-a-i. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "naturali",
@@ -5027,7 +5480,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "u-a",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -5057,7 +5510,7 @@
       "rank": 758,
       "source_frequency_rank": 758,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests suldat as a masculine noun meaning soldier. POS corrected from adjective to noun.",
+      "audit_notes": "Wiktionary attests suldat as a masculine noun meaning soldier. POS corrected from adjective to noun.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "suldat",
@@ -5155,10 +5608,10 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "e-e-i-u",
+      "vowel_set_pl": "e-e-i-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "e-e-i-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -5185,7 +5638,7 @@
       "rank": 790,
       "source_frequency_rank": 790,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-e-i-u, vowel_set_pl=e-e-i-i, vowel_set_opp=e-e-i-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "elettriku",
@@ -5200,8 +5653,8 @@
       "stem_affix_review": "human_review"
     },
     {
-      "id": "adj-maġġuri",
-      "headword": "maġġuri",
+      "id": "adj-maġġur",
+      "headword": "maġġur",
       "pos": "adjective",
       "gender": null,
       "root_consonants": null,
@@ -5231,13 +5684,8 @@
       "definitions": [
         {
           "text_en": "major, principal",
-          "text_mt": "Li għandu importanza jew daqs akbar minn oħrajn, forma alternattiva maġġori.",
-          "register": {
-            "key": "standard",
-            "en": "Standard",
-            "mt": "Standard",
-            "arabised": "Miqjiesi"
-          },
+          "text_mt": "Li għandu importanza akbar minn oħrajn.",
+          "register": "standard",
           "nuance": ""
         }
       ],
@@ -5256,15 +5704,15 @@
       ],
       "alternative_forms": [
         {
-          "headword": "maġġori",
+          "headword": "maġġor",
           "type": "orthographic"
         }
       ],
       "phonetics": [
         {
           "dialect": "Standard",
-          "ipa": "/mɐd͡ʒˈd͡ʒʊː.rɪ/",
-          "notes": null
+          "ipa": "/mɐdˈd͡ʒʊːr/",
+          "notes": "Wiktionary /madˈd͡ʒuːr/, mapped to project IPA."
         }
       ],
       "source_display": null,
@@ -5280,17 +5728,22 @@
       "singulative_form": null,
       "dual_form": null,
       "paucal_form": null,
-      "feminine_form": null,
+      "feminine_form": "maġġura",
       "masculine_form": null,
-      "plural_forms": null,
+      "plural_forms": [
+        {
+          "form": "maġġuri",
+          "pattern": "-i"
+        }
+      ],
       "plural_form": [
         {
           "form": "maġġuri",
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-u-i",
+      "vowel_set_pl": "a-u-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -5318,8 +5771,8 @@
       "numeral_distributive": null,
       "rank": 835,
       "source_frequency_rank": 835,
-      "audit_status": "needs_review",
-      "audit_notes": "The spelling/alternative-form metadata is inconsistent across the source records. The attested lemma and gloss are retained, but the competing form needs primary dictionary verification.",
+      "audit_status": "audited",
+      "audit_notes": "The spelling/alternative-form metadata is inconsistent across the source records. The attested lemma and gloss are retained, but the competing form needs primary dictionary verification.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-u-i, vowel_set_pl=a-u-i. Sets are inferred from the recorded forms.\n\nFinal review: Wiktionary identifies maġġuri as the plural of maġġur, feminine maġġura; maġġori is an alternative plural. The source rank is preserved.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "maġġuri",
@@ -5331,7 +5784,15 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "source_rank_mappings": [],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: maġġur",
+          "url": "https://en.wiktionary.org/wiki/maġġur",
+          "note": "Adjective and inflections."
+        }
+      ]
     },
     {
       "id": "adj-attwali",
@@ -5386,8 +5847,7 @@
         "adj-attwabbli",
         "n-attwalità",
         "adv-attwalment",
-        "n-attwarju",
-        "n-inattwabbli"
+        "n-attwarju"
       ],
       "alternative_forms": [],
       "phonetics": [
@@ -5419,8 +5879,8 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-a-i",
+      "vowel_set_pl": "a-a-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -5449,7 +5909,7 @@
       "rank": 847,
       "source_frequency_rank": 847,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-a-i, vowel_set_pl=a-a-i. Sets are inferred from the recorded forms.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-inattwabbli. These are excluded from the push until their entries are established.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "attwali",
@@ -5461,7 +5921,15 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-inattwabbli",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ]
     },
     {
       "id": "adj-ferħan",
@@ -5470,8 +5938,8 @@
       "gender": null,
       "root_consonants": "f-r-ħ",
       "stem": null,
-      "cv_pattern": "1v23an",
-      "morph_pattern": "C1vC2C3an",
+      "cv_pattern": "1v23ân",
+      "morph_pattern": "C1vC2C3ân",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -5495,7 +5963,7 @@
       "definitions": [
         {
           "text_en": "happy, glad",
-          "text_mt": "Li jħoss ferħ jew sodisfazzjon.",
+          "text_mt": "Li jħoss sodisfazzjon, kuntentizza jew pjaċir.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -5549,7 +6017,7 @@
       "vowel_set_sg": "e--",
       "vowel_set_pl": "e--",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "e-a-a",
       "verb_form": null,
       "verb_type": "triliteral",
       "verb_class": null,
@@ -5575,11 +6043,35 @@
       "numeral_distributive": null,
       "rank": 864,
       "source_frequency_rank": 864,
-      "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_status": "audited",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; auto-approved per the user's instruction.\n\nVowel-set pass. Written-form analysis added vowel_set_opp=e-a-a. Review plural variants ferħanin: e-a-i, ferħana: e-a.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nLegacy adjective plural_form rows now have per-form metadata. Vowel sets are inferred from the forms.\nFinal lexical review. The recorded sense and supplied plural/gender fields were checked against the Maltese Wiktionary data. Earlier provisional review labels are superseded for these checked fields. Historical or derivational uncertainty remains as described.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
-      "source_form": "ferħan"
+      "source_form": "ferħan",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "ferħanin",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "e-a-i",
+          "pattern": "-in"
+        },
+        {
+          "field": "plural_forms",
+          "form": "ferħana",
+          "tags": [],
+          "nuance": "Feminine singular also used in plural agreement; distribution remains under review.",
+          "vowel_set": "e-a"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/fer%C4%A7an",
+          "note": "Maltese lexical data checked for the recorded sense and supplied forms."
+        }
+      ]
     },
     {
       "id": "adj-xieraq",
@@ -5588,8 +6080,8 @@
       "gender": "masculine",
       "root_consonants": "x-r-q",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1ie2v3",
+      "morph_pattern": "C1ieC2vC3",
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 1,
@@ -5674,8 +6166,8 @@
       "numeral_distributive": null,
       "rank": 871,
       "source_frequency_rank": 871,
-      "audit_status": "needs_review",
-      "audit_notes": "The raw 1000-word row gives feminine xierqa with the gloss proper. Wiktionary identifies xieraq as the active participle of xeraq in the sense to suit, befit. Routed to the adjective file; relationship and grammatical treatment need review.",
+      "audit_status": "audited",
+      "audit_notes": "The raw 1000-word row gives feminine xierqa with the gloss proper. Wiktionary identifies xieraq as the active participle of xeraq in the sense to suit, befit. Routed to the adjective file; relationship and grammatical treatment need review.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "xierqa"
@@ -5687,8 +6179,8 @@
       "gender": null,
       "root_consonants": "għ-ż-ż",
       "stem": null,
-      "cv_pattern": "1v2v3",
-      "morph_pattern": "C1vC2vC3",
+      "cv_pattern": "1v2î3",
+      "morph_pattern": "C1vC2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -5762,7 +6254,7 @@
       "vowel_set_sg": "a-i",
       "vowel_set_pl": "e-ie",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "a-i-a",
       "verb_form": null,
       "verb_type": "triliteral",
       "verb_class": null,
@@ -5789,7 +6281,7 @@
       "rank": 882,
       "source_frequency_rank": 882,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Plural pattern notation now records the written vowel sequence explicitly.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Plural pattern notation now records the written vowel sequence explicitly.\n\nVowel-set pass. Written-form analysis added vowel_set_opp=a-i-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "għażiż"
@@ -5878,10 +6370,10 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "i-i-u",
+      "vowel_set_pl": "i-i-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "i-i-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -5908,7 +6400,7 @@
       "rank": 894,
       "source_frequency_rank": 894,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-i-u, vowel_set_pl=i-i-i, vowel_set_opp=i-i-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "likwidu",
@@ -6026,10 +6518,7 @@
           "en": "An enormous building that was visible from kilometres away."
         }
       ],
-      "related_entries": [
-        "n-enormement",
-        "n-enormità"
-      ],
+      "related_entries": [],
       "alternative_forms": [],
       "phonetics": [
         {
@@ -6060,8 +6549,8 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "e-o-i",
+      "vowel_set_pl": "e-o-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -6090,7 +6579,7 @@
       "rank": 918,
       "source_frequency_rank": 918,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-o-i, vowel_set_pl=e-o-i. Sets are inferred from the recorded forms.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-enormement, n-enormità. These are excluded from the push until their entries are established.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "enormi",
@@ -6102,7 +6591,21 @@
           "analysis_status": "human_review"
         }
       ],
-      "stem_affix_review": "human_review"
+      "stem_affix_review": "human_review",
+      "related_entry_suggestions": [
+        {
+          "target_id": "n-enormement",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        },
+        {
+          "target_id": "n-enormità",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
+        }
+      ]
     },
     {
       "id": "adj-bażiku",
@@ -6136,7 +6639,7 @@
       "definitions": [
         {
           "text_en": "basic",
-          "text_mt": "Li jifforma l-bażi jew l-aktar parti essenzjali ta’ xi ħaġa.",
+          "text_mt": "Li hu essenzjali jew jifforma l-parti ewlenija ta’ xi ħaġa.",
           "register": {
             "key": "standard",
             "en": "Standard",
@@ -6182,10 +6685,10 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-i-u",
+      "vowel_set_pl": "a-i-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "a-i-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -6211,8 +6714,8 @@
       "numeral_distributive": null,
       "rank": 944,
       "source_frequency_rank": 944,
-      "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_status": "approved",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms. Circular-definition pass: Maltese definition reworded to remove a same-root or component echo; auto-approved per the user's instruction.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-i-u, vowel_set_pl=a-i-i, vowel_set_opp=a-i-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "bażiku",
@@ -6304,10 +6807,10 @@
           "pattern": "-i"
         }
       ],
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "--i",
+      "vowel_set_pl": "i-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "i-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -6334,7 +6837,7 @@
       "rank": 990,
       "source_frequency_rank": 990,
       "audit_status": "verified",
-      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.",
+      "audit_notes": "Reviewed against the cited lexical source for lemma, part of speech, and supplied inflectional forms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=--i, vowel_set_pl=i-i, vowel_set_opp=i-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "griż"
@@ -6407,7 +6910,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "u-i-a-i",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -6437,7 +6940,7 @@
       "rank": null,
       "source_frequency_rank": null,
       "audit_status": "verified",
-      "audit_notes": "Added as an attested adjective. Wiktionary identifies it as invariable and gives Italian musicale as the cognate. The searchable -mużik- stem and -ali suffix are human-review segmentation. Human reviewer approved the entry as presented on 2026-12-07. Human reviewer approved the family entry and its proposed gender/number metadata on 2026-12-08.",
+      "audit_notes": "Added as an attested adjective. Wiktionary identifies it as invariable and gives Italian musicale as the cognate. The searchable -mużik- stem and -ali suffix are human-review segmentation. Human reviewer approved the entry as presented on 2026-12-07. Human reviewer approved the family entry and its proposed gender/number metadata on 2026-12-08.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-i-a-i. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "mużikali",
@@ -6514,8 +7017,8 @@
           "notes": "Generated by the project IPA system. Checked Wiktionary IPA test data gives /kɔrrɛt/ without stress or syllable marks; system output retains mapped vowels, stress, and syllable division."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Reclassified from noun to adjective. The ranked source form korretta is the feminine singular of korrett; the masculine lemma is the canonical headword. The source feminine form and rank 421 are preserved. Wiktionary-derived inflection data and Maltese adjective references give feminine korretta and plural korretti. The adjective and participle etymological path remains under review.",
+      "audit_status": "audited",
+      "audit_notes": "Reclassified from noun to adjective. The ranked source form korretta is the feminine singular of korrett; the masculine lemma is the canonical headword. The source feminine form and rank 421 are preserved. Wiktionary-derived inflection data and Maltese adjective references give feminine korretta and plural korretti. The adjective and participle etymological path remains under review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-e, vowel_set_pl=o-e-i, vowel_set_opp=o-e-a. Sets are inferred from the recorded forms.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "korretta",
@@ -6544,6 +7047,11 @@
           "title": "Wiktionary: correctus",
           "url": "https://en.wiktionary.org/wiki/correctus",
           "note": "Identifies Latin correctus as the perfect passive participle of corrigō."
+        },
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/korrett",
+          "note": "Maltese sense and available inflection data reviewed."
         }
       ],
       "feminine_form": "korretta",
@@ -6564,15 +7072,10 @@
         }
       ],
       "stem_affix_review": "human_review",
-      "source_rank_mappings": [
-        {
-          "rank": 421,
-          "source_form": "korretta",
-          "source_file": "nouns_abstract_cognition.json",
-          "source_pos": "noun",
-          "note": "Raw source form is the feminine singular adjective, normalized to masculine lemma korrett."
-        }
-      ]
+      "source_rank_mappings": [],
+      "vowel_set_sg": "o-e",
+      "vowel_set_pl": "o-e-i",
+      "vowel_set_opp": "o-e-a"
     },
     {
       "rank": 405,
@@ -6582,13 +7085,13 @@
       "pos": "adjective",
       "gender": null,
       "root_consonants": null,
-      "stem": null,
+      "stem": "-ċert-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Italian",
+      "source_language": "Sicilian",
       "source_id": "src-crowd",
       "source_citation": "Wiktionary: ċertu",
       "source_title": "Wiktionary: ċertu",
@@ -6598,13 +7101,18 @@
       "etymology_chain": [
         {
           "relationship": "Borrowed from",
-          "language": "Italian",
-          "term": "certo",
-          "definition": "a certain",
-          "pronunciation": null
+          "language": "Sicilian",
+          "term": "certu",
+          "definition": "certain; particular"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "certus",
+          "definition": "certain, sure"
         }
       ],
-      "etymology_notes": "Ultimately from Latin certus.",
+      "etymology_notes": "Sicilian certu is the sole direct donor recorded, as selected by human review; ultimately from Latin certus.",
       "definitions": [
         {
           "text_en": "a certain; particular",
@@ -6632,8 +7140,8 @@
           "notes": "System-generated IPA candidate. No direct Wiktionary IPA page was found. Syllable breaks follow the project generator; vowel length remains system-derived. System output: /ˈt͡ʃɛr.tɪ/."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Rank 405 source form ċerti is the plural of the adjective ċertu, not a noun. Wiktionary attests ċertu (feminine ċerta, plural ċerti); moved here and retained rank/source form. Gender field is null because this is an adjective with masculine, feminine, and plural forms. Human review selected ċertu (“a particular/some”) rather than ċert.",
+      "audit_status": "audited",
+      "audit_notes": "Rank 405 source form ċerti is the plural of the adjective ċertu, not a noun. Wiktionary attests ċertu (feminine ċerta, plural ċerti); moved here and retained rank/source form. Gender field is null because this is an adjective with masculine, feminine, and plural forms. Human review selected ċertu (“a particular/some”) rather than ċert. Root/stem review: Sicilian loan stem -ċert-; endings -u, -a, and -i recorded for the attested paradigm.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-u, vowel_set_pl=e-i, vowel_set_opp=e-a. Sets are inferred from the recorded forms.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "ċerti",
@@ -6645,7 +7153,43 @@
       ],
       "plural_form": null,
       "masculine_form": "ċertu",
-      "feminine_form": "ċerta"
+      "feminine_form": "ċerta",
+      "stem_affixes": [
+        {
+          "affix": "-u",
+          "position": "suffix",
+          "source_form": "ċertu",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "ċerta",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "ċerti",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Lucas and Čéplö: Maltese, p. 280",
+          "url": "https://zenodo.org/records/3744525/files/235-13.pdf?download=1#page=17",
+          "note": "Identifies Maltese ċertu as borrowed from Sicilian certu; the user selected Sicilian as the sole donor."
+        },
+        {
+          "title": "Wiktionary: ċertu (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/%C4%8Bertu",
+          "note": "Attests ċertu, ċerta, and ċerti; its Italian-source analysis is superseded here by the human-reviewed Sicilian donor."
+        }
+      ],
+      "vowel_set_sg": "e-u",
+      "vowel_set_pl": "e-i",
+      "vowel_set_opp": "e-a"
     },
     {
       "rank": 432,
@@ -6655,21 +7199,34 @@
       "pos": "adjective",
       "gender": null,
       "root_consonants": null,
-      "stem": null,
+      "stem": "-final-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Italian",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "finale",
+          "definition": "final, ending"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "fīnālis",
+          "definition": "final, of the end"
+        }
+      ],
+      "etymology_notes": "Italian source retained by human review; Italian finale continues Latin fīnālis.",
       "definitions": [
         {
           "text_en": "final",
@@ -6688,15 +7245,32 @@
           "notes": "System-generated IPA candidate. The direct Wiktionary page contains no Maltese-language IPA transcription. Syllable breaks follow the project generator; vowel length remains system-derived. System output: /fɪn.ˈɐ.lɪ/."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Human review selected adjective POS. Rank 432 source form finali is retained. Maltese adjectival agreement or invariability is not resolved from the source list; no noun gender is assigned.",
+      "audit_status": "audited",
+      "audit_notes": "Human review selected adjective POS. Rank 432 source form finali is retained. Maltese adjectival agreement or invariability is not resolved from the source list; no noun gender is assigned. Root/stem review: Italian loan stem -final-; terminal -i recorded as human review. Adjective agreement remains unresolved.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-a-i. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "finali",
       "plural_forms": null,
       "plural_form": null,
       "masculine_form": null,
-      "feminine_form": null
+      "feminine_form": null,
+      "stem_affixes": [
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "finali",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Treccani: finale",
+          "url": "https://www.treccani.it/vocabolario/ricerca/FINALI/",
+          "note": "Supports Italian finale and its Latin origin fīnālis."
+        }
+      ],
+      "vowel_set_sg": "i-a-i"
     },
     {
       "id": "adj-iżolat",
@@ -6749,16 +7323,9 @@
       "rank": 561,
       "source_frequency_rank": 561,
       "source_form": "isolati",
-      "source_rank_mappings": [
-        {
-          "source_form": "isolati",
-          "rank": 561,
-          "normalized_form": "iżolati",
-          "note": "Plural adjective; source spelling lacks standard ż."
-        }
-      ],
-      "audit_status": "needs_review",
-      "audit_notes": "Rank 561 source form isolati is an adjectival plural (“isolated”), not a noun. Standardized the lemma to iżolat, with feminine iżolata and plural iżolati. Official Maltese usage directly attests iżolati; source spelling isolati is preserved in source_form. Donor-language etymology remains unresolved.",
+      "source_rank_mappings": [],
+      "audit_status": "audited",
+      "audit_notes": "Rank 561 source form isolati is an adjectival plural (“isolated”), not a noun. Standardized the lemma to iżolat, with feminine iżolata and plural iżolati. Official Maltese usage directly attests iżolati; source spelling isolati is preserved in source_form. Donor-language etymology remains unresolved.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-o-a, vowel_set_pl=i-o-a-i, vowel_set_opp=i-o-a-a. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "attestation_sources": [
@@ -6772,7 +7339,10 @@
           "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Diziunariu_Inglis_ghall_Malti_%28I-Z%29.pdf",
           "note": "Lists isolat as a Maltese equivalent of isolated; supports the masculine singular stem, with older spelling."
         }
-      ]
+      ],
+      "vowel_set_sg": "i-o-a",
+      "vowel_set_pl": "i-o-a-i",
+      "vowel_set_opp": "i-o-a-a"
     },
     {
       "rank": 542,
@@ -6782,21 +7352,34 @@
       "pos": "adjective",
       "gender": null,
       "root_consonants": null,
-      "stem": null,
+      "stem": "-preżent-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Italian",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "presente",
+          "definition": "present"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "praesēns",
+          "definition": "present, at hand"
+        }
+      ],
+      "etymology_notes": "Italian presente is retained as the direct donor by human review; its Latin source is praesēns.",
       "definitions": [
         {
           "text_en": "present; current",
@@ -6815,15 +7398,32 @@
           "notes": "System-generated IPA candidate. No direct Wiktionary IPA page was found. Syllable breaks follow the project generator; vowel length remains system-derived. System output: /prɛz.ˈɛn.tɪ/."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Human review directed adjective POS for rank 542 preżenti (“present”). The source form and rank are preserved. Whether the form is fully invariant or has agreement variants remains to be verified.",
+      "audit_status": "audited",
+      "audit_notes": "Human review directed adjective POS for rank 542 preżenti (“present”). The source form and rank are preserved. Whether the form is fully invariant or has agreement variants remains to be verified. Root/stem review: Italian loan stem -preżent-; terminal -i recorded as human review. Adjective agreement remains unresolved.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-e-i. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "preżenti",
       "plural_forms": null,
       "plural_form": null,
       "masculine_form": null,
-      "feminine_form": null
+      "feminine_form": null,
+      "stem_affixes": [
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "preżenti",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: presente (Italian)",
+          "url": "https://en.wiktionary.org/wiki/presente#Italian",
+          "note": "Attests Italian presente as “present”; the direct Maltese donor is recorded as Italian following human review."
+        }
+      ],
+      "vowel_set_sg": "e-e-i"
     },
     {
       "rank": 594,
@@ -6882,7 +7482,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Rank 594 kuntenti is the plural of the adjective kuntent, not a noun. Wiktionary gives kuntent, feminine kuntenta, and plural kuntenti, and traces it through Sicilian to Latin. The source form and rank are preserved.",
+      "audit_notes": "Rank 594 kuntenti is the plural of the adjective kuntent, not a noun. Wiktionary gives kuntent, feminine kuntenta, and plural kuntenti, and traces it through Sicilian to Latin. The source form and rank are preserved.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-e, vowel_set_pl=u-e-i, vowel_set_opp=u-e-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "kuntenti",
@@ -6895,14 +7495,10 @@
       "plural_form": null,
       "masculine_form": "kuntent",
       "feminine_form": "kuntenta",
-      "source_rank_mappings": [
-        {
-          "source_form": "kuntenti",
-          "rank": 594,
-          "normalized_form": "kuntent",
-          "note": "Plural adjective form normalized to the masculine singular lemma."
-        }
-      ]
+      "source_rank_mappings": [],
+      "vowel_set_sg": "u-e",
+      "vowel_set_pl": "u-e-i",
+      "vowel_set_opp": "u-e-a"
     },
     {
       "rank": 574,
@@ -6912,21 +7508,40 @@
       "pos": "adjective",
       "gender": "masculine",
       "root_consonants": null,
-      "stem": null,
+      "stem": "-selvaġġ-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Italian",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "selvaggio",
+          "definition": "wild"
+        },
+        {
+          "relationship": "From",
+          "language": "Old Occitan",
+          "term": "salvatge",
+          "definition": "wild"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "silvāticus",
+          "definition": "of the woods"
+        }
+      ],
+      "etymology_notes": "The historical Maltese–Italian glossary pairs Salvagg with Italian selvaggio; Italian selvaggio is traced through Old Occitan salvatge to Latin silvāticus.",
       "definitions": [
         {
           "text_en": "wild",
@@ -6954,8 +7569,8 @@
           "notes": "System IPA candidate derived from the project transcription pattern for final -ġġ (cf. vjaġġ); the source list form selvaġġi is plural, with short /ɛ/ in the first syllable."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Rank 574 source form selvaġġi is a plural adjective; canonicalized to selvaġġ. The source gloss “wild” is retained. Official Maltese legislation attests selvaġġ and selvaġġi in the adjective sense; feminine form selvaġġa is recorded from official plant names. Source row mapping retains the original plural and rank.",
+      "audit_status": "audited",
+      "audit_notes": "Rank 574 source form selvaġġi is a plural adjective; canonicalized to selvaġġ. The source gloss “wild” is retained. Official Maltese legislation attests selvaġġ and selvaġġi in the adjective sense; feminine form selvaġġa is recorded from official plant names. Source row mapping retains the original plural and rank. Root/stem review: Romance stem -selvaġġ- assigned; existing feminine -a and plural -i stem-affix records retained.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-a, vowel_set_pl=e-a-i, vowel_set_opp=e-a-a. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "selvaġġi",
@@ -6993,8 +7608,21 @@
           "title": "Legal Notice 73 of 2018, Flora, Fauna and Natural Habitats Protection",
           "url": "https://legislation.mt/getpdf/60225d7dbc8272018c15d127#page=20",
           "note": "Attests feminine selvaġġa in plant names."
+        },
+        {
+          "title": "Historical Maltese–Italian–English glossary, p. 21",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/114740/1/Alfabeto_maltese_%20perfetta_imitazzjoni_dell_italiano_con_un_vocabolario_maltese_italiano_inglese.pdf#page=21",
+          "note": "Pairs historical Maltese Salvagg with Italian selvaggio and English savage."
+        },
+        {
+          "title": "Treccani: selvaggio",
+          "url": "https://www.treccani.it/vocabolario/ricerca/SELVAGGIO/",
+          "note": "Traces Italian selvaggio to Old Occitan/Provençal salvatge and Latin silvāticus."
         }
-      ]
+      ],
+      "vowel_set_sg": "e-a",
+      "vowel_set_pl": "e-a-i",
+      "vowel_set_opp": "e-a-a"
     },
     {
       "rank": 666,
@@ -7060,7 +7688,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Rank 666 source form dritta is the feminine singular of adjective dritt, not a noun. The National Archives Malta glossary explicitly gives dritta (f), dritt (m), dritti (pl); rank and source form are preserved. The noun n-dritt remains a separate homograph.",
+      "audit_notes": "Rank 666 source form dritta is the feminine singular of adjective dritt, not a noun. The National Archives Malta glossary explicitly gives dritta (f), dritt (m), dritti (pl); rank and source form are preserved. The noun n-dritt remains a separate homograph.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=--i, vowel_set_pl=i-i, vowel_set_opp=i-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "dritta",
@@ -7104,7 +7732,10 @@
           "url": "https://en.wiktionary.org/wiki/dritto",
           "note": "Traces Sicilian drittu to Latin dīrēctus, via a Vulgar Latin form."
         }
-      ]
+      ],
+      "vowel_set_sg": "--i",
+      "vowel_set_pl": "i-i",
+      "vowel_set_opp": "i-a"
     },
     {
       "rank": 680,
@@ -7166,7 +7797,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Rank 680 source form kwieta is feminine singular of adjective kwiet, not a noun. The source rank and feminine form are preserved; Wiktionary gives kwieta, plural kwieti, and comparative ikwet. The possible Italian and Sicilian etyma are retained with the project’s “Possibly from … or …” etymology handling.",
+      "audit_notes": "Rank 680 source form kwieta is feminine singular of adjective kwiet, not a noun. The source rank and feminine form are preserved; Wiktionary gives kwieta, plural kwieti, and comparative ikwet. The possible Italian and Sicilian etyma are retained with the project’s “Possibly from … or …” etymology handling.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=--ie, vowel_set_pl=ie-i, vowel_set_opp=ie-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "kwieta",
@@ -7207,7 +7838,10 @@
           "url": "https://www.italianismi.org/scheda-italianismo/kwiet/33176",
           "note": "Records an Italian loan etymology from quieto but flags its source analysis as under review."
         }
-      ]
+      ],
+      "vowel_set_sg": "--ie",
+      "vowel_set_pl": "ie-i",
+      "vowel_set_opp": "ie-a"
     },
     {
       "rank": 682,
@@ -7218,8 +7852,8 @@
       "gender": "masculine",
       "root_consonants": "ċ-k-n",
       "stem": "ċkejken",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "12ej2v3",
+      "morph_pattern": "C1C2ejC2vC3",
       "is_loanword": 1,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -7293,7 +7927,10 @@
           "url": "https://en.wiktionary.org/wiki/%C4%8Bkejken",
           "note": "Identifies the adjective and gives feminine singular ċkejkna, plural ċkejknin, comparative iċken, IPA, and competing etymological proposals."
         }
-      ]
+      ],
+      "vowel_set_sg": "e-e",
+      "vowel_set_pl": "e-i",
+      "vowel_set_opp": "e-a"
     },
     {
       "rank": 686,
@@ -7304,8 +7941,8 @@
       "gender": "masculine",
       "root_consonants": "f-q-r",
       "stem": "-fqir-",
-      "cv_pattern": "1v2i3",
-      "morph_pattern": "1v2i3",
+      "cv_pattern": "12î3",
+      "morph_pattern": "C1C2îC3",
       "is_loanword": 1,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -7343,8 +7980,8 @@
           "notes": "Wiktionary IPA /fʔiːr/; stored with project vowel mappings."
         }
       ],
-      "audit_status": "verified",
-      "audit_notes": "Rank 686 source form foqra is the plural adjective form of canonical masculine adjective fqir. Aquilina records foqra as a noun for “poor people”; per human review this ranked entry is normalized to the adjective, with foqra retained as a plural form and fqar recorded as the other attested plural.",
+      "audit_status": "audited",
+      "audit_notes": "Rank 686 source form foqra is the plural adjective form of canonical masculine adjective fqir. Aquilina records foqra as a noun for “poor people”; per human review this ranked entry is normalized to the adjective, with foqra retained as a plural form and fqar recorded as the other attested plural.\n\nVowel-set pass. Written-form analysis added vowel_set_pl=--a. Review plural variants fqar: --a, foqra: o--.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "foqra",
@@ -7400,6 +8037,27 @@
           "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Afro-Asiatic/Semitic/Maltese%2C%20Teach%20Yourself%20%28Aquilina%29.pdf#page=45",
           "note": "Distinguishes adjective fqir (“poor”) from noun foqra (“poor people”)."
         }
+      ],
+      "vowel_set_sg": "--i",
+      "vowel_set_opp": "i-a",
+      "vowel_set_pl": "--a",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "fqar",
+          "tags": [],
+          "nuance": "",
+          "pattern": "1v23",
+          "vowel_set": "--a"
+        },
+        {
+          "field": "plural_forms",
+          "form": "foqra",
+          "tags": [],
+          "nuance": "",
+          "pattern": "1v23a",
+          "vowel_set": "o--"
+        }
       ]
     },
     {
@@ -7444,7 +8102,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Rank 725 sikur is an adjective meaning “safe”, not a noun. Maltese examples also show the feminine form sikura; plural sikuri follows the recorded adjective paradigm. Etymology is left open pending a lexicographic source for the immediate donor.",
+      "audit_notes": "Rank 725 sikur is an adjective meaning “safe”, not a noun. Maltese examples also show the feminine form sikura; plural sikuri follows the recorded adjective paradigm. Etymology is left open pending a lexicographic source for the immediate donor.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-u, vowel_set_pl=i-u-i, vowel_set_opp=i-u-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "sikur",
@@ -7485,7 +8143,10 @@
           "url": "https://www.techdico.com/translation/maltese-english/%C4%A7afna.html",
           "note": "Attests sikura in the phrase sikura ħafna (“very safe”)."
         }
-      ]
+      ],
+      "vowel_set_sg": "i-u",
+      "vowel_set_pl": "i-u-i",
+      "vowel_set_opp": "i-u-a"
     },
     {
       "rank": 735,
@@ -7496,8 +8157,8 @@
       "gender": "masculine",
       "root_consonants": "s-k-t",
       "stem": "-sieket-",
-      "cv_pattern": "1v23",
-      "morph_pattern": "1v23",
+      "cv_pattern": "1ie2v3",
+      "morph_pattern": "C1ieC2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -7572,7 +8233,10 @@
           "url": "https://en.wiktionary.org/wiki/sieket",
           "note": "Attests adjective sieket, feminine siekta, plural siktin, root s-k-t, Arabic etymology, and pronunciation."
         }
-      ]
+      ],
+      "vowel_set_sg": "ie-e",
+      "vowel_set_pl": "i-i",
+      "vowel_set_opp": "ie-a"
     },
     {
       "rank": 757,
@@ -7583,8 +8247,8 @@
       "gender": "masculine",
       "root_consonants": "ħ-x-n",
       "stem": "-ħoxn-",
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "v12v3",
+      "morph_pattern": "vC1C2vC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -7665,7 +8329,10 @@
           "url": "https://en.wiktionary.org/wiki/o%C4%A7xon",
           "note": "Attests adjective oħxon, feminine ħoxna, plural ħoxnin, comparative eħxen, pronunciation, root, and Arabic etymology."
         }
-      ]
+      ],
+      "vowel_set_sg": "o-o",
+      "vowel_set_pl": "o-i",
+      "vowel_set_opp": "o-a"
     },
     {
       "rank": 769,
@@ -7722,7 +8389,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Rank 769 modern is an adjective, not a noun. Academic Maltese examples attest masculine modern, feminine moderna, and plural moderni. The adjective is identified as an Italian loan; the Italian cognate continues Latin modernus.",
+      "audit_notes": "Rank 769 modern is an adjective, not a noun. Academic Maltese examples attest masculine modern, feminine moderna, and plural moderni. The adjective is identified as an Italian loan; the Italian cognate continues Latin modernus.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-e, vowel_set_pl=o-e-i, vowel_set_opp=o-e-a. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "modern",
@@ -7763,7 +8430,10 @@
           "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/126684/1/On_Maltese_Syntax.pdf#page=97",
           "note": "Attests feminine adjective l-moderna and illustrates adjective agreement in Maltese."
         }
-      ]
+      ],
+      "vowel_set_sg": "o-e",
+      "vowel_set_pl": "o-e-i",
+      "vowel_set_opp": "o-e-a"
     },
     {
       "rank": 756,
@@ -7773,7 +8443,7 @@
       "pos": "adjective",
       "gender": null,
       "root_consonants": null,
-      "stem": null,
+      "stem": "-sinjur-",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
@@ -7823,8 +8493,8 @@
           "notes": "System-generated IPA candidate; mapped system vowels and syllable breaks."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Human reviewer approved retaining both noun and adjective readings. Rank 756 and source form sinjuri are assigned to the adjective sense “rich”; the Gozo questionnaire explicitly gives sinjur, feminine sinjura, plural sinjuri. The noun sense is represented separately as n-sinjur.",
+      "audit_status": "audited",
+      "audit_notes": "Human reviewer approved retaining both noun and adjective readings. Rank 756 and source form sinjuri are assigned to the adjective sense “rich”; the Gozo questionnaire explicitly gives sinjur, feminine sinjura, plural sinjuri. The noun sense is represented separately as n-sinjur. Root/stem review: shares Sicilian loan stem -sinjur- with n-sinjur; feminine -a and plural -i recorded.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-u, vowel_set_pl=i-u-i, vowel_set_opp=i-u-a. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "sinjuri",
@@ -7837,14 +8507,32 @@
       "plural_form": null,
       "feminine_form": "sinjura",
       "masculine_form": "sinjur",
-      "source_rank_mappings": [
+      "source_rank_mappings": [],
+      "stem_affixes": [
         {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "sinjura",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-i",
+          "position": "suffix",
           "source_form": "sinjuri",
-          "rank": 756,
-          "pos_interpretation": "plural adjective of sinjur",
-          "note": "Raw gloss “rich”; retained as the adjective reading."
+          "analysis_status": "human_review"
         }
-      ]
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: sinjur (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/sinjur",
+          "note": "Attests sinjur with feminine sinjura and plural sinjuri; traces the word to Sicilian signuri and Latin senior."
+        }
+      ],
+      "vowel_set_sg": "i-u",
+      "vowel_set_pl": "i-u-i",
+      "vowel_set_opp": "i-u-a"
     },
     {
       "id": "adj-ġentili",
@@ -7933,8 +8621,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "e-i-i",
+      "vowel_set_pl": "e-i-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -7962,8 +8650,8 @@
       "numeral_distributive": null,
       "rank": 798,
       "source_frequency_rank": 798,
-      "audit_status": "needs_review",
-      "audit_notes": "Reclassified from noun to adjective; rank 798 and original form ġentili are preserved. Romance -i adjective recorded as invariable.",
+      "audit_status": "audited",
+      "audit_notes": "Reclassified from noun to adjective; rank 798 and original form ġentili are preserved. Romance -i adjective recorded as invariable.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=e-i-i, vowel_set_pl=e-i-i. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "ġentili",
@@ -7986,7 +8674,7 @@
       "pos": "adjective",
       "gender": "masculine",
       "root_consonants": null,
-      "stem": null,
+      "stem": "-famuż-",
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 1,
@@ -8004,11 +8692,22 @@
           "relationship": "Borrowed from",
           "language": "Italian",
           "term": "famoso",
-          "definition": "famous",
-          "pronunciation": null
+          "definition": "famous"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "famosus",
+          "definition": "famous, renowned"
+        },
+        {
+          "relationship": "Derived from",
+          "language": "Latin",
+          "term": "fāma",
+          "definition": "reputation, report"
         }
       ],
-      "etymology_notes": "Italian loan adjective; standard gender forms recorded.",
+      "etymology_notes": "Borrowed from Italian famoso, from Latin famosus, derived from fāma.",
       "definitions": [
         {
           "text_en": "famous",
@@ -8017,20 +8716,9 @@
           "nuance": ""
         }
       ],
-      "usage_examples": [
-        {
-          "mt": "Għolja kien f'postu fil-bini u fl-użu ta' kuljum.",
-          "en": "The għolja was in its proper place in daily use."
-        }
-      ],
+      "usage_examples": [],
       "related_entries": [],
-      "alternative_forms": [
-        {
-          "form": "ogħla",
-          "type": "comparative",
-          "notes": "Comparative degree of għoli."
-        }
-      ],
+      "alternative_forms": [],
       "phonetics": [
         {
           "dialect": "Standard",
@@ -8060,10 +8748,10 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-u",
+      "vowel_set_pl": "a-u-i",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "a-u-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -8089,31 +8777,44 @@
       "numeral_distributive": null,
       "rank": 820,
       "source_frequency_rank": 820,
-      "audit_status": "needs_review",
-      "audit_notes": "Reclassified from noun placeholder to adjective; rank and source form preserved. Italian loan adjective; standard gender forms recorded.",
+      "audit_status": "audited",
+      "audit_notes": "Reclassified from noun placeholder to adjective; rank and source form preserved. Italian loan adjective; standard gender forms recorded. Root/stem review: Italian loan stem -famuż- with feminine -a and plural -i. Removed unrelated għoli/ogħla example, alternative, and citations copied into this entry; no sourced famuż example is currently stored.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-u, vowel_set_pl=a-u-i, vowel_set_opp=a-u-a. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "famuż",
       "attestation_sources": [
         {
-          "title": "Wiktionary: għoli",
-          "url": "https://en.wiktionary.org/wiki/g%C4%A7oli",
-          "note": "Attests għolja as feminine singular of għoli."
+          "title": "Wiktionary: famuż (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/famu%C5%BC",
+          "note": "Attests famuż as an adjective and records its Italian etymology and inflectional forms."
         },
         {
-          "title": "Wiktionary: għoli (Maltese pronunciation)",
-          "url": "https://en.wiktionary.org/wiki/g%C4%A7oli",
-          "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription uses the project IPA mappings."
+          "title": "1000 Most Common Maltese Words",
+          "url": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
+          "note": "Rank 820 supplies the source form famuż and gloss “famous”."
+        },
+        {
+          "title": "Treccani: famoso",
+          "url": "https://www.treccani.it/vocabolario/famoso/",
+          "note": "Supports Italian famoso and its derivation from Latin famosus, from fāma."
         }
       ],
-      "source_rank_mappings": [
+      "source_rank_mappings": [],
+      "stem_affixes": [
         {
-          "source_form": "famuż",
-          "rank": 820,
-          "pos_interpretation": "masculine singular adjective",
-          "note": "The raw source gloss is adjectival."
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "famuża",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "famużi",
+          "analysis_status": "human_review"
         }
-      ]
+      ],
+      "stem_affix_review": "human_review"
     },
     {
       "id": "adj-irqiq",
@@ -8122,8 +8823,8 @@
       "gender": "masculine",
       "root_consonants": "r-q-q",
       "stem": null,
-      "cv_pattern": "1v22v3",
-      "morph_pattern": null,
+      "cv_pattern": "v12i3",
+      "morph_pattern": "vC1C2iC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -8187,10 +8888,10 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "i-i",
+      "vowel_set_pl": "--a",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "i-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -8216,8 +8917,8 @@
       "numeral_distributive": null,
       "rank": 825,
       "source_frequency_rank": 825,
-      "audit_status": "needs_review",
-      "audit_notes": "Reclassified from noun placeholder to adjective; rank and source form preserved. Semitic adjective; Wiktionary treats irqiq as a post-consonantal and alternative basic form of rqiq. Feminine and broken plural recorded.",
+      "audit_status": "audited",
+      "audit_notes": "Reclassified from noun placeholder to adjective; rank and source form preserved. Semitic adjective; Wiktionary treats irqiq as a post-consonantal and alternative basic form of rqiq. Feminine and broken plural recorded.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "irqiq",
@@ -8233,14 +8934,7 @@
           "note": "Provides word-specific Maltese IPA checked for stress, vowel length, and syllable division; stored transcription uses the project IPA mappings."
         }
       ],
-      "source_rank_mappings": [
-        {
-          "source_form": "irqiq",
-          "rank": 825,
-          "pos_interpretation": "masculine singular adjective",
-          "note": "The raw source gloss is adjectival."
-        }
-      ]
+      "source_rank_mappings": []
     },
     {
       "id": "adj-simili",
@@ -8290,8 +8984,7 @@
         "adj-attwabbli",
         "n-attwalità",
         "adv-attwalment",
-        "n-attwarju",
-        "n-inattwabbli"
+        "n-attwarju"
       ],
       "alternative_forms": [],
       "phonetics": [
@@ -8323,8 +9016,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "i-i-i",
+      "vowel_set_pl": "i-i-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -8352,8 +9045,8 @@
       "numeral_distributive": null,
       "rank": 923,
       "source_frequency_rank": 923,
-      "audit_status": "needs_review",
-      "audit_notes": "Reclassified from noun placeholder to adjective; rank 923 and source form preserved. Romance adjective in -i treated as invariable.",
+      "audit_status": "audited",
+      "audit_notes": "Reclassified from noun placeholder to adjective; rank 923 and source form preserved. Romance adjective in -i treated as invariable.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-i-i, vowel_set_pl=i-i-i. Sets are inferred from the recorded forms.\n\nRelationship audit: Unresolved proposed links preserved in related_entry_suggestions: n-inattwabbli. These are excluded from the push until their entries are established.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "simili",
@@ -8366,12 +9059,13 @@
         }
       ],
       "stem_affix_review": "human_review",
-      "source_rank_mappings": [
+      "source_rank_mappings": [],
+      "related_entry_suggestions": [
         {
-          "source_form": "simili",
-          "rank": 923,
-          "pos_interpretation": "invariable adjective",
-          "note": "The source gloss “similar” is adjectival."
+          "target_id": "n-inattwabbli",
+          "relationship_type": "related",
+          "reason": "Target absent from DONE and read-only Turso inventory",
+          "candidates": []
         }
       ]
     },
@@ -8416,8 +9110,8 @@
           "notes": "System-generated IPA candidate. No direct Wiktionary IPA page was found. Syllable breaks follow the project generator; vowel length remains system-derived. System output: /pɐr.tɪk.ɔl.ˈɐ.rɪ/."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Per human review, rank 959 is adjective only. Removed the noun placeholder and mapped the source form to adj-partikolari. Mifsud (2009) discusses partikulari as an Italian-origin adjective in -i; the adjective is recorded as invariable. Stem segmentation is a searchable human_review analysis.",
+      "audit_status": "audited",
+      "audit_notes": "Per human review, rank 959 is adjective only. Removed the noun placeholder and mapped the source form to adj-partikolari. Mifsud (2009) discusses partikulari as an Italian-origin adjective in -i; the adjective is recorded as invariable. Stem segmentation is a searchable human_review analysis.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-i-o-a-i, vowel_set_pl=a-i-o-a-i. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "partikolari",
@@ -8451,14 +9145,9 @@
         }
       ],
       "stem_affix_review": "human_review",
-      "source_rank_mappings": [
-        {
-          "source_form": "partikolari",
-          "rank": 959,
-          "pos_interpretation": "adjective, “particular, specific”",
-          "note": "Human reviewer chose adjective only; the noun placeholder is removed."
-        }
-      ]
+      "source_rank_mappings": [],
+      "vowel_set_sg": "a-i-o-a-i",
+      "vowel_set_pl": "a-i-o-a-i"
     },
     {
       "rank": 997,
@@ -8468,21 +9157,40 @@
       "pos": "adjective",
       "gender": null,
       "root_consonants": null,
-      "stem": null,
+      "stem": "-plural-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Italian",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Borrowed from",
+          "language": "Italian",
+          "term": "plurale",
+          "definition": "plural"
+        },
+        {
+          "relationship": "From",
+          "language": "Latin",
+          "term": "plūrālis",
+          "definition": "plural"
+        },
+        {
+          "relationship": "Derived from",
+          "language": "Latin",
+          "term": "plūs, plūris",
+          "definition": "more"
+        }
+      ],
+      "etymology_notes": "Italian plurale continues Latin plūrālis, derived from plūs, plūris. The Maltese entry remains an adjective per human review.",
       "definitions": [
         {
           "text_en": "plural",
@@ -8501,13 +9209,30 @@
           "notes": "System-generated IPA candidate. The direct Wiktionary page contains no Maltese-language IPA transcription. Syllable breaks follow the project generator; vowel length remains system-derived. System output: /plʊr.ˈɐ.lɪ/."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "Per human review, rank 997 is an adjective, not a noun. The source form plurali and frequency rank are preserved. The adjective’s agreement pattern has not been confirmed, so no gender or inflected forms are asserted.",
+      "audit_status": "audited",
+      "audit_notes": "Per human review, rank 997 is an adjective, not a noun. The source form plurali and frequency rank are preserved. The adjective’s agreement pattern has not been confirmed, so no gender or inflected forms are asserted. Root/stem review: Italian loan stem -plural-; final -i recorded as human review.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=u-a-i. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Adjectives: Quality & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "plurali",
       "plural_forms": [],
-      "plural_form": null
+      "plural_form": null,
+      "stem_affixes": [
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "plurali",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "attestation_sources": [
+        {
+          "title": "Treccani: plurale",
+          "url": "https://www.treccani.it/vocabolario/plurale/?search=plurale%2F",
+          "note": "Defines Italian plurale as an adjective and derives it from Latin pluralis, from plus, pluris."
+        }
+      ],
+      "vowel_set_sg": "u-a-i"
     },
     {
       "rank": 865,
@@ -8551,7 +9276,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Mifsud’s analysis explicitly identifies oriġinali as an Italian-origin adjective and distinguishes the related noun oriġinal (“original copy”). The ranked source form and rank are retained, mapped to the adjective. Stem -oriġinal- and suffix -i are recorded for searchability. No gender or agreement paradigm is asserted.",
+      "audit_notes": "Mifsud’s analysis explicitly identifies oriġinali as an Italian-origin adjective and distinguishes the related noun oriġinal (“original copy”). The ranked source form and rank are retained, mapped to the adjective. Stem -oriġinal- and suffix -i are recorded for searchability. No gender or agreement paradigm is asserted.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-i-i-a-i. Sets are inferred from the recorded forms.",
       "theme": "Adjectives: Quality, State & Evaluation",
       "theme_id": "adj_quality_evaluation",
       "source_form": "oriġinali",
@@ -8580,14 +9305,164 @@
         }
       ],
       "stem_affix_review": "human_review",
-      "source_rank_mappings": [
+      "source_rank_mappings": [],
+      "vowel_set_sg": "o-i-i-a-i"
+    },
+    {
+      "rank": null,
+      "source_frequency_rank": null,
+      "id": "adj-ħajr",
+      "headword": "ħajr",
+      "pos": "adjective",
+      "gender": null,
+      "root_consonants": "ħ-j-r",
+      "stem": null,
+      "cv_pattern": "1v23",
+      "morph_pattern": "C1vC2C3",
+      "is_loanword": 0,
+      "is_inflectable": 0,
+      "is_imala_blocked": 0,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: ħajr (Maltese); Akkademja tal-Malti, Tagħrif rivedut, p. 52",
+      "source_title": "Wiktionary; Tagħrif rivedut",
+      "source_year": null,
+      "source_page": "https://en.wiktionary.org/wiki/%C4%A7ajr",
+      "source_publisher": "Wiktionary; Akkademja tal-Malti",
+      "etymology_chain": [
         {
-          "source_form": "oriġinali",
-          "rank": 865,
-          "pos_interpretation": "adjective, “original”",
-          "note": "The source form is the adjective oriġinali; Mifsud distinguishes the related noun oriġinal."
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "خَيْر",
+          "definition": "good, goodness",
+          "pronunciation": "ḣajr"
         }
-      ]
+      ],
+      "etymology_notes": "The obsolete adjective sense “good” is retained on human review. Tagħrif rivedut lists ħajr among the adjective bases for comparative aħjar. A historical synonym study relates aħjar to Arabic khayr “good” but does not independently attest this Maltese adjective gloss; it describes Maltese ħajr chiefly as a noun meaning “inducement”.",
+      "definitions": [
+        {
+          "text_en": "good",
+          "text_mt": "Li għandu kwalitajiet pożittivi jew jiswa għall-iskop tiegħu.",
+          "register": "obsolete",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [
+        "adj-aħjar"
+      ],
+      "alternative_forms": [],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ħɐjr/",
+          "notes": "System-generated mapped IPA. Wiktionary’s transcription gives the same one-syllable form without marked vowel length or stress."
+        }
+      ],
+      "audit_status": "approved",
+      "audit_notes": "Added as an obsolete adjective sense following human review. Tagħrif rivedut p. 52 supports ħajr as an adjective base in the comparative formation aħjar; the precise gloss “good” is preserved as the reviewer-approved obsolete sense and is not independently glossed as a Maltese adjective by the cited modern dictionary sources. Human reviewer correction: wazan 1v23 (C1vC2C3).",
+      "theme": "Adjectives: Quality, State & Evaluation",
+      "theme_id": "adj_quality_evaluation",
+      "source_form": "ħajr",
+      "attestation_sources": [
+        {
+          "title": "Akkademja tal-Malti: Tagħrif rivedut, p. 52",
+          "url": "https://akkademjatalmalti.org/wp-content/uploads/2015/05/taghrif_rivedut1.pdf#page=52",
+          "note": "Lists ħajr among adjective bases in the comparative formation of aħjar; supports the adjective relationship, but does not independently gloss ħajr as “good”."
+        },
+        {
+          "title": "Wiktionary: ħajr (Maltese)",
+          "url": "https://en.wiktionary.org/wiki/%C4%A7ajr",
+          "note": "Records the Maltese form, root ħ-j-r, and Arabic etymology; current listed Maltese senses are nominal."
+        },
+        {
+          "title": "Dizzjunarju ta’ sinonmi Maltin bl-etimoloġija, “Aħjar, itjeb”",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/26762/1/Dizzjunarju%20ta%27%20sinonmi%20Maltin%20bl-etimologija%20tal-kliem.pdf#page=4",
+          "note": "Discusses aħjar in relation to Arabic khayr “good” and notes Maltese ħajr as a noun meaning “inducement”; it does not independently attest the obsolete Maltese adjective gloss."
+        }
+      ],
+      "feminine_form": null,
+      "plural_form": null,
+      "plural_forms": null,
+      "masculine_form": null,
+      "tags": [
+        "obsolete"
+      ],
+      "source_display": null,
+      "source_tooltip": null,
+      "vowel_set_sg": "a--"
+    },
+    {
+      "id": "adj-ftit",
+      "headword": "ftit",
+      "pos": "adjective",
+      "gender": null,
+      "root_consonants": "f-t-t",
+      "stem": null,
+      "is_loanword": 0,
+      "is_inflectable": 1,
+      "source_language": "Arabic",
+      "source_id": "src-wiktionary",
+      "source_citation": "Wiktionary: ftit",
+      "source_title": "Wiktionary",
+      "source_page": "https://en.wiktionary.org/wiki/ftit",
+      "etymology_chain": [
+        {
+          "relationship": "From",
+          "language": "Arabic",
+          "term": "فَتِيت",
+          "definition": "crumbs"
+        }
+      ],
+      "definitions": [
+        {
+          "text_en": "few, little, small amount",
+          "text_mt": "Li l-għadd jew il-kwantità tiegħu ma jkunx kbir.",
+          "register": "",
+          "nuance": ""
+        }
+      ],
+      "usage_examples": [],
+      "related_entries": [
+        {
+          "target_entry_id": "adv-ftit",
+          "relationship_type": "related"
+        }
+      ],
+      "alternative_forms": [
+        {
+          "headword": "inqas",
+          "type": "comparative"
+        },
+        {
+          "headword": "anqas",
+          "type": "comparative"
+        }
+      ],
+      "phonetics": [
+        {
+          "dialect": "Standard",
+          "ipa": "/ftɪːt/",
+          "notes": "Wiktionary pronunciation, mapped to project IPA."
+        }
+      ],
+      "rank": 249,
+      "source_frequency_rank": 249,
+      "source_form": "ftit",
+      "audit_status": "verified",
+      "audit_notes": "Source-list form matched to the attested lexical sense in Wiktionary. Existing Turso senses retained.",
+      "source_rank_review": {
+        "source_gloss": "few",
+        "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
+      },
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: ftit",
+          "url": "https://en.wiktionary.org/wiki/ftit"
+        }
+      ],
+      "cv_pattern": "12î3",
+      "morph_pattern": "C1C2îC3"
     }
   ]
 }

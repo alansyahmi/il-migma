@@ -1,3 +1,4 @@
+import { ENTRY_ROOT_JOIN } from '../../lib/entryRoot.js';
 /**
  * Admin DB Tools — /api/admin/db-tools
  * Protected by Clerk JWT verification.
@@ -413,8 +414,8 @@ async function handleMergeRoots(client, { sourceId, targetId, preview = true }) 
 
     // Find affected entries
     const affectedEntries = await client.execute({
-        sql: `SELECT id, headword FROM entries WHERE root_consonants = ?`,
-        args: [sourceRes.rows[0].consonants],
+        sql: `SELECT e.id, e.headword FROM entries e ${ENTRY_ROOT_JOIN} WHERE r.id = ?`,
+        args: [sourceId],
     });
 
     const affectedForms = await client.execute({
@@ -432,21 +433,18 @@ async function handleMergeRoots(client, { sourceId, targetId, preview = true }) 
         });
     }
 
-    // Execute merge
-    // 1. Reassign entries' root_consonants
-    await client.execute({
-        sql: `UPDATE entries SET root_consonants = ? WHERE root_consonants = ?`,
-        args: [targetRes.rows[0].consonants, sourceRes.rows[0].consonants],
-    });
-
-    // 2. Reassign root_pattern_forms
-    await client.execute({
-        sql: `UPDATE root_pattern_forms SET root_id = ? WHERE root_id = ?`,
-        args: [targetId, sourceId],
-    });
-
-    // 3. Delete source root
-    await client.execute({ sql: 'DELETE FROM roots WHERE id = ?', args: [sourceId] });
+    await client.batch([
+        {
+            sql: `UPDATE entries SET root_id = ?, root_consonants = ?
+                  WHERE id IN (SELECT e.id FROM entries e ${ENTRY_ROOT_JOIN} WHERE r.id = ?)`,
+            args: [targetId, targetRes.rows[0].consonants, sourceId],
+        },
+        {
+            sql: 'UPDATE root_pattern_forms SET root_id = ? WHERE root_id = ?',
+            args: [targetId, sourceId],
+        },
+        { sql: 'DELETE FROM roots WHERE id = ?', args: [sourceId] },
+    ], 'write');
 
     return json({
         merged: true,

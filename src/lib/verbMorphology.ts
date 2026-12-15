@@ -10,6 +10,7 @@ import {
     type MarkedVerbForm,
 } from './conjugationEngine.ts';
 import { parseImalaBlockedOverride, resolveImalaBlocked } from './imala.ts';
+import { executeSqlScript } from './dbBatch.ts';
 import { resolveVerbClassification } from './stemDefaults.ts';
 import { generateZokkForms } from './zokkEngine.ts';
 import type { ConjugationRow, VerbConjugationTable } from '@/types';
@@ -972,7 +973,7 @@ export function buildVerbMorphologyResponse(entry: any = {}, source: any = {}, e
 export async function ensureVerbMorphologyTable(client: any, options: any = {}) {
     const info = await client.execute("PRAGMA table_info(verb_morphology)");
     if (info.rows.length === 0) {
-        await client.execute(`
+        await executeSqlScript(client, [`
             CREATE TABLE verb_morphology (
                 entry_id TEXT PRIMARY KEY REFERENCES entries(id) ON DELETE CASCADE,
                 form TEXT,
@@ -992,8 +993,7 @@ export async function ensureVerbMorphologyTable(client: any, options: any = {}) 
                 created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now')),
                 updated_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now'))
             )
-        `);
-        await client.execute("CREATE INDEX IF NOT EXISTS idx_verb_morphology_type ON verb_morphology(type)");
+        `, "CREATE INDEX IF NOT EXISTS idx_verb_morphology_type ON verb_morphology(type)"]);
     } else {
         const columns = new Set((info.rows || []).map((row: any) => row.name || (Array.isArray(row) ? row[1] : '')));
         if (!columns.has('is_imala_blocked')) {

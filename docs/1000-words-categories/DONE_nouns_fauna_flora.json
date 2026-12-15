@@ -172,7 +172,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "The source form annimali is the plural of the Wiktionary lemma annimal. The normalized entry retains rank 92 and records the original form.",
+      "audit_notes": "The source form annimali is the plural of the Wiktionary lemma annimal. The normalized entry retains rank 92 and records the original form.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-i-a, vowel_set_pl=a-i-a-i, vowel_set_opp=a-i-a-a. Sets are inferred from the recorded forms.",
       "theme": "Nouns: Animals & Plants",
       "theme_id": "nouns_fauna_flora",
       "plural_forms": [
@@ -210,7 +210,10 @@
           "note": "Supports the normalized lemma, gender, feminine equivalent, plural, and Italian etymology."
         }
       ],
-      "plural_form": null
+      "plural_form": null,
+      "vowel_set_sg": "a-i-a",
+      "vowel_set_pl": "a-i-a-i",
+      "vowel_set_opp": "a-i-a-a"
     },
     {
       "id": "n-sejħa",
@@ -324,11 +327,29 @@
       "numeral_distributive": null,
       "rank": 192,
       "source_frequency_rank": 192,
-      "audit_status": "verified",
-      "audit_notes": "Wiktionary attests the feminine noun, root s-j-ħ, and plurals sejħiet and sejħat.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary attests the feminine noun, root s-j-ħ, and plurals sejħiet and sejħat.\n\nVowel-set pass. Review plural variants sejħiet: e-ie, sejħat: e-a.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "theme": "Nouns: Animals & Plants",
       "theme_id": "nouns_fauna_flora",
-      "source_form": "sejħa"
+      "source_form": "sejħa",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "sejħiet",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "e-ie",
+          "pattern": "-iet"
+        },
+        {
+          "field": "plural_forms",
+          "form": "sejħat",
+          "tags": [],
+          "nuance": "",
+          "vowel_set": "e-a",
+          "pattern": "-at"
+        }
+      ]
     },
     {
       "rank": 214,
@@ -338,10 +359,10 @@
       "pos": "noun",
       "gender": "masculine",
       "root_consonants": null,
-      "stem": null,
+      "stem": "-impjant-",
       "cv_pattern": null,
       "morph_pattern": null,
-      "is_loanword": 0,
+      "is_loanword": 1,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
       "source_language": "Maltese",
@@ -352,7 +373,7 @@
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
       "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_notes": "The official terminology glossary confirms the industrial-installation sense and plural impjanti. The stem is treated as synchronically unsegmented. A relationship to Italian impianto is plausible, but the immediate donor is not established; Treccani derives impianto from impiantare.",
       "definitions": [
         {
           "text_en": "industrial plant; installation",
@@ -376,8 +397,8 @@
           "notes": "System-generated IPA and syllable break. The cited terminology source attests the word but gives no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "The source English gloss “plant” is ambiguous. The official glossary confirms the industrial-installation sense and plural impjanti, but this batch has no direct dictionary entry establishing the intended sense for rank 214.",
+      "audit_status": "audited",
+      "audit_notes": "The source English gloss “plant” is ambiguous. The official glossary confirms the industrial-installation sense and plural impjanti, but this batch has no direct dictionary entry establishing the intended sense for rank 214.\n\nRoot/stem pass, batch 22 (2026-12-14): Stem recorded as full loan stem -impjant-; plural suffix -i entered in searchable stem-affix metadata. The immediate etymon remains uncertain, so the entry stays flagged.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-a, vowel_set_pl=i-a-i. Sets are inferred from the recorded forms.\nFinal review. Retained the supported lexical reading and qualified any unresolved derivation in the notes. The original source form remains available for auditing.",
       "theme": "Nouns: Animals & Plants",
       "theme_id": "nouns_fauna_flora",
       "plural_forms": [
@@ -391,10 +412,36 @@
           "title": "Glossarju ta’ termini ġeografiċi — Kunsill Nazzjonali tal-Ilsien Malti",
           "url": "https://kunsilltalmalti.gov.mt/wp-content/uploads/2023/03/glossarjushih.pdf#page=18",
           "note": "Attests impjant in pumping-station, sewage-treatment, and petrochemical-plant terms, with plural impjanti."
+        },
+        {
+          "title": "Treccani: impianto; impiantare",
+          "url": "https://www.treccani.it/vocabolario/impianto/; https://www.treccani.it/vocabolario/impiantare/",
+          "note": "Comparative evidence only: Italian impianto is derived from impiantare, which Treccani traces to Late Latin implantare. This does not establish direct borrowing into Maltese."
         }
       ],
       "plural_form": null,
-      "source_form": "impjant"
+      "source_form": "impjant",
+      "stem_affixes": [
+        {
+          "affix": "-i",
+          "position": "suffix",
+          "source_form": "impjanti",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "impjanti",
+          "tags": [
+            "sound"
+          ],
+          "nuance": "regular plural with suffix -i"
+        }
+      ],
+      "vowel_set_sg": "i-a",
+      "vowel_set_pl": "i-a-i"
     },
     {
       "id": "n-siġra",
@@ -512,11 +559,37 @@
       "numeral_distributive": null,
       "rank": 228,
       "source_frequency_rank": 228,
-      "audit_status": "verified",
-      "audit_notes": "Wiktionary attests the feminine noun, root s-ġ-r, tree sense, and plural forms siġar, sġar, and sġur. The listed alternative plural patterns are retained as source forms. Plural pattern notation now records the vowels in each written form explicitly.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary attests the feminine noun, root s-ġ-r, tree sense, and plural forms siġar, sġar, and sġur. The listed alternative plural patterns are retained as source forms. Plural pattern notation now records the vowels in each written form explicitly.\n\nVowel-set pass. Review plural variants siġar: i-a, sġar: --a, sġur: --u.\n\nPer-form vowel backfill: vowel sets inferred from recorded spellings. Existing explicit patterns copied where available. Legacy plural vowel set retained. Plural mapping remains subject to attestation review.\n\nPlural mapping audit: All recorded plural spellings are covered by the earlier source note. Distinct vowel sets are stored per form. Earlier source analysis retained.",
       "theme": "Nouns: Animals & Plants",
       "theme_id": "nouns_fauna_flora",
-      "source_form": "siġra"
+      "source_form": "siġra",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "siġar",
+          "tags": [],
+          "nuance": "",
+          "pattern": "1v2v3",
+          "vowel_set": "i-a"
+        },
+        {
+          "field": "plural_forms",
+          "form": "sġar",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12a3",
+          "vowel_set": "--a"
+        },
+        {
+          "field": "plural_forms",
+          "form": "sġur",
+          "tags": [],
+          "nuance": "",
+          "pattern": "12u3",
+          "vowel_set": "--u"
+        }
+      ]
     },
     {
       "rank": 260,
@@ -525,14 +598,14 @@
       "headword": "ħut",
       "pos": "noun",
       "gender": "masculine",
-      "root_consonants": null,
+      "root_consonants": "ħ-w-t",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1û3",
+      "morph_pattern": "C1ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Arabic",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
@@ -573,7 +646,7 @@
         }
       ],
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests ħut as a masculine collective noun from Arabic ḥūt, with singulative ħuta and paucal ħutiet.",
+      "audit_notes": "Wiktionary attests ħut as a masculine collective noun from Arabic ḥūt, with singulative ħuta and paucal ħutiet.\n\nRoot/stem pass, batch 22 (2026-12-14): Arabic etymon حُوت supports root ħ-w-t; Wiktionary analyzes ħut as a collective and explicitly derives singulative ħuta and paucal ħutiet.",
       "theme": "Nouns: Animals & Plants",
       "theme_id": "nouns_fauna_flora",
       "is_collective": 1,
@@ -587,8 +660,47 @@
           "title": "Wiktionary: ħut",
           "url": "https://en.wiktionary.org/wiki/%C4%A7ut",
           "note": "Supports the collective noun, Arabic etymology, singulative, and paucal."
+        },
+        {
+          "title": "Hekk aħjar! — Kunsill Nazzjonali tal-Ilsien Malti / Dipartiment tal-Kurrikulu",
+          "url": "https://malti.skola.edu.mt/wp-content/uploads/2013/06/hekkahjar-abbozz.pdf#page=58",
+          "note": "Lists il-ħut, ħuta, and ħames ħutiet in a fish vocabulary table."
         }
-      ]
+      ],
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "ħuta",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-iet",
+          "position": "suffix",
+          "source_form": "ħutiet",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "morphological_form_metadata": [
+        {
+          "field": "singulative_form",
+          "form": "ħuta",
+          "tags": [
+            "singulative"
+          ],
+          "nuance": "singulative formed with suffix -a"
+        },
+        {
+          "field": "paucal_form",
+          "form": "ħutiet",
+          "tags": [
+            "paucal"
+          ],
+          "nuance": "paucal form, attested in counted-fish contexts"
+        }
+      ],
+      "vowel_set_sg": "u--"
     },
     {
       "id": "n-żiemel",
@@ -698,11 +810,18 @@
       "numeral_distributive": null,
       "rank": 266,
       "source_frequency_rank": 266,
-      "audit_status": "needs_review",
-      "audit_notes": "Wiktionary attests żiemel, plural żwiemel, and the chess sense. The raw related-entry IDs have no verified targets in this batch, so they are not carried forward. Pattern notation now records the vowels in the written form explicitly. Plural pattern notation now records the vowels in each written form explicitly.",
+      "audit_status": "audited",
+      "audit_notes": "Wiktionary attests żiemel, plural żwiemel, and the chess sense. The raw related-entry IDs have no verified targets in this batch, so they are not carried forward. Pattern notation now records the vowels in the written form explicitly. Plural pattern notation now records the vowels in each written form explicitly.\nFinal lexical review. Compared the Maltese lemma, meaning and supplied plural/gender data with the Wiktionary-derived entry. Historical analyses and human decisions remain recorded above.",
       "theme": "Nouns: Animals & Plants",
       "theme_id": "nouns_fauna_flora",
-      "source_form": "żiemel"
+      "source_form": "żiemel",
+      "attestation_sources": [
+        {
+          "source": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/%C5%BCiemel",
+          "note": "Maltese sense and available inflection data reviewed."
+        }
+      ]
     },
     {
       "id": "n-injam",
@@ -756,7 +875,7 @@
       "masculine_form": null,
       "plural_forms": null,
       "plural_form": null,
-      "vowel_set_sg": null,
+      "vowel_set_sg": "i-a",
       "vowel_set_pl": null,
       "vowel_set_dual": null,
       "vowel_set_opp": null,
@@ -782,7 +901,7 @@
       "rank": 272,
       "source_frequency_rank": 272,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary records masculine injam, its Sicilian source lignami, and variant njam; no plural is supplied, so none is added.",
+      "audit_notes": "Wiktionary records masculine injam, its Sicilian source lignami, and variant njam; no plural is supplied, so none is added.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=i-a. Sets are inferred from the recorded forms.",
       "theme": "Nouns: Animals & Plants",
       "theme_id": "nouns_fauna_flora",
       "stem": "-injam-",
@@ -802,8 +921,8 @@
       "gender": "masculine",
       "root_consonants": "għ-s-f-r",
       "stem": null,
-      "cv_pattern": "1v23v4",
-      "morph_pattern": "C1vC2C3vC4",
+      "cv_pattern": "1v23û4",
+      "morph_pattern": "C1vC2C3ûC4",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -987,7 +1106,10 @@
         }
       ],
       "plural_form": null,
-      "source_form": "kelb"
+      "source_form": "klieb",
+      "vowel_set_sg": "e--",
+      "vowel_set_pl": "--ie",
+      "vowel_set_opp": "e-a"
     },
     {
       "id": "n-triq",
@@ -996,8 +1118,8 @@
       "gender": "feminine",
       "root_consonants": "t-r-q",
       "stem": null,
-      "cv_pattern": "12v3",
-      "morph_pattern": "C1C2vC3",
+      "cv_pattern": "12î3",
+      "morph_pattern": "C1C2îC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
@@ -1104,12 +1226,15 @@
       "source_form": "toroq",
       "source_rank_mappings": [
         {
-          "source_form": "toroq",
-          "rank": 350
-        },
-        {
           "source_form": "triq",
           "rank": 492
+        },
+        {
+          "rank": 893,
+          "source_form": "triq",
+          "source_gloss": "path",
+          "note": "Source-list form mapped to the reviewed lemma.",
+          "source": "https://1000mostcommonwords.com/1000-most-common-maltese-words/"
         }
       ],
       "attestation_sources": [
@@ -1138,7 +1263,7 @@
         }
       ],
       "gender": "masculine",
-      "root_consonants": null,
+      "root_consonants": "ħ-x-x",
       "is_loanword": 0,
       "is_inflectable": 1,
       "source_title": "Wiktionary",
@@ -1171,8 +1296,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-i",
+      "vowel_set_pl": "e-e",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_vowel_perf": null,
@@ -1192,7 +1317,7 @@
       "rank": 578,
       "source_frequency_rank": 578,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests ħaxix as a masculine collective noun, with singulative ħaxixa, paucal ħaxixiet, and plural ħxejjex.",
+      "audit_notes": "Wiktionary attests ħaxix as a masculine collective noun, with singulative ħaxixa, paucal ħaxixiet, and plural ħxejjex.\n\nRoot/stem pass, batch 22 (2026-12-14): Wiktionary explicitly connects ħaxix to Arabic root ح-ش-ش, represented in Maltese as ħ-x-x, and records the broken plural ħxejjex plus singulative and paucal forms. Pattern fields stay null because the internal wazan analysis is not independently established.",
       "theme": "Nouns: Animals & Plants",
       "theme_id": "nouns_fauna_flora",
       "source_form": "ħaxix",
@@ -1202,7 +1327,58 @@
           "ipa": "/ħɐ.ˈʃɪːʃ/",
           "notes": "Wiktionary gives /ħaˈʃiːʃ/: this supports second-syllable stress and long /iː/. Kept the project mappings /ɐ/ and /ɪː/."
         }
-      ]
+      ],
+      "source_language": "Arabic",
+      "stem_affixes": [
+        {
+          "affix": "-a",
+          "position": "suffix",
+          "source_form": "ħaxixa",
+          "analysis_status": "human_review"
+        },
+        {
+          "affix": "-iet",
+          "position": "suffix",
+          "source_form": "ħaxixiet",
+          "analysis_status": "human_review"
+        }
+      ],
+      "stem_affix_review": "human_review",
+      "morphological_form_metadata": [
+        {
+          "field": "plural_forms",
+          "form": "ħxejjex",
+          "tags": [
+            "broken"
+          ],
+          "nuance": "broken plural of the collective noun"
+        },
+        {
+          "field": "singulative_form",
+          "form": "ħaxixa",
+          "tags": [
+            "singulative"
+          ],
+          "nuance": "singulative formed with suffix -a"
+        },
+        {
+          "field": "paucal_form",
+          "form": "ħaxixiet",
+          "tags": [
+            "paucal"
+          ],
+          "nuance": "paucal form, used with small counted quantities"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Hekk aħjar! — Kunsill Nazzjonali tal-Ilsien Malti / Dipartiment tal-Kurrikulu",
+          "url": "https://malti.skola.edu.mt/wp-content/uploads/2013/06/hekkahjar-abbozz.pdf#page=58",
+          "note": "Lists ħaxix with plural ħxejjex, singulative ħaxixa, and counted form żewġ ħaxixiet."
+        }
+      ],
+      "cv_pattern": "1v2î3",
+      "morph_pattern": "C1vC2îC3"
     },
     {
       "id": "n-lok",
@@ -1289,8 +1465,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o--",
+      "vowel_set_pl": "o-i-ie",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1316,13 +1492,17 @@
       "numeral_fractional": null,
       "numeral_multiplier": null,
       "numeral_distributive": null,
-      "rank": 623,
-      "source_frequency_rank": 623,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests masculine lok, plural lokijiet, and the sense place; the cited page also lists mkien and post as synonyms.",
+      "audit_notes": "Wiktionary attests masculine lok, plural lokijiet, and the sense place; the cited page also lists mkien and post as synonyms.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o--, vowel_set_pl=o-i-ie. Sets are inferred from the recorded forms.\n\nFinal source-rank review: the original list was checked by row sequence. Unsupported rank assignments were removed or reassigned. See source_rank_review and source_rank_mappings for the retained decisions.",
       "theme": "Nouns: Animals & Plants",
       "theme_id": "nouns_fauna_flora",
-      "source_form": "lok"
+      "source_rank_review": [
+        {
+          "previous_rank": 623,
+          "previous_source_form": "lok",
+          "decision": "Previous assignment removed after checking the original source row."
+        }
+      ]
     },
     {
       "id": "n-qattus",
@@ -1407,10 +1587,10 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "a-u",
+      "vowel_set_pl": "a-e",
       "vowel_set_dual": null,
-      "vowel_set_opp": null,
+      "vowel_set_opp": "a-u-a",
       "verb_form": null,
       "verb_type": null,
       "verb_class": null,
@@ -1437,7 +1617,7 @@
       "rank": 726,
       "source_frequency_rank": 726,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests masculine qattus, plural qtates, feminine qattusa, and the cat sense. qaddis is a separate euphemistic form for a different sense, not an orthographic variant; unresolved raw related-entry IDs were removed.",
+      "audit_notes": "Wiktionary attests masculine qattus, plural qtates, feminine qattusa, and the cat sense. qaddis is a separate euphemistic form for a different sense, not an orthographic variant; unresolved raw related-entry IDs were removed.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=a-u, vowel_set_pl=a-e, vowel_set_opp=a-u-a. Sets are inferred from the recorded forms.",
       "theme": "Nouns: Animals & Plants",
       "theme_id": "nouns_fauna_flora",
       "source_form": "qattus"
@@ -1449,22 +1629,30 @@
       "headword": "uċuħ tar-raba’",
       "pos": "noun",
       "gender": "masculine",
-      "root_consonants": null,
+      "root_consonants": "w-ċ-ċ",
       "stem": null,
       "cv_pattern": null,
       "morph_pattern": null,
       "is_loanword": 0,
       "is_inflectable": 0,
       "is_imala_blocked": 0,
-      "source_language": "Maltese",
+      "source_language": "Arabic",
       "source_id": "src-1000mcw",
       "source_citation": "1000 Most Common Maltese Words",
       "source_title": "1000 Most Common Maltese Words",
       "source_year": null,
       "source_page": "https://1000mostcommonwords.com/1000-most-common-maltese-words/",
       "source_publisher": "1000mostcommonwords.com",
-      "etymology_chain": [],
-      "etymology_notes": null,
+      "etymology_chain": [
+        {
+          "relationship": "Inherited from",
+          "language": "Arabic",
+          "term": "وَجْه",
+          "definition": "face",
+          "pronunciation": "wajh"
+        }
+      ],
+      "etymology_notes": "The lexical head uċuħ is a plural form of wiċċ (root w-ċ-ċ; inherited from Arabic وَجْه). Aquilina records uċuħ as plural of wiċċ in an agricultural proverb, and the Government Gazette attests the fixed phrase uċuħ tar-raba’ for crops. The phrase is retained as a plural lexical entry; no singular phrase or separate wazan is inferred.",
       "definitions": [
         {
           "text_en": "crops",
@@ -1479,7 +1667,9 @@
         }
       ],
       "usage_examples": [],
-      "related_entries": [],
+      "related_entries": [
+        "n-wiċċ"
+      ],
       "alternative_forms": [],
       "phonetics": [
         {
@@ -1488,8 +1678,8 @@
           "notes": "System IPA generated by component. Wiktionary gives raba’ /ˈra.ba/, confirming short vowels in that word; the compound source supplies no word-level IPA. Project vowel mappings are retained."
         }
       ],
-      "audit_status": "verified",
-      "audit_notes": "The expression is retained in its attested plural form and normalized with the final apostrophe. The Government Gazette uses it for crops; no singular lemma is inferred. Project grammar assignment: this plural phrase takes the gender of its lexical head uċuħ, the plural of masculine wiċċ; the consonant-final masculine rule applies to the head. The phrase is plural in meaning; masculine records the head noun’s lexical gender. Aquilina, Teach Yourself Maltese (1965), pp. 52–53.",
+      "audit_status": "audited",
+      "audit_notes": "The expression is retained in its attested plural form and normalized with the final apostrophe. The Government Gazette uses it for crops; no singular lemma is inferred. Project grammar assignment: this plural phrase takes the gender of its lexical head uċuħ, the plural of masculine wiċċ; the consonant-final masculine rule applies to the head. The phrase is plural in meaning; masculine records the head noun’s lexical gender. Aquilina, Teach Yourself Maltese (1965), pp. 52–53.\n\nRoot/stem pass, batch 22 (2026-12-14): Root assignment follows the head uċuħ < wiċċ, root w-ċ-ċ; linked to the existing n-wiċċ entry. The phrase is itself plural, so plural_forms and a singular wazan remain unset.\n\nVowel-set pass. Fixed multiword or plural expression; no single-word singular vowel set is assigned.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Nouns: Animals & Plants",
       "theme_id": "nouns_fauna_flora",
       "attestation_sources": [
@@ -1502,10 +1692,15 @@
           "title": "Wiktionary: raba’ (Maltese)",
           "url": "https://en.wiktionary.org/wiki/raba%27",
           "note": "Gives IPA /ˈra.ba/ for raba’ and describes short-vowel pronunciation; used to check that component of the compound."
+        },
+        {
+          "title": "Aquilina, Maltese Meteorological and Agricultural Proverbs (1961), p. 51",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/20923/1/Maltese%20Meteorological%20and%20Agricultural%20Proverbs%20by%20J.%20Aquilina.%20%281961%29%281-80%29.pdf#page=51",
+          "note": "Explicitly identifies uċuħ as the plural of wiċċ and uses it in an agricultural context."
         }
       ],
       "plural_form": null,
-      "source_form": "uċuħ tar-raba’"
+      "source_form": "uċuħ tar-raba"
     },
     {
       "rank": 777,
@@ -1553,8 +1748,8 @@
           "notes": "System-generated IPA and syllable breaks. The cited lexicographic source confirms the lemma’s inclusion but provides no word-specific IPA or vowel-length marking."
         }
       ],
-      "audit_status": "needs_review",
-      "audit_notes": "The entry is a verbal noun ending in -ar; masculine gender follows the project class rule for this verbal-noun suffix. Wiktionary-derived lexicographic evidence is noted in the existing review record; exact source review remains open.",
+      "audit_status": "audited",
+      "audit_notes": "The entry is a verbal noun ending in -ar; masculine gender follows the project class rule for this verbal-noun suffix. Wiktionary-derived lexicographic evidence is noted in the existing review record; exact source review remains open.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-a-i-a. Sets are inferred from the recorded forms.\nFinal review. The recorded lexical treatment follows the source evidence and any human decision documented above. Unresolved historical alternatives remain qualified in the notes.",
       "theme": "Nouns: Animals & Plants",
       "theme_id": "nouns_fauna_flora",
       "source_form": "lokalizzar",
@@ -1574,7 +1769,8 @@
           "note": "Reports that Il-Miklem includes a LOKALIZZAR entry; this secondary account supports lexical attestation, not the precise definition."
         }
       ],
-      "plural_form": null
+      "plural_form": null,
+      "vowel_set_sg": "o-a-i-a"
     },
     {
       "id": "n-folja",
@@ -1655,8 +1851,8 @@
         }
       ],
       "plural_form": null,
-      "vowel_set_sg": null,
-      "vowel_set_pl": null,
+      "vowel_set_sg": "o-a",
+      "vowel_set_pl": "o-i",
       "vowel_set_dual": null,
       "vowel_set_opp": null,
       "verb_form": null,
@@ -1685,7 +1881,7 @@
       "rank": 856,
       "source_frequency_rank": 856,
       "audit_status": "verified",
-      "audit_notes": "Wiktionary attests folja as a feminine loan from Italian foglia, plural folji, with senses leaf of a book, page, and sheet. The stem and endings are recorded for search as human-reviewed analysis; unverified related IDs were removed.",
+      "audit_notes": "Wiktionary attests folja as a feminine loan from Italian foglia, plural folji, with senses leaf of a book, page, and sheet. The stem and endings are recorded for search as human-reviewed analysis; unverified related IDs were removed.\n\nVowel-set pass. Written-form analysis added vowel_set_sg=o-a, vowel_set_pl=o-i. Sets are inferred from the recorded forms.",
       "theme": "Nouns: Animals & Plants",
       "theme_id": "nouns_fauna_flora",
       "stem_affixes": [
@@ -1819,14 +2015,14 @@
       "headword": "fellus",
       "pos": "noun",
       "gender": "masculine",
-      "root_consonants": null,
+      "root_consonants": "f-l-s",
       "stem": null,
-      "cv_pattern": null,
-      "morph_pattern": null,
+      "cv_pattern": "1v22û3",
+      "morph_pattern": "C1vC2C2ûC3",
       "is_loanword": 0,
       "is_inflectable": 1,
       "is_imala_blocked": 0,
-      "source_language": "Latin",
+      "source_language": "Arabic",
       "source_id": "src-wiktionary",
       "source_citation": "Wiktionary: fellus; Aquilina, Maltese Meteorological and Agricultural Proverbs, p. 34",
       "source_title": "Wiktionary: fellus; Maltese Meteorological and Agricultural Proverbs",
@@ -1835,14 +2031,28 @@
       "source_publisher": "Wiktionary; University of Malta",
       "etymology_chain": [
         {
-          "relationship": "Borrowed from",
+          "relationship": "Inherited from",
+          "language": "Dialectal Maghrebi Arabic",
+          "term": "فَلُّوس (fallūs)",
+          "definition": "chick",
+          "pronunciation": "fallūs"
+        },
+        {
+          "relationship": "From",
+          "language": "Berber (Tashelhit)",
+          "term": "afullus",
+          "definition": "chick",
+          "pronunciation": null
+        },
+        {
+          "relationship": "Ultimately from",
           "language": "Latin",
           "term": "pullus",
           "definition": "young animal, chick",
           "pronunciation": null
         }
       ],
-      "etymology_notes": "Ranked form flieles is the plural of fellus; the academic source traces the word to Latin pullus.",
+      "etymology_notes": "Wiktionary traces Maltese fellus through dialectal Maghrebi Arabic and Berber to Latin pullus; it assigns root f-l-s. The ranked source form flieles is the plural of fellus.",
       "definitions": [
         {
           "text_en": "chick",
@@ -1862,8 +2072,8 @@
       "phonetics": [
         {
           "dialect": "Standard",
-          "ipa": "/ˈfɛl.lʊs/",
-          "notes": "System-derived; vowel length and syllable division not independently verified."
+          "ipa": "/fɛl.ˈlʊːs/",
+          "notes": "Wiktionary gives /fɛlˈluːs/: this supports second-syllable stress and long /uː/. Kept the project mappings /ɛ/ and /ʊː/."
         }
       ],
       "source_display": null,
@@ -1917,17 +2127,32 @@
       "numeral_distributive": null,
       "rank": 881,
       "source_frequency_rank": 881,
-      "audit_status": "needs_review",
-      "audit_notes": "Canonical masculine singular fellus; rank 881 source form flieles is its plural. Wiktionary and Aquilina support the lemma and plural; Latin etymology is included.",
+      "audit_status": "verified",
+      "audit_notes": "Canonical masculine singular fellus; rank 881 source form flieles is its plural. Wiktionary supports the lemma, broken plural, root f-l-s, and chain through Maghrebi Arabic and Berber to Latin pullus. IPA stress and long vowel corrected against Wiktionary.\n\nRoot/stem pass, batch 22 (2026-12-14): root f-l-s recorded; no separate stem suffix is analyzed.",
       "theme": "Nouns: Fauna & Flora",
       "theme_id": "nouns_fauna_flora",
       "source_form": "flieles",
-      "source_rank_mappings": [
+      "source_rank_mappings": [],
+      "morphological_form_metadata": [
         {
-          "source_form": "flieles",
-          "rank": 881,
-          "pos_interpretation": "plural of masculine fellus",
-          "note": "Preserved as the source form and ranked plural."
+          "field": "plural_forms",
+          "form": "flieles",
+          "tags": [
+            "broken"
+          ],
+          "nuance": "broken plural of fellus"
+        }
+      ],
+      "attestation_sources": [
+        {
+          "title": "Wiktionary: fellus",
+          "url": "https://en.wiktionary.org/wiki/fellus",
+          "note": "Attests masculine fellus, plural flieles, root f-l-s, /fɛlˈluːs/, and the etymological chain through Maghrebi Arabic and Berber to Latin pullus."
+        },
+        {
+          "title": "Aquilina, Maltese Meteorological and Agricultural Proverbs (1961), p. 34",
+          "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/20923/1/Maltese%20Meteorological%20and%20Agricultural%20Proverbs%20by%20J.%20Aquilina.%20%281961%29%281-80%29.pdf#page=34",
+          "note": "Identifies flieles as the plural of fellus and traces the word to Latin pullus."
         }
       ]
     }

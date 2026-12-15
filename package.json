@@ -31,6 +31,7 @@
     "test:entry-bridge": "node --experimental-strip-types scripts/entryBridge.test.mjs",
     "test:entry-display": "node --experimental-strip-types scripts/entryDisplay.test.mjs",
     "test:entry-payload": "node --experimental-strip-types scripts/entryPayload.test.mjs",
+    "test:admin-entry-write-batch": "node --experimental-strip-types --test scripts/adminEntryWriteBatch.test.mjs",
     "test:entry-relationships": "node --experimental-strip-types scripts/entryRelationships.test.mjs",
     "test:adj-morphology-save": "node --experimental-strip-types scripts/adjMorphologySave.test.mjs",
     "test:adjective-fem-masc-sync": "node --experimental-strip-types scripts/adjectiveFeminineMascSync.test.mjs",
