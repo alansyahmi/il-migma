@@ -680,7 +680,7 @@ export function EntryManager() {
             const trimmedStem = quickStem.trim() || null;
             const trimmedArabic = quickArabic.trim();
 
-            let currentEtyChain = Array.isArray(entry.etymology_chain) ? [...entry.etymology_chain] : [];
+            const currentEtyChain = Array.isArray(entry.etymology_chain) ? [...entry.etymology_chain] : [];
             const arabicIdx = currentEtyChain.findIndex(
                 (item) => item && (String(item.language || '').trim().toLowerCase() === 'arabic' || /[\u0600-\u06FF]/.test(item.term || ''))
             );

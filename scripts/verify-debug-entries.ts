@@ -29,6 +29,23 @@ async function main() {
     console.log(`Total Debug Roots: ${DEBUG_ROOTS.length}`);
     console.log(`Total Debug Stems: ${DEBUG_STEMS.length}`);
 
+    // Exercise the local lookup helpers independently of the API fallback.
+    const [entry] = DEBUG_ENTRIES;
+    const [root] = DEBUG_ROOTS;
+    const [stem] = DEBUG_STEMS;
+    if (!entry || getDebugEntry(entry.id)?.id !== entry.id) {
+        throw new Error('Debug entry lookup failed');
+    }
+    if (!root || getDebugRoot(root.id)?.id !== root.id) {
+        throw new Error('Debug root lookup failed');
+    }
+    if (!stem || getDebugStem(stem.id)?.id !== stem.id) {
+        throw new Error('Debug stem lookup failed');
+    }
+    if (!searchDebugEntries(entry.headword).results.some((result) => result.id === entry.id)) {
+        throw new Error('Debug entry search failed');
+    }
+
     // Check specific required verb entries
     const verbs = [
         'v-faghal',

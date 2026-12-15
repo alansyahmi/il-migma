@@ -797,7 +797,7 @@ export async function adminCreateStem(token: string, data: Record<string, unknow
             headers: { Authorization: `Bearer ${token}` },
             body: JSON.stringify(data),
         });
-    } catch (err) {
+    } catch {
         const stemString = String(data.stem_string || '').trim();
         const existingIdx = DEBUG_STEMS.findIndex((s) => s.stem_string === stemString || s.id === data.id);
         const newStem: StemApiItem = {
@@ -945,7 +945,11 @@ export async function adminUpdateRoot(token: string, id: string, data: any) {
             if (Array.isArray(data.glosses)) {
                 glosses = data.glosses;
             } else if (typeof data.gloss === 'string') {
-                try { glosses = JSON.parse(data.gloss); } catch {}
+                try {
+                    glosses = JSON.parse(data.gloss);
+                } catch {
+                    // Keep the existing glosses when the supplied JSON is invalid.
+                }
             }
             const consonants = data.consonants || DEBUG_ROOTS[existingIdx].consonants;
             DEBUG_ROOTS[existingIdx] = {
@@ -984,7 +988,7 @@ export async function adminBulkDeleteRoots(token: string, ids: string[]) {
             method: 'DELETE',
             headers: { Authorization: `Bearer ${token}` },
         });
-    } catch (err) {
+    } catch {
         ids.forEach((id) => {
             const idx = DEBUG_ROOTS.findIndex((r) => r.id === id || r.consonants === id);
             if (idx >= 0) DEBUG_ROOTS.splice(idx, 1);
